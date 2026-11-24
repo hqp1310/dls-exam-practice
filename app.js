@@ -3,6 +3,7 @@ let currentTab = 'exam'; // 'exam' | 'history' | 'topic' | 'flashcards' | 'cheat
 let currentQuestionIndex = 0;
 let EXAM_QUESTIONS = []; // The current active questions in the test session
 let userAnswers = {}; // { questionId: selectedOptionIndex }
+let userAnswersText = {}; // { questionId: selectedOptionText }
 let flaggedQuestions = new Set();
 let isExamSubmitted = false;
 let isExamStarted = false; // Must click "Bắt đầu" or choose an option to start countdown
@@ -397,6 +398,7 @@ function saveExamDraft() {
       subject: currentSubject,
       questions: EXAM_QUESTIONS,
       userAnswers: userAnswers,
+      userAnswersText: userAnswersText,
       flagged: Array.from(flaggedQuestions),
       currentQuestionIndex: currentQuestionIndex,
       timeRemaining: timeRemaining,
@@ -416,6 +418,7 @@ function saveExamDraft() {
 function clearExamDraft() {
   try {
     localStorage.removeItem(STORAGE_ACTIVE_DRAFT_KEY);
+    userAnswersText = {};
   } catch (e) { }
 }
 
@@ -430,13 +433,30 @@ function syncExamQuestionsWithMasterBank() {
     const fresh = bankMap.get(q.id);
     if (fresh) {
       q.question = fresh.question;
-      q.options = fresh.options;
-      q.correct = fresh.correct;
+      // CRITICAL: Do NOT overwrite q.options with master bank!
+      // Preserve the active exam's option order so user answers remain 100% accurate!
+      const freshCorrectText = (fresh.options && fresh.options[fresh.correct] ? fresh.options[fresh.correct] : '').trim();
+      if (freshCorrectText && Array.isArray(q.options)) {
+        const foundIdx = q.options.findIndex(o => (o || '').trim() === freshCorrectText);
+        if (foundIdx !== -1) {
+          q.correct = foundIdx;
+        }
+      }
       q.explanation = fresh.explanation;
-      q.distractorExplanations = fresh.distractorExplanations || fresh.distractor_explanations || q.distractorExplanations;
       q.reference = fresh.reference || q.reference;
       q.chapter = fresh.chapter || q.chapter;
       q.level = fresh.level || q.level;
+
+      // Remap distractorExplanations to match q.options order
+      if (fresh.distractorExplanations && Array.isArray(fresh.distractorExplanations)) {
+        q.distractorExplanations = q.options.map(opt => {
+          const mIdx = fresh.options.findIndex(o => (o || '').trim() === (opt || '').trim());
+          if (mIdx !== -1 && fresh.distractorExplanations[mIdx]) {
+            return fresh.distractorExplanations[mIdx];
+          }
+          return null;
+        });
+      }
       count++;
     }
   });
@@ -573,19 +593,42 @@ function restoreExamDraft() {
       applySubjectUI();
     }
 
-    // Synchronize saved questions with the latest master bank to get latest explanations and distractors
+    // Synchronize saved questions with the latest master bank to get latest explanations and metadata
+    // CRITICAL: Preserve savedQ.options so that user answers and option positions are NOT corrupted!
     const masterBank = getActiveBank();
     const bankMap = new Map((masterBank || []).map(q => [q.id, q]));
     EXAM_QUESTIONS = (draft.questions || []).map(savedQ => {
       const fresh = bankMap.get(savedQ.id);
       if (!fresh) return savedQ;
+
+      const freshCorrectText = (fresh.options && fresh.options[fresh.correct] ? fresh.options[fresh.correct] : '').trim();
+      let correctIdx = savedQ.correct;
+      if (freshCorrectText && Array.isArray(savedQ.options)) {
+        const foundIdx = savedQ.options.findIndex(o => (o || '').trim() === freshCorrectText);
+        if (foundIdx !== -1) {
+          correctIdx = foundIdx;
+        }
+      }
+
+      // Remap distractorExplanations to match savedQ.options order
+      let distExps = savedQ.distractorExplanations;
+      if (fresh.distractorExplanations && Array.isArray(fresh.distractorExplanations)) {
+        distExps = (savedQ.options || fresh.options).map(opt => {
+          const mIdx = fresh.options.findIndex(o => (o || '').trim() === (opt || '').trim());
+          if (mIdx !== -1 && fresh.distractorExplanations[mIdx]) {
+            return fresh.distractorExplanations[mIdx];
+          }
+          return null;
+        });
+      }
+
       return {
         ...savedQ,
         question: fresh.question,
-        options: fresh.options,
-        correct: fresh.correct,
+        options: savedQ.options || fresh.options,
+        correct: correctIdx,
         explanation: fresh.explanation,
-        distractorExplanations: fresh.distractorExplanations || fresh.distractor_explanations || savedQ.distractorExplanations,
+        distractorExplanations: distExps,
         reference: fresh.reference || savedQ.reference,
         chapter: fresh.chapter || savedQ.chapter,
         level: fresh.level || savedQ.level
@@ -593,6 +636,19 @@ function restoreExamDraft() {
     });
 
     userAnswers = draft.userAnswers || {};
+    userAnswersText = draft.userAnswersText || {};
+
+    // Auto-heal: Ensure userAnswers always points to the exact option text the user originally clicked!
+    EXAM_QUESTIONS.forEach(q => {
+      if (userAnswersText[q.id] && Array.isArray(q.options)) {
+        const matchedIdx = q.options.findIndex(o => (o || '').trim() === (userAnswersText[q.id] || '').trim());
+        if (matchedIdx !== -1) {
+          userAnswers[q.id] = matchedIdx;
+        }
+      } else if (userAnswers[q.id] !== undefined && Array.isArray(q.options) && q.options[userAnswers[q.id]]) {
+        userAnswersText[q.id] = q.options[userAnswers[q.id]];
+      }
+    });
     flaggedQuestions = new Set(draft.flagged || []);
     currentQuestionIndex = typeof draft.currentQuestionIndex === 'number' ? draft.currentQuestionIndex : 0;
     timeRemaining = typeof draft.timeRemaining === 'number' ? draft.timeRemaining : getActiveExamDuration() * 60;
@@ -627,6 +683,34 @@ function shuffle(array) {
     [arr[i], arr[j]] = [arr[j], arr[i]];
   }
   return arr;
+}
+
+function createExamQuestionItem(q, idx, defaultSource = 'BYT', defaultSourceName = 'Giáo trình Dược lý 2 Bộ Y tế') {
+  const originalCorrectText = (q.options && q.options[q.correct] ? q.options[q.correct] : '').trim();
+  const shuffledOptions = shuffle(q.options);
+  const newCorrectIdx = shuffledOptions.findIndex(o => (o || '').trim() === originalCorrectText);
+  const shuffledDistractors = shuffledOptions.map(opt => {
+    const origIdx = q.options.findIndex(o => (o || '').trim() === (opt || '').trim());
+    if (q.distractorExplanations && origIdx !== -1 && q.distractorExplanations[origIdx]) {
+      return q.distractorExplanations[origIdx];
+    }
+    return null;
+  });
+
+  return {
+    id: q.id,
+    examNum: idx + 1,
+    chapter: q.chapter,
+    level: q.level || 'Vận dụng',
+    source: q.source || defaultSource,
+    sourceName: q.sourceName || defaultSourceName,
+    question: q.question,
+    options: shuffledOptions,
+    correct: newCorrectIdx !== -1 ? newCorrectIdx : q.correct,
+    explanation: q.explanation,
+    distractorExplanations: shuffledDistractors,
+    reference: q.reference
+  };
 }
 
 // Cân bằng tỷ lệ bốc câu hỏi từ các trường đại học (HUP, UMP, HMU)
@@ -728,24 +812,7 @@ function generateRandomExam(force = false) {
 
     chosenQuestions = shuffle(chosenQuestions);
 
-    EXAM_QUESTIONS = chosenQuestions.map((q, idx) => {
-      const originalCorrectText = q.options[q.correct];
-      const shuffledOptions = shuffle(q.options);
-      const newCorrectIdx = shuffledOptions.indexOf(originalCorrectText);
-      return {
-        id: q.id,
-        examNum: idx + 1,
-        chapter: q.chapter,
-        level: q.level || 'Vận dụng',
-        source: q.source || "BYT",
-        sourceName: q.sourceName || "Giáo trình Dược lý 2 Bộ Y tế",
-        question: q.question,
-        options: shuffledOptions,
-        correct: newCorrectIdx,
-        explanation: q.explanation,
-        reference: q.reference
-      };
-    });
+    EXAM_QUESTIONS = chosenQuestions.map((q, idx) => createExamQuestionItem(q, idx, 'BYT', 'Giáo trình Dược lý 2 Bộ Y tế'));
 
     userAnswers = {};
     flaggedQuestions.clear();
@@ -860,25 +927,7 @@ function generateRandomExam(force = false) {
   chosenQuestions = shuffle(chosenQuestions);
 
   // 2. SHUFFLE THE 4 OPTIONS FOR EVERY QUESTION TO ELIMINATE POSITION BIAS
-  EXAM_QUESTIONS = chosenQuestions.map((q, idx) => {
-    const originalCorrectText = q.options[q.correct];
-    const shuffledOptions = shuffle(q.options);
-    const newCorrectIdx = shuffledOptions.indexOf(originalCorrectText);
-
-    return {
-      id: q.id,
-      examNum: idx + 1,
-      chapter: q.chapter,
-      level: q.level || 'Vận dụng',
-      source: q.source || "BYT",
-      sourceName: q.sourceName || "Bộ Y tế (Chuẩn Quốc gia)",
-      question: q.question,
-      options: shuffledOptions,
-      correct: newCorrectIdx,
-      explanation: q.explanation,
-      reference: q.reference
-    };
-  });
+  EXAM_QUESTIONS = chosenQuestions.map((q, idx) => createExamQuestionItem(q, idx, 'BYT', 'Bộ Y tế (Chuẩn Quốc gia)'));
 
   // Reset exam session state
   userAnswers = {};
@@ -1068,24 +1117,7 @@ function generateGradedExam(force = false) {
 
     chosenQuestions = shuffle(chosenQuestions);
 
-    EXAM_QUESTIONS = chosenQuestions.map((q, idx) => {
-      const originalCorrectText = q.options[q.correct];
-      const shuffledOptions = shuffle(q.options);
-      const newCorrectIdx = shuffledOptions.indexOf(originalCorrectText);
-      return {
-        id: q.id,
-        examNum: idx + 1,
-        chapter: q.chapter,
-        level: q.level || 'Vận dụng',
-        source: q.source || "BYT",
-        sourceName: q.sourceName || "Giáo trình Dược lý 2 Bộ Y tế",
-        question: q.question,
-        options: shuffledOptions,
-        correct: newCorrectIdx,
-        explanation: q.explanation,
-        reference: q.reference
-      };
-    });
+    EXAM_QUESTIONS = chosenQuestions.map((q, idx) => createExamQuestionItem(q, idx, 'BYT', 'Giáo trình Dược lý 2 Bộ Y tế'));
 
     userAnswers = {};
     flaggedQuestions.clear();
@@ -1215,25 +1247,7 @@ function generateGradedExam(force = false) {
   chosenQuestions = shuffle(chosenQuestions);
 
   // Shuffle options for every question
-  EXAM_QUESTIONS = chosenQuestions.map((q, idx) => {
-    const originalCorrectText = q.options[q.correct];
-    const shuffledOptions = shuffle(q.options);
-    const newCorrectIdx = shuffledOptions.indexOf(originalCorrectText);
-
-    return {
-      id: q.id,
-      examNum: idx + 1,
-      chapter: q.chapter,
-      level: q.level || 'Vận dụng',
-      source: q.source || "BYT",
-      sourceName: q.sourceName || "Bộ Y tế (Chuẩn Quốc gia)",
-      question: q.question,
-      options: shuffledOptions,
-      correct: newCorrectIdx,
-      explanation: q.explanation,
-      reference: q.reference
-    };
-  });
+  EXAM_QUESTIONS = chosenQuestions.map((q, idx) => createExamQuestionItem(q, idx, 'BYT', 'Bộ Y tế (Chuẩn Quốc gia)'));
 
   // Reset exam session state
   userAnswers = {};
@@ -1321,24 +1335,7 @@ function generateDuocLy2StandardExam(force = false) {
 
   chosenQuestions = shuffle(chosenQuestions);
 
-  EXAM_QUESTIONS = chosenQuestions.map((q, idx) => {
-    const originalCorrectText = q.options[q.correct];
-    const shuffledOptions = shuffle(q.options);
-    const newCorrectIdx = shuffledOptions.indexOf(originalCorrectText);
-    return {
-      id: q.id,
-      examNum: idx + 1,
-      chapter: q.chapter,
-      level: q.level || 'Vận dụng',
-      source: q.source || "BYT",
-      sourceName: q.sourceName || "Giáo trình Dược lý 2 Bộ Y tế",
-      question: q.question,
-      options: shuffledOptions,
-      correct: newCorrectIdx,
-      explanation: q.explanation,
-      reference: q.reference
-    };
-  });
+  EXAM_QUESTIONS = chosenQuestions.map((q, idx) => createExamQuestionItem(q, idx, 'BYT', 'Giáo trình Dược lý 2 Bộ Y tế'));
 
   userAnswers = {};
   flaggedQuestions.clear();
@@ -1442,23 +1439,12 @@ function generateDlsPdfExam(force = false) {
 
   // Shuffle thứ tự câu hỏi và shuffle vị trí các đáp án (A, B, C, D)
   EXAM_QUESTIONS = shuffle(chosenQuestions).slice(0, 80).map((q, idx) => {
-    const originalCorrectText = q.options[q.correct];
-    const shuffledOptions = shuffle(q.options);
-    const newCorrectIdx = shuffledOptions.indexOf(originalCorrectText);
-
-    return {
-      id: q.id,
-      examNum: idx + 1,
-      chapter: q.chapter,
-      level: q.level || 'Vận dụng',
-      source: q.source || "DLS_PDF",
-      sourceName: q.sourceName || (q.source === 'DLS_PDF' ? "Đề thi Dược Lâm Sàng (Recall Dls.pdf)" : "Bộ Y tế (Giáo trình Dược Lâm Sàng)"),
-      question: q.question,
-      options: shuffledOptions,
-      correct: newCorrectIdx,
-      explanation: q.explanation,
-      reference: q.reference
-    };
+    return createExamQuestionItem(
+      q,
+      idx,
+      'DLS_PDF',
+      q.source === 'DLS_PDF' ? 'Đề thi Dược Lâm Sàng (Recall Dls.pdf)' : 'Bộ Y tế (Giáo trình Dược Lâm Sàng)'
+    );
   });
 
   userAnswers = {};
@@ -1548,24 +1534,7 @@ function generateUnseenExam(force = false) {
 
     chosenQuestions = shuffle(chosenQuestions);
 
-    EXAM_QUESTIONS = chosenQuestions.map((q, idx) => {
-      const originalCorrectText = q.options[q.correct];
-      const shuffledOptions = shuffle(q.options);
-      const newCorrectIdx = shuffledOptions.indexOf(originalCorrectText);
-      return {
-        id: q.id,
-        examNum: idx + 1,
-        chapter: q.chapter,
-        level: q.level || 'Vận dụng',
-        source: q.source || "BYT",
-        sourceName: q.sourceName || "Giáo trình Dược lý 2 Bộ Y tế",
-        question: q.question,
-        options: shuffledOptions,
-        correct: newCorrectIdx,
-        explanation: q.explanation,
-        reference: q.reference
-      };
-    });
+    EXAM_QUESTIONS = chosenQuestions.map((q, idx) => createExamQuestionItem(q, idx, 'BYT', 'Giáo trình Dược lý 2 Bộ Y tế'));
 
     userAnswers = {};
     flaggedQuestions.clear();
@@ -1653,25 +1622,7 @@ function generateUnseenExam(force = false) {
   chosenQuestions = shuffle(chosenQuestions);
 
   // Xáo trộn 4 đáp án A, B, C, D để tránh thiên vị vị trí
-  EXAM_QUESTIONS = chosenQuestions.map((q, idx) => {
-    const originalCorrectText = q.options[q.correct];
-    const shuffledOptions = shuffle(q.options);
-    const newCorrectIdx = shuffledOptions.indexOf(originalCorrectText);
-
-    return {
-      id: q.id,
-      examNum: idx + 1,
-      chapter: q.chapter,
-      level: q.level || 'Vận dụng',
-      source: q.source || "BYT",
-      sourceName: q.sourceName || "Bộ Y tế (Chuẩn Quốc gia)",
-      question: q.question,
-      options: shuffledOptions,
-      correct: newCorrectIdx,
-      explanation: q.explanation,
-      reference: q.reference
-    };
-  });
+  EXAM_QUESTIONS = chosenQuestions.map((q, idx) => createExamQuestionItem(q, idx, 'BYT', 'Bộ Y tế (Chuẩn Quốc gia)'));
 
   // Reset exam session state
   userAnswers = {};
@@ -1763,25 +1714,7 @@ function generateUniversityExam(source = 'all', force = false) {
 
   let chosen = shuffle(pool).slice(0, targetCount);
 
-  EXAM_QUESTIONS = chosen.map((q, idx) => {
-    const originalCorrectText = q.options[q.correct];
-    const shuffledOptions = shuffle(q.options);
-    const newCorrectIdx = shuffledOptions.indexOf(originalCorrectText);
-
-    return {
-      id: q.id,
-      examNum: idx + 1,
-      chapter: q.chapter,
-      level: q.level || 'Vận dụng',
-      source: q.source || "BYT",
-      sourceName: q.sourceName || "Bộ Y tế (Chuẩn Quốc gia)",
-      question: q.question,
-      options: shuffledOptions,
-      correct: newCorrectIdx,
-      explanation: q.explanation,
-      reference: q.reference
-    };
-  });
+  EXAM_QUESTIONS = chosen.map((q, idx) => createExamQuestionItem(q, idx, 'BYT', 'Bộ Y tế (Chuẩn Quốc gia)'));
 
   userAnswers = {};
   flaggedQuestions.clear();
@@ -2769,6 +2702,29 @@ function generateIntelligentDistractorRationale(q, optIdx, optText) {
 }
 
 function getDetailedOptionRationale(q, optIdx, optText) {
+  // Always match by option text against master bank first so shuffled options never get wrong explanations!
+  const masterBank = getActiveBank();
+  const masterQ = (masterBank || []).find(m => m.id === q.id);
+  const textToMatch = (optText || '').trim();
+
+  if (masterQ && Array.isArray(masterQ.options)) {
+    const masterIdx = masterQ.options.findIndex(o => (o || '').trim() === textToMatch);
+    if (masterIdx !== -1) {
+      if (masterIdx === masterQ.correct) {
+        return masterQ.explanation || q.explanation || 'Đáp án đúng theo chuẩn cơ chế Dược lý 2 Bộ Y tế.';
+      }
+      if (masterQ.distractorExplanations && masterQ.distractorExplanations[masterIdx]) {
+        return masterQ.distractorExplanations[masterIdx];
+      }
+    }
+  }
+
+  // Fallback to checking q directly
+  const isCorrect = (optIdx === q.correct);
+  if (isCorrect) {
+    return q.explanation || 'Đáp án đúng theo chuẩn cơ chế Dược lý 2 Bộ Y tế.';
+  }
+
   if (q && q.distractorExplanations) {
     if (Array.isArray(q.distractorExplanations) && q.distractorExplanations[optIdx]) {
       return q.distractorExplanations[optIdx];
@@ -2778,11 +2734,6 @@ function getDetailedOptionRationale(q, optIdx, optText) {
       if (q.distractorExplanations[optIdx]) return q.distractorExplanations[optIdx];
       if (q.distractorExplanations[letter]) return q.distractorExplanations[letter];
     }
-  }
-
-  const isCorrect = (optIdx === q.correct);
-  if (isCorrect) {
-    return q.explanation || 'Đáp án đúng theo chuẩn cơ chế Dược lý 2 Bộ Y tế.';
   }
 
   return generateIntelligentDistractorRationale(q, optIdx, optText);
@@ -3133,6 +3084,10 @@ function selectExamOption(qId, optionIdx) {
     startExam();
   }
   userAnswers[qId] = optionIdx;
+  const currentQ = EXAM_QUESTIONS.find(q => q.id === qId);
+  if (currentQ && Array.isArray(currentQ.options) && currentQ.options[optionIdx]) {
+    userAnswersText[qId] = currentQ.options[optionIdx];
+  }
   saveExamDraft();
   playChime('click');
   renderExamQuestion(currentQuestionIndex);
@@ -4295,6 +4250,12 @@ function shuffleTopicOptions() {
     // Shuffle options using Fisher-Yates
     const shuffledOpts = shuffle(q.options);
     const newCorrectIdx = shuffledOpts.indexOf(correctText);
+    if (q.distractorExplanations && Array.isArray(q.distractorExplanations)) {
+      q.distractorExplanations = shuffledOpts.map(opt => {
+        const origIdx = q.options.findIndex(o => (o || '').trim() === (opt || '').trim());
+        return (origIdx !== -1 && q.distractorExplanations[origIdx]) ? q.distractorExplanations[origIdx] : null;
+      });
+    }
     q.options = shuffledOpts;
     q.correct = newCorrectIdx;
 
@@ -4335,6 +4296,12 @@ function resetTopicAnswers(chapter) {
   targetQuestions.forEach(q => {
     const correctText = q.options[q.correct];
     const shuffledOpts = shuffle(q.options);
+    if (q.distractorExplanations && Array.isArray(q.distractorExplanations)) {
+      q.distractorExplanations = shuffledOpts.map(opt => {
+        const origIdx = q.options.findIndex(o => (o || '').trim() === (opt || '').trim());
+        return (origIdx !== -1 && q.distractorExplanations[origIdx]) ? q.distractorExplanations[origIdx] : null;
+      });
+    }
     q.options = shuffledOpts;
     q.correct = shuffledOpts.indexOf(correctText);
   });
