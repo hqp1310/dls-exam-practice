@@ -1,0 +1,48 @@
+id="dl2-body-dl2_ch8" style="display: ${dl2OpenAccordions['dl2_ch8'] ? 'block' : 'none'};">
+ 💊 Dược Lý Học Trọng Tâm: Bài 8
+ 1. Thuốc Giãn Phế Quản (Chủ Vận &beta;₂, Kháng Muscarinic & Methylxanthin)
+ 🌬️ Cơ Chế & Phân Nhóm Thuốc Giãn Phế Quản
+ - Thuốc chủ vận thụ thể &beta;₂-adrenergic:
+&bull; Cơ chế: Gắn chọn lọc vào thụ thể &beta;₂ trên màng tế bào cơ trơn phế quản &rarr; hoạt hóa Protein Gs &rarr; kích hoạt enzym Adenylate Cyclase làm tăng nồng độ cAMP nội bào &rarr; hoạt hóa Protein Kinase A (PKA) làm giảm Ca²⁺ tự do nội bào &rarr; giãn cơ trơn phế quản và ức chế dưỡng bào giải phóng chất trung gian hóa học.
+&bull; SABA (Chủ vận &beta;₂ tác dụng ngắn): Salbutamol (Albuterol), Terbutalin, Fenoterol. Khởi phát cực nhanh (3-5 phút), kéo dài 4-6 giờ. Là thuốc lựa chọn hàng đầu cắt cơn hen phế quản cấp tính qua đường khí dung hoặc bình xịt định liều (MDI).
+&bull; LABA (Chủ vận &beta;₂ tác dụng kéo dài): Salmeterol, Formoterol. Thân dầu cao, gắn bền vào màng tế bào, duy trì tác dụng giãn phế quản trên 12 giờ. Dùng dự phòng hen mạn tính và điều trị COPD.
+&bull; Ultra-LABA (Tác dụng siêu kéo dài 24 giờ): Indacaterol, Vilanterol, Olodaterol. Dùng 1 lần/ngày chuyên biệt cho bệnh phổi tắc nghẽn mạn tính (COPD).
+&bull; Tác dụng phụ: Run cơ đầu ngón tay (Tremor - do kích thích &beta;₂ cơ vân), nhịp tim nhanh đánh trống ngực, hạ Kali máu (thúc đẩy K⁺ vào trong tế bào).
+ - Thuốc kháng Cholinergic (Kháng Muscarinic):
+&bull; Cơ chế: Dẫn chất amoni bậc bốn mang điện tích dương, không ngấm vào máu hay qua hàng rào máu não. Đối kháng cạnh tranh chọn lọc tại thụ thể Muscarinic M₃ trên cơ trơn khí phế quản, ngăn chặn tác dụng co thắt và tăng tiết dịch nhầy của Acetylcholin do kích thích dây X.
+&bull; SAMA (Tác dụng ngắn): Ipratropium bromid (phối hợp Salbutamol cắt cơn hen/COPD nặng).
+&bull; LAMA (Tác dụng kéo dài): Tiotropium, Umeclidinium, Aclidinium. Phân ly cực chậm khỏi thụ thể M₃ (tác dụng trên 24 giờ), là thuốc giãn phế quản nền tảng số 1 trong điều trị duy trì COPD.
+ - Nhóm Methylxanthin (Theophyllin, Aminophyllin):
+&bull; Cơ chế kép: Ức chế không chọn lọc enzym Phosphodiesterase (PDE) làm tăng cAMP nội bào; đồng thời đối kháng cạnh tranh thụ thể Adenosin A₁ và A₂ (vốn gây co thắt phế quản).
+&bull; Khoảng điều trị rất hẹp: Nồng độ tối ưu trong máu từ 10 - 20 &mu;g/mL. Khi nồng độ > 20 &mu;g/mL xuất hiện ngộ độc: buồn nôn, đau đầu, nhịp nhanh xoang, loạn nhịp thất và cơn co giật kháng trị.
+&bull; Tương tác thuốc: Nồng độ Theophyllin tăng vọt khi dùng chung với thuốc ức chế CYP1A2 (Ciprofloxacin, Erythromycin, Cimetidin).
+ 2. Thuốc Chống Viêm & Điều Hòa Miễn Dịch Trong Hen
+ 🛡️ Corticoid Hít (ICS), Kháng Leukotriene & Kháng Thể Đơn Dòng
+ - Corticosteroid đường hít (ICS): Fluticason propionat, Budesonid, Beclomethason, Ciclesonid. Là thuốc kiểm soát viêm nền tảng số 1 bắt buộc cho mọi bệnh nhân hen phế quản dai dẳng. Thuốc ức chế phiên mã các cytokine tiền viêm (IL-4, IL-5, IL-13), giảm thâm nhiễm bạch cầu ái toan, và phục hồi độ nhạy cảm của thụ thể &beta;₂. Tác dụng phụ tại chỗ: Nhiễm nấm Candida hầu họng và khàn tiếng (phải súc miệng nhổ bỏ nước sau khi xịt thuốc).
+ - Thuốc kháng Leukotriene (LTRA):
+&bull; Đối kháng thụ thể CysLT₁: Montelukast, Zafirlukast. Uống 1 lần/ngày vào buổi tối. Đặc biệt hiệu quả trong hen do gắng sức, hen nhạy cảm với Aspirin, và viêm mũi dị ứng đi kèm.
+&bull; Ức chế enzym 5-Lipoxygenase (5-LOX): Zileuton (chặn tổng hợp toàn bộ leukotriene, có độc tính tăng men gan cần theo dõi).
+ - Cromolyn natri & Nedocromil: Ổn định màng dưỡng bào, ức chế kênh Clo ngăn chặn hiện tượng mất hạt giải phóng histamin và leukotriene. Dùng dự phòng hen ở trẻ em và hen do lạnh/gắng sức; không có tác dụng giãn phế quản trực tiếp.
+ - Kháng thể đơn dòng trúng đích sinh học trong hen nặng:
+&bull; Omalizumab: Kháng thể đơn dòng gắn chọn lọc vào phần Fc của kháng thể IgE tự do, ngăn IgE gắn vào thụ thể Fc&epsilon;RI trên dưỡng bào. Dùng cho hen dị ứng nặng kháng trị có IgE máu cao.
+&bull; Mepolizumab, Reslizumab: Kháng Interleukin-5 (IL-5); Benralizumab: Kháng thụ thể IL-5R &rarr; giảm triệt để số lượng bạch cầu ái toan trong hen tăng bạch cầu ái toan.
+ 3. Thuốc Điều Trị Ho & Thuốc Tiêu Đờm
+ 🧪 Giảm Ho Trung Ương vs Tiêu Chất Nhầy
+ - Thuốc giảm ho trung ương:
+&bull; Opioid giảm ho: Codein, Pholcodin. Ức chế trực tiếp trung khu ho ở hành tủy não. Gây buồn ngủ, táo bón, ức chế hô hấp và nguy cơ lệ thuộc thuốc.
+&bull; Non-opioid: Dextromethorphan. Đối kháng thụ thể NMDA và chủ vận sigma-1 ở trung khu ho. Hiệu quả giảm ho tương đương codein nhưng không gây nghiện, không giảm đau và không ức chế hô hấp ở liều điều trị.
+ - Thuốc tiêu chất nhầy (Mucolytics):
+&bull; N-Acetylcystein (NAC): Chứa nhóm sulfhydryl (-SH) tự do có tính khử, bẻ gãy các cầu nối disulfid (-S-S-) liên kết chéo các chuỗi mucopolysaccharid của đờm &rarr; giảm nhanh độ quánh đặc của dịch tiết phế quản để dễ khạc ra ngoài. Đồng thời là thuốc giải độc đặc hiệu duy nhất cho ngộ độc Paracetamol nhờ tái tạo kho dự trữ Glutathione ở gan.
+&bull; Bromhexin & Ambroxol: Bromhexin là tiền chất, chuyển hóa thành Ambroxol có hoạt tính. Thuốc kích thích tế bào biểu mô phế quản tăng sản xuất chất hoạt tính bề mặt (Surfactant) và phân giải các sợi mucopolysaccharid.
+ 🎯 ĐIỂM CHÚ Ý ĐẶC BIỆT & BẪY THI BÀI 8:
+ - Cảnh báo hộp đen SMART (Black Box Warning): Tuyệt đối CẤM DÙNG LABA ĐƠN TRỊ LIỆU trong hen phế quản vì làm giảm nhạy cảm thụ thể &beta;₂, che giấu tình trạng viêm mạn tính và làm tăng vọt nguy cơ tử vong do hen kịch phát. Trong hen, LABA bắt buộc phải luôn đi kèm với ICS (ví dụ phối hợp Seretide: Salmeterol/Fluticason; Symbicort: Formoterol/Budesonid).
+ - Chống chỉ định thuốc giảm ho trung ương trong cơn hen cấp: Trong cơn hen cấp hoặc đợt cấp COPD có ứ đọng đờm, tuyệt đối không dùng Codein hay Dextromethorphan vì ức chế ho sẽ gây ứ đọng dịch nhầy bít tắc hoàn toàn tiểu phế quản dẫn đến suy hô hấp tử vong; đồng thời Codein còn kích thích giải phóng Histamin làm co thắt phế quản dữ dội hơn.
+ - Bẫy Hội chứng Churg-Strauss khi dùng LTRA: Khi giảm liều corticoid đường toàn thân ở bệnh nhân chuyển sang dùng Montelukast/Zafirlukast, có thể bộc lộ hội chứng viêm mạch u hạt dị ứng Churg-Strauss (bạch cầu ái toan tăng cao, viêm mạch máu mô mềm và tổn thương tim).
+ ${dl2LearnedLessons['dl2_ch8'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 8: Thuốc Điều Trị Rối Loạn Hô Hấp
+ ${dl2LearnedLessons['dl2_ch9'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch9'] ? 'Đã học' : 'Chưa học'}
+ ⚡ 1 Tiết • 2 Câu
+ Bài 9: Thuốc Kháng Histamin H1 (Thế Hệ 1 vs Thế Hệ 2)
+ ▼
+ <div class="chapter-accordion-body"

@@ -1,0 +1,342 @@
+
+===== [PDF trang 293 ≈ sách trang 295] =====
+Receptor của insulin là glucoprotein được cấu tạo bởi:
+- Hai chuỗi a giống nhau có trọng lượng phân tử khoảng 130.000 dalton.
+Chuỗi a vươn ra m ặt ngoài của màng tê bào và chứa 1 vị trí đặc hiệu để
+nhận diện insulin.
+- Hai chuỗi p giống nhau có trọnglượng phân tử 90.000 dalton nằm ở giữa
+màng với gốc carbonyl ỏ phía bào tương. Chuỗi p có hoạt động tyrosin kinase.
+Khi insulin kết hợp với chuỗi a thì chuỗi Ị3 sẽ xúc tác cho phản ứng
+phosphoryl hoá gốc tyrosin của bản th ân nó. Nói cách khác là th ụ thể insulin
+sau khi kết hợp với insulin có tác dụng như protein kinase đối vối bản thân
+mình, tức là tự phosphoryl hoá. Phản ứng tự phosphoryl hoá ở vị trí xúc tác
+của chuỗi p làm tăng khả năng phosphoryl hoá những gốc tyrosin của những
+protein ỏ những bào tương của tế bào đích.
+Sự kết hợp insulin với thụ thể của nó làm tăng tốc độ vận chuyển glucose
+qua màng tế bào bằng cách làm giầu chất vận chuyển glucose ở màng tế bào
+(Xem sơ đồ 16.6).
+Dược d ộ n g học
+Khi uống, insulin bị thuỷ phân ỏ đưòng tiêu hoá làm m ất tác dụng. Dùng
+đường tiêm: hấp thu qua đường tiêm bắp nhanh hơn dưới da, khi th ậ t khẩn cấp
+có thể tiêm tĩnh mạch. Thời gian bán thải ngắn ( < 1 0 phút nếu tiêm tĩnh mạch)
+nên người ta thường bào chế dưới các dạng phối hợp vối kẽm và protamin để duy
+trì tác dụng kéo dài. Insulin chuyển hoá ở gan bằng phản ứng thuỷ phân dây nối
+peptid và cắt cầu disulíid làm m ất hoạt tính. Insulin thải trừ qua nước tiểu.
+R e c e p to r củ a in s u lin
+Sơ đồ 16.6. Receptor cũa insulin
+This is triaỉ version
+
+
+===== [PDF trang 294 ≈ sách trang 296] =====
+Bảng 16.2. Một số thông số dược động học của các loại insulin
+Loại in s u lin Thời gian đạ t Cm ax
+(giờ)
+Thời gian tá c dụ n g
+(giờ)
+Tác dụng ngắn
+Insulin thường, insulin hoà tan 1 - 2 5 - 7
+Tác dụng trung bình
+Isophane 4 - 1 2 2 0 - 2 8
+Tác dụng kéo dài
+Insulin kẽm, insulin protamin kẽm 1 0 - 2 0 36
+Tác d ụ n g và cơ c h ế
+- Trên chuyển hoá glucid: insulin có tác dụng làm giảm glucose máu do:
++ Giúp glucose dễ xâm nhập vào tế bào, đặc biệt là các tế bào gan, cơ và
+mô mỡ bằng cách làm giầu chất vận chuyển glucose ở màng tế bào.
+Cơ chế: đầu tiên insulin kết hợp vối receptor, phức hợp insulin - receptor
+sẽ tự phosphoryl hoá tạo tín hiệu dẫn truyền tối nang dự trữ trong tế bào
+(những nang dự trữ này mang những protein vận chuyển nhạy cảm với insulin),
+các nang sẽ di chuyển tới màng tế bào, hoà vào màng tế bào và hướng chất vận
+chuyển glucose ra ngoài màng tế bào do đó làm tăng cường vận chuyển glucose
+làm cho glucose vào tế bào vổi tốc độ nhanh. Khi nồng độ glucose nội bào cao sẽ
+thúc đẩy insulin ra khỏi receptor, những chất vận chuyên glucose lại được thu
+hồi vào những nang bọc kín để trỏ lại kho dự trữ ở nội bào (Xem Sơ đồ 16.7).
++ Thúc đẩy tổng hợp và ức chế phân huỷ glycogen bằng cách kích thích
+glycogen synthetase và ức chế glycogen phosphorylase.
+Khi thiếu insulin, tế bào không sử dụng được glucose và glucose cũng
+không chuyển thành glycogen để dự trữ ở gan được. Hậu quả là tăng glucose
+máu và glucose niệu (đặc trưng của bệnh đái tháo đường).
+Hiện nay, người ta đã biết có 5 hệ vận chuyển glucose. Sự phân bố và chức
+năng của các hệ vận chuyển được tổng kết ở Bảng 16.3.
+Trong các hệ vận chuyển trên, đáng quan tâm n h ất là GLUT 4 và GLUT
+2 . GLUT 4 là hệ vận chuyển có vai trò quan trọng trong việc làm giảm glucose
+máu. Khi có tác dụng của insulin, GLUT 4 được giải phóng nhiều từ các nang
+dự trữ trong tế bào cơ và mô mỡ. GLUT 2 có nhiều ở tế bào p đảo tụy, những
+sai sót trong quá trình vận chuyển glucose thông qua GLUT 2 sẽ dẫn đến
+giảm bài tiết insulin.
+- Trên chuyển hoá lipid: tăng tổng hợp và dự trữ lipid ở gan, ngăn cản
+phân giải md và ức chế tạo các chất cetonic nhò ức chế hoạt tính của
+lipase nhậy cảm với hormon. Kết quả, làm giảm nồng độ acid béo tự do
+và glycerol trong huyết tương.
+- Trên chuyển hoá protid: thúc đẩy đồng hoá protid bằng cách làm acid
+amin dễ xâm nhập vào tế bào để tổng hợp protein. Đặc biệt ỏ thành
+mạch, insulin tham gia vào tạo glycoprotein cấu trúc, do đó nếu thiếu
+insulin th àn h mạch dễ bị tổn thương.
+This is triai version
+
+
+===== [PDF trang 295 ≈ sách trang 297] =====
+Sơ đồ 16.7. Cd chế vận chuyển glucose qua màng của insulin
+1. Insulin kết hợp với receptor; 2. Tạo tín hiệu đến nang dự trữ ở trong tế bào;
+3. Nang di chuyển tới màng tế bào; 4. Nang dính vào màng tế bào, hướng chất vận
+chuyển glucose ra ngoài; 5. Hoà nhập vào màng; 6. Glucose vào tế bào với tốc độ
+nhanh; 7. Nồng độ glucose nội bào tăng sẽ đẩy insulin ra khỏi receptor;
+8. Chất vận chuyển đữợc thu hồi về nang dự trữ.
+Bảng 16.3. Các hệ vận chuyển glucose (GLUT)
+Hệ vận ch u yể n Vị trí Chức năng
+GLUT 1 Tất cả các mô, đặc biệt ở hồng cầu
+và não
+Nhập glucose vào tế bào
+Vận chuyển glucose qua hàng rào máu não
+GLUT 2 Tế bào p đảo tụy, gan, thận, ruột Điều hoà giải phóng insulin, qua đó
+điều hòa glucose nội môi
+GLUT 3 Não, thận, nhau thai, các mô khác Nhập glucose vào tế bào thần kinh và
+các mô khác
+GLUT 4 Tế bào cơ, mô mỡ Nhập glucose vào tế bào qua trung
+gian insulin
+GLUT 5 Ruột, thận Hấp thu fructose
+C hỉ đ ịn h
+Điều trị bệnh đái tháo đường týp I (đái tháo đưòng phụ thuộc insulin).
+This is triai version
+
+
+===== [PDF trang 296 ≈ sách trang 298] =====
+Điều trị đái tháo đường týp II khi các thuốc chông đái tháo đường tổng
+hợp không còn hiệu quả.
+Trẻ em gầy yếu, kém ăn, suy dinh dưỡng, nôn nhiều và rối loạn chuyển
+hoá đường (thường truyền glucose kết hợp vói insulin).
+Gây cơn sốc insulin đế điểu trị bệnh tâm th ần (tạo cơn hạ glucose huyết
+đột ngột và mạnh).
+Tác d ụ n g k h ô n g m o n g m u ố n
+Thường gặp và nguy hiểm nh ất là hạ đưồng huyết, triệu chứng gồm toát
+mồ hôi, run, đói, rối loạn thị giác, m ất ý thức.
+Các phản ứng dị ứng hay gặp khi dùng insulin động vật. Để hạn chế
+phản ứng dị ứng nên dùng prednisolon trước.
+Ngoài ra: teo mô mỡ hoặc phì đại mô mỡ tại chỗ tiêm, hạ kali huyết do kích
+thích bơm Na+/K+ATPase (đôi khi còn ứng dụng insulin điều trị tăng K +huyết).
+Tương tá c th u ố c
+- Các thuốc làm tăng tác dụng của insulin gồm: thuốc hạ đường huyết
+sulfonylure, ethanol, salicylat, chẹn beta (vừa tăng tác dụng đồng thời che
+đậy các triệu chứng hạ dường huyết của insulin nên phải hết sức thận trọng).
+- Thuốc làm giảm tác dụng của insulin: adrenalin, glucagon, viên uống
+trán h thai, phenytoin, clonidin, chẹn kênh Ca++...
+C h ế p h ẩ m và liề u d ù n g
+Ống tiêm chứa 5, 10, 40 và 80 hoặc 100 UI/mL.
+Ở Việt Nam thưòng có 2 hàm lượng 40 UI/mL (lọlOmL dùng cho bơm
+tiêm) và 100 UI/mL (ống 3mL dùng cho bút tiêm).
+Các chế phẩm insulin có nhiều dạng chủ yếu tiêm dưới da, tiêm bắp
+(tiêm tĩnh mạch dạng insulin tác dụng ngắn, khi hôn mê đái tháo đưòng).
+Hiện nay bắt đầu đưa insulin dạng hít vào sử dụng.
+- Insulin tác dụng nhanh', các insulin hoà tan hay insulin thưòng có thể tiêm
+bắp, dưới da và tĩnh mạch. Biệt dược: Actrapid MC, Valosulin, Neusulin.
+- Insulin, tác dụng trung bình: insulin isophan (protam in insulin), insulin
+2 pha, insulin globin kẽm, insulin kẽm. Biệt dược: Insulatard HM,
+M onotard HM, Ưmulin zinc, Semilente MC.
+- Insulin tác dụng chầm: insulin protamin kẽm và insulin kẽm dạng hỗn dịch.
+Biệt dược: Ultra ỉente MC, Lente MC, Umulin zinc, Insulinum lente Cho - s.
+Liều dùng: tuỳ thuộc vào nhu cầu của từng người bệnh.
+Liều khởi đầu cho người lớn thông thường 2 0 - 40 ƯI/24h, tăng dần
+khoảng 2 ƯI/ngày cho tối khi đạt được nồng độ mong muốn trong máu.
+This is triai version
+
+
+===== [PDF trang 297 ≈ sách trang 299] =====
+(WHO khuyến cáo nồng độ glucose trong m áu tĩnh mạch toàn phần khi
+đói duy trì trong khoảng 3,3 - 5,6 m m o L /L hay 60 - lOOmg/dL).
+4.1.2. G lu ca g o n
+Tác d ụ n g
+Tăng glucose máu, tăng acid lactic, acid pyruvic và acid béo tự do trong
+huyết tương.
+Liều cao kích thích tuyến thượng thận bài tiết catecholamin gây cường p -
+adrenergic làm tăng hoạt động của tim.
+Cơ chế: glucagon hoạt hoá adenylcyclase màng tế bào làm tăng AMPc,
+hoạt hoá phosphorylase ỏ gan tăng chuyển glycogen ở gan thành glucose.
+C hỉ d in h
+Hạ glucose máu do dùng quá liều insulin hoặc khi cơn sốic insulin kéo dài
+(kết hợp với glucose).
+Điều trị sốc (dùng thay isoprenalin).
+Chẩn đoán chứng tăng glycogen.
+C h ế p h ẩ m và liề u d ù n g
+Lọ thuốc bột pha tiêm lmg.
+Thường dùng người lớn lm g/lần, trẻ em 0,5mg/lần.
+4.1.3. S o m a to s ta tin
+Som atostatin là hormon ức chế sự bài tiết hormon tăng trưởng GH,
+insulin và glucagon. Chất này ít ứng dụng trong lâm sàng.
+4.2. T h u ô c h ạ đ ư ờ n g h u y ế t d ạ n g uô'ng
+4.2.1. N h ó m s u i forty lu re
+Thế hệ I: tolbutam id, chlorpropamid, tolazamid, acetohexamid.
+Thế hệ II: glyburid, glipizid, gliclazid... có tác dụng m ạnh hơn th ế hệ I.
+Dược đ ộ n g hoc
+Các thuốc đều hấp thu tốt qua đường tiêu hoá, liên kết vối protein huyết
+tương m ạnh từ 90 - 99%. Chuyển hoá ỏ gan và thải trừ qua nưốc tiểu, thòi
+gian bán thải từ 3 giờ (glipizid) đến 36 giờ (chlorpropamid).
+Tác d ụ n g và cơ c h ế
+Tác dụng quan trọng nhất là kích thích trực tiếp tế bào bêta đảo
+Langerhan của tuyến tụy tăng sản xuất insulin làm giảm nồng độ glucose máu.
+Làm tăng sô" lượng receptor của insulin ở các tế bào, đặc biệt là các tế bào
+mỡ, hồng cầu, bạch cầu đơn nhân, do đó làm tăng tác dụng của insulin.
+This is triai version
+
+
+===== [PDF trang 298 ≈ sách trang 300] =====
+ức chế nhẹ tác dụng của glucagon nên cũng gây hạ glucose máu.
+Các thuốc này không có tác dụng khi cơ thể không còn khả năng tăng tiết insulin.
+C hỉ đ ịn h
+Điều trị đái tháo đưòng typ II (không phụ thuộc insulin).
+Tác d ụ n g k h ô n g m o n g m u ố n
+Hạ đường huyết, rối ỉoạn tiêu hoá, vàng da ứ mật, mỏi cơ, dị cảm, chóng
+mặt, rối loạn tâm thần, ban da, rối loạn tạo m áu...
+C hổng c h ỉ đ ịn h
+Đái đưòng typ I, phụ nữ có thai, người suy gan thận.
+T ương tá c th u ố c
+Sulfonylure cạnh tranh vị trí gắn với protein huyết tương nên làm tăng tác dụng
+của các thuốc: dicoumarol, phenytoin, salicylat, phenylbutazon, sulfamid...
+Thuốc làm tăng tác dụng của sulfonylure: cloramphenicol, IMAO, probenecid...
+Thuốc làm giảm tác dụng của sulfonylure: corticoid, thuốc tránh thai, rifampicin...
+Đặc biệt không phối hợp sulfonylure với các thuốc ức chế p - adrenergic vì
+dễ gây nhịp tim nhanh, tăng huyết động và tảng tác dụng hạ glucose máu.
+C h ế p h ẩ m và liề u d ù n g
+Xem Bảng 16.4.
+Bảng 16.4. Đặc điểm dược động học và liều dùng của dẫn xuất sulfonyl ure
+Tên th u ố c Thời gian bán th ả i
+(giờ)
+Thời gian tá c d ụ n g
+(giờ)
+Liều thư ờ ng d ù n g
+(m g/24h)
+Tolbutam id
+(Dolipol) 4 - 5 6 -1 2 250 - 3.000
+Acetohexam id
+(Dymelor) 6 - 8 12 - 24 2 5 0 - 1.500
+Chlorpropam id
+(Diabines) 36 60 100 - 500
+Tolazam id
+(Tolinase) 7 1 2 - 2 4 250 - 500
+Glipizid
+(Glibenes) 2 - 4 1 0 - 2 4 5 - 4 0
+Glyburid -1 0 24 2,5 - 2 0
+4.2.2. D a n x u ấ t b ig u a n id
+Tác d ụ n g và cơ c h ế
+Các đẫn xuất biguanid ức chế hấp th u glucose ở ruột, tăng nhập glucose
+vào tế bào, kích thích phân huỷ và ức chế tái tạo glucose. Ngoài ra còn làm
+giảm lipid máu.
+This is triaỉ version
+
+
+===== [PDF trang 299 ≈ sách trang 301] =====
+C hỉ đ ịn h
+Điều trị đái tháo đường typ II.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Tăng acid lactic gây toan máu, miệng có vị kim loại, buồn nôn, tiêu chảy.
+Dùng kéo dài gây chán ăn, đắng miệng, sụt cân.
+C hống c h ỉ đ ịn h
+Người mang thai, suy gan thận, suy tim và suy hô hấp.
+Các th u ố c
+Metformin (Glucophage): viên 500mg, liều thường dùng: 1 - 3g/24h.
+Buformin (Insoral): viên 50 và lOOmg, liều dùng 100 - 300mg/24h.
+4.2.3. T huốc ức c h ế a lp h a g lu c o sid a se
+A carb o se
+Túc d ụ n g và cơ chê
+Acarbose là một tetrasaccharid, ít hấp th u ở đường tiêu hoá và ức chế
+cạnh tran h với enzym a - glucosidase ở ruột non (là enzym phân giải các
+disaccharid và polysaccharid th àn h monosaccharid) làm giảm và làm chậm
+hấp th u carbohydrat ở ruột non nên có tác dụng chống tăng đưòng huyết sau
+khi ãn. Khác với sulfonylure, acarbose không làm tăng tiết insulin và không
+làm hạ đưòng huyết.
+C hỉ đ ịn h
+Đơn trị liệu hoặc phối hợp với sulfonylure để điều trị tiểu đường týp II.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Đường mía và thực phẩm có đường dễ gây đau bụng và tiêu chảy do
+cacbohydrat không được hấp thu sẽ lên men ở đại tràng.
+Thường gặp trên tiêu hoá như đầy chướng và đau bụng, tiêu chảy, buồn
+nôn. Ngoài ra gây rối loạn chức năng gan, ngứa, phát ban.
+C hống c h ỉ đ ịn h
+Viêm ruột, đặc biệt có loét.
+Người suy gan, tăng enzym gan.
+Người mang thai, thòi kỳ cho con bú.
+Hạ đường máu, nhiễm toan.
+T ương tá c th u ố c
+Làm cản trở hấp th u sắt.
+This is triai version
+
+
+===== [PDF trang 300 ≈ sách trang 302] =====
+Thuốc kháng acid, cholestyramin, chất hấp phụ và các enzym tiêu hoá
+làm giảm tác dụng của acarbose khi dùng đồng thòi.
+C h ế p h ẩ m và liê u d ù n g
+Glucobay, viên 50 và lOOmg.
+Khồi đầu: 25mg/24h, sau tăng dần liều mỗi 4 - 8 tuần.
+Liều duy trì: 50 - lOOmg X 3 lần/24h. Thuốc nên uống vào đầu bữa ăn.
+4.2.4. Các th ia z o lid in d io n
+Là các thuốc có tác dụng làm tăng nhạy cảm của insulin ở mô đích. Gồm
+có: rosiglitazon, pioglitazon, ciglitazon và troglitazon.
+Tác dụng chính của các thiazolidindion là làm giảm sự kháng insulin
+tăng nhập glucose vào tế bào và tăng chuyển hoá glucose ở các mô cơ, mô mõ.
+Chúng cũng có tác dụng ngăn cản sự thoái hóa glycogen ở gan và tác dụng
+trên chuyển hóa lipid, giáng hóa của hormon buồng trứng.
+Chúng cũng có tác đụng ngăn cản sự thoái hóa glycogcn ở gan và tác
+dụng trên chuyển hoá lipid, tham gia vào giáng hoá hormon buồng trứng, tác
+động lên huyết áp và hệ thống thuỷ phân fibrin.
+Một trong những tác dụng rõ nét của các thuốc này là có sự phân bô" lại mổ.
+Các thiazolindindion làm giảm mỡ trong nội tạng và tăng khối lượng mỡ dưối da.
+Tuy vậy, các thiazolindindion nếu dùng một mình, các thiazolindindion không
+làm tăng cân.
+Các thiazolindindion có thể phục hồi lại nồng độ glucose máu về bình
+thường mà không gây hạ đường huyết. Tuy nhiên, nếu dùng cùng sulfonylurea
+và insulin thì có thể gây hạ đưòng huyết và cần phải chỉnh liều.
+Điều trị lâu dài bằng thiazolindindion sẽ làm giảm triglyceride huyết và
+tăng nhẹ HDL, LDL. Tất cả các thiazolindindion đều được chuyển hóa qua hệ
+thống Cyt P450 ở gan và có thể ảnh hưởng đến sinh khả dụng của các thuốc
+khác khi dùng cùng, chẳng hạn thuốc trán h th ai đường uống. Tác dụng không
+mong muốn của các thuốc này là gây thiếu máu nhẹ và gây tổn thương gan,
+dẫn đến suy gan không hồi phục và có thể tử vong do suy gan, đặc biệt là
+troglitazon. Rosiglitazon và pioglitazon ít gây độc cho gan hơn và có thể được
+xem như là một liệu pháp thay th ế cho sulfonylurea hoặc insulin cho bệnh
+nhân đái tháo đường typ II.
+Bảng 16.5. Liều dùng của một số thiazolidindion
+Tên thuốc - biệt dược Liều dùng (mg/24h)
+Pioglitazon (/\ctos) 15-45
+Rosiglitazon (Avandia) 2 - 8
+Troglitazon (Rezulin) 200 - 600
+This is triad version
+
+
+===== [PDF trang 301 ≈ sách trang 303] =====
+5. HORMON TUYẾN GIÁP VÀ THUỐC KHÁNG G IÁP
+5.1. H o rm o n tu y ế n g iá p
+Hormon tuyến giáp thường được gọi là “h o rm o n c h u y ể n h o á ” của cơ thể.
+Có 2 loại hormon khác nhau được sản xuất từ tuyến giáp: thyroxin (T4) và
+triiodothyronin (Tg); kiểm soát tốc độ chuyển hoá của cơ thể và quá trình oxy
+hoá của tế bào.
+Calcitonin: có vai trò chủ yếu điều hoà nồng độ calci máu.
+5.1.1. H o rm o n T3 và T4
+S in h tổ n g hợp h o rm o n tu y ế n g iá p
+Thuỳ trước tuyến yên bài tiết ra hormon hướng giáp TSH, chất này kích
+thích tuyến giáp bài tiết ra hormon tuyến giáp là thyroxin và triiodothvronin.
+Đề tổng hợp ra 2 hormon này cần nguồn iod từ thức ăn. Iod từ thức ăn dưới
+dạng muối iodid sau khi hấp th u vào máu sẽ được chuyển tới tuyến giáp. Tại
+đây sẽ xảy ra quá trình oxy hoá iodid thành iod tự do nhò enzym peroxydase.
+Rồi iod tự do sẽ kết hợp với các tiền chất của tuyến giáp là tyrosin nằm trong
+phức hớp thyroglobin để tạo thành hormon tuyến giáp. Quá trìn h này cũng
+được thực hiện nhò enzym peroxydase.
+Tác d ụ n g
+Hầu hết các tế bào trong cơ thể, đặc biệt là cơ và tế bào th ần kinh (trừ
+não và tinh hoàn ngưòi trưởng thành) là tế bào đích của hormon tuyến giáp.
+- Trên quá trình chuyển hóa:
++ Trên quá trìn h sinh nhiệt: hormon tuyến giáp làm tăng tiêu th ụ oxy
+và sinh nhiệt ỏ hầu hết các mô.
++ Trên chuyển hoá hydratcacbon: hormon tuyến giáp làm tăng cường
+hấp th u glucose ở ruột, giảm tổng hợp glycogen ở gan và tăng sử dụng
+glucose ở các mô.
++ Trên chuyển hoá protid: kích thích tổng hợp protein, có thể trực tiếp qua
+quá trình hoạt hoá ARN - polymerase hoặc gián tiếp qua kích thích bài
+tiết hormon tăng trưỏng GH. Liều cao gây tăng thoái hoá protein.
++ Trên chuyển hoá lipid: tăng cưòng phân huy lipid nhất là triglycerid,
+phospholipid và cholesterol, Tăng tạo acid mật từ cholesterol làm giảm
+cholesterol máu. Vì thế thiểu năng tuyến giáp sẽ gây tảng cholesterol máu.
++ Trên chuyển hoá muối nưốc: tăng sức lọc ỏ cầu thận, giảm tái hấp th u
+ở Ống thận và có tác dụng lợi tiểu.
++ Vói các vitamin: hormon tuyến giáp làm tăng sử dụng các vitamin:
+thiam in, riboflavin, acid ascorbic và cyanocobalamin. Vì th ế khi ưu
+năng tuyến giáp cần phải bổ sung các vitam in này.
+

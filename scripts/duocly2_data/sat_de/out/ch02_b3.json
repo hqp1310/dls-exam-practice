@@ -1,0 +1,502 @@
+[
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Nhận biết",
+    "question": "Theo phân loại WHO (1999), huyết áp 135/86 mmHg được xếp vào mức:",
+    "options": [
+      "HA tối ưu",
+      "HA bình thường",
+      "HA bình thường cao",
+      "THA độ 1"
+    ],
+    "correct": 2,
+    "explanation": "Theo Bảng 1.9 phân loại huyết áp của WHO (1999) cho người từ 18 tuổi trở lên, mức HA bình thường cao được xác định khi HA tâm thu 130–139 mmHg hoặc HA tâm trương 85–89 mmHg. Mức 135/86 mmHg nằm đúng trong giới hạn này, chưa đạt ngưỡng THA độ 1 (≥ 140/90 mmHg) nhưng cần thay đổi lối sống và theo dõi sát để phòng tiến triển thành THA thực sự.",
+    "distractorExplanations": [
+      "HA tối ưu theo WHO (1999) yêu cầu cả hai chỉ số đều thấp hơn: tâm thu < 120 mmHg và tâm trương < 80 mmHg.",
+      "HA bình thường theo WHO (1999) yêu cầu HA tâm thu < 130 mmHg và HA tâm trương < 85 mmHg, thấp hơn mức 135/86 mmHg.",
+      "Theo Bảng 1.9 phân loại huyết áp của WHO (1999) cho người từ 18 tuổi trở lên, mức HA bình thường cao được xác định khi HA tâm thu 130–139 mmHg hoặc HA tâm trương 85–89 mmHg. Mức 135/86 mmHg nằm đúng trong giới hạn này, chưa đạt ngưỡng THA độ 1 (≥ 140/90 mmHg) nhưng cần thay đổi lối sống và theo dõi sát để phòng tiến triển thành THA thực sự.",
+      "THA độ 1 theo WHO (1999) bắt đầu từ mức HA tâm thu 140–159 mmHg và/hoặc HA tâm trương 90–99 mmHg."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 1.3 (Bảng 1.9)"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng",
+    "question": "BN THA kèm suy thận mạn có mức lọc cầu thận GFR = 22 mL/phút. Thuốc lợi niệu còn hiệu quả:",
+    "options": [
+      "Hydroclorothiazid",
+      "Furosemid",
+      "Indapamid",
+      "Amilorid"
+    ],
+    "correct": 1,
+    "explanation": "Nhóm lợi tiểu thiazid (hydroclorothiazid) cần được bài tiết tích cực vào ống thận và phụ thuộc lưu lượng dịch lọc đến ống lượn xa; khi suy thận nặng có GFR < 30 mL/phút, thiazid hầu như mất tác dụng hạ áp. Lúc này bắt buộc chuyển sang lợi tiểu quai (furosemid) vẫn giữ được hiệu lực tống muối nước mạnh ở quai Henle để giảm thể tích tuần hoàn và hạ huyết áp.",
+    "distractorExplanations": [
+      "Hydroclorothiazid mất hiệu lực lợi tiểu và hạ huyết áp khi mức lọc cầu thận giảm xuống dưới ngưỡng 30 mL/phút.",
+      "Nhóm lợi tiểu thiazid (hydroclorothiazid) cần được bài tiết tích cực vào ống thận và phụ thuộc lưu lượng dịch lọc đến ống lượn xa; khi suy thận nặng có GFR < 30 mL/phút, thiazid hầu như mất tác dụng hạ áp. Lúc này bắt buộc chuyển sang lợi tiểu quai (furosemid) vẫn giữ được hiệu lực tống muối nước mạnh ở quai Henle để giảm thể tích tuần hoàn và hạ huyết áp.",
+      "Indapamid là thuốc lợi tiểu giống thiazid, tác dụng chủ yếu tại ống lượn xa nên cũng giảm mạnh hiệu quả khi GFR < 30 mL/phút.",
+      "Amilorid là lợi tiểu giữ K+ có hiệu lực hạ áp yếu và chống chỉ định ở suy thận nặng vì nguy cơ tăng K+ máu đe dọa tính mạng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "BN cao tuổi dùng hypothiazid lâu ngày bị hạ K+ máu. Chế phẩm phối hợp giáo trình nêu để khắc phục:",
+    "options": [
+      "Amilorid 1 mg + hypothiazid 10 mg",
+      "Furosemid 40 mg + hypothiazid 25 mg",
+      "Clonidin 0,1 mg + hypothiazid 10 mg",
+      "Reserpin 0,25 mg + hypothiazid 25 mg"
+    ],
+    "correct": 0,
+    "explanation": "Hypothiazid (hydroclorothiazid) làm tăng thải K+ ở ống góp nên khi sử dụng lâu dài dễ gây hạ K+ máu (nguy cơ loạn nhịp tim, mệt cơ). Giáo trình nêu rõ cần bù K+ hoặc phối hợp cố định với thuốc lợi niệu giữ K+ theo tỷ lệ amilorid 1 mg + hypothiazid 10 mg; amilorid chẹn kênh Na+ ống góp giúp giữ lại K+ trong khi vẫn hiệp đồng tăng tác dụng hạ huyết áp.",
+    "distractorExplanations": [
+      "Hypothiazid (hydroclorothiazid) làm tăng thải K+ ở ống góp nên khi sử dụng lâu dài dễ gây hạ K+ máu (nguy cơ loạn nhịp tim, mệt cơ). Giáo trình nêu rõ cần bù K+ hoặc phối hợp cố định với thuốc lợi niệu giữ K+ theo tỷ lệ amilorid 1 mg + hypothiazid 10 mg; amilorid chẹn kênh Na+ ống góp giúp giữ lại K+ trong khi vẫn hiệp đồng tăng tác dụng hạ huyết áp.",
+      "Furosemid cũng là thuốc lợi niệu làm mất K+ máu mạnh, phối hợp với hypothiazid càng gây hạ K+ máu trầm trọng hơn.",
+      "Clonidin là thuốc kích thích α2 trung ương, có thể phối hợp lợi tiểu để chống giữ nước nhưng không khắc phục được tình trạng mất K+ máu.",
+      "Reserpin là thuốc hậu hạch giao cảm, không có cơ chế giữ K+ tại ống thận để khắc phục hạ K+ máu do hypothiazid."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng cao",
+    "question": "Thuốc hạ áp sinh khả dụng uống thấp (~25%), t1/2 chỉ khoảng 2 giờ nhưng tác dụng kéo dài tới 24 giờ:",
+    "options": [
+      "Clonidin",
+      "Prazosin",
+      "Captopril",
+      "Methyldopa"
+    ],
+    "correct": 3,
+    "explanation": "Methyldopa hấp thu qua tiêu hóa ~50% và chịu chuyển hóa qua gan lần đầu mạnh nên sinh khả dụng đường uống chỉ ~25%, thời gian bán thải trong huyết tương rất ngắn (~2 giờ). Tuy nhiên thuốc vào nơron giao cảm trung ương chuyển thành α-methyl noradrenalin tích trữ bền vững trong các hạt dự trữ, nên tác dụng hạ áp xuất hiện muộn sau 4 giờ và kéo dài tới 24 giờ.",
+    "distractorExplanations": [
+      "Clonidin có sinh khả dụng đường uống cao (~75%) và thời gian bán thải trong máu dài hơn nhiều (8–12 giờ).",
+      "Prazosin có sinh khả dụng thấp và t1/2 ngắn 3–4 giờ nhưng thời gian tác dụng cũng ngắn, không kéo dài tới 24 giờ như methyldopa.",
+      "Captopril có sinh khả dụng ~60–75%, không chuyển hóa qua gan lần đầu, tác dụng nhanh sau 1 giờ và chỉ kéo dài 6–8 giờ.",
+      "Methyldopa hấp thu qua tiêu hóa ~50% và chịu chuyển hóa qua gan lần đầu mạnh nên sinh khả dụng đường uống chỉ ~25%, thời gian bán thải trong huyết tương rất ngắn (~2 giờ). Tuy nhiên thuốc vào nơron giao cảm trung ương chuyển thành α-methyl noradrenalin tích trữ bền vững trong các hạt dự trữ, nên tác dụng hạ áp xuất hiện muộn sau 4 giờ và kéo dài tới 24 giờ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.2.1.2"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "Các tác dụng dược lý sau đây có ở clonidin, TRỪ:",
+    "options": [
+      "Giảm nhãn áp",
+      "Giảm tiết insulin",
+      "Tăng lọc cầu thận",
+      "Giảm nhẹ hoạt tính renin"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình, ngoài tác dụng hạ huyết áp chính do kích thích α2-adrenergic trung ương, clonidin còn làm giảm cung lượng máu não, giảm nhãn áp, giảm nhẹ hoạt tính renin huyết tương, giảm tiết insulin và giảm phân hủy glycogen gan. Trên thận, clonidin làm GIẢM lưu lượng máu tới thận và GIẢM độ lọc cầu thận (nên chống chỉ định ở suy thận), trái ngược với phát biểu tăng lọc cầu thận.",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: clonidin có tác dụng làm giảm nhãn áp (cơ chế tương tự dẫn chất dùng nhỏ mắt trị glôcôm).",
+      "Đúng theo giáo trình: clonidin kích thích thụ thể α2 trên tế bào β tụy làm giảm tiết insulin, có thể gây tăng glucose máu.",
+      "Theo giáo trình, ngoài tác dụng hạ huyết áp chính do kích thích α2-adrenergic trung ương, clonidin còn làm giảm cung lượng máu não, giảm nhãn áp, giảm nhẹ hoạt tính renin huyết tương, giảm tiết insulin và giảm phân hủy glycogen gan. Trên thận, clonidin làm GIẢM lưu lượng máu tới thận và GIẢM độ lọc cầu thận (nên chống chỉ định ở suy thận), trái ngược với phát biểu tăng lọc cầu thận.",
+      "Đúng theo giáo trình: do giảm trương lực giao cảm thận, clonidin làm giảm nhẹ hoạt tính renin huyết tương."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.2.1.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng",
+    "question": "Thai phụ ở tháng thứ 9 bị tăng huyết áp, thuốc hậu hạch giao cảm CHỐNG CHỈ ĐỊNH là:",
+    "options": [
+      "Reserpin",
+      "Methyldopa",
+      "Hydralazin",
+      "Labetalol"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình, reserpin (thuốc tác động lên thần kinh hậu hạch giao cảm) chống chỉ định ở người mang thai thời kỳ cuối (cùng loét dạ dày – tá tràng và trầm cảm). Thuốc qua được hàng rào nhau thai làm cạn dự trữ catecholamin ở thai nhi, có thể gây hội chứng ngạt mũi, tăng tiết dịch phế quản, hạ thân nhiệt, lờ đờ và chậm nhịp tim nguy hiểm cho trẻ sơ sinh ngay sau đẻ.",
+    "distractorExplanations": [
+      "Theo giáo trình, reserpin (thuốc tác động lên thần kinh hậu hạch giao cảm) chống chỉ định ở người mang thai thời kỳ cuối (cùng loét dạ dày – tá tràng và trầm cảm). Thuốc qua được hàng rào nhau thai làm cạn dự trữ catecholamin ở thai nhi, có thể gây hội chứng ngạt mũi, tăng tiết dịch phế quản, hạ thân nhiệt, lờ đờ và chậm nhịp tim nguy hiểm cho trẻ sơ sinh ngay sau đẻ.",
+      "Methyldopa là thuốc kích thích α2 trung ương, được coi là lựa chọn hàng đầu an toàn cho phụ nữ mang thai bị tăng huyết áp.",
+      "Hydralazin là thuốc giãn mạch trực tiếp, giáo trình nêu rõ dùng được cho người mang thai bị tăng huyết áp (thận trọng những tháng đầu).",
+      "Labetalol là thuốc chẹn α và β-adrenergic, thường được dùng thay thế an toàn để kiểm soát tăng huyết áp trong thai kỳ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.2.3.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng cao",
+    "question": "Thuốc vừa chẹn chọn lọc thụ thể β1 vừa có hoạt tính cường giao cảm nội tại:",
+    "options": [
+      "Propranolol",
+      "Acebutolol",
+      "Atenolol",
+      "Pindolol"
+    ],
+    "correct": 1,
+    "explanation": "Trong nhóm chẹn β-adrenergic theo giáo trình, acebutolol (Sectral) kết hợp đồng thời cả hai đặc tính chọn lọc quý giá: vừa chẹn chọn lọc trên thụ thể β1-adrenergic (ít gây co thắt phế quản, hen suyễn, ngạt mũi) vừa có hoạt tính cường giao cảm nội tại (ISA) giúp ngăn bớt sự giảm nhịp tim quá mức, thuận lợi cho bệnh nhân có rối loạn nhẹ chức năng nút xoang hoặc dẫn truyền nhĩ thất.",
+    "distractorExplanations": [
+      "Propranolol là thuốc chẹn β không chọn lọc (chẹn cả β1 và β2) và không có hoạt tính cường giao cảm nội tại.",
+      "Trong nhóm chẹn β-adrenergic theo giáo trình, acebutolol (Sectral) kết hợp đồng thời cả hai đặc tính chọn lọc quý giá: vừa chẹn chọn lọc trên thụ thể β1-adrenergic (ít gây co thắt phế quản, hen suyễn, ngạt mũi) vừa có hoạt tính cường giao cảm nội tại (ISA) giúp ngăn bớt sự giảm nhịp tim quá mức, thuận lợi cho bệnh nhân có rối loạn nhẹ chức năng nút xoang hoặc dẫn truyền nhĩ thất.",
+      "Atenolol có tính chọn lọc trên thụ thể β1 nhưng không có hoạt tính cường giao cảm nội tại nên vẫn làm chậm nhịp tim rõ rệt.",
+      "Pindolol có hoạt tính cường giao cảm nội tại mạnh nhưng là thuốc chẹn β không chọn lọc (tác động cả trên β1 và β2)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.2.5"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng",
+    "question": "BN bắt đầu uống prazosin điều trị THA. Hướng dẫn đúng nhất để tránh ngất xỉu liều đầu:",
+    "options": [
+      "Khởi đầu liều 5 mg uống trước ăn sáng",
+      "Phối hợp ngay furosemid trước liều đầu",
+      "Uống liều thấp 0,5–1 mg rồi nằm ngay",
+      "Uống liều 2–4 mg rồi đi lại nhẹ nhàng"
+    ],
+    "correct": 2,
+    "explanation": "Prazosin chẹn chọn lọc α1 gây giãn cả động mạch và tĩnh mạch khá đột ngột, dễ gây hiện tượng hạ huyết áp liều đầu làm bệnh nhân xỉu đột ngột nếu liều khởi đầu > 2 mg. Để phòng tránh, giáo trình hướng dẫn bắt đầu bằng liều thấp 0,5–1 mg/lần và nằm nghỉ ngay sau uống (thường uống trước khi đi ngủ buổi tối), sau đó mới tăng liều dần dần.",
+    "distractorExplanations": [
+      "Khởi đầu ngay bằng liều 5 mg (> 2 mg) vào buổi sáng khi bệnh nhân đứng dậy đi lại rất dễ gây tụt huyết áp tư thế và ngất xỉu nặng.",
+      "Dùng trước furosemid làm giảm thể tích tuần hoàn sẽ khuếch đại nguy cơ trụy mạch và ngất xỉu liều đầu của prazosin.",
+      "Prazosin chẹn chọn lọc α1 gây giãn cả động mạch và tĩnh mạch khá đột ngột, dễ gây hiện tượng hạ huyết áp liều đầu làm bệnh nhân xỉu đột ngột nếu liều khởi đầu > 2 mg. Để phòng tránh, giáo trình hướng dẫn bắt đầu bằng liều thấp 0,5–1 mg/lần và nằm nghỉ ngay sau uống (thường uống trước khi đi ngủ buổi tối), sau đó mới tăng liều dần dần.",
+      "Liều đầu trên 2 mg kết hợp tư thế đứng/đi lại làm máu dồn về tĩnh mạch chi dưới, giảm hồi lưu tĩnh mạch gây thiếu máu não thoáng qua và ngất."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.2.4"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Nhận biết",
+    "question": "Các thuốc chẹn β sau có tính chọn lọc trên thụ thể β1-adrenergic, TRỪ:",
+    "options": [
+      "Atenolol",
+      "Metoprolol",
+      "Betaxolol",
+      "Nadolol"
+    ],
+    "correct": 3,
+    "explanation": "Atenolol, metoprolol và betaxolol (cùng acebutolol) đều thuộc nhóm chẹn chọn lọc thụ thể β1-adrenergic tại tim nên ít phong bế thụ thể β2 ở cơ trơn phế quản và mạch máu ngoại vi (ít gây hen suyễn, ngạt mũi hơn ở liều điều trị). Ngược lại, nadolol (Corgard) là thuốc chẹn β không chọn lọc tác động lên cả β1 và β2 giống propranolol, chống chỉ định trong hen phế quản.",
+    "distractorExplanations": [
+      "Atenolol là thuốc chẹn chọn lọc β1-adrenergic điển hình, ít gây co thắt phế quản hơn nhóm không chọn lọc.",
+      "Metoprolol thuộc nhóm chẹn chọn lọc β1-adrenergic được liệt kê rõ trong giáo trình, ít gây hen suyễn và ngạt mũi.",
+      "Betaxolol có tính chọn lọc rất cao trên thụ thể β1-adrenergic, thuộc cùng nhóm với atenolol và metoprolol.",
+      "Atenolol, metoprolol và betaxolol (cùng acebutolol) đều thuộc nhóm chẹn chọn lọc thụ thể β1-adrenergic tại tim nên ít phong bế thụ thể β2 ở cơ trơn phế quản và mạch máu ngoại vi (ít gây hen suyễn, ngạt mũi hơn ở liều điều trị). Ngược lại, nadolol (Corgard) là thuốc chẹn β không chọn lọc tác động lên cả β1 và β2 giống propranolol, chống chỉ định trong hen phế quản."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.2.5"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "Theo giáo trình, cơ chế giãn cơ trơn mạch máu trực tiếp của hydralazin là:",
+    "options": [
+      "Hoạt hóa kênh K+ và ức chế kênh Ca2+",
+      "Hoạt hóa guanylat cyclase tăng GMPv",
+      "Chẹn chọn lọc thụ thể α1 hậu synap",
+      "Ức chế enzym chuyển dạng angiotensin"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình, hydralazin làm giãn trực tiếp cơ trơn mạch máu ngoại biên qua hai cơ chế phối hợp: hoạt hóa kênh K+ gây tăng phân cực màng (hyperpolarization) làm kìm hãm sự khử cực tế bào cơ trơn, đồng thời ức chế kênh Ca2+ ở cơ trơn mạch máu. Vì khởi phát tác dụng chậm và đáp ứng dược lực khó dự đoán, thuốc ít dùng trong THA cấp mà thường dùng mạn tính phối hợp chẹn β.",
+    "distractorExplanations": [
+      "Theo giáo trình, hydralazin làm giãn trực tiếp cơ trơn mạch máu ngoại biên qua hai cơ chế phối hợp: hoạt hóa kênh K+ gây tăng phân cực màng (hyperpolarization) làm kìm hãm sự khử cực tế bào cơ trơn, đồng thời ức chế kênh Ca2+ ở cơ trơn mạch máu. Vì khởi phát tác dụng chậm và đáp ứng dược lực khó dự đoán, thuốc ít dùng trong THA cấp mà thường dùng mạn tính phối hợp chẹn β.",
+      "Hoạt hóa guanylat cyclase làm tăng GMP vòng là cơ chế giãn mạch của natri nitroprussiat và các nitrat hữu cơ.",
+      "Chẹn chọn lọc thụ thể α1 hậu synap là cơ chế của prazosin và terazosin, thuộc nhóm thuốc hủy giao cảm chứ không phải giãn mạch trực tiếp.",
+      "Ức chế enzym chuyển angiotensin là cơ chế của nhóm ACEI (captopril, enalapril), tác động trên hệ RAA."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.3.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "Nhận định SAI về thuốc giãn mạch trực tiếp minoxidil:",
+    "options": [
+      "Giãn tiểu động mạch mạnh hơn hydralazin",
+      "Phản xạ bù nhẹ hơn so với hydralazin",
+      "Gây rậm lông khi dùng trên 4 tuần",
+      "Phối hợp lợi tiểu và chẹn β khi dùng"
+    ],
+    "correct": 1,
+    "explanation": "Minoxidil giãn trực tiếp các tiểu động mạch mạnh hơn hydralazin nên kích hoạt phản xạ giao cảm bù trừ và giữ muối nước NẶNG HƠN nhiều so với hydralazin (không hề nhẹ hơn). Chính vì vậy khi điều trị THA nặng kháng trị bằng minoxidil bắt buộc phải phối hợp với thuốc lợi tiểu và thuốc chẹn β-adrenergic, đồng thời theo dõi tăng cân và chứng rậm lông xuất hiện sau 4 tuần dùng thuốc.",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: minoxidil giãn trực tiếp tiểu động mạch mạnh hơn hydralazin nên dùng khi THA nặng không đáp ứng hydralazin.",
+      "Minoxidil giãn trực tiếp các tiểu động mạch mạnh hơn hydralazin nên kích hoạt phản xạ giao cảm bù trừ và giữ muối nước NẶNG HƠN nhiều so với hydralazin (không hề nhẹ hơn). Chính vì vậy khi điều trị THA nặng kháng trị bằng minoxidil bắt buộc phải phối hợp với thuốc lợi tiểu và thuốc chẹn β-adrenergic, đồng thời theo dõi tăng cân và chứng rậm lông xuất hiện sau 4 tuần dùng thuốc.",
+      "Đúng theo giáo trình: chứng rậm lông (mặt, tay chân, bất lợi cho phụ nữ) thường xuất hiện khi dùng minoxidil trên 4 tuần.",
+      "Đúng theo giáo trình: cần phối hợp minoxidil với lợi tiểu (chống giữ muối nước) và chẹn β (chống nhịp tim nhanh phản xạ)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.3.2"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng",
+    "question": "Natri nitroprussiat CHỐNG CHỈ ĐỊNH trong các tình trạng sau, TRỪ:",
+    "options": [
+      "Suy tuyến giáp",
+      "Trạng thái nhiễm acid",
+      "Phù phổi cấp do THA",
+      "Suy gan và suy thận"
+    ],
+    "correct": 2,
+    "explanation": "Nhờ giãn cân bằng cả tĩnh mạch và động mạch (giảm đồng thời tiền gánh và hậu gánh rất nhanh sau 1–2 phút), natri nitroprussiat được CHỈ ĐỊNH cấp cứu trong cơn THA, phù phổi cấp và suy tim nặng. Ngược lại, thuốc chống chỉ định trong suy gan, suy thận (tích lũy cyanid/thiocyanat), suy tuyến giáp (thiocyanat ức chế thu nhận iod tuyến giáp) và trạng thái nhiễm acid.",
+    "distractorExplanations": [
+      "Suy tuyến giáp là chống chỉ định của nitroprussiat vì chất chuyển hóa thiocyanat ức chế tuyến giáp và có thể gây suy giáp nặng thêm.",
+      "Trạng thái nhiễm acid là chống chỉ định của nitroprussiat vì làm tăng nguy cơ độc tính tế bào do gốc cyanid.",
+      "Nhờ giãn cân bằng cả tĩnh mạch và động mạch (giảm đồng thời tiền gánh và hậu gánh rất nhanh sau 1–2 phút), natri nitroprussiat được CHỈ ĐỊNH cấp cứu trong cơn THA, phù phổi cấp và suy tim nặng. Ngược lại, thuốc chống chỉ định trong suy gan, suy thận (tích lũy cyanid/thiocyanat), suy tuyến giáp (thiocyanat ức chế thu nhận iod tuyến giáp) và trạng thái nhiễm acid.",
+      "Suy gan làm giảm chuyển hóa giải độc cyanid, còn suy thận làm ứ đọng thiocyanat nên cả hai đều là chống chỉ định của thuốc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.3.4"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Nhận biết",
+    "question": "Thuốc chẹn kênh Ca2+ thế hệ 2 thuộc nhóm benzothiazepin, hiệu lực tim và mạch ngang nhau:",
+    "options": [
+      "Anipamil",
+      "Felodipin",
+      "Manidipin",
+      "Clentiazem"
+    ],
+    "correct": 3,
+    "explanation": "Theo Bảng 1.10 phân loại thuốc chẹn kênh Ca2+ của giáo trình, nhóm benzothiazepin có tác dụng đặc hiệu cân bằng giữa động mạch và tim (Động mạch = tim), gồm thế hệ 1 là diltiazem và thế hệ 2 là clentiazem. Các thuốc thế hệ 2 có thời gian bán thải dài hơn và tác dụng ổn định hơn thế hệ 1. Mẹo nhớ: đuôi -tiazem thuộc nhóm benzothiazepin.",
+    "distractorExplanations": [
+      "Anipamil là thuốc chẹn kênh Ca2+ thế hệ 2 thuộc nhóm phenylalkylamin (cùng nhóm verapamil), tác dụng ưu thế trên tim hơn động mạch.",
+      "Felodipin thuộc nhóm dihydropyridin (DHP) thế hệ 2, có tính chọn lọc rất cao trên động mạch hơn tim.",
+      "Manidipin thuộc nhóm dihydropyridin (DHP) thế hệ 2, tác dụng ưu thế giãn động mạch và dùng được trong suy thận có THA.",
+      "Theo Bảng 1.10 phân loại thuốc chẹn kênh Ca2+ của giáo trình, nhóm benzothiazepin có tác dụng đặc hiệu cân bằng giữa động mạch và tim (Động mạch = tim), gồm thế hệ 1 là diltiazem và thế hệ 2 là clentiazem. Các thuốc thế hệ 2 có thời gian bán thải dài hơn và tác dụng ổn định hơn thế hệ 1. Mẹo nhớ: đuôi -tiazem thuộc nhóm benzothiazepin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.4.1 (Bảng 1.10)"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "Đặc điểm KHÔNG đúng về các tác dụng chung của nhóm thuốc chẹn kênh Ca2+:",
+    "options": [
+      "Tăng mạnh hoạt tính renin và giữ Na+",
+      "Không ảnh hưởng chuyển hóa glucose",
+      "Không làm rối loạn lipid huyết tương",
+      "Tăng lưu lượng máu thận, lợi niệu nhẹ"
+    ],
+    "correct": 0,
+    "explanation": "Một ưu điểm lớn khiến thuốc chẹn kênh Ca2+ được coi là nhóm hạ áp an toàn và hiệu quả là KHÔNG làm tăng hoạt tính renin huyết tương, KHÔNG gây ứ Na+ và nước (thậm chí làm tăng lưu lượng máu tới thận, tăng sức lọc cầu thận nên có tác dụng lợi niệu nhẹ), và hoàn toàn trung tính với chuyển hóa glucose cũng như lipid máu. Do đó phát biểu tăng mạnh renin và giữ Na+ là sai.",
+    "distractorExplanations": [
+      "Một ưu điểm lớn khiến thuốc chẹn kênh Ca2+ được coi là nhóm hạ áp an toàn và hiệu quả là KHÔNG làm tăng hoạt tính renin huyết tương, KHÔNG gây ứ Na+ và nước (thậm chí làm tăng lưu lượng máu tới thận, tăng sức lọc cầu thận nên có tác dụng lợi niệu nhẹ), và hoàn toàn trung tính với chuyển hóa glucose cũng như lipid máu. Do đó phát biểu tăng mạnh renin và giữ Na+ là sai.",
+      "Đúng theo giáo trình: thuốc chẹn kênh Ca2+ không ảnh hưởng đến chuyển hóa glucose nên an toàn cho bệnh nhân THA kèm đái tháo đường.",
+      "Đúng theo giáo trình: khác với thiazid và chẹn β, thuốc chẹn kênh Ca2+ không làm tăng LDL hay triglycerid máu.",
+      "Đúng theo giáo trình: nhóm thuốc này làm tăng lưu lượng máu tới thận và tăng sức lọc cầu thận, góp phần lợi niệu và hạ huyết áp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.4.2"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "Thuốc chẹn kênh Ca2+ làm phát triển tuần hoàn bàng hệ cơ tim, ưu tiên đau thắt ngực Prinzmetal:",
+    "options": [
+      "Amlodipin",
+      "Diltiazem",
+      "Nimodipin",
+      "Mibefradil"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình, ngoài tác dụng cân bằng giữa tim và mạch và ức chế nút xoang tốt hơn verapamil, diltiazem có điểm nổi bật trên tuần hoàn mạch vành là làm phát triển tuần hoàn bàng hệ và phân bố lại máu trong các lớp cơ tim. Vì vậy thuốc đặc biệt được chỉ định cho cơn đau thắt ngực thể Prinzmetal (co thắt mạch vành) và thể không ổn định bên cạnh điều trị tăng huyết áp.",
+    "distractorExplanations": [
+      "Amlodipin là DHP thế hệ 2 tác dụng kéo dài, giãn mạch ngoại vi mạnh và dùng được trong suy thận, không có đặc điểm nổi bật về tuần hoàn bàng hệ như diltiazem.",
+      "Theo giáo trình, ngoài tác dụng cân bằng giữa tim và mạch và ức chế nút xoang tốt hơn verapamil, diltiazem có điểm nổi bật trên tuần hoàn mạch vành là làm phát triển tuần hoàn bàng hệ và phân bố lại máu trong các lớp cơ tim. Vì vậy thuốc đặc biệt được chỉ định cho cơn đau thắt ngực thể Prinzmetal (co thắt mạch vành) và thể không ổn định bên cạnh điều trị tăng huyết áp.",
+      "Nimodipin có ái lực chọn lọc cao với mạch máu não, dùng chủ yếu trong tai biến mạch máu não chứ không ưu tiên cho đau thắt ngực Prinzmetal.",
+      "Mibefradil là thuốc chẹn kênh Ca2+ mới giúp tăng thời gian gắng sức và chậm nhịp tim nhẹ, không có mô tả phát triển tuần hoàn bàng hệ trong giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.4.3.3"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng",
+    "question": "Thuốc chẹn kênh Ca2+ thế hệ 2 dùng được cho người suy thận có THA, giảm liều ở người già và suy gan:",
+    "options": [
+      "Verapamil",
+      "Diltiazem",
+      "Manidipin",
+      "Nifedipin"
+    ],
+    "correct": 2,
+    "explanation": "Manidipin (Madiplot) là thuốc chẹn kênh Ca2+ nhóm dihydropyridin thế hệ 2, uống 10–20 mg/lần/ngày. Giáo trình nhấn mạnh thuốc dùng an toàn cho bệnh nhân suy thận có tăng huyết áp (tương tự amlodipin), nhưng do chuyển hóa qua gan nên cần giảm liều ở người cao tuổi và bệnh nhân suy gan.",
+    "distractorExplanations": [
+      "Verapamil thuộc nhóm phenylalkylamin thế hệ 1 tác dụng mạnh trên tim, không phải thuốc DHP thế hệ 2 có lưu ý này trong giáo trình.",
+      "Diltiazem thuộc nhóm benzothiazepin thế hệ 1 tác dụng cân bằng trên tim và mạch, không phải thuốc thế hệ 2.",
+      "Manidipin (Madiplot) là thuốc chẹn kênh Ca2+ nhóm dihydropyridin thế hệ 2, uống 10–20 mg/lần/ngày. Giáo trình nhấn mạnh thuốc dùng an toàn cho bệnh nhân suy thận có tăng huyết áp (tương tự amlodipin), nhưng do chuyển hóa qua gan nên cần giảm liều ở người cao tuổi và bệnh nhân suy gan.",
+      "Nifedipin là thuốc nhóm DHP thế hệ 1 (không phải thế hệ 2), tác dụng ngắn ở dạng thường và dễ gây nhịp nhanh phản xạ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.4.3.9"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng cao",
+    "question": "Thứ tự giảm dần tác dụng giãn mạch ngoại vi của các thuốc chẹn kênh Ca2+ đúng theo giáo trình:",
+    "options": [
+      "Verapamil > nifedipin > amlodipin",
+      "Nifedipin > felodipin > amlodipin",
+      "Diltiazem > amlodipin > nifedipin",
+      "Amlodipin > nifedipin > verapamil"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình (mục 2.4.2), các thuốc chẹn kênh Ca2+ thế hệ 2 nhóm DHP có tính chọn lọc trên cơ trơn mạch máu cao hơn thế hệ 1 và cao hơn nhiều so với nhóm Non-DHP. Thứ tự tác dụng giãn mạch ngoại vi chính xác là: amlodipin, felodipin, nisoldipin, nimodipin > nifedipin, nitrendipin > diltiazem, verapamil. Vì vậy amlodipin > nifedipin > verapamil là đúng duy nhất.",
+    "distractorExplanations": [
+      "Sai hoàn toàn về thứ tự: verapamil ưu thế trên tim (giãn mạch ngoại vi yếu nhất, mức 2+), không thể mạnh hơn nifedipin và amlodipin.",
+      "Sai thứ tự giữa thế hệ 1 và thế hệ 2: felodipin và amlodipin (DHP thế hệ 2) có tác dụng giãn mạch ngoại vi mạnh hơn nifedipin (thế hệ 1).",
+      "Sai thứ tự: diltiazem tác dụng cân bằng tim – mạch nên giãn mạch ngoại vi yếu hơn cả amlodipin lẫn nifedipin.",
+      "Theo giáo trình (mục 2.4.2), các thuốc chẹn kênh Ca2+ thế hệ 2 nhóm DHP có tính chọn lọc trên cơ trơn mạch máu cao hơn thế hệ 1 và cao hơn nhiều so với nhóm Non-DHP. Thứ tự tác dụng giãn mạch ngoại vi chính xác là: amlodipin, felodipin, nisoldipin, nimodipin > nifedipin, nitrendipin > diltiazem, verapamil. Vì vậy amlodipin > nifedipin > verapamil là đúng duy nhất."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.4.2"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Nhận biết",
+    "question": "Ngoài captopril, thuốc ức chế men chuyển nào sau đây cũng chứa nhóm sulfhydryl (-SH)?",
+    "options": [
+      "Zofenopril",
+      "Enalapril",
+      "Lisinopril",
+      "Fosinopril"
+    ],
+    "correct": 0,
+    "explanation": "Theo phân loại cấu trúc hóa học của thuốc ức chế men chuyển trong giáo trình, nhóm I chứa nhóm chức sulfhydryl (-SH) gồm: captopril, fentiapril, pivalopril, zofenopril và alacepril. Nhóm chức -SH liên quan trực tiếp đến khả năng gắn kẽm của enzym ACE nhưng cũng dễ gây ADR dị ứng phát ban, giảm bạch cầu trung tính và rối loạn vị giác hơn nhóm dicarboxyl.",
+    "distractorExplanations": [
+      "Theo phân loại cấu trúc hóa học của thuốc ức chế men chuyển trong giáo trình, nhóm I chứa nhóm chức sulfhydryl (-SH) gồm: captopril, fentiapril, pivalopril, zofenopril và alacepril. Nhóm chức -SH liên quan trực tiếp đến khả năng gắn kẽm của enzym ACE nhưng cũng dễ gây ADR dị ứng phát ban, giảm bạch cầu trung tính và rối loạn vị giác hơn nhóm dicarboxyl.",
+      "Enalapril thuộc nhóm II theo cấu trúc hóa học, chứa nhóm chức dicarboxyl (-COOH) chứ không chứa nhóm sulfhydryl (-SH).",
+      "Lisinopril thuộc nhóm II có cấu trúc dicarboxyl (-COOH), ở dạng có hoạt tính ngay và tan mạnh trong nước.",
+      "Fosinopril là đại diện của nhóm III có chứa nhóm chức phospho (phosphinyl) trong cấu trúc, thải trừ kép qua cả gan và thận."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.5.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng cao",
+    "question": "Tiền thuốc ức chế men chuyển có sinh khả dụng uống rất thấp (~13%) và bị thức ăn giảm hấp thu:",
+    "options": [
+      "Enalapril",
+      "Moexipril",
+      "Perindopril",
+      "Captopril"
+    ],
+    "correct": 1,
+    "explanation": "Theo mục dược động học nhóm ACEI trong giáo trình, phần lớn các tiền thuốc có sinh khả dụng uống trung bình đến thấp (enalapril 40–60%, spirapril 50%), riêng moexipril có sinh khả dụng đường uống rất thấp chỉ khoảng 13%. Ngoài ra, thức ăn còn làm giảm hấp thu một số tiền thuốc trong đó nêu rõ moexipril và quinapril nên cần uống xa bữa ăn.",
+    "distractorExplanations": [
+      "Enalapril có sinh khả dụng đường uống cao hơn nhiều (40–60% theo giáo trình) và không bị thức ăn làm giảm hấp thu đáng kể như moexipril.",
+      "Theo mục dược động học nhóm ACEI trong giáo trình, phần lớn các tiền thuốc có sinh khả dụng uống trung bình đến thấp (enalapril 40–60%, spirapril 50%), riêng moexipril có sinh khả dụng đường uống rất thấp chỉ khoảng 13%. Ngoài ra, thức ăn còn làm giảm hấp thu một số tiền thuốc trong đó nêu rõ moexipril và quinapril nên cần uống xa bữa ăn.",
+      "Perindopril là tiền thuốc có sinh khả dụng đường uống khá cao (65–75% theo Bảng 1.12), khác xa con số 13% của moexipril.",
+      "Captopril không phải tiền thuốc (có hoạt tính ngay) và có sinh khả dụng đường uống khoảng 60–75%."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.5.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng cao",
+    "question": "Tiền thuốc ức chế men chuyển gắn protein huyết tương cao nhất (97%) và bị thức ăn giảm hấp thu:",
+    "options": [
+      "Lisinopril",
+      "Perindopril",
+      "Quinapril",
+      "Cilazapril"
+    ],
+    "correct": 2,
+    "explanation": "Theo Bảng 1.12 dược động học các thuốc ức chế men chuyển, quinapril (và chất chuyển hóa có hoạt tính quinaprilat) có tỷ lệ liên kết với protein huyết tương cao nhất nhóm (97%), đồng thời là một trong hai tiền thuốc (cùng moexipril) được giáo trình nêu rõ bị thức ăn làm giảm hấp thu. Do gắn bền với ACE ở mô, chất chuyển hóa có thời gian bán thải kéo dài tới 25 giờ.",
+    "distractorExplanations": [
+      "Lisinopril không phải tiền thuốc và có tỷ lệ liên kết protein huyết tương thấp nhất trong Bảng 1.12 (chỉ khoảng 10%).",
+      "Perindopril có tỷ lệ gắn protein huyết tương thấp (chỉ khoảng 20% theo Bảng 1.12), thấp hơn rất nhiều so với quinapril.",
+      "Theo Bảng 1.12 dược động học các thuốc ức chế men chuyển, quinapril (và chất chuyển hóa có hoạt tính quinaprilat) có tỷ lệ liên kết với protein huyết tương cao nhất nhóm (97%), đồng thời là một trong hai tiền thuốc (cùng moexipril) được giáo trình nêu rõ bị thức ăn làm giảm hấp thu. Do gắn bền với ACE ở mô, chất chuyển hóa có thời gian bán thải kéo dài tới 25 giờ.",
+      "Cilazapril có tỷ lệ gắn protein huyết tương chỉ khoảng 25–30% theo Bảng 1.12, không phải thuốc gắn protein cao nhất nhóm."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.5.1 (Bảng 1.12)"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "Tác dụng dược lý nào sau đây KHÔNG thuộc về nhóm thuốc ức chế men chuyển (ACEI)?",
+    "options": [
+      "Tăng thải trừ acid uric qua thận",
+      "Tăng nhạy cảm mô với insulin",
+      "Giảm phì đại và xơ hóa tâm thất",
+      "Gây nhịp tim nhanh phản xạ mạnh"
+    ],
+    "correct": 3,
+    "explanation": "Khác với thuốc giãn mạch trực tiếp (hydralazin, minoxidil), thuốc ức chế men chuyển hạ huyết áp nhưng KHÔNG làm thay đổi nhịp tim (không gây nhịp tim nhanh phản xạ) nhờ kích thích phó giao cảm trực tiếp/gián tiếp qua prostaglandin và làm mất tác dụng phản xạ giao cảm của angiotensin II. Ngoài ra, ACEI còn tăng thải acid uric, tăng nhạy cảm insulin và đảo ngược phì đại thất trái.",
+    "distractorExplanations": [
+      "Đúng là tác dụng của ACEI: trên thận thuốc làm tăng thải Na+, giữ K+ và tăng thải acid uric (giúp bù trừ tác dụng tăng acid uric của thiazid).",
+      "Đúng là tác dụng của ACEI: trên chuyển hóa thuốc làm tăng nhạy cảm với insulin và tăng hấp thu glucose, rất có lợi cho bệnh nhân ĐTĐ.",
+      "Đúng là tác dụng của ACEI: giảm angiotensin II giúp giảm phì đại và xơ hóa tâm thất, vách liên thất và thành mạch máu.",
+      "Khác với thuốc giãn mạch trực tiếp (hydralazin, minoxidil), thuốc ức chế men chuyển hạ huyết áp nhưng KHÔNG làm thay đổi nhịp tim (không gây nhịp tim nhanh phản xạ) nhờ kích thích phó giao cảm trực tiếp/gián tiếp qua prostaglandin và làm mất tác dụng phản xạ giao cảm của angiotensin II. Ngoài ra, ACEI còn tăng thải acid uric, tăng nhạy cảm insulin và đảo ngược phì đại thất trái."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.5.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng",
+    "question": "BN THA kèm suy thận nhẹ, xét nghiệm K+ máu 5,9 mmol/L. Thuốc hạ áp KHÔNG được dùng là:",
+    "options": [
+      "Perindopril",
+      "Amlodipin",
+      "Prazosin",
+      "Indapamid"
+    ],
+    "correct": 0,
+    "explanation": "Nhóm thuốc ức chế men chuyển (perindopril) làm giảm aldosteron nên giảm bài xuất K+ ở thận, gây tăng K+ máu (đặc biệt rõ khi chức năng thận giảm). Theo giáo trình, cần thận trọng khi suy thận và KHÔNG được dùng ACEI khi nồng độ K+ máu > 5,5 mmol/L vì nguy cơ tăng K+ máu nặng dẫn đến ngừng tim. Với K+ 5,9 mmol/L, cần tránh perindopril và chọn nhóm không gây tăng K+.",
+    "distractorExplanations": [
+      "Nhóm thuốc ức chế men chuyển (perindopril) làm giảm aldosteron nên giảm bài xuất K+ ở thận, gây tăng K+ máu (đặc biệt rõ khi chức năng thận giảm). Theo giáo trình, cần thận trọng khi suy thận và KHÔNG được dùng ACEI khi nồng độ K+ máu > 5,5 mmol/L vì nguy cơ tăng K+ máu nặng dẫn đến ngừng tim. Với K+ 5,9 mmol/L, cần tránh perindopril và chọn nhóm không gây tăng K+.",
+      "Amlodipin là thuốc chẹn kênh Ca2+ dùng được cho bệnh nhân suy thận có THA và không gây tăng K+ máu.",
+      "Prazosin chẹn chọn lọc thụ thể α1-adrenergic ngoại biên, không làm tăng K+ máu và dùng được ở bệnh nhân này.",
+      "Indapamid là thuốc lợi tiểu giống thiazid có xu hướng làm tăng thải K+ nên không gây tai biến tăng K+ máu như ACEI."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.5.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "Thuốc chẹn AT1 không bị thức ăn giảm hấp thu, t1/2 ~9 giờ, liều dùng nhỏ nhất (8–32 mg/ngày):",
+    "options": [
+      "Valsartan",
+      "Candesartan",
+      "Losartan",
+      "Irbesartan"
+    ],
+    "correct": 1,
+    "explanation": "Candesartan (Atacand) là thuốc chẹn thụ thể AT1 có hiệu lực mạnh theo trọng lượng nên dùng ở mức liều nhỏ nhất trong nhóm (viên 4 mg, 8 mg; liều hàng ngày 8–32 mg chia 1–2 lần). Thuốc hấp thu nhanh qua đường tiêu hóa, không bị thức ăn làm giảm hấp thu, thời gian bán thải khoảng 9 giờ và thải trừ qua mật và phân.",
+    "distractorExplanations": [
+      "Valsartan bị thức ăn làm giảm hấp thu tới 46%, sinh khả dụng thấp (25%) và dùng với liều 40–80 mg/ngày.",
+      "Candesartan (Atacand) là thuốc chẹn thụ thể AT1 có hiệu lực mạnh theo trọng lượng nên dùng ở mức liều nhỏ nhất trong nhóm (viên 4 mg, 8 mg; liều hàng ngày 8–32 mg chia 1–2 lần). Thuốc hấp thu nhanh qua đường tiêu hóa, không bị thức ăn làm giảm hấp thu, thời gian bán thải khoảng 9 giờ và thải trừ qua mật và phân.",
+      "Losartan có t1/2 bản thân ngắn (1,5–2,5 giờ, chất chuyển hóa ~9 giờ), viên 50 mg và liều thường dùng 25–100 mg/ngày.",
+      "Irbesartan có t1/2 dài hơn (11–15 giờ), sinh khả dụng cao 60–80% và dùng với liều cao nhất nhóm (150–300 mg/ngày)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.5.2"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Nhận biết",
+    "question": "Thuốc ức chế men chuyển có hoạt tính ngay, thức ăn giảm hấp thu 25–30%, tác dụng 6–8 giờ:",
+    "options": [
+      "Enalapril",
+      "Lisinopril",
+      "Captopril",
+      "Perindopril"
+    ],
+    "correct": 2,
+    "explanation": "Captopril (Lopril) thuộc nhóm I theo dược động học ACEI: đã có hoạt tính ngay, không bị chuyển hóa qua gan lần đầu, hấp thu nhanh (tác dụng sau 1 giờ) nhưng bị thức ăn làm giảm hấp thu 25–30% nên cần uống trước bữa ăn. Do thời gian bán thải ngắn và tác dụng chỉ kéo dài 6–8 giờ nên captopril phải chia uống 2–3 lần/ngày (25–50 mg × 2–3 lần).",
+    "distractorExplanations": [
+      "Enalapril là tiền thuốc phải qua gan thủy phân thành enalaprilat có hoạt tính, tác dụng kéo dài nên chỉ uống 1–2 lần/ngày.",
+      "Lisinopril cũng có hoạt tính ngay nhưng tan mạnh trong nước, hấp thu chậm (đỉnh 6–8 giờ) và tác dụng kéo dài dùng 1 lần/ngày.",
+      "Captopril (Lopril) thuộc nhóm I theo dược động học ACEI: đã có hoạt tính ngay, không bị chuyển hóa qua gan lần đầu, hấp thu nhanh (tác dụng sau 1 giờ) nhưng bị thức ăn làm giảm hấp thu 25–30% nên cần uống trước bữa ăn. Do thời gian bán thải ngắn và tác dụng chỉ kéo dài 6–8 giờ nên captopril phải chia uống 2–3 lần/ngày (25–50 mg × 2–3 lần).",
+      "Perindopril là tiền thuốc có chất chuyển hóa perindoprilat t1/2 rất dài (27–60 giờ), uống chỉ 1 lần/ngày."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.5.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng",
+    "question": "BN THA sau nhồi máu cơ tim, hai nhóm thuốc hạ áp ưu tiên hàng đầu theo giáo trình là:",
+    "options": [
+      "Lợi tiểu và chẹn kênh Ca2+",
+      "Chẹn α và giãn mạch trực tiếp",
+      "Liệt hạch và hậu hạch giao cảm",
+      "Chẹn β và ức chế men chuyển"
+    ],
+    "correct": 3,
+    "explanation": "Theo Bảng 1.14 (lựa chọn thuốc cho bệnh nhân THA có bệnh kèm theo), trên đối tượng sau nhồi máu cơ tim chỉ có hai nhóm đạt mức ưu tiên cao nhất (++) là thuốc chẹn β-adrenergic (giảm nhịp tim, giảm nhu cầu oxy cơ tim, phòng loạn nhịp và tái nhồi máu) và thuốc ức chế men chuyển (giảm tiền gánh, hậu gánh và ngăn tái cấu trúc, phì đại – xơ hóa tâm thất).",
+    "distractorExplanations": [
+      "Theo Bảng 1.14, sau nhồi máu cơ tim thuốc lợi tiểu chỉ đạt mức (+) và chẹn kênh Ca2+ ở mức (+/-), không phải hai nhóm ưu tiên hàng đầu.",
+      "Thuốc giãn mạch trực tiếp gây nhịp nhanh phản xạ tăng tiêu thụ oxy cơ tim nên bất lợi sau nhồi máu cơ tim; chẹn α chỉ đạt mức (+).",
+      "Thuốc liệt hạch và hậu hạch giao cảm có nhiều tác dụng phụ nặng, không có vai trò bảo vệ cơ tim sau nhồi máu cơ tim.",
+      "Theo Bảng 1.14 (lựa chọn thuốc cho bệnh nhân THA có bệnh kèm theo), trên đối tượng sau nhồi máu cơ tim chỉ có hai nhóm đạt mức ưu tiên cao nhất (++) là thuốc chẹn β-adrenergic (giảm nhịp tim, giảm nhu cầu oxy cơ tim, phòng loạn nhịp và tái nhồi máu) và thuốc ức chế men chuyển (giảm tiền gánh, hậu gánh và ngăn tái cấu trúc, phì đại – xơ hóa tâm thất)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, Bảng 1.14"
+  }
+]

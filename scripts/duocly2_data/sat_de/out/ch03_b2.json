@@ -1,0 +1,442 @@
+[
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Nhận biết",
+    "question": "Nitrat đặt dưới lưỡi có t1/2 khoảng 45 phút, tạo cả chất chuyển hóa 2- và 5-mononitrat còn hoạt tính:",
+    "options": [
+      "Nitroglycerin",
+      "Isosorbid dinitrat",
+      "Amyl nitrit",
+      "Erythrityl tetranitrat"
+    ],
+    "correct": 1,
+    "explanation": "Isosorbid dinitrat (Risordan) khi đặt dưới lưỡi đạt nồng độ tối đa trong máu sau 6 phút và có thời gian bán thải khoảng 45 phút. Khi chuyển hóa ban đầu qua gan, thuốc tạo hai dẫn xuất isosorbid-2-mononitrat và isosorbid-5-mononitrat vẫn còn hoạt tính giãn mạch, nhờ đó tác dụng kéo dài hơn nitroglycerin (khoảng 90 phút khi đặt dưới lưỡi).",
+    "distractorExplanations": [
+      "Nitroglycerin đặt dưới lưỡi đạt Cmax sau 4 phút, t1/2 chỉ khoảng 3 phút và chuyển hóa thành glyceryl dinitrat kém hoạt lực 10 lần chất mẹ.",
+      "Isosorbid dinitrat (Risordan) khi đặt dưới lưỡi đạt nồng độ tối đa trong máu sau 6 phút và có thời gian bán thải khoảng 45 phút. Khi chuyển hóa ban đầu qua gan, thuốc tạo hai dẫn xuất isosorbid-2-mononitrat và isosorbid-5-mononitrat vẫn còn hoạt tính giãn mạch, nhờ đó tác dụng kéo dài hơn nitroglycerin (khoảng 90 phút khi đặt dưới lưỡi).",
+      "Amyl nitrit là dịch lỏng bay hơi dùng để ngửi cấp cứu, tác dụng xuất hiện sau 5–6 giây và hết rất nhanh, không dùng đặt dưới lưỡi.",
+      "Erythrityl tetranitrat (Cardiwell) là dẫn xuất tetranitrat ngậm dưới lưỡi khởi phát sau 3–15 phút, không tạo chất chuyển hóa isosorbid mononitrat."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Nitrat hữu cơ"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Nhận biết",
+    "question": "Chẹn kênh Ca2+ thế hệ 2 gắn protein huyết tương 99%, sinh khả dụng uống 15–28%, t1/2 22–27 giờ:",
+    "options": [
+      "Amlodipin",
+      "Isradipin",
+      "Felodipin",
+      "Nisoldipin"
+    ],
+    "correct": 2,
+    "explanation": "Theo bảng dược động học thuốc chẹn kênh Ca2+ thế hệ 2, felodipin hấp thu qua đường uống trên 90% nhưng chuyển hóa lần đầu mạnh nên sinh khả dụng chỉ 15–28%, gắn protein huyết tương rất cao (99%), đạt Cmax sau 3–5 giờ và thời gian bán thải 22–27 giờ. Thuốc thải trừ khoảng 70% qua thận và 30% qua phân.",
+    "distractorExplanations": [
+      "Amlodipin có sinh khả dụng đường uống cao hơn nhiều (64–80%), gắn protein 97% và thời gian bán thải dài nhất nhóm (35–50 giờ).",
+      "Isradipin đạt Cmax nhanh hơn (2 giờ), gắn protein huyết tương 95% và thời gian bán thải chỉ khoảng 8 giờ.",
+      "Theo bảng dược động học thuốc chẹn kênh Ca2+ thế hệ 2, felodipin hấp thu qua đường uống trên 90% nhưng chuyển hóa lần đầu mạnh nên sinh khả dụng chỉ 15–28%, gắn protein huyết tương rất cao (99%), đạt Cmax sau 3–5 giờ và thời gian bán thải 22–27 giờ. Thuốc thải trừ khoảng 70% qua thận và 30% qua phân.",
+      "Nisoldipin đạt nồng độ đỉnh muộn hơn (6–12 giờ) nhưng thời gian bán thải ngắn hơn nhiều, chỉ khoảng 5–7 giờ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Bảng 1.7"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Nhận biết",
+    "question": "Nitrat hữu cơ có biệt dược dạng tác dụng kéo dài Peritrat (6–10 giờ) và Nitropenton:",
+    "options": [
+      "Pentaerythrityl tetranitrat",
+      "Erythrityl tetranitrat",
+      "Isosorbid dinitrat",
+      "Isosorbid mononitrat"
+    ],
+    "correct": 0,
+    "explanation": "Pentaerythrityl tetranitrat là nitrat hữu cơ dùng đường uống để phòng ngừa cơn đau thắt ngực với hai dạng chế phẩm điển hình trong giáo trình: viên 10–20 mg (Nitropenton) khởi phát sau 30 phút và kéo dài 3–6 giờ; viên 80 mg phóng thích kéo dài (Peritrat) cho tác dụng duy trì 6–10 giờ.",
+    "distractorExplanations": [
+      "Pentaerythrityl tetranitrat là nitrat hữu cơ dùng đường uống để phòng ngừa cơn đau thắt ngực với hai dạng chế phẩm điển hình trong giáo trình: viên 10–20 mg (Nitropenton) khởi phát sau 30 phút và kéo dài 3–6 giờ; viên 80 mg phóng thích kéo dài (Peritrat) cho tác dụng duy trì 6–10 giờ.",
+      "Erythrityl tetranitrat có biệt dược là Cardiwell (viên 10 mg, 15 mg), có thể ngậm dưới lưỡi hoặc uống, không phải Peritrat hay Nitropenton.",
+      "Isosorbid dinitrat có biệt dược điển hình là Risordan (viên đặt dưới lưỡi 5 mg, viên uống 10–20 mg), không phải Nitropenton.",
+      "Isosorbid mononitrat có biệt dược phổ biến là Imdur (viên 20, 40, 60 mg uống cách nhau 12 giờ), không mang tên Peritrat."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Bảng 1.5 và Chế phẩm"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Thông hiểu",
+    "question": "Thuốc chống đau thắt ngực sinh khả dụng uống ~90%, gắn protein ~16%, thải 60% dạng nguyên vẹn qua nước tiểu:",
+    "options": [
+      "Molsidomin",
+      "Trimetazidin",
+      "Diltiazem",
+      "Propranolol"
+    ],
+    "correct": 1,
+    "explanation": "Trimetazidin (Vastarel) hấp thu tốt qua đường tiêu hóa, đạt nồng độ đỉnh sau 2 giờ với sinh khả dụng đường uống cao (~90%), rất ít liên kết protein huyết tương (~16%) và có t1/2 khoảng 4–5 giờ. Thuốc thải trừ nhanh chủ yếu qua nước tiểu với 60% dưới dạng không chuyển hóa, nên cần chú ý chức năng thận khi điều trị dài ngày.",
+    "distractorExplanations": [
+      "Molsidomin có sinh khả dụng uống thấp hơn (~60%), liên kết protein huyết tương dưới 10%, chuyển hóa qua gan thành chất còn hoạt tính và t1/2 chỉ 1–2 giờ.",
+      "Trimetazidin (Vastarel) hấp thu tốt qua đường tiêu hóa, đạt nồng độ đỉnh sau 2 giờ với sinh khả dụng đường uống cao (~90%), rất ít liên kết protein huyết tương (~16%) và có t1/2 khoảng 4–5 giờ. Thuốc thải trừ nhanh chủ yếu qua nước tiểu với 60% dưới dạng không chuyển hóa, nên cần chú ý chức năng thận khi điều trị dài ngày.",
+      "Diltiazem gắn protein huyết tương cao (80%), sinh khả dụng uống 40–65% và thải trừ chủ yếu qua phân (70%), không phải qua nước tiểu.",
+      "Propranolol chịu chuyển hóa qua gan lần đầu rất mạnh nên sinh khả dụng đường uống thấp và gắn protein huyết tương cao (~90%)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Trimetazidin"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Thông hiểu",
+    "question": "Thuốc chẹn kênh Ca2+ hấp thu uống trên 90% nhưng sinh khả dụng chỉ 20–30%, ưu tiên ức chế nút tim:",
+    "options": [
+      "Nifedipin",
+      "Diltiazem",
+      "Verapamil",
+      "Amlodipin"
+    ],
+    "correct": 2,
+    "explanation": "Verapamil hấp thu gần hoàn toàn qua ống tiêu hóa (> 90%) nhưng chịu chuyển hóa qua gan lần đầu rất mạnh nên sinh khả dụng đường uống chỉ còn 20–30% (thấp nhất trong nhóm thế hệ 1), 80% tạo chất chuyển hóa không còn hoạt tính. Về dược lực học, verapamil tác dụng ưu tiên trên tim, ức chế mạnh nút xoang và nút nhĩ-thất.",
+    "distractorExplanations": [
+      "Nifedipin có sinh khả dụng đường uống cao hơn (45–70%) và thuộc nhóm dihydropyridin tác dụng ưu tiên giãn mạch, không ức chế nút tim.",
+      "Diltiazem cũng tác dụng ưu tiên trên tim nhưng sinh khả dụng đường uống cao hơn (40–65%) và thải trừ chủ yếu qua phân (70%).",
+      "Verapamil hấp thu gần hoàn toàn qua ống tiêu hóa (> 90%) nhưng chịu chuyển hóa qua gan lần đầu rất mạnh nên sinh khả dụng đường uống chỉ còn 20–30% (thấp nhất trong nhóm thế hệ 1), 80% tạo chất chuyển hóa không còn hoạt tính. Về dược lực học, verapamil tác dụng ưu tiên trên tim, ức chế mạnh nút xoang và nút nhĩ-thất.",
+      "Amlodipin là chẹn kênh Ca2+ thế hệ 2 có sinh khả dụng đường uống cao (64–80%), t1/2 dài và tác dụng ưu tiên trên mạch máu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Bảng 1.6"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Thông hiểu",
+    "question": "Thuốc chẹn kênh Ca2+ làm tăng nồng độ huyết tương của phenytoin, digoxin và ciclosporin:",
+    "options": [
+      "Diltiazem",
+      "Amlodipin",
+      "Isradipin",
+      "Nifedipin"
+    ],
+    "correct": 3,
+    "explanation": "Theo mục tương tác thuốc chẹn kênh Ca2+ của giáo trình, nifedipin làm tăng nồng độ trong huyết tương của phenytoin, digoxin và ciclosporin khi dùng đồng thời. Vì cả ba thuốc phối hợp đều có khoảng điều trị hẹp, cần giám sát chặt biểu hiện ngộ độc (loạn nhịp do digoxin, độc thần kinh do phenytoin, độc thận do ciclosporin).",
+    "distractorExplanations": [
+      "Diltiazem được giáo trình ghi nhận đặc trưng làm tăng nồng độ huyết tương của ciclosporin, carbamazepin và theophylin chứ không phải bộ ba phenytoin–digoxin–ciclosporin.",
+      "Amlodipin là thuốc thế hệ 2 ít gây tương tác chuyển hóa đáng kể làm tăng nồng độ phenytoin và digoxin như nifedipin.",
+      "Isradipin không phải thuốc chẹn kênh Ca2+ điển hình gây tương tác làm tăng nồng độ huyết tương của phenytoin và digoxin.",
+      "Theo mục tương tác thuốc chẹn kênh Ca2+ của giáo trình, nifedipin làm tăng nồng độ trong huyết tương của phenytoin, digoxin và ciclosporin khi dùng đồng thời. Vì cả ba thuốc phối hợp đều có khoảng điều trị hẹp, cần giám sát chặt biểu hiện ngộ độc (loạn nhịp do digoxin, độc thần kinh do phenytoin, độc thận do ciclosporin)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Tương tác thuốc chẹn kênh Ca++"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Vận dụng",
+    "question": "Thuốc chống đau thắt ngực gắn protein huyết tương dưới 10%, không tích lũy, chống chỉ định cho người mang thai:",
+    "options": [
+      "Molsidomin",
+      "Trimetazidin",
+      "Amlodipin",
+      "Propranolol"
+    ],
+    "correct": 0,
+    "explanation": "Molsidomin (Corvasal) hấp thu nhanh qua ruột (~90%), gắn rất ít với protein huyết tương (< 10%), có thời gian bán thải ngắn 1–2 giờ nên không tích lũy trong cơ thể và thải ~90% qua nước tiểu. Thuốc tăng cGMP gây giãn tĩnh mạch và mạch vành co thắt, nhưng chống chỉ định rõ ở người huyết áp thấp, giảm thể tích máu và người mang thai.",
+    "distractorExplanations": [
+      "Molsidomin (Corvasal) hấp thu nhanh qua ruột (~90%), gắn rất ít với protein huyết tương (< 10%), có thời gian bán thải ngắn 1–2 giờ nên không tích lũy trong cơ thể và thải ~90% qua nước tiểu. Thuốc tăng cGMP gây giãn tĩnh mạch và mạch vành co thắt, nhưng chống chỉ định rõ ở người huyết áp thấp, giảm thể tích máu và người mang thai.",
+      "Trimetazidin gắn protein huyết tương khoảng 16% (không phải dưới 10%) và có t1/2 4–5 giờ; không phải thuốc tăng cGMP chống chỉ định thai kỳ như molsidomin.",
+      "Amlodipin gắn protein huyết tương rất cao (97%) và có t1/2 rất dài 35–50 giờ nên tích lũy rõ đến trạng thái ổn định sau nhiều ngày.",
+      "Propranolol gắn protein huyết tương khoảng 90%, không có đặc điểm gắn protein dưới 10% và không phải chống chỉ định tuyệt đối mọi thai kỳ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Molsidomin"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Vận dụng",
+    "question": "Thuốc làm chậm nhịp tim đơn thuần không ảnh hưởng co bóp hay dẫn truyền nhĩ thất, dùng khi nhịp xoang ≥ 70 chu kỳ/phút:",
+    "options": [
+      "Verapamil",
+      "Ivabradin",
+      "Propranolol",
+      "Amiodaron"
+    ],
+    "correct": 1,
+    "explanation": "Ivabradin ức chế chọn lọc kênh dòng tạo nhịp If tại nút xoang nên chỉ làm chậm tần số tim đơn thuần, kéo dài thời gian tâm trương để giảm tiêu thụ oxy và tăng tưới máu vành mà không làm giảm sức co bóp cơ tim hay chậm dẫn truyền nhĩ-thất. Thuốc được dùng cho đau thắt ngực ổn định có nhịp xoang ≥ 70 chu kỳ/phút khi không dung nạp hoặc chưa kiểm soát bằng chẹn beta.",
+    "distractorExplanations": [
+      "Verapamil chẹn kênh Ca2+ ở cả nút xoang, nút nhĩ-thất và tế bào cơ tim nên vừa làm giảm co bóp vừa làm chậm dẫn truyền nhĩ-thất.",
+      "Ivabradin ức chế chọn lọc kênh dòng tạo nhịp If tại nút xoang nên chỉ làm chậm tần số tim đơn thuần, kéo dài thời gian tâm trương để giảm tiêu thụ oxy và tăng tưới máu vành mà không làm giảm sức co bóp cơ tim hay chậm dẫn truyền nhĩ-thất. Thuốc được dùng cho đau thắt ngực ổn định có nhịp xoang ≥ 70 chu kỳ/phút khi không dung nạp hoặc chưa kiểm soát bằng chẹn beta.",
+      "Propranolol chẹn thụ thể beta-1 làm chậm nhịp tim đồng thời làm giảm sức co bóp cơ tim và chậm dẫn truyền qua nút nhĩ-thất.",
+      "Amiodaron là thuốc chống loạn nhịp nhóm III kéo dài thời gian dẫn truyền nhĩ-thất và tác động lên nhiều kênh ion, không chỉ chậm nhịp xoang đơn thuần."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Trọng tâm Dược lý 2 – Thuốc chữa CĐTN, Ivabradin"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Vận dụng cao",
+    "question": "Thuốc dùng duy trì 3–6 tháng để phòng biến cố ở BN có huyết khối thành tim hoặc nhồi máu cơ tim có trước:",
+    "options": [
+      "Aspirin",
+      "Heparin",
+      "Warfarin",
+      "Dipyridamol"
+    ],
+    "correct": 2,
+    "explanation": "Theo mục thuốc chống đông trong nhồi máu cơ tim của giáo trình, warfarin (thuốc chống đông đường uống kháng vitamin K) được chỉ định dùng duy trì từ 3–6 tháng ở bệnh nhân có huyết khối bám thành tim hoặc nhồi máu cơ tim có trước nhằm ngăn ngừa huyết khối lan rộng và thuyên tắc mạch toàn thân.",
+    "distractorExplanations": [
+      "Aspirin liều 100–160 mg/ngày là thuốc chống kết tập tiểu cầu được dùng sớm sau nhồi máu cơ tim lần đầu và duy trì kéo dài không hạn định, không giới hạn 3–6 tháng.",
+      "Heparin là thuốc chống đông đường tiêm tĩnh mạch dùng ngắn hạn trong giai đoạn cấp phối hợp thuốc tiêu sợi huyết để ngăn tái tắc mạch.",
+      "Theo mục thuốc chống đông trong nhồi máu cơ tim của giáo trình, warfarin (thuốc chống đông đường uống kháng vitamin K) được chỉ định dùng duy trì từ 3–6 tháng ở bệnh nhân có huyết khối bám thành tim hoặc nhồi máu cơ tim có trước nhằm ngăn ngừa huyết khối lan rộng và thuyên tắc mạch toàn thân.",
+      "Dipyridamol là thuốc chống ngưng kết tiểu cầu giãn mạch vành, chống chỉ định ở giai đoạn đầu nhồi máu cơ tim và không dùng thay chống đông cho huyết khối thành tim."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị nhồi máu cơ tim, Warfarin"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Nhận biết",
+    "question": "Các thuốc sau giúp phân bố lại máu có lợi cho vùng cơ tim thiếu máu, TRỪ:",
+    "options": [
+      "Nitroglycerin",
+      "Propranolol",
+      "Verapamil",
+      "Trimetazidin"
+    ],
+    "correct": 3,
+    "explanation": "Theo phân loại theo tác dụng trong giáo trình, ba nhóm giúp phân bố lại máu có lợi cho vùng cơ tim thiếu máu (đặc biệt vùng dưới nội tâm mạc) là nitrat (nitroglycerin), thuốc chẹn beta (propranolol) và thuốc chẹn kênh Ca2+ (verapamil). Trimetazidin không thay đổi huyết động hay phân bố mạch vành mà tác động trực tiếp bảo vệ chuyển hóa năng lượng tế bào cơ tim.",
+    "distractorExplanations": [
+      "Nitroglycerin giãn động mạch vành dẫn truyền lớn và giảm sức căng thành thất nên tăng tuần hoàn phụ có lợi cho vùng dưới nội tâm mạc thiếu máu.",
+      "Propranolol làm chậm nhịp tim và kéo dài thời gian tâm trương, góp phần phân bố lại máu có lợi cho vùng cơ tim bị thiếu máu.",
+      "Verapamil giãn mạch vành và giảm tiêu thụ oxy cơ tim, được giáo trình xếp vào nhóm giúp phân bố lại máu có lợi cho vùng dưới nội tâm mạc.",
+      "Theo phân loại theo tác dụng trong giáo trình, ba nhóm giúp phân bố lại máu có lợi cho vùng cơ tim thiếu máu (đặc biệt vùng dưới nội tâm mạc) là nitrat (nitroglycerin), thuốc chẹn beta (propranolol) và thuốc chẹn kênh Ca2+ (verapamil). Trimetazidin không thay đổi huyết động hay phân bố mạch vành mà tác động trực tiếp bảo vệ chuyển hóa năng lượng tế bào cơ tim."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Phân loại thuốc"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Thông hiểu",
+    "question": "Phát biểu SAI về tác dụng dược lý của nhóm nitrat hữu cơ:",
+    "options": [
+      "Giãn cơ trơn đường mật, khí phế quản",
+      "Cản trở fibrinogen bám vào tiểu cầu",
+      "Giảm sức co bóp cơ tim trực tiếp",
+      "Tăng tuần hoàn vùng dưới nội tâm mạc"
+    ],
+    "correct": 2,
+    "explanation": "Nitrat hữu cơ làm giãn tất cả các loại cơ trơn (mạch máu, khí-phế quản, tiêu hóa, đường mật, tiết niệu-sinh dục) nhưng KHÔNG ảnh hưởng trực tiếp lên cơ tim và cơ vân. Thực tế khi hạ huyết áp, nitrat còn kích thích phản xạ giao cảm làm tăng nhịp tim và tăng co bóp cơ tim gián tiếp, chứ không giảm co bóp cơ tim trực tiếp.",
+    "distractorExplanations": [
+      "Nitrat giãn toàn bộ cơ trơn không chọn lọc, bao gồm khí-phế quản, đường tiêu hóa, đường mật và tiết niệu-sinh dục, đối kháng co thắt do acetylcholin và histamin.",
+      "Giáo trình ghi nhận nitrat còn có tác dụng chống kết tập tiểu cầu nhờ cản trở fibrinogen bám vào tiểu cầu, nhất là tại vùng nội mạc tổn thương.",
+      "Nitrat hữu cơ làm giãn tất cả các loại cơ trơn (mạch máu, khí-phế quản, tiêu hóa, đường mật, tiết niệu-sinh dục) nhưng KHÔNG ảnh hưởng trực tiếp lên cơ tim và cơ vân. Thực tế khi hạ huyết áp, nitrat còn kích thích phản xạ giao cảm làm tăng nhịp tim và tăng co bóp cơ tim gián tiếp, chứ không giảm co bóp cơ tim trực tiếp.",
+      "Nhờ giảm áp lực cuối tâm trương thất trái và giãn mạch vành dẫn truyền, nitrat làm thay đổi phân phối máu tăng tuần hoàn phụ cho vùng dưới nội tâm mạc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Tác dụng nitrat hữu cơ"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Thông hiểu",
+    "question": "Tác dụng không mong muốn của các nitrat hữu cơ, TRỪ:",
+    "options": [
+      "Tăng tiết dịch vị dạ dày",
+      "Gây chậm dẫn truyền nhĩ thất",
+      "Gây phản xạ nhịp tim nhanh",
+      "Tăng nhãn áp và áp lực nội sọ"
+    ],
+    "correct": 1,
+    "explanation": "Nitrat hữu cơ chỉ tác động trực tiếp lên cơ trơn mạch máu và cơ trơn tạng, không ức chế nút xoang hay nút nhĩ-thất nên KHÔNG gây chậm dẫn truyền nhĩ-thất (tác dụng này thuộc nhóm chẹn beta, verapamil, diltiazem). Ngược lại, nitrat gây phản xạ nhịp tim nhanh, tăng nhãn áp, tăng áp lực nội sọ và còn có tác dụng không mong muốn tăng tiết dịch vị.",
+    "distractorExplanations": [
+      "Tăng tiết dịch vị là một tác dụng không mong muốn của nitrat hữu cơ được ghi nhận trực tiếp trong giáo trình Dược lý 2 Bộ Y tế.",
+      "Nitrat hữu cơ chỉ tác động trực tiếp lên cơ trơn mạch máu và cơ trơn tạng, không ức chế nút xoang hay nút nhĩ-thất nên KHÔNG gây chậm dẫn truyền nhĩ-thất (tác dụng này thuộc nhóm chẹn beta, verapamil, diltiazem). Ngược lại, nitrat gây phản xạ nhịp tim nhanh, tăng nhãn áp, tăng áp lực nội sọ và còn có tác dụng không mong muốn tăng tiết dịch vị.",
+      "Giãn mạch ngoại vi làm tụt huyết áp kích hoạt phản xạ giao cảm bù trừ gây nhịp tim nhanh là tác dụng phụ kinh điển của nitrat.",
+      "Giãn mạch mắt và mạch não khi dùng nitrat có thể gây tăng nhãn áp và tăng áp lực nội sọ, dẫn tới hai chống chỉ định quan trọng của nhóm."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Tác dụng không mong muốn nitrat"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Vận dụng",
+    "question": "Chống chỉ định của nhóm thuốc chẹn kênh Ca2+ theo giáo trình, TRỪ:",
+    "options": [
+      "Hẹp động mạch chủ nặng",
+      "Hội chứng yếu nút xoang",
+      "Suy thất trái sung huyết",
+      "Loạn nhịp nhanh trên thất"
+    ],
+    "correct": 3,
+    "explanation": "Loạn nhịp nhanh trên thất KHÔNG phải chống chỉ định mà là một chỉ định điều trị quan trọng của các thuốc chẹn kênh Ca2+ ưu tiên trên tim (verapamil, diltiazem) nhờ khả năng làm chậm dẫn truyền qua nút nhĩ-thất. Trong khi đó, hẹp động mạch chủ nặng (nguy cơ tụt áp nặng do giãn mạch), yếu nút xoang và suy thất trái sung huyết đều là chống chỉ định của nhóm.",
+    "distractorExplanations": [
+      "Ở bệnh nhân hẹp động mạch chủ nặng có tắc nghẽn đường ra cố định, thuốc chẹn kênh Ca2+ gây giãn mạch ngoại vi dễ dẫn đến tụt huyết áp nguy hiểm nên bị chống chỉ định.",
+      "Hội chứng yếu nút xoang và blốc xoang nhĩ/nhĩ-thất là chống chỉ định của thuốc chẹn kênh Ca2+ do nguy cơ ngừng xoang hoặc blốc tim hoàn toàn.",
+      "Do tác dụng ức chế dòng Ca2+ làm giảm sức co bóp cơ tim, suy thất trái và suy tim sung huyết là chống chỉ định của thuốc chẹn kênh Ca2+.",
+      "Loạn nhịp nhanh trên thất KHÔNG phải chống chỉ định mà là một chỉ định điều trị quan trọng của các thuốc chẹn kênh Ca2+ ưu tiên trên tim (verapamil, diltiazem) nhờ khả năng làm chậm dẫn truyền qua nút nhĩ-thất. Trong khi đó, hẹp động mạch chủ nặng (nguy cơ tụt áp nặng do giãn mạch), yếu nút xoang và suy thất trái sung huyết đều là chống chỉ định của nhóm."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Chống chỉ định chẹn kênh Ca++"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Vận dụng cao",
+    "question": "Phát biểu SAI về sử dụng thuốc trong điều trị nhồi máu cơ tim:",
+    "options": [
+      "Aspirin 100–160 mg/ngày dùng kéo dài không hạn định",
+      "Chẹn beta quan trọng cả trong và sau nhồi máu cơ tim",
+      "Nitroglycerin làm tăng đáng kể tỷ lệ sống sót lâu dài",
+      "Dipyridamol chống chỉ định trong giai đoạn đầu bệnh"
+    ],
+    "correct": 2,
+    "explanation": "Trong nhồi máu cơ tim, nitroglycerin giúp cắt cơn đau và thu hẹp phần nào diện tích cơ tim thiếu máu, hoại tử, nhưng theo giáo trình các nghiên cứu cho thấy nitroglycerin KHÔNG làm thay đổi đáng kể tỷ lệ sống sót do nhồi máu cơ tim. Ngược lại, thuốc tiêu huyết khối dùng sớm, aspirin dùng lâu dài và chẹn beta mới có vai trò cải thiện tiên lượng sống còn.",
+    "distractorExplanations": [
+      "Giáo trình nêu rõ aspirin liều 100–160 mg/ngày được dùng sớm sau nhồi máu cơ tim lần đầu và duy trì với thời gian không hạn định.",
+      "Thuốc chẹn beta-adrenergic là lựa chọn quan trọng điều trị trong và sau nhồi máu cơ tim giúp giảm nhu cầu oxy cơ tim, ngăn loạn nhịp và đột tử.",
+      "Trong nhồi máu cơ tim, nitroglycerin giúp cắt cơn đau và thu hẹp phần nào diện tích cơ tim thiếu máu, hoại tử, nhưng theo giáo trình các nghiên cứu cho thấy nitroglycerin KHÔNG làm thay đổi đáng kể tỷ lệ sống sót do nhồi máu cơ tim. Ngược lại, thuốc tiêu huyết khối dùng sớm, aspirin dùng lâu dài và chẹn beta mới có vai trò cải thiện tiên lượng sống còn.",
+      "Dipyridamol bị chống chỉ định ở giai đoạn đầu nhồi máu cơ tim do giãn mạch vành vùng lành dễ gây hiện tượng cướp máu làm nặng thêm vùng hoại tử."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực và Thuốc điều trị NMCT"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Vận dụng",
+    "question": "BN lên cơn đau thắt ngực lúc nghỉ về đêm gần sáng do co thắt mạch vành. Nhóm thuốc chỉ định tốt nhất:",
+    "options": [
+      "Thuốc chẹn kênh Ca2+",
+      "Chẹn beta không chọn lọc",
+      "Thuốc làm tan huyết khối",
+      "Thuốc chống đông máu"
+    ],
+    "correct": 0,
+    "explanation": "Cơn đau xảy ra đột ngột lúc nghỉ về đêm do co thắt động mạch vành là điển hình của đau thắt ngực thể Prinzmetal. Mục tiêu điều trị là ngăn và cắt co thắt cơ trơn mạch vành, trong đó thuốc chẹn kênh Ca2+ là chỉ định tốt nhất (cùng nitrat) nhờ ức chế dòng Ca2+ gây giãn mạch vành mạnh và dự phòng tái co thắt hiệu quả.",
+    "distractorExplanations": [
+      "Cơn đau xảy ra đột ngột lúc nghỉ về đêm do co thắt động mạch vành là điển hình của đau thắt ngực thể Prinzmetal. Mục tiêu điều trị là ngăn và cắt co thắt cơ trơn mạch vành, trong đó thuốc chẹn kênh Ca2+ là chỉ định tốt nhất (cùng nitrat) nhờ ức chế dòng Ca2+ gây giãn mạch vành mạnh và dự phòng tái co thắt hiệu quả.",
+      "Chẹn beta không chọn lọc bị chống chỉ định trong thể Prinzmetal vì phong bế thụ thể beta-2 giãn mạch để lộ tác dụng co mạch qua alpha-1 làm co thắt mạch vành nặng hơn.",
+      "Thuốc làm tan huyết khối chỉ dùng cấp cứu nhồi máu cơ tim tắc mạch do cục máu đông, không phải thuốc điều trị co thắt mạch vành thể Prinzmetal.",
+      "Thuốc chống đông máu ngăn hình thành huyết khối trong hội chứng vành cấp/NMCT, không có tác dụng giãn cơ trơn để ngăn co thắt mạch vành."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Đau thắt ngực Prinzmetal và Chẹn kênh Ca++"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Vận dụng",
+    "question": "BN đau thắt ngực ổn định có tiền sử hen phế quản nặng, không dùng được chẹn beta. Thuốc thay thế ưu tiên:",
+    "options": [
+      "Propranolol",
+      "Diltiazem",
+      "Amyl nitrit",
+      "Dipyridamol"
+    ],
+    "correct": 1,
+    "explanation": "Khi bệnh nhân đau thắt ngực ổn định có chống chỉ định thuốc chẹn beta (hen phế quản, COPD), thuốc chẹn kênh Ca2+ nhóm non-DHP như diltiazem (hoặc verapamil) là lựa chọn thay thế hàng đầu. Diltiazem vừa làm chậm nhịp tim, giảm sức co bóp giúp giảm tiêu thụ oxy cơ tim tương tự chẹn beta, vừa giãn mạch vành mà không gây co thắt phế quản.",
+    "distractorExplanations": [
+      "Propranolol là thuốc chẹn beta không chọn lọc, phong bế thụ thể beta-2 ở cơ trơn khí phế quản gây co thắt phế quản dữ dội nên chống chỉ định tuyệt đối ở người hen.",
+      "Khi bệnh nhân đau thắt ngực ổn định có chống chỉ định thuốc chẹn beta (hen phế quản, COPD), thuốc chẹn kênh Ca2+ nhóm non-DHP như diltiazem (hoặc verapamil) là lựa chọn thay thế hàng đầu. Diltiazem vừa làm chậm nhịp tim, giảm sức co bóp giúp giảm tiêu thụ oxy cơ tim tương tự chẹn beta, vừa giãn mạch vành mà không gây co thắt phế quản.",
+      "Amyl nitrit là dịch lỏng bay hơi chỉ dùng ngửi cấp cứu cắt cơn trong vài phút, không dùng điều trị duy trì thay thế chẹn beta.",
+      "Dipyridamol dễ gây hiện tượng cướp máu mạch vành ở bệnh nhân hẹp vành do xơ vữa và không có tác dụng làm chậm nhịp hay giảm công năng tim."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Trọng tâm Dược lý 2 – Thuốc chữa CĐTN, Thuốc chẹn kênh Ca++"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Vận dụng",
+    "question": "BN đang dùng nifedipin trị đau thắt ngực, kê thêm cimetidin trị loét dạ dày. Hậu quả tương tác dễ gặp:",
+    "options": [
+      "Mất hoàn toàn tác dụng giãn mạch",
+      "Co thắt mạch vành kịch phát",
+      "Nhiễm Met-Hb máu cấp tính",
+      "Hạ huyết áp quá mức, đỏ bừng mặt"
+    ],
+    "correct": 3,
+    "explanation": "Cimetidin ức chế mạnh enzym chuyển hóa thuốc ở gan nên làm chậm giáng hóa nifedipin, dẫn đến tăng nồng độ và tăng tác dụng của thuốc chẹn kênh Ca2+ trong máu. Hậu quả lâm sàng là biểu hiện quá liều giãn mạch ngoại vi của nhóm dihydropyridin: hạ huyết áp quá mức, đỏ bừng mặt, chóng mặt và phản xạ nhịp tim nhanh làm nặng thêm thiếu máu cơ tim.",
+    "distractorExplanations": [
+      "Cimetidin ức chế enzym chuyển hóa chứ không cảm ứng enzym nên làm tăng chứ không làm mất tác dụng giãn mạch của nifedipin.",
+      "Nifedipin là thuốc giãn mạch vành mạnh; khi nồng độ tăng cao do cimetidin không gây co thắt mạch vành mà gây tụt áp quá mức giảm tưới máu vành.",
+      "Nhiễm Met-Hb máu là ngộ độc huyết học do nitrat/nitrit liều cao kéo dài oxy hóa sắt hemoglobin, không xảy ra khi phối hợp nifedipin và cimetidin.",
+      "Cimetidin ức chế mạnh enzym chuyển hóa thuốc ở gan nên làm chậm giáng hóa nifedipin, dẫn đến tăng nồng độ và tăng tác dụng của thuốc chẹn kênh Ca2+ trong máu. Hậu quả lâm sàng là biểu hiện quá liều giãn mạch ngoại vi của nhóm dihydropyridin: hạ huyết áp quá mức, đỏ bừng mặt, chóng mặt và phản xạ nhịp tim nhanh làm nặng thêm thiếu máu cơ tim."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Tương tác thuốc chẹn kênh Ca++"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Vận dụng",
+    "question": "BN nhồi máu cơ tim cấp giờ thứ 3, huyết áp 130/80 mmHg, nhịp 86 lần/phút. Thuốc CHỐNG CHỈ ĐỊNH:",
+    "options": [
+      "Aspirin",
+      "Heparin",
+      "Metoprolol",
+      "Dipyridamol"
+    ],
+    "correct": 3,
+    "explanation": "Dipyridamol chống chỉ định rõ trong giai đoạn đầu của nhồi máu cơ tim vì thuốc giãn mạnh các tiểu động mạch ở vùng cơ tim lành, kéo máu ra khỏi vùng cơ tim đang thiếu máu nặng (hiện tượng cướp máu mạch vành), làm mở rộng vùng tổn thương và hoại tử. Trong khi đó aspirin, heparin và metoprolol (khi huyết áp, nhịp tim ổn định) đều được chỉ định.",
+    "distractorExplanations": [
+      "Aspirin (100–160 mg/ngày) là thuốc chống kết tập tiểu cầu cần dùng càng sớm càng tốt trong nhồi máu cơ tim cấp để ngăn lan rộng huyết khối.",
+      "Heparin đường tĩnh mạch được chỉ định sớm trong nhồi máu cơ tim cấp (đặc biệt phối hợp thuốc tiêu sợi huyết) nhằm ngăn tái tắc động mạch vành.",
+      "Metoprolol là thuốc chẹn beta-1 chọn lọc quan trọng trong và sau nhồi máu cơ tim; huyết áp 130/80 mmHg và nhịp 86 lần/phút không có chống chỉ định.",
+      "Dipyridamol chống chỉ định rõ trong giai đoạn đầu của nhồi máu cơ tim vì thuốc giãn mạnh các tiểu động mạch ở vùng cơ tim lành, kéo máu ra khỏi vùng cơ tim đang thiếu máu nặng (hiện tượng cướp máu mạch vành), làm mở rộng vùng tổn thương và hoại tử. Trong khi đó aspirin, heparin và metoprolol (khi huyết áp, nhịp tim ổn định) đều được chỉ định."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Dipyridamol"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Vận dụng cao",
+    "question": "Phối hợp nitroglycerin với atenolol trong đau thắt ngực giúp nitroglycerin khắc phục bất lợi nào của atenolol?",
+    "options": [
+      "Tăng thể tích thất cuối tâm trương",
+      "Phản xạ tăng nhịp tim và sức co bóp",
+      "Hạ huyết áp thế đứng khi đứng dậy",
+      "Giãn mạch não gây nhức đầu mạch đập"
+    ],
+    "correct": 0,
+    "explanation": "Theo Bảng 1.8 về phối hợp nitrat hữu cơ và thuốc chẹn beta, hai nhóm loại bỏ tác dụng phụ của nhau theo hai chiều: atenolol (chẹn beta) làm chậm nhịp và giảm co bóp nên dễ gây tăng thể tích thất trái cuối kỳ tâm trương (làm tăng sức căng thành thất), bất lợi này được nitroglycerin khắc phục nhờ giãn tĩnh mạch giảm lượng máu đổ về tim (giảm tiền gánh).",
+    "distractorExplanations": [
+      "Theo Bảng 1.8 về phối hợp nitrat hữu cơ và thuốc chẹn beta, hai nhóm loại bỏ tác dụng phụ của nhau theo hai chiều: atenolol (chẹn beta) làm chậm nhịp và giảm co bóp nên dễ gây tăng thể tích thất trái cuối kỳ tâm trương (làm tăng sức căng thành thất), bất lợi này được nitroglycerin khắc phục nhờ giãn tĩnh mạch giảm lượng máu đổ về tim (giảm tiền gánh).",
+      "Phản xạ tăng nhịp tim và tăng co bóp cơ tim là tác dụng phụ của nitroglycerin được atenolol khắc phục, ngược chiều với câu hỏi.",
+      "Hạ huyết áp thế đứng là tác dụng không mong muốn của nitroglycerin, không phải bất lợi do atenolol được nitroglycerin hóa giải.",
+      "Giãn mạch não gây nhức đầu mạch đập là tác dụng phụ đặc trưng của nitroglycerin chứ không phải của thuốc chẹn beta atenolol."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Bảng 1.8"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Vận dụng cao",
+    "question": "BN đau thắt ngực kèm suy tim trái sung huyết, nhịp tim 54 lần/phút, huyết áp 135/85 mmHg. Thuốc phù hợp nhất:",
+    "options": [
+      "Verapamil",
+      "Diltiazem",
+      "Propranolol",
+      "Nitroglycerin"
+    ],
+    "correct": 3,
+    "explanation": "Bệnh nhân vừa có đau thắt ngực vừa suy tim trái sung huyết kèm nhịp chậm (54 lần/phút) nhưng huyết áp còn tốt (135/85 mmHg > 100 mmHg). Nitroglycerin (nitrat hữu cơ) là lựa chọn phù hợp nhất vì được chỉ định trong cả đau thắt ngực lẫn suy tim trái sung huyết (giảm tiền gánh, giảm áp lực mao mạch phổi, giảm sức cản ngoại vi) mà không làm chậm nhịp tim hay ức chế co bóp tim.",
+    "distractorExplanations": [
+      "Verapamil ức chế mạnh sức co bóp cơ tim và nút xoang/nhĩ-thất nên chống chỉ định ở người suy tim sung huyết và nhịp tim chậm.",
+      "Diltiazem ưu tiên ức chế tim giống verapamil, dễ làm nặng thêm tình trạng suy tim sung huyết và chậm nhịp tim nguy hiểm.",
+      "Propranolol làm chậm thêm nhịp tim đang ở mức 54 lần/phút và giảm co bóp cơ tim, không thích hợp khi suy tim trái đang sung huyết.",
+      "Bệnh nhân vừa có đau thắt ngực vừa suy tim trái sung huyết kèm nhịp chậm (54 lần/phút) nhưng huyết áp còn tốt (135/85 mmHg > 100 mmHg). Nitroglycerin (nitrat hữu cơ) là lựa chọn phù hợp nhất vì được chỉ định trong cả đau thắt ngực lẫn suy tim trái sung huyết (giảm tiền gánh, giảm áp lực mao mạch phổi, giảm sức cản ngoại vi) mà không làm chậm nhịp tim hay ức chế co bóp tim."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Chỉ định nitrat và Chống chỉ định CCB"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Thông hiểu",
+    "question": "Sau khi nitrat hữu cơ làm tăng cGMP nội bào, bước kế tiếp trực tiếp gây giãn cơ trơn mạch máu là:",
+    "options": [
+      "Khử phosphoryl chuỗi nhẹ myosin",
+      "Phosphoryl hóa chuỗi nhẹ myosin",
+      "Hoạt hóa phức hợp Ca2+–calmodulin",
+      "Gắn Ca2+ vào phức hợp troponin"
+    ],
+    "correct": 0,
+    "explanation": "Trong tế bào cơ trơn mạch máu, nitrat hữu cơ được khử nhờ nhóm sulfhydryl tạo NO, hoạt hóa guanylat cyclase chuyển GTP thành cGMP (GMPv). Nồng độ cGMP tăng kích hoạt quá trình khử phosphoryl chuỗi nhẹ myosin (chuyển Myosin-LC-PO4 thành Myosin-LC), khiến myosin tách khỏi actin dẫn đến giãn cơ trơn thành mạch.",
+    "distractorExplanations": [
+      "Trong tế bào cơ trơn mạch máu, nitrat hữu cơ được khử nhờ nhóm sulfhydryl tạo NO, hoạt hóa guanylat cyclase chuyển GTP thành cGMP (GMPv). Nồng độ cGMP tăng kích hoạt quá trình khử phosphoryl chuỗi nhẹ myosin (chuyển Myosin-LC-PO4 thành Myosin-LC), khiến myosin tách khỏi actin dẫn đến giãn cơ trơn thành mạch.",
+      "Phosphoryl hóa chuỗi nhẹ myosin (do enzym MLCK xúc tác) là cơ chế làm myosin trượt trên actin gây CO cơ trơn mạch máu, ngược với tác dụng nitrat.",
+      "Hoạt hóa phức hợp Ca2+–calmodulin xảy ra khi nồng độ Ca2+ nội bào tăng cao để kích hoạt MLCK gây co mạch, không phải tác dụng của cGMP.",
+      "Cơ chế Ca2+ gắn vào phức hợp troponin–tropomyosin diễn ra tại cơ tim và cơ vân gây co cơ, không có ở cơ trơn mạch máu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Sơ đồ 1.4"
+  },
+  {
+    "chapter": "Thuốc chữa CĐTN",
+    "level": "Thông hiểu",
+    "question": "Thuốc chẹn kênh Ca2+ làm giảm sức co bóp cơ tim chủ yếu do ức chế dòng Ca2+ đi vào tế bào ở pha nào?",
+    "options": [
+      "Pha 0 khử cực nhanh",
+      "Pha 2 bình nguyên",
+      "Pha 3 tái cực nhanh",
+      "Pha 4 điện thế nghỉ"
+    ],
+    "correct": 1,
+    "explanation": "Trong điện thế hoạt động của tế bào cơ tim, ion Ca2+ đi từ ngoại bào vào bào tương qua kênh Ca2+ ở pha 2 (pha bình nguyên) và kích thích giải phóng thêm Ca2+ từ lưới nội bào để gắn vào phức hợp troponin–tropomyosin gây co cơ tim. Thuốc chẹn kênh Ca2+ ức chế kênh Ca2+ ở pha 2 nên làm giảm sức co bóp cơ tim và giảm nhu cầu oxy cơ tim.",
+    "distractorExplanations": [
+      "Pha 0 khử cực nhanh của tế bào cơ tim chủ yếu do dòng ion Na+ đi ồ ạt từ ngoài vào trong tế bào (đích tác dụng của thuốc chống loạn nhịp nhóm I).",
+      "Trong điện thế hoạt động của tế bào cơ tim, ion Ca2+ đi từ ngoại bào vào bào tương qua kênh Ca2+ ở pha 2 (pha bình nguyên) và kích thích giải phóng thêm Ca2+ từ lưới nội bào để gắn vào phức hợp troponin–tropomyosin gây co cơ tim. Thuốc chẹn kênh Ca2+ ức chế kênh Ca2+ ở pha 2 nên làm giảm sức co bóp cơ tim và giảm nhu cầu oxy cơ tim.",
+      "Pha 3 tái cực nhanh chủ yếu do dòng ion K+ đi từ trong ra ngoài tế bào (đích tác dụng của thuốc chống loạn nhịp nhóm III như amiodaron).",
+      "Pha 4 là giai đoạn nghỉ/khử cực tâm trương chậm, không phải pha dòng Ca2+ vào kích hoạt co bóp cơ tim của thuốc chẹn kênh Ca2+."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống cơn đau thắt ngực, Vai trò Ca++ và Tác dụng chẹn kênh Ca++"
+  }
+]

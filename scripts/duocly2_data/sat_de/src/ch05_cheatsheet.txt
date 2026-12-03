@@ -1,0 +1,51 @@
+id="dl2-body-dl2_ch5" style="display: ${dl2OpenAccordions['dl2_ch5'] ? 'block' : 'none'};">
+ 💊 Dược Lý Học Trọng Tâm: Bài 5
+ 1. Vị Trí Tác Động & Phân Nhóm Theo Sinh Lý Nephron
+ 🌊 Cơ Chế Vận Chuyển Ion Tại Từng Đoạn Nephron
+ - Ống lượn gần (Tái hấp thu 65% Na⁺): Hệ trao đổi Na⁺/H⁺ và enzym Carbonic Anhydrase (CA). Đích tác động của Acetazolamid.
+ - Nhánh lên quai Henle (Tái hấp thu 25% Na⁺): Kênh đồng vận chuyển Na⁺/K⁺/2Cl⁻. Đích tác động của Lợi tiểu quai (Furosemid, Bumetanid, Torsemid, Acid ethacrynic). Hiệu lực bài niệu mạnh nhất trong các nhóm ("lợi tiểu trần cao").
+ - Đoạn đầu ống lượn xa (Tái hấp thu 5-10% Na⁺): Kênh đồng vận chuyển Na⁺/Cl⁻. Đích tác động của Thiazid (HCTZ, Chlorthalidon) và Thiazid-like (Indapamid, Metolazon).
+ - Ống góp vỏ (Tái hấp thu 2-5% Na⁺): Kênh biểu mô Natri (ENaC) nhạy cảm aldosteron. Tái hấp thu Na⁺ bài tiết K⁺ và H⁺. Đích tác động của Thuốc giữ Kali (Spironolacton, Eplerenon, Amilorid, Triamteren).
+ - Ống góp tủy: Thụ thể Vasopressin V₂ điều hòa kênh nước Aquaporin-2. Đích tác động của Vaptans (Tolvaptan, Conivaptan).
+ 2. So Sánh Chi Tiết Lợi Tiểu Quai vs Lợi Tiểu Thiazid
+ Tiêu chí so sánh
+ Lợi tiểu quai (Furosemid)
+ Lợi tiểu Thiazid (HCTZ, Indapamid)
+ | Vị trí & Đích sinh học
+ | Nhánh lên quai Henle &bull; Kênh Na⁺/K⁺/2Cl⁻
+ | Ống lượn xa &bull; Kênh Na⁺/Cl⁻
+ | Hiệu lực bài niệu
+ | Rất mạnh (thải trừ tới 20-25% lượng Na⁺ lọc)
+ | Trung bình (thải trừ 5% lượng Na⁺ lọc)
+ | Ảnh hưởng trên Calci máu
+ | HẠ CALCI MÁU (tăng bài xuất Ca²⁺ qua nước tiểu do mất điện thế dương lòng ống)
+ | TĂNG CALCI MÁU (tăng tái hấp thu Ca²⁺ tại ống lượn xa &rarr; có lợi cho người loãng xương)
+ | Hiệu lực khi suy thận
+ | Vẫn có hiệu lực khi suy thận nặng (GFR < 30 mL/phút)
+ | Mất hiệu lực khi GFR < 30 mL/phút (ngoại trừ Indapamid và Metolazon)
+ | Chỉ định ưu tiên
+ | Phù phổi cấp, suy tim cấp ứ huyết, suy thận cấp/mạn, tăng calci máu cấp tính
+ | Tăng huyết áp vô căn (first-line), phù do suy tim mạn nhẹ, sỏi thận calci tái phát
+ | Độc tính đặc thù
+ | Độc tính trên ốc tai gây điếc tai không hồi phục (Ototoxicity)
+ | Rối loạn chuyển hóa: Tăng acid uric máu (bùng phát Gút cấp), tăng glucose máu, rối loạn lipid máu
+ 3. Thuốc Lợi Tiểu Giữ Kali & Lợi Tiểu Thẩm Thấu
+ 🛡️ Kháng Aldosteron, Chẹn ENaC & Manitol
+ - Spironolacton: Kháng cạnh tranh aldosteron tại thụ thể mineralocorticoid trong nhân tế bào chính ống góp. Tác dụng xuất hiện chậm sau 2-3 ngày do cần thời gian thay đổi phiên mã gen. Cấu trúc steroid gây tác dụng phụ kháng androgen: Vú to ở nam giới (Gynecomastia), đau núm vú, giảm ham muốn tình dục, rối loạn kinh nguyệt.
+ - Eplerenon: Kháng aldosteron chọn lọc cao, hầu như không gắn thụ thể estrogen và androgen &rarr; không gây tác dụng phụ vú to ở nam.
+ - Amilorid & Triamteren: Chẹn trực tiếp kênh biểu mô Natri ENaC ở màng đỉnh tế bào ống góp không phụ thuộc aldosteron &rarr; tác dụng nhanh hơn spironolacton.
+ - Manitol (Lợi tiểu thẩm thấu): Dung dịch đường phân tử không chuyển hóa, lọc tự do qua cầu thận không được tái hấp thu &rarr; tăng áp lực thẩm thấu dịch lọc hút nước từ mô vào lòng ống. Chỉ định số 1: Chống phù não, hạ áp lực nội sọ sau chấn thương sọ não và hạ nhãn áp trong glaucom cấp. Bắt buộc tiêm truyền TM. Chống chỉ định trong suy tim sung huyết và phù phổi cấp vì làm tăng gánh thể tích tuần hoàn ban đầu.
+ - Vaptans (Tolvaptan, Conivaptan): Đối kháng chọn lọc thụ thể Vasopressin V₂ tại ống góp. Gây thải trừ nước tự do qua nước tiểu mà không làm mất điện giải (Aquaretics). Chỉ định hàng đầu: Hội chứng tăng tiết ADH không thích hợp (SIADH) và hạ Natri máu do ứ dịch trong suy tim, xơ gan.
+ 🎯 ĐIỂM CHÚ Ý ĐẶC BIỆT & BẪY THI BÀI 5:
+ - Bẫy Calci máu (Quai vs Thiazid): "Quai thải, Thiazid giữ". Furosemid làm tăng đào thải calci niệu &rarr; hạ calci máu (dùng trị tăng calci máu cấp). Ngược lại, Thiazid làm giảm đào thải calci &rarr; tăng calci máu (có lợi ngừa loãng xương và sỏi thận calci).
+ - Bẫy Dị ứng chéo Sulfonamid: Furosemid, Bumetanid, Thiazid, Indapamid và Acetazolamid đều chứa nhóm chức sulfonamid (-SO₂NH₂) &rarr; có nguy cơ dị ứng chéo nặng (hội chứng Stevens-Johnson). Nếu bệnh nhân dị ứng sulfamid nặng cần lợi tiểu quai, thuốc thay thế bắt buộc duy nhất là Acid Ethacrynic (dẫn chất acid phenoxyacetic không chứa nhóm sulfonamid).
+ - Tăng Kali máu ác tính do phối hợp thuốc: Phối hợp thuốc lợi tiểu giữ Kali (Spironolacton, Amilorid) với thuốc ức chế men chuyển (ACEI) hoặc chẹn thụ thể (ARB) hoặc NSAID làm tăng vọt Kali máu dẫn đến loạn nhịp thất ngừng tim.
+ - Acetazolamid phòng chứng Say độ cao (AMS): Ức chế CA làm mất kiềm qua nước tiểu, gây toan chuyển hóa nhẹ bù trừ &rarr; kích thích trung khu hô hấp ở hành não tăng thông khí, giúp thích nghi với môi trường thiếu oxy trên núi cao.
+ ${dl2LearnedLessons['dl2_ch5'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 5: Thuốc Lợi Niệu
+ ${dl2LearnedLessons['dl2_ch6'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch6'] ? 'Đã học' : 'Chưa học'}
+ 🔥 2 Tiết • 4 Câu
+ Bài 6: Thuốc Điều Trị Loét Dạ Dày - Tá Tràng (PPI, Kháng H2, Antacid, Diệt HP)
+ ▼
+ <div class="chapter-accordion-body"

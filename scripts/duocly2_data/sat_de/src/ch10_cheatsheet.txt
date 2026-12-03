@@ -1,0 +1,55 @@
+id="dl2-body-dl2_ch10" style="display: ${dl2OpenAccordions['dl2_ch10'] ? 'block' : 'none'};">
+ 💊 Dược Lý Học Trọng Tâm: Bài 10
+ 1. Nhóm Statin (Thuốc Ức Chế HMG-CoA Reductase)
+ 🛡️ Cơ Chế Phân Tử & Tác Dụng Đa Hiệu (Pleiotropic Effects)
+ - Cơ chế phân tử: Ức chế cạnh tranh đặc hiệu với enzym 3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase &rarr; ức chế bước giới hạn tốc độ tổng hợp cholesterol nội sinh từ mevalonate tại tế bào gan. Thiếu hụt cholesterol nội bào kích thích yếu tố phiên mã SREBP-2 &rarr; tăng biểu hiện mật độ thụ thể LDL (LDL-Receptor) trên màng tế bào gan &rarr; tăng dọn dẹp bắt giữ LDL-C và VLDL tàn dư từ tuần hoàn vào gan &rarr; Hạ mạnh LDL-C huyết tương từ 30% đến 60%.
+ - Phân loại Dược động học Statin:
+&bull; Thân dầu (Lipophilic): Atorvastatin, Simvastatin, Lovastatin. Dễ qua màng tế bào, phân bố rộng vào các mô ngoại vi. Lovastatin và Simvastatin là tiền chất dạng lacton. Chuyển hóa chủ yếu qua enzym CYP3A4 tại gan &rarr; rất dễ tương tác với nước ép bưởi chùm, kháng nấm azole, macrolid.
+&bull; Thân nước (Hydrophilic): Pravastatin, Rosuvastatin. Chọn lọc cao trên tế bào gan. Pravastatin không bị chuyển hóa qua CYP450 (thải trừ qua thận) &rarr; ít tương tác thuốc nhất. Rosuvastatin chuyển hóa nhẹ qua CYP2C9, là statin có hiệu lực hạ LDL-C mạnh nhất.
+ - Thời điểm uống thuốc: Enzym HMG-CoA reductase hoạt động mạnh nhất vào ban đêm theo nhịp sinh học. Các statin có thời gian bán thải ngắn (Simvastatin, Pravastatin, Lovastatin, T1/2 = 2-4h) bắt buộc phải uống vào buổi tối trước khi đi ngủ. Các statin có bán thải dài (Atorvastatin T1/2 = 14h, Rosuvastatin T1/2 = 19h) có thể uống vào bất kỳ thời điểm nào trong ngày.
+ - Tác dụng đa hiệu ngoài hạ lipid (Pleiotropic Effects): Nhờ ức chế tạo các chất trung gian isoprenoid (farnesyl pyrophosphate, geranylgeranyl pyrophosphate):
+&bull; Cải thiện chức năng nội mô mạch máu (tăng biểu hiện eNOS tạo NO).
+&bull; Ổn định và làm bền vững mảng xơ vữa (chống vỡ mảng xơ vữa gây huyết khối).
+&bull; Chống viêm mạch máu (giảm nồng độ hs-CRP huyết tương).
+&bull; Ức chế kết tập tiểu cầu và chống tăng sinh cơ trơn thành mạch.
+ - Độc tính trên cơ & Theo dõi lâm sàng:
+&bull; Đau cơ nhẹ (Myalgia) kèm mỏi cơ không tăng men CK (chiếm 5-10%).
+&bull; Viêm cơ (Myositis) có tăng men CK > 3-5 lần giới hạn trên bình thường.
+&bull; Tiêu cơ vân cấp (Rhabdomyolysis): Biến chứng nguy hiểm nhất; tế bào cơ vân hoại tử ồ ạt phóng thích myoglobin và CK tăng vọt > 10-40 lần &rarr; đái myoglobin nước tiểu màu sẫm như coca/nước vối dẫn đến suy thận cấp vô niệu tử vong. Bắt buộc ngừng statin ngay lập tức khi CK tăng > 10 lần kèm đau cơ dữ dội.
+ 2. Các Nhóm Thuốc Hạ Lipid Khác
+ Nhóm thuốc
+ Hoạt chất chính
+ Cơ chế tác dụng phân tử
+ Tác động trên Lipid & Lưu ý
+ | Nhóm Fibrat
+ | Fenofibrat, Gemfibrozil, Ciprofibrat
+ | Chủ vận thụ thể nhân PPAR-&alpha; ở gan &rarr; tăng tổng hợp enzym Lipoprotein Lipase (LPL), giảm tổng hợp ApoC-III.
+ | Hạ mạnh Triglycerid (30 - 50%), tăng nhẹ HDL-C. Tác dụng phụ: Tăng nguy cơ sỏi mật cholesterol (do tăng tiết cholesterol vào mật).
+ | Ức chế hấp thu Cholesterol
+ | Ezetimibe
+ | Ức chế chọn lọc protein vận chuyển sterol Niemann-Pick C1-Like 1 (NPC1L1) tại bờ bàn chải ruột non &rarr; chặn hấp thu cholesterol.
+ | Hạ LDL-C thêm 15 - 20% khi phối hợp statin. Rất an toàn, ít độc tính.
+ | Nhựa gắn Acid Mật
+ | Cholestyramin, Colestipol, Colesevelam
+ | Cation polyme không hấp thu, tạo phức chelate không tan với acid mật mang điện tích âm trong ruột tống ra phân &rarr; gan tăng dùng cholesterol tạo acid mật.
+ | Hạ LDL-C 15 - 30%. Có thể làm tăng Triglycerid phản ứng. Cản trở hấp thu các thuốc dùng chung (Warfarin, Digoxin) và vitamin tan trong dầu A, D, E, K.
+ | Acid Nicotinic (Niacin)
+ | Vitamin B₃ liều cao (1 - 3 g/ngày)
+ | Ức chế ly giải mỡ tại mô mỡ qua thụ thể Gi/o &rarr; giảm acid béo tự do về gan &rarr; giảm tổng hợp VLDL và LDL.
+ | Thuốc làm tăng HDL-C mạnh nhất (15 - 35%). Tác dụng phụ: Đỏ bừng mặt (flushing do giãn mạch qua PGD₂), ngứa, tăng acid uric máu gây gút, tăng đường huyết.
+ | Ức chế PCSK9
+ | Evolocumab, Alirocumab, Inclisiran
+ | Kháng thể đơn dòng gắn bất hoạt enzym PCSK9 (vốn phân hủy thụ thể LDL) &rarr; bảo tồn đời sống thụ thể LDL-R trên màng tế bào gan. Inclisiran là siRNA can thiệp ARN.
+ | Hạ cực mạnh LDL-C từ 60% đến 70%. Dạng tiêm dưới da mỗi 2-4 tuần (hoặc 6 tháng/lần với Inclisiran). Dùng cho tăng cholesterol gia đình hoặc nguy cơ tim mạch rất cao.
+ 🎯 ĐIỂM CHÚ Ý ĐẶC BIỆT & BẪY THI BÀI 10:
+ - Chống chỉ định phối hợp Statin với Gemfibrozil: Gemfibrozil ức chế chất vận chuyển OATP1B1 ở gan và ức chế phản ứng glucuronid hóa statin &rarr; làm tăng vọt nồng độ statin tự do trong máu lên nhiều lần, dẫn tới tăng nguy cơ Tiêu cơ vân cấp (Rhabdomyolysis) lên gấp 15 lần so với các fibrat khác. Nếu bắt buộc phải phối hợp Statin với Fibrat (khi bệnh nhân có rối loạn lipid hỗn hợp nặng), chỉ được phép chọn Fenofibrat.
+ - Cách xử trí bừng đỏ mặt do Niacin (Flushing): Hiện tượng bừng đỏ mặt bốc hỏa và ngứa dữ dội vùng mặt cổ ngực sau khi uống Niacin là do tế bào sừng giải phóng Prostaglandin D₂ và E₂ gây giãn mạch da cấp tính. Khắc phục bằng cách: Uống 1 viên Aspirin (hoặc NSAID) trước khi uống Niacin 30 phút.
+ - Chống chỉ định Statin tuyệt đối: Phụ nữ có thai và cho con bú (do cholesterol cần thiết cho sự phát triển não bộ và màng tế bào phôi thai; gây quái thai); bệnh gan tiến triển có men gan tăng cao kéo dài.
+ ${dl2LearnedLessons['dl2_ch10'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 10: Thuốc Hạ Lipid Máu
+ ${dl2LearnedLessons['dl2_ch11'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch11'] ? 'Đã học' : 'Chưa học'}
+ 🔥 2 Tiết • 4 Câu
+ Bài 11: Thuốc Chống Sốt Rét (Artemisinin, Primaquin, Quinin, Cloroquin)
+ ▼
+ <div class="chapter-accordion-body"

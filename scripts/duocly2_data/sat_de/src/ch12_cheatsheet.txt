@@ -1,0 +1,40 @@
+id="dl2-body-dl2_ch12" style="display: ${dl2OpenAccordions['dl2_ch12'] ? 'block' : 'none'};">
+ 💊 Dược Lý Học Trọng Tâm: Bài 12
+ 1. Nguyên Tắc Phối Hợp Kháng Sinh & Cặp Đôi Kinh Điển Co-trimoxazol
+ ⚡ Phối Hợp Hiệp Đồng vs Đối Kháng
+ - Mục đích phối hợp kháng sinh: Mở rộng phổ tác dụng trong nhiễm khuẩn nặng hỗn hợp chưa rõ căn nguyên (viêm phúc mạc, sốc nhiễm khuẩn); tạo tác dụng diệt khuẩn hiệp đồng tăng mức; và ngăn ngừa sự xuất hiện của các chủng vi khuẩn đột biến kháng thuốc (trong điều trị Lao, HP, HIV).
+ - Phối hợp Hiệp đồng diệt khuẩn (Synergistic):
+&bull; &beta;-lactam + Aminoglycosid: &beta;-lactam ức chế tổng hợp thành vách peptidoglycan, làm thủng vách vi khuẩn &rarr; tạo đường cho phân tử Aminoglycosid phân cực dễ dàng khuếch tán vào bào tương gắn tiểu phần 30S ribosom gây diệt khuẩn cực mạnh (dùng trong viêm nội tâm mạc nhiễm khuẩn do Enterococcus, nhiễm trùng trực khuẩn mủ xanh Pseudomonas aeruginosa).
+&bull; &beta;-lactam + Chất ức chế &beta;-lactamase: Acid clavulanic, Sulbactam, Tazobactam, Avibactam đóng vai trò là chất "ức chế tự sát", gắn không hồi phục vào enzym &beta;-lactamase của vi khuẩn để bảo vệ phân tử kháng sinh chính (Amoxicillin/Clavulanat, Ampicillin/Sulbactam, Piperacillin/Tazobactam).
+ - Phối hợp Đối kháng (Antagonistic) cần tránh: Phối hợp một kháng sinh Diệt khuẩn chỉ có tác dụng khi tế bào vi khuẩn đang phân chia tích cực (&beta;-lactam) với một kháng sinh Kìm khuẩn ức chế nhanh quá trình tổng hợp protein của vi khuẩn (Tetracyclin, Cloramphenicol, Macrolid). Kháng sinh kìm khuẩn làm ngừng sự nhân lên của vi khuẩn &rarr; làm &beta;-lactam mất hoàn toàn đích tác dụng.
+ - Phối hợp kinh điển Co-trimoxazol (Bactrim):
+&bull; Cơ chế: Sulfamethoxazol (SMX) ức chế enzym Dihydropteroat synthase; Trimethoprim (TMP) ức chế enzym Dihydrofolat reductase (DHFR). Ức chế 2 khâu liên tiếp trong chuỗi tổng hợp acid tetrahydrofolic &rarr; chuyển từ kìm khuẩn đơn độc thành diệt khuẩn hiệp đồng hoàn toàn.
+&bull; Tỷ lệ bào chế vs Nồng độ máu: Viên thuốc được bào chế theo tỷ lệ liều 5 : 1 (400 mg SMX + 80 mg TMP). Tuy nhiên, do TMP thân dầu phân bố vào các mô rộng hơn SMX, tỷ lệ nồng độ tự do tối ưu trong máu đạt được là 20 : 1 (đây là tỷ lệ nồng độ hiệp đồng diệt khuẩn cao nhất).
+ 2. Hiệu Chỉnh Liều Kháng Sinh Trong Suy Thận & Giám Sát Nồng Độ Thuốc (TDM)
+ 🧮 Công Thức Cockcroft-Gault & Kháng Sinh Cần TDM
+ - Ước tính độ thanh thải Creatinin (Cl_Cr) theo Cockcroft-Gault:
+$$Cl_{Cr} ( ext{mL/phút}) = rac{(140 - ext{Tuổi}) imes ext{Cân nặng (kg)}}{72 imes ext{Creatinin huyết thanh (mg/dL)}} imes (0.85 ext{nếu là Nữ})$$
+ - Kháng sinh có độc tính cao bắt buộc giám sát nồng độ thuốc trong máu (TDM):
+&bull; Vancomycin: Đích nồng độ đáy (Trough level) thường duy trì 15 - 20 &mu;g/mL trong nhiễm khuẩn nặng (MRSA, viêm phổi bệnh viện) để đảm bảo hiệu quả AUC/MIC &ge; 400 và tránh độc tính trên thận (hoại tử ống thận) và ốc tai.
+&bull; Aminoglycosid (Gentamicin, Tobramycin, Amikacin): Độc tính phụ thuộc nồng độ đáy kéo dài. Độc thận và độc ốc tai không hồi phục. Hiện nay áp dụng phác đồ dùng 1 liều duy nhất trong ngày (Once-daily dosing) để đạt nồng độ đỉnh rất cao diệt khuẩn tối đa (phụ thuộc Cmax) và để nồng độ đáy hạ xuống dưới ngưỡng gây độc trước liều tiếp theo.
+ - Các kháng sinh THẢI TRỪ QUA GAN MẬT - Không cần hiệu chỉnh liều khi suy thận:
+&bull; Ceftriaxon (thải trừ 50% qua gan mật và 50% qua thận bù trừ).
+&bull; Doxycyclin (thải trừ chủ yếu qua phân dưới dạng phức hợp không hoạt tính).
+&bull; Azithromycin (thải trừ qua đường mật).
+&bull; Moxifloxacin (chuyển hóa qua gan, không phụ thuộc thận).
+&bull; Linezolid (chuyển hóa không enzym qua gan).
+ 🎯 ĐIỂM CHÚ Ý ĐẶC BIỆT & BẪY THI BÀI 12:
+ - Kháng sinh cấm tuyệt đối cho Phụ Nữ Mang Thai & Trẻ Em:
+&bull; Tetracyclin / Doxycyclin: Tạo phức chelate bền vững với calci lắng đọng tại mầm răng và xương &rarr; làm biến đổi màu răng vĩnh viễn (răng vàng nâu/xám xịt) và kìm hãm phát triển chiều dài xương trẻ nhỏ.
+&bull; Fluoroquinolon (Ciprofloxacin, Levofloxacin): Gây tổn thương thoái hóa sụn khớp ở động vật non đang phát triển; tăng nguy cơ đứt gân gót Achilles.
+&bull; Cloramphenicol: Gây **Hội chứng xám ở trẻ sơ sinh (Gray Baby Syndrome)** (trụy mạch, tím tái màu xám, hạ thân nhiệt và tử vong) do gan trẻ sơ sinh thiếu hụt enzym Glucuronyl transferase để liên hợp thuốc và thận chưa hoàn thiện để bài tiết.
+&bull; Sulfamid (khi dùng vào cuối thai kỳ): Đẩy Bilirubin tự do ra khỏi vị trí gắn kết với Albumin huyết tương &rarr; nồng độ Bilirubin tự do tăng vọt ngấm qua hàng rào máu não chưa hoàn thiện của thai nhi gây Vàng da nhân não (Kernicterus) dẫn đến tổn thương não vĩnh viễn hoặc tử vong.
+ - Hội chứng Người đỏ (Red Man Syndrome) do Vancomycin: Không phải là phản ứng dị ứng qua kháng thể IgE, mà do truyền tĩnh mạch Vancomycin quá nhanh kích thích trực tiếp dưỡng bào giải phóng histamin ồ ạt &rarr; bừng đỏ da dữ dội nửa thân trên, ngứa, tụt huyết áp. Xử trí: Kéo dài thời gian truyền tĩnh mạch ít nhất trên 60 phút và dùng thuốc kháng histamin.
+ ${dl2LearnedLessons['dl2_ch12'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 12: KTGHP
+ ${dl2LearnedLessons['dl2_ch13'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch13'] ? 'Đã học' : 'Chưa học'}
+ 🔥 3 Tiết • 6 Câu
+ Bài 13: Thuốc Hormon (Corticosteroid, Tuyến Giáp, Tuyến Sinh Dục & Tránh Thai)
+ ▼
+ <div class="chapter-accordion-body"

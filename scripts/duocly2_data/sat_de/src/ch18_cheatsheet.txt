@@ -1,0 +1,86 @@
+id="dl2-body-dl2_ch18" style="display: ${dl2OpenAccordions['dl2_ch18'] ? 'block' : 'none'};">
+ 🦠 1. THUỐC ĐIỀU TRỊ HERPESVIRUS (HSV, VZV, CMV) & VIRUS CÚM
+ Hoạt chất / Nhóm
+ Cơ chế tác động phân tử
+ Chỉ định ưu tiên
+ Đặc điểm dược động & Độc tính then chốt
+ | Acyclovir
+ | Đồng phân Guanosine; được enzym Viral Thymidine Kinase của HSV/VZV phosphoryl hóa bước 1 (chọn lọc gấp 3000 lần tế bào lành), sau đó enzym chủ tạo dạng Triphosphate -> ức chế cạnh tranh DNA polymerase và làm đứt gãy kết thúc sớm chuỗi DNA (chain termination).
+ | Nhiễm Herpes simplex (HSV-1, HSV-2: mụn rộp sinh dục, viêm não màng não do HSV); Varicella zoster (thủy đậu, Zona thần kinh).
+ | Sinh khả dụng đường uống thấp (15-20%); tiêm TM nhanh có thể gây kết tủa tinh thể trong ống thận dẫn đến Suy thận cấp (phòng ngừa bằng bù đủ nước và truyền chậm > 1h); độc tính thần kinh (lú lẫn, co giật ở BN suy thận).
+ | Valacyclovir
+ | Tiền dược este L-valyl của Acyclovir; enzym gan thủy phân giải phóng Acyclovir trong tuần hoàn.
+ | Zona thần kinh cấp tính, herpes sinh dục tái phát.
+ | Sinh khả dụng đường uống tăng vọt lên 55 - 70% (gấp 3-5 lần Acyclovir), giảm số lần uống từ 5 lần/ngày xuống 2-3 lần/ngày.
+ | Ganciclovir / Valganciclovir
+ | Đồng phân guanosine; được phosphoryl hóa bước 1 bởi enzym UL97 kinase của Cytomegalovirus (CMV).
+ | Viêm võng mạc do CMV ở bệnh nhân AIDS; dự phòng và điều trị nhiễm CMV sau ghép tạng ghép tủy.
+ | Độc tính tủy xương rất nặng: Giảm bạch cầu hạt trung tính, giảm tiểu cầu; Valganciclovir là tiền dược uống có SKD cao thay thế tiêm truyền.
+ | Foscarnet
+ | Chất tương tự Pyrophosphate vô cơ; gắn trực tiếp vào vị trí liên kết pyrophosphate của DNA polymerase của virus mà KHÔNG CẦN sự hoạt hóa bởi bất kỳ enzym kinase nào.
+ | HSV kháng Acyclovir (do đột biến thiếu hụt men thymidine kinase); CMV kháng Ganciclovir.
+ | Độc thận rất nặng (suy thận hoại tử ống thận cấp); rối loạn điện giải nghiêm trọng (hạ Canxi máu, hạ Magie máu gây co giật, loạn nhịp tim).
+ | Oseltamivir (Tamiflu) / Zanamivir
+ | Ức chế chọn lọc enzym Neuraminidase của virus Cúm (Influenza A và B) -> ngăn cản các hạt virus mới nảy chồi thoát ra khỏi màng tế bào chủ, chặn sự lây lan trong đường hô hấp.
+ | Điều trị và dự phòng Cúm A (H1N1, H5N1, H3N2) và Cúm B.
+ | BẮT BUỘC BẮT ĐẦU TRONG VÒNG 48 GIỜ ĐẦU kể từ khi có triệu chứng đầu tiên để đạt hiệu quả tối ưu; Oseltamivir uống; Zanamivir dạng bột hít (chống chỉ định co thắt phế quản ở BN hen/COPD).
+ 🧬 2. THUỐC ĐIỀU TRỊ VIÊM GAN B (HBV) & VIÊM GAN C (HCV)
+ Nhóm / Hoạt chất
+ Cơ chế tác động sinh học
+ Chỉ định & Ưu điểm lâm sàng
+ Cảnh báo & Độc tính đặc thù
+ | Tenofovir Disoproxil (TDF)
+ | Nucleotide ức chế enzym HBV reverse transcriptase / DNA polymerase; ức chế sao chép DNA của HBV.
+ | Lựa chọn hàng đầu viêm gan B mạn tính; rào cản kháng thuốc rất cao (tỷ lệ kháng ~0% sau 5-8 năm); đồng nhiễm HIV/HBV.
+ | Độc tính trên ống thận (hội chứng Fanconi, suy thận) và làm giảm mật độ khoáng xương (loãng xương) do tích lũy nồng độ Tenofovir cao trong huyết tương.
+ | Tenofovir Alafenamide (TAF)
+ | Tiền dược thế hệ mới phân phối tập trung vào tế bào lympho và tế bào gan; chỉ cần liều 25mg (bằng 1/12 liều TDF 300mg).
+ | Viêm gan B mạn tính ở bệnh nhân lớn tuổi, có suy thận nhẹ hoặc có nguy cơ loãng xương gãy xương.
+ | Giảm thiểu độc tính trên thận và xương so với TDF; tuy nhiên có thể làm tăng nhẹ nồng độ lipid máu (cholesterol, LDL-C).
+ | Entecavir (ETV)
+ | Đồng phân guanosine ức chế cả 3 giai đoạn của HBV polymerase (mồi chuỗi, phiên mã ngược chuỗi âm, tổng hợp chuỗi dương).
+ | Viêm gan B mạn tính hoạt động ở người chưa từng dùng Lamivudine.
+ | Tỷ lệ kháng thuốc cao nếu bệnh nhân đã kháng Lamivudine trước đó; cần chỉnh liều theo chức năng thận.
+ | Thuốc DAA trị Viêm gan C
+(Sofosbuvir + Velpatasvir)
+ | Phối hợp ức chế enzym NS5B RNA polymerase (Sofosbuvir) và ức chế phức hợp nhân lên NS5A (Velpatasvir).
+ | Điều trị khỏi hoàn toàn (> 95 - 98%) Viêm gan C mạn tính cho mọi genotype 1 - 6 chỉ trong 12 tuần dùng đường uống.
+ | Nguy cơ bùng phát viêm gan B tái hoạt nếu bệnh nhân đồng nhiễm HBV (bắt buộc tầm soát HBsAg trước khi điều trị DAA); tương tác chống chỉ định với Amiodaron (gây ngừng tim chậm nhịp nguy kịch).
+ 🛡️ 3. THUỐC ĐIỀU TRỊ HIV (ANTIRETROVIRAL THERAPY - ART)
+ Nhóm thuốc
+ Hoạt chất then chốt
+ Cơ chế tác động phân tử
+ Độc tính đặc thù & Lưu ý dược lâm sàng
+ | NRTIs (Ức chế men sao chép ngược nucleoside)
+ | Tenofovir (TDF/TAF), Emtricitabine (FTC), Lamivudine (3TC), Abacavir (ABC), Zidovudine (AZT)
+ | Cấu trúc tương tự nucleoside/tide tự nhiên, gắn vào chuỗi DNA bổ sung của virus gây kết thúc chuỗi sao chép ngược.
+ | Độc tính chung: Nhiễm toan acid lactic và thoái hóa mỡ gan do ức chế men DNA polymerase-gamma của ty thể; Zidovudine gây thiếu máu ức chế tủy; BẮT BUỘC TEST ALEN HLA-B*5701 TRƯỚC KHI DÙNG ABACAVIR để tránh phản ứng quá mẫn toàn thân đe dọa tính mạng!
+ | NNRTIs (Ức chế men sao chép ngược không nucleoside)
+ | Efavirenz (EFV), Nevirapine (NVP), Rilpivirine
+ | Gắn trực tiếp vào vị trí allosteric gần tâm hoạt động của men Reverse Transcriptase làm biến đổi cấu hình bất hoạt enzym mà không cần phosphoryl hóa.
+ | Efavirenz gây tác dụng phụ TKTW nặng nề: Ác mộng dữ dội, ảo giác, mất ngủ, trầm cảm (uống trước khi ngủ lúc đói) và nguy cơ quái thai; Nevirapine gây hoại tử thượng bì hội chứng Stevens-Johnson và độc gan bạo phát.
+ | PIs (Thuốc ức chế Protease)
+ | Lopinavir, Atazanavir, Darunavir (phối hợp Ritonavir)
+ | Ức chế enzym HIV protease ngăn phân cắt các chuỗi polyprotein Gag-Pol thành các protein chức năng của lõi virion, làm virus sinh ra không trưởng thành và mất khả năng lây nhiễm.
+ | Hội chứng loạn dưỡng mỡ (Lipodystrophy): Bướu mỡ lưng trâu, béo bụng trung tâm, teo mỡ má và chi; rối loạn lipid máu, tăng đường huyết; Ritonavir là chất ức chế CYP3A4 cực mạnh, dùng làm "Booster" nâng nồng độ các thuốc khác.
+ | INSTIs (Ức chế enzym Integrase)
+ | Dolutegravir (DTG), Bictegravir (BIC), Raltegravir
+ | Ức chế gắn kết chuỗi DNA của virus vào bộ gen của tế bào lympho T CD4 người bệnh thông qua ức chế enzym Integrase.
+ | LỰA CHỌN ĐẦU TAY HÀNG ĐẦU HIỆN NAY: Giảm tải lượng virus cực nhanh, ít tác dụng phụ, rào cản kháng thuốc rất cao; có thể gây tăng cân và đau đầu nhẹ.
+ | Kháng đồng thụ thể CCR5
+ | Maraviroc
+ | Gắn chọn lọc vào đồng thụ thể CCR5 trên bề mặt tế bào T CD4, ngăn cản glycoprotein gp120 của HIV liên kết xâm nhập.
+ | Chỉ có tác dụng với chủng virus HIV gắn hướng thụ thể CCR5 (R5-tropic); bắt buộc làm xét nghiệm xác định kiểu hướng (tropism test) trước khi chỉ định.
+ ⭐ BẢNG VÀNG ĐIỂM CHÚ Ý ĐẶC BIỆT - BÀI 18: THUỐC KHÁNG VIRUS
+ - Tính chọn lọc đặc biệt của Acyclovir: Acyclovir chỉ là tiền dược trơ không hoạt tính đối với tế bào bình thường của người. Thuốc CHỈ ĐƯỢC KÍCH HOẠT khi tiếp xúc với enzym Thymidine Kinase đặc hiệu của chính virus Herpes (chọn lọc gấp 3000 lần tế bào người). Tế bào nào không nhiễm virus sẽ không kích hoạt thuốc, giải thích vì sao Acyclovir có chỉ số điều trị rất cao và an toàn tuyệt vời!
+ - Quy tắc 48 giờ vàng của Thuốc trị Cúm (Oseltamivir): Sau 48 giờ kể từ khi sốt xuất hiện, virus cúm đã hoàn tất quá trình nhân lên ồ ạt và phá hủy niêm mạc đường hô hấp. Lúc này thuốc ức chế neuraminidase (Tamiflu) gần như không còn đem lại lợi ích lâm sàng rõ rệt, do đó phải chỉ định càng sớm càng tốt ngay trong 2 ngày đầu!
+ - Sự cố chết người khi tiêm Acyclovir tĩnh mạch nhanh: Acyclovir có độ tan giới hạn trong nước tiểu. Tiêm TM nhanh hoặc bolus sẽ làm thuốc kết tủa thành hàng triệu vi tinh thể hình kim gây tắc nghẽn lòng ống thận cấp tính (tắc nghẽn cơ học). BẮT BUỘC bù dịch đầy đủ và truyền tĩnh mạch ngắt quãng chậm tối thiểu trên 60 phút!
+ - Cảnh báo xét nghiệm bắt buộc HLA-B*5701 của Abacavir: Bệnh nhân mang gen HLA-B*5701 nếu uống Abacavir sẽ xảy ra phản ứng dị ứng quá mẫn toàn thân (sốt, phát ban, khó thở, tụt huyết áp). Nếu tái dùng thuốc lần 2 sẽ gây sốc phản vệ tử vong gần như 100%! Bắt buộc xét nghiệm sàng lọc gen trước khi bắt đầu phác đồ chứa Abacavir!
+ ${dl2LearnedLessons['dl2_ch18'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 18: Thuốc Kháng Virus
+ ${dl2LearnedLessons['dl2_ch19'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch19'] ? 'Đã học' : 'Chưa học'}
+ ⚡ 1 Tiết • 2 Câu
+ Bài 19: Thuốc Chống Ung Thư (Hóa Trị Liệu & Độc Tính Đặc Trưng)
+ ▼
+ <div class="chapter-accordion-body"

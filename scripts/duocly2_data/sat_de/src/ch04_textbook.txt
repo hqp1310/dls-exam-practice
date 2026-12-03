@@ -1,0 +1,710 @@
+
+===== [PDF trang 21 ≈ sách trang 23] =====
+THUỐC ĐIỀU TRỊ Rốl LOẠN NHỊP TIM	• ■ •
+MỤC TIÊU
+L Trinh bí
+mong muốn,
+1. ĐẠI CƯƠNG
+1.1. K hái niệm
+Thuốc điểu trị rối loạn nhịp tim là những thuốc có tác dụng điều hoà
+nhịp tim khi nhịp tim bị rối loạn (chệch khỏi nhịp tim bình thường).
+1.2. S inh lý h o ạ t động tim
+1.2.1. Đ iện th ế h o a t dộng của tỉm
+Hoạt động tim bao gồm sự thành lập xung động và dẫn truyền xung
+động. Thực hiện được hai chức năng này là do hệ thống nút tự động ồ tim có
+khả năng phát ra các xung động theo chu kỳ do có khử cực tự phát trong thời
+kỳ tâm trương. Nút xoang (nút dẫn nhịp) khử cực tâm trương nhanh hơn các
+phần khác của cơ tim. Khi sự khử cực đạt tới ngưỡng thì xung động bắt đầu
+xuất hiện và được dẫn truyền tói nút nhĩ - thất rồi tới bó Hiss và mạng lưối
+Purkinje, làm co bóp cơ tim. Như vậy, muốn co bóp cơ tim phải có khử cực và
+tái cực - kết quả của sự trao đổi ion Na+, K+, Ca++ qua màng tế bào cơ tim.
+• Ở trạng thái nghỉ: điện thế bên trong màng tế bào cơ tim khoảng - 90mV
+do sự chênh lệch nồng độ của Na+, K+, Ca++. Ngoài màng tế bào nhiều
+Na+ (5 - 10 lần), Ca++ (100 - 1000 lần) so vối bên trong màng; ngược lại
+bên trong màng tế bào nhiều K+ (30 lần) hơn ngoài màng tế bào.
+• Điện th ế hoạt động ở cơ tim gồm 5 giai đoạn
+- Pha 0 (khử cực nhanh): kênh Na+ mở ra, Na+ ồ ạt đi vào trong tế bào làm
+điện thế trong màng chuyển từ âm sang dương, tốc độ và biên độ đưòng
+đi lên pha 0 quyết định tính dẫn truyền xung động.
+- Pha 1 (tái cực nhanh): kênh nhanh Na+ đóng lại, K+ thoát ra ngoài, tế
+bào tái cực nhanh.
+
+
+===== [PDF trang 22 ≈ sách trang 24] =====
+- Pha 2 (tái cực chậm hay còn gọi là pha bình nguyên): Ca++ đi vào trong tế
+bào qua kênh chậm, trong khi K+ vẫn tiếp tục đi ra, điện th ế màng được
+ổn định tạm thời - gọi là giai đoạn bình nguyên.
+- Pha 3 (tái cực nhanh cuối cùng): Ca++ ngừng vào trong tế bào, K+ tiếp tục
+thoát ra ngoài nên điện th ế trong màng âm hớn.
+- Pha 1, pha 2, pha 3 còn gọi là thời kỳ trơ có hiệu lực trong điện th ế hoạt
+động tế bào. Thờị kỳ này quyết định tính kích thích ở tế bào cơ tim.
+- Pha 4 (khử cực chậm tâm trương): Để phân bô" lại ion như cũ bơm Na+
+đưa Na+ từ trong ra ngoài màng tế bào và K+ từ ngoài màng vào trong tế
+bào, tế bào trỏ về trạng thái nghỉ. Trong pha 4 này Na+ đi vào chậm đưa
+điện th ế về điện th ế ngưỡng (từ - 60mV) để mỏ kênh Na+ thì Na+ lại ồ ạt
+đi vào và như th ế là pha 0 lại xuất hiện. Độ dốc của pha 4 quyết định
+tính tự động tế bào.
+Điện th ế hoạt động của một cơ tim được thể hiện ở hình 1.2.
+R
+Q
+Điện tâm đồ bình thưởng
+Hình 1.2. Điện tãm đổ bình thường và một điện thế hoạt động của một cơ tim
+1.2.2. S ự la n tru y ề n x u n g d ộ n g d iệ n tim
+Các xung động của hoạt động tim bình thưòng bắt đầu từ nút xoang. Sự
+lan truyền xung động phụ thuộc vào hai yếu tố: độ lớn của dòng khử cực
+(thường là Na+) và đường tiếp nối giữa các tế bào. Các tế bào cơ tim dài và
+mỏng, luôn luôn cặp đôi với nhau qua khe protein tiếp nốì dọc đặc hiệu. Trái
+
+
+===== [PDF trang 23 ≈ sách trang 25] =====
+lại, các khe tiếp nối ngang lại thưa hơn nên các xung động lan truyền dọc tế
+bào cơ tim nhanh hơn lan truyền ngang 2 - 3 lần và dập tắ t các lan truyền
+ngang. Sự dẫn truyền phụ theo hướng hay dẫn truyền dị hướng không bị dập
+tắ t có thể là yếu tố sinh một số loạn nhịp.
+Mỗi khi xung động rời khỏi nút xoang nó sẽ lan truyền nhanh qua khắp tâm nhĩ
+làm co tâm nhĩ tạo nên sóng p trong điện tâm đồ (Electro Cardio Graphy - ECG).
+Sự dẫn truyền chậm, rõ, qua nút nhĩ thất, do tại đó dòng Ca++ đi vào (qua
+kênh Ca++ chậm) nhỏ hơn rất nhiều so vối dòng Na+ khử cực tại tâm nhĩ, tâm
+th ấ t hoặc hệ dẫn truyền dưối nội tâm mạc. Sự chậm trễ dẫn truyền này làm
+tâm nhĩ co bóp, tống máu xuống tâm th ấ t (phát huy tốì ưu hiệu suất tim).
+Khi xung động xuất hiện từ nút nhĩ - th ấ t thì hệ dẫn truyền tại đó có
+dòng Na+ khử cực lớn hơn rấ t nhiều so với dòng Na+ khử cực ở các nơi khác của
+tim nên sự dẫn truyền xung động nhanh hơn làm co tâm th ấ t một cách phối
+hợp. Xung động lan truyền từ nội đến ngoại tâm mạc thể hiện bằng phức bộ
+QRS, sự tái cực th ấ t thể hiện bằng sóng T ỏ điện tâm đồ (hình 1.2).
+Điện tâm đồ gồm các sóng:
+- PP: nhịp tim (tính tự động của nút xoang).
+- PR: thời gian dẫn truyền nhĩ - thất.
+- QRS: thòi gian dẫn truyền trong thất.
+- QT: độ dài điện th ế hoạt động tâm thất.
+- T: sự tái cực thất.
+Hoạt động tim chịu ảnh hưởng của thần kinh thực vật: đ các vị trí như
+nút xoang, cơ tâm nhĩ có nhiều receptor pi và Ị32- adrenergic; nút nhĩ thất, bó
+Hiss và cơ tâm th ấ t có nhiều receptor Pj- adrenergic. Catecholamin làm tăng
+độ dốc pha 4 trong điện th ế hoạt động ở tế bào tự động của n ú t xoang nên làm
+tăng nhịp tim, tăng tính tự động ở các vị trí dẫn nhịp khác (nút nhĩ thất, bó
+Hiss... ) của tim và tăng lực co bóp của tâm thất, kết quả là tim đập nhanh và
+mạnh. Acetylcholin tác động bằng ưu cực hoá các tế bào dẫn nhịp và làm giảm
+độ dốc ở pha 4 nên làm chậm nhịp tim.
+1.3. Cơ c h ế gây rô ì lo ạ n n h ịp tim
+Khi cơ tim không đập theo nhịp bình thường gọi là rối loạn nhịp tim. Có
+hai yếu tố chính sinh rối loạn nhịp tim: rối loạn tạo xung động và rối loạn dẫn
+truyền xung động. Đôi khi rối loạn do phối hợp cả hai yếu tố trên.
+1.3.1. R ối loạn tạo x u n g độ n g
+- Rối loạn tính tự động ở nút xoang và các cấu trúc sát dưới nút xoang gây
+loạn nhịp chậm, nhịp xoang nhanh, ngoại tâm thu, nhịp đôi, nhịp ba...
+Các thuốc hoặc các yếu tố, như nhiễm độc các glycosid trợ tim loại
+digitalis, catecholamin, atropin, thuốc lợi niệu giảm K+ máu, thiếu máu tại chỗ
+hay gây rối loạn nhịp tim kiểu này.
+
+
+===== [PDF trang 24 ≈ sách trang 26] =====
+- Theo Prinzm etal (1955), có thể còn do những ổ tự động dẫn nhịp bất
+thường phóng ra các xung động với tốc độ khác nhau nên gây rối loạn
+nhịp tim như: cuồng động nhĩ, rung thớ nhĩ, rung thất.
+1.3.2. R ố i lo ạ n d ẫ n tru yền
+- Hiện tượng tái nhập “re- entry”: do bị tắc nghẽn một chiều dẫn truyền
+của một hoặc nhiều vùng cơ tim làm cho các xung động sau khi phát ra
+lại trỏ lại điểm xuất phát để gây xung động mới (hình 1.3).
+- Hiện tượng nghẽn dẫn truyền hay “blốic nhĩ th ấ t”: do sự có m ặt của tổ
+chức trơ trưốc sóng kích thích nên dẫn truyền xung động từ tâm nhĩ
+xuống tâm th ất bị tắc nghẽn một phần hoặc toàn bộ.
+Hỉnh 1.3. Hiện tượng tái nhập
+1.4. Cơ c h ế tá c d ụ n g c h u n g c ủ a th u ố c
+Thuốc chỉ điều trị triệu chứng, ngăn ngừa hoặc cắt cơn rối ìoạn nhịp tim
+do bất kỳ nguyên nhân nào bằng cách:
+- Làm giảm tính tự động của tim.
+- Hoặc tăng tính tự động (giảm độ dốc của pha 4), rú t ngắn thòi gian trơ.
+- Làm giảm tính dẫn truyền: chống lại hiện tượng tái nhập, ức chế trực
+tiếp trên cơ tim.
+1.5. P h â n lo ạ i các th u ố c
+1.5.1. Theo tá c d ụ n g đ iề u trị
+- Thuốc có tác dụng trên rối loạn nhịp nhĩ: quinidin, amiodaron, thuốc ức
+chế p - adrenergic, verapamil.
+- Thuốc có tác dụng trên rối loạn nhịp thất: procainamid, lidocain, ajmalin...
+- Thuốc có tác dụng trên rối loạn nhịp chậm: atropin.
+1.5.2. Theo cơ c h ế tá c d ụ n g
+Xem bảng 1.2.
+Bình thường
+
+
+===== [PDF trang 25 ≈ sách trang 27] =====
+Bảng 1.2. Bảng phân loại của Arnsdorf và Wassertrom -1986
+Nhóm
+Tác dụng
+Thuốc
+Trên pha 0 Dân truyền Tái cực
+1. Chẹn kênh
+Na* (và cả
+kênh K*):
+Ia
+le
+lc
+Làm giảm
+(++)
+Làm giảm
+(+)
+Làm giảm
+(+++)
+Làm châm
+{++)’
+Làm chậm
+(0 đến +)
+Làm chậm rõ
+(+++ ++++)
+Kéo dài
+Rút ngắn
+ít ảnh hưởng
+- Quinidin, procainamid,
+disopyramid
+- Lidocain, mexiletin,
+phenytoin
+- Eucainid, flecaind,
+propafenon, indecainid
+II. Chẹn p-
+adrenergic
+Làm giảm
+(++)
+Làm chậm
+(++)
+Kéo dài - Propranolol, acebutolol,
+esmolol
+III. ức chế
+kênh K* ra
+Làm châm
+(+)
+Kéo dài - Amiodaron, bretylium,
+sotalol
+IV. Chẹn
+kênh Ca++
+Làm chậm
+(++, ++++)
+Kéo dài - Verapamil, diltiazem
+2. CÁC THUỐC ĐIỂU TRỊ LOẠN N H ỊP TIM
+2.1. Các th u ố c nh ó m IA
+Gồm: quinidin, procainamid, disopyramid,
+2.1.1. Q u ỉn ỉd ỉn
+Là đồng phân của quinin, chiết từ vỏ cây Canh kina - họ Rubiaceae.
+Dược động học
+Hấp thu tốt qua đưòng uống (> 90%), sinh khả dụng theo đường uống
+khoảng 80%; 30 phút sau uống xuất hiện tác dụng. Nồng độ tối đa trong huyết
+tương sau 1 - 3 giờ. Gắn vào protein huyết tương khoảng 80%. Thuốc tập trung
+nhiều ở gan, thận, thượng thận, tim và cơ vân. Chuyển hoá ở gan thành 2
+- hydroxy quinidin. Thòi gian bán thải từ 4 - 10 giờ và kéo dài ở những người
+suy tim, gan, thận. Thải trừ qua nước tiểu dưối dạng đã chuyển hoá (khoảng
+95%). Kiềm hoá nưóc tiểu làm giảm thải trừ thuốc nên kéo dài tác dụng.
+Tác d ụ n g và cơ c h ế
+- Tại tim: tác dụng trực tiếp, mạnh trên tế bào cơ tim.
+Tăng thời gian tái cực, giảm tính kích thích, tăng thòi gian trơ.
+Giảm tốc độ dẫn truyền.
+Làm giảm tính tự động do chủ yếu làm chậm kênh Na+.
+
+
+===== [PDF trang 26 ≈ sách trang 28] =====
+Liều cao làm giảm co bóp nên giảm cung lượng tim, giãn mạch ngoại biên
+và hạ huyết áp.
+Đối với loạn nhịp do “tái nhập”: thuốc làm tăng tính trơ, giảm dẫn
+truyền nên biến nghẽn một nhánh thành nghẽn hai nhánh và như vậy làm
+mất hiện tượng “tái nhập”.
+Cơ chế: thuốc ức chế kênh Na+ làm giảm lượng Na+ đi vào trong tế bào ở
+pha 0 và ngăn cản K+ đi ra ở pha 3 của hiệu th ế hoạt động ở tế bào cơ tim. Mặt
+khác, thuốc tích điện dương nên đẩy các ion cùng dấu không cho vượt qua
+màng. Như vậy quinidin có tác dụng làm vững bền màng tế bào. Liều cao, ức
+chê nhập Ca++ vào cơ tim nên làm giảm co bóp của tim. Tác dụng của quinidin
+có liên quan đến nồng độ K+ máu, khi K+ máu giảm sẽ ức chế tác dụng của
+quinidin, K+ máu tăng, hiệp đồng tác dụng vối thuốc và có thể làm tăng độc
+tính của thuốc.
+- Các tác dụng khác:
+Trên tiêu hoá: kích thích tiêu hoá, tăng nhu động ruột.
+Trên thần kinh thực vật: kháng muscarinic nên làm tăng nhịp xoang,
+tăng dẫn truyền nhĩ - th ấ t do đó nhịp tim nhanh nhưng hạ huyết áp do kháng
+a - adrenergic gây giãn mạch.
+Diệt ký sinh trùng sốt rét.
+Hạ sốt, giảm đau.
+Co th ắ t cơ trơn tử cung.
+Gây tê tại chỗ nhẹ.
+C hỉ đ ịn h
+- Tốt nhất trong rung nhĩ, cuồng động nhĩ.
+- Nhịp nhĩ nhanh.
+- Rối loạn nhịp khi xuất hiện 0 tạo nhịp tự phát.
+Tác d u n g k h ô n g m ong m uôn
+~ Trên tim: liều cao có thể gây:
++ Trụy mạch.
++ Huyết khối do máu cục ra khỏi thành nhĩ đi vào tuần hoàn.
++ Xuất hiện rối loạn nhịp tim mới: phân ly nhĩ thất, nghẽn nhánh, ngoại
+tâm thu, nhịp xoang nhanh, ngừng tim, ngất xỉu.
+- Ngoài tim:
++ Rối loạn tiêu hoá: buồn nôn, nôn, tiêu chảy.
++ Liều cao gây ù tai, giảm thính giác, rối loạn thị giác, nhức đầu, lẫn, mê
+sảng, rôl loạn tâm thần.
++ Dị ứng (ít gặp): sốt, giảm tiểu cầu, viêm gan.
+
+
+===== [PDF trang 27 ≈ sách trang 29] =====
+C hống c h ỉ đ ịn h
+- Mẫn cảm với thuốc.
+- Nhĩ th ấ t phân ly hoàn toàn.
+- Loạn nhịp th ất mà trên điện tâm đồ có khoảng QT kéo dài rõ rệt, trường
+hợp xoắn đỉnh.
+C h ế p h ẩ m và liều d ù n g
+Chế phẩm:
+- Quinidin sulfat hoặc dihyđroquinidin hydroclorid viên nén 0,2 - 0,3g; viên
+nang 0,3g (Quinaglute, Extentab); viên nén tác dụng kéo dài (Quinỉdex)
+0,3g; ông tiêm lm L có 0,2g, 0,5g.
+- Dihydroquinidin gluconat: viên nén tác dụng kéo dài (.Duraquin) 324 - 330mg;
+ốhg 3mL có 0,3g; ông lmL có 80mg.
+- Quinidin galacturonat: viên nén 275mg.
+Liều dùng:
+Viên quinidin sulfat, dihydroquinidin hydroclorid đều tương đương vối
+165mg quinidin base.
+Ngày thứ nhất: uống 1 viên X 2 lần.
+Ngày thứ hai uống 1 viên X 4 lần.
+Ngày thứ ba uống lviên X 5 lần.
+Có thể dùng tiếp tục 7 ngày, mỗi ngày 5 viên hoặc dùng liều duy trì 1 - 2
+viên/ngày trong một tháng.
+Tiêm bắp: liều trung bình 160- 300mg/lần X 1 - 2 lần/ngày.
+Các loại thuốc có tác dụng kéo dài dùng điều trị củng cố 2 - 4 viên/ngày,
+chia 2 lần.
+2.1.2. P ro c a ỉn a m ỉd
+Dược động học
+Hấp thu nhanh qua đưòng uống và tiêm. Thòi gian bán thải khoảng 3 - 4
+giờ. Chất chuyển hoá là N - acetyl procainamid còn hoạt tính và đều thải qua
+thận. Những người suy tim sung huyết, suy thận thường có thời gian bán th ải
+của chất chuyển hoá dài hơn procainamid.
+Tác d ụ n g và cơ c h ế
+Trên tim: tương tự như quinidin. Khác biệt ỏ chỗ: procainamid ít kháng
+muscarinic nên ít gây tăng nhịp xoang và ít tăng dẫn truyền nhĩ - thất. Giảm
+sức co bóp cơ tim mạnh hơn quinidin do làm liệt hạch. Giảm sức cản ngoại
+biên và giảm huyết áp ít hơn quinidin do kháng a - adrenergic ít hơn.
+
+
+===== [PDF trang 28 ≈ sách trang 30] =====
+Chỉ định
+Tương tự quinidin: chỉ định tốt trong ngoại tâm thu, rung thất (dùng sau
+sốc điện để củng cố và ngăn ngừa cơn tiếp theo).
+Tác dụng không mong muốn
+- Trên tim: tương tự như quinidin.
+- Ngoài tim:
++ Rối loạn tiêu hoá: ít gặp hơn quinidin.
++ Dị ứng (hay gặp hơn): sốt, giảm bạch cầu hạt; hội chứng tương tự như
+lupus ban đỏ (mệt mỏi, đau cơ, đau khớp, sốt, viêm màng ngoài tim).
++ Viêm gan.
++ Rối loạn tâm thần, ảo giác.
+Chống chỉ định
+- Dị ứng với thuốc.
+- Nhược cơ.
+- Blốc nhĩ thất độ 2- 3, trên điện tâm đồ có QT kéo dài.
+- Loạn nhịp tim có kèm phù phổi cấp và suy tim nặng.
+- Thận trọng vối những người có tiền sử với bệnh lupus.
+- Theo dõi nồng độ huyết tương của procainamid và chất chuyển hoá vì thuốc
+tích luỹ ở những người suy thận nên dễ làm tăng độc tính của thuốc.
+C hế phẩm và liều dùng
+Pronestyl, Procan, viên nén và nang 250, 375, 500mg; viên tác dụng kéo
+dài 250, 500, 750, lOOOmg. ống 10ml chứa 100, 500mg.
+Uống: tổng liều 50mg/kg, oliia liều uống cách 3 giờ/lần.
+Tiêm bắp: 0,5 - lg/lần cách 4 - 6 giờ/lần.
+Truyền tĩnh mạch: 25 - 50mg/phút. Tổng liều 0,2 - lg. Trong cấp cứu
+0,lg/phút. Tổng liều không quá lg. Theo dõi bắt buộc bằng huyết áp và điện tâm đồ.
+2.1.3. Disopyramid
+Dược đông học
+Dễ hấp thu qua đường uống, dễ dung nạp. Sinh khả dụng theo đường
+uống khoảng 50%; Gắn nhiều vào protein huyết tương. Thòi gian bán thải
+khoảng 6 - 8 giò. Thải trừ qua thận.
+Tác dụng
+Tương tự quinidin. Tác dụng kháng muscarinic rõ hơn quinidin nên làm
+tăng dẫn truyền nhĩ thất, vì vậy có thể dùng chung với các thuốc làm chậm
+
+
+===== [PDF trang 29 ≈ sách trang 31] =====
+dẫn truyền nhĩ - th ấ t như: verapam il, digoxin. Thuốc ít gây hạ huyết áp do
+kháng a - adrenergic ít hơn.
+C hỉ đ ịn h
+Thay th ế cho quinidin, procainam id trong rối loạn nhịp th ấ t khi hai
+thuốc trên không hiệu quả hoặc không dung nạp thuốc.
+T ác d ụ n g k h ô n g m o n g m u ố n
+- Trên tim: cũng tương tự như quinidin. Disopyramid gây các tác dụng
+không mong muôn về huyết động rõ hơn và gây rối loạn chức năng tâm
+th ấ t nhiều hơn các thuốc chống rối loạn nhịp tim khác.
+- Ngoài tim: tác dụng giống atropin, như khô miệng, táo bón, bí tiểu tiện ở
+người phì đại tiền liệt tuyến.
+- Rối loạn thị giác, làm nặng thêm tăng nhãn áp có trưốc.
+C hống c h ỉ đ ịn h
+- Suy gan, thận.
+- Nhược cơ
+- Rối loạn tiểu tiện.
+C h ế p h ẩ m và liề u d ù n g
+Disopyramid (Rythmodan, Norpace): viên nang 0,1 Og - 0,15g; ông 5mL
+chứa 50mg.
+Uống: 1viên/lần, cách 6 giờ. Tiêm tĩnh mạch: l,5mg/kg.
+2.2. C ác th u ố c n h ó m IB
+Gồm: lidocain, phenytoin, tocainid và mexiletin.
+2.2.1. L id o c a in
+Dược đ ộ n g học
+Uống hấp th u tốt, nhưng phần lốn bị chuyển hoá qua gan lần đầu, vì vậy
+thường phải tiêm. Gắn vào protein huyết tương khoảng 70%. Thời gian bán
+thải khoảng 0 , 5 - 4 giờ. Trong suy tim sung huyết, thể tích phân bô'của thuốc
+và độ th an h lọc của th ậ n giảm. Trong bệnh gan, th ể tích phân bố tăng, nhưng
+độ th an h lọc giảm.
+Tác d ụ n g và cơ c h ế
+- Lidocain có tác dụng gây tê, thường dùng làm thuốc tê. Từ năm 1950 được
+áp dụng để điều trị và dự phòng rối loạn nhịp tim do thuốc có tác dụng:
+“ổn định màng”, ức chế kênh Na+Ở điện th ế hoạt động của tế bào cơ tim.
+- Thuốc tác dụng trên những mô bị thiếu m áu rấ t rõ, ít tác dụng trên
+những mô bình thường, ít tác dụng trên rối loạn nhịp nhĩ.
+
+
+===== [PDF trang 30 ≈ sách trang 32] =====
+o': Tí.'Lầm giảm tính tự động, kéo dài thời gian khử cực tự phát ở kỳ tâm
+trương, rú t ngắn thời gian trơ và thòi gian tái cực của các tế bào cơ tim,
+cho nên tạo điều kiện cho cơ tim hồi phục.
+- Không tác dụng đến hệ nội tại của tim.
+- ít làm thay đổi huyết động và điện tâm đồ; gây giãn mạch, hạ huyết áp,
+nhất là khi tiêm tĩnh mạch nhanh.
+Chỉ đ ịn h
+- Rối loạn nhịp tim do nhiễm độc các glycosid trợ tim loại digitalis là chỉ
+định tốt nhất.
+- Rối loạn nhịp tâm thất (do gây mê, huyết khôi cơ tim), ngoại tâm thu thất.
+- Gây tê tại chỗ.
+Tác d ụ n g k h ô n g m o n g m u ô n
+- Rối loạn thần kinh trung ương: bồn chồn, run, lú lẫn, co giật, ù tai.
+- Rối loạn thị giác.
+- Dị ứng: ban đỏ, có thế gây sốc.
+- Suy tim mạch, có thể tụ t huyết áp do ứcchế co bóp cơ tim ở bệnh nhân
+suy tim.
+C hống c h ỉ đ ịn h
+- Dị ứng thuốc tê loại có cấu trúc amid.
+- Rối loạn chức năng gan.
+- Suy tim độ 2, 3.
+- Người cao tuổi (trên 70 tuổi).
+- Động kinh do lidocain.
+C h ế p h ẩ m và liề u d ù n g
+Lidocain: ống lm L chứa lOmg, 20mg.
+Tiêm tĩn h mạch: 1 - 2mg/kg. T ruyền tĩn h mạch: 2m g/phút. Tổng liều:
+1 - 2g/24h.
+2.2.2. P h e n y to in
+Là thuốc điều trị động kinh, tới năm 1950 bắt đầu dùng trong điều trị rối
+loạn nhịp tim.
+Tác d ụ n g và cơ chế: tương tự lidocain.
+C hỉ đ ịn h
+Tốt nh ất cho rối loạn nhịp tim do glycosid trỢ tim loại digitalis. Các rối
+loạn nhịp tim khác, như rối loạn nhịp thất, ngoại tâm th u th ấ t... sẽ có hiệu
+quả kém hơn.
+
+
+===== [PDF trang 31 ≈ sách trang 33] =====
+C h ế p h ẩ m và liều d ù n g
+- Dihydan, viên 0,lg diphenylhydantoin natri.
+- Dilantin, ống 250mg bột; khi dùng pha trong 5mL muối đẳng trương.
+Uống 0,1 - 0,2g/lần, cách 6 giờ. Tiêm tĩnh mạch: 10mg/kg.
+2.2.3. T oca in id (Tonocard) và m exiletin (Mexitin)
+Tác dụng và độc tính tương tự lidocain. Tocainid gây giảm bạch cầu hạt
+và xơ phổi nên ít dùng.
+2.3. Các th u ố c nh ó m Ic
+Gồm: flecainid, propafenon, moricizin.
+Tác d ụ n g và cơ c h ế
+- Là các thuốc mối, ức chế kênh Na+ mạnh nên ức chế pha 0 ở hiệu điện
+th ế hoạt động của tế bào tim mạnh và làm giảm dẫn truyền mạnh nhất
+trong nhóm I, ít ảnh hưởng tới sự tái cực của tế bào. Thuốc không kháng
+muscarinic.
+- Các thuốc trong nhóm có hiệu quả vối rối loạn nhịp nhĩ và thất, song chỉ
+dùng trong rôl loạn nhịp th ất nặng, vì trên những bệnh nhân rối loạn
+nhịp thất nhanh đã sẵn có từ trưóc dễ có khuynh hướng trở thành cuồng
+động thất không đoán trước được nên có thể gây đột tử.
+Tác d ụ n g kh ô n g m ong m uốn
+- Rối loạn thần kinh trung ương: chóng mặt, nhức đầu, mêt mỏi, hồi hộp.
+- Rối loạn tiêu hoá: buồn nôn, nôn, miệng có vị kim loại, táo bón
+(propafenon).
+- Sự tăng K+ máu làm tăng độc tính của thuốc đối với tim.
+Chỉ đ ịn h
+Là thuốc lựa chọn cuối cùng cho chống rối loạn nhịp tim khó điều trị.
+Dùng thuốc nhóm này phải thận trọng, theo dõi điện tâm đồ vì thuốc có
+thể làm rối loạn nhịp tim nặng thêm do tạo các rối loạn nhịp mới, nhất là trên
+những người bị suy tim sung huyết, bệnh mạch vành với tâm thất trái suy, bất
+thưòng về dẫn truyền.
+2.4. Các th u ố c nhóm II
+Là các thuốc chẹn P- adrenergic gồm: propranolol, esmolol, metoprolol,
+oxprenolol...
+Dược động hoc
+- Các thuốic đều được hấp thu qua đường uống gần hoàn toàn, trừ nadolol,
+atenolol, tertatolol. Nồng độ tối đa trong huyết tương nói chung đạt sau
+
+
+===== [PDF trang 32 ≈ sách trang 34] =====
+1 - 2 giồ. Liên kết vói protein huyết tương thay đổi tùy từng thuốc (xem
+bảng 1.3). Các thuốc đểu qua được rau thai và sữa mẹ.
+- Các thuốc tan trong lipid: propranolol, penbutolol, metoprolol, alprenolol,
+oxprenolol chuyển hoá qua gan lần đầu nhiều hơn nên sinh khả dụng
+thấp. Thuốc qua được hàng rào máu- não, có thể gây các tác dụng không
+mong muốn trên thần kinh trung ương. Thòi gian bán thải ngắn. Thải
+trừ nhiều qua mật, độ thanh thải của thuốc giảm khi có suy gan.
+- Các thuốc tan trong nước: atenolol, sotalol, nadolol chuyển hoá ở gan
+kém hơn, sinh khả dụng cao hơn, có thời gian bán thải dài hơn. Thải trừ
+gần hoàn toàn qua thận, dễ có ứ đọng khi bị suy thận.
+- Pindolol, timolol được thải trừ qua mật và thận.
+Tác d ụ n g và cơ c h ế chống loạn n h ịp
+Các thuốc trong nhóm có tác dụng chống rốỉ loạn nhịp tim là do ức chế Ị3-
+ađrenergie và “ổn định màng tế bào”.
+Do ức chế P- adrenergic nên làm giảm tính tự động, giảm tính chịu kích
+thích của các n ú t dẫn nhịp dẫn đến cắt được các xung động phụ; giảm tốc độ
+dẫn truyền, cắt được hiện tượng tái nhập và giảm lực co bóp cơ tim.
+Các thuốc còn tác dụng trực tiếp ức chế co bóp cơ tim do ngăn cản lưới nội
+bào tích luỹ Ca++ cần cho co cơ và đối kháng tác dụng ATPase của sợi cơ.
+Một số thuốc: propranolol, alprenolol, oxprenolol còn làm “ổn định màng
+tế bào” giống quinidin nên làm giảm tính tự động, giảm dẫn truyền, tăng thời
+gian trơ của tê bào cơ tim.
+Một sô" thuốc khác: acebutolol, practolol ức chế chọn lọc Pi- adrenergic
+của tim, không có tác dụng trên p2- adrenergic nên không gây co th ắ t khí
+quản, không gây co mạch (xem thêm bài Thuốc chống cơn đau th ắ t ngực,
+Thuốc điều trị tăng huyết áp).
+C hỉ đ ịn h
+- Loạn nhịp tim do cường giao cảm.
++ Chỉ định tốt nhất trong nhịp xoang nhanh.
++ Nhiễm độc cơ tim do cường giáp.
++ Rung nhĩ, cuồng động nhĩ nếu thuốc khác không điều trị được.
+- Rối loạn nhịp tim sau nhồi máu cơ tim, thưòng dùng propranolol,
+metoprolol, timolol.
+- Loạn nhịp trên thất: esmolol.
+
+
+===== [PDF trang 33 ≈ sách trang 35] =====
+Bảng 1.3. Dược động học của các thuốc chẹn p - adrenergic
+T huốc
+Hap thu qua
+đường tiêu hóa
+(%)
+Liên kết
+protein
+huyết tương
+(%)
+Thời gian đạt
+nồng độ đỉnh
+(già)
+Khả dụng
+sinh học (%)
+Thời gian
+bán thải
+(giờ)
+Propranolol 90 9 0 - 9 5 2 10- 40 2 - 5
+Acebutolol 5 0 -8 0 1 0 -2 0 3 - 4 20- 50 5 - 1 0
+Atenolol 50 5 2 - 4 50 6 - 1 0
+Alprenolol 90 8 0 - 8 5 1 - 2 10 2 - 3
+Bisoprolol 90 30 85- 90 9 - 1 2
+Metoprolol 95 11 40 3 - 5
+Nadolol 35 30 40 16 - 24
+Oxprenolol 7 0 -9 0 75 0 ,5 -1 25- 50 2 - 3
+Pindolol 95 50 2 - 3 90 2 - 4
+Sotalol 90 < 5 95 1 5 -1 7
+Timolol 70 15 1 - 3 60 4 - 5 ,5
+Tertatolol 60 95 60 3
+Labetalol 90 50 30 2 - 4
+Tác d u n g k h ô n g m o n g m u ố n
+Xem bài Thuốc điều trị tăng huyết áp.
+C hống c h ỉ đ ịn h
+- Suy tim: do thuốc làm giảm co bóp cơ tim, giảm nhịp tim, giảm cung
+lượng tim. Tuy nhiên, hiện nay một sô" thuốc chẹn P- adrenergic đã được
+sử dụng vối liều thấp điều trị suy tim mạn đã cải thiện được tình trạng
+suy tim.
+- Nhịp chậm dưới 60 lần/phút. Huyết áp tối đa dưới 90 mmHg. Blôc nhĩ
+th ấ t độ 2, 3.
+- Hen phế quản.
+- Ngoài ra: chống chỉ định trong loét dạ dày, tá tràng; nhiễm acid chuyển
+hoá; hạ glucose máu, hội chứng Raynaud; ngưòi mang thai, thời kỳ cho
+con bú.
+T ương tá c th u ố c
+- Phối hợp thuốc nhóm IA, III, IV tăng tác dụng làm giảm sức co bóp cơ tim
+và giảm tính dẫn truyền.
+- Phối hợp vối các thuốc gây mê như ête, íluothan dễ gây co th ắ t phế quản.
+
+
+===== [PDF trang 34 ≈ sách trang 36] =====
+- Phối hợp với các antacid làm giảm hấp thu thuốc qua đường tiêu hóa.
+- Phối hợp với cimetidin làm tăng nồng độ của thuốc trong huyết tương.
+C h ế p h ẩ m và liều d ù n g xem bảng 1.4.
+Bảng 1.4. Một số chế phẩm của thuốc chẹn (5 - adrenergic
+Thuốc Biệt dược Hàm lượng Lỉều (mg/24 giờ)
+Propranolol Avlocardyl 40 4 0 -1 2 0
+Acebutolot Sectral 200 200 - 600
+Alprenolol Aptin 50 5 0 -1 5 0
+Atenolo! Tenormin 100 1 0 0 -3 0 0
+Metoprolol Betaloc 50; 100 5 0 - 100; 1 0 0 -3 0 0
+Oxprenolol Trasicor 80 80 - 240
+Pindolol Visken 5 5 - 1 5 (1 0 -1 5 )
+Sotalol Sotalex, Darob 80 80 - 240
+Timolol Timacor 10 1 0 -3 0
+Bupranolol Betadran 40 4 0 - 120
+Tertatolol Artex 5 1 0 -1 5
+Liều dùng: điều trị rối loạn nhịp tim thường liều thấp hơn so vối liều
+điều trị cơn đau th ắt ngực. Các liều trên chia thành nhiều lần trong ngày,
+cách 6 - 8 giò.
+2.5. Các th u ố c nh ó m III
+Gồm amiodaron, sotalol, bretylium, ibutilid.
+2.5.1. A m io d a ro n
+Là dẫn xuất iod của benzofuranic, dùng làm thuốc chống cơn đau th ắt
+ngực từ năm 1968, nay được sử dụng trong điều trị rối loạn nhịp tim.
+Dược động học
+Thuốc được hấp thu chậm qua đường tiêu hóa. Đạt nồng độ đỉnh trong
+huyết tương sau 4 - 7 giờ. Sinh khả dụng qua đường uống khoảng 35 - 65%.
+Liên kết nhiều vối protein huyết tương (> 90%). Xuất hiện tác dụng chậm sau
+2 - 3 ngày. Sau khi ngừng thuốc, tác dụng còn kéo dài tối một tháng.
+Tiêm tĩnh mạch, thuốc xuất hiện tác dụng nhanh hơn (khoảng 30 phút
+sau tiêm) và kéo dài 1 - 3 giò.
+Là thuốc ưa lipid nên tập trung nhiều trong các mô, nhất là mỡ, gan,
+phổi, tim, da, mắt... và tác dụng kéo dài.
+
+
+===== [PDF trang 35 ≈ sách trang 37] =====
+Chuyển hóa chủ yếu ở gan, một trong các chất chuyển hóa là N -
+desethyl- amiodaron còn hoạt tính chống loạn nhịp tim.
+Thuốc thải trừ chậm, chủ yếu qua thận và một phần qua phân, thòi gian
+bán thải khoảng 1 3 - 5 2 ngày (nếu uống kéo dài).
+Tác d ụ n g
+- Thuốc có hiệu quả ức chế kênh K+ rấ t tốt, kéo dài điện th ế hoạt động và
+thời gian trơ của các tế bào tim nhất là các sợi Purkinje và sợi cơ tim (ức
+chế các sợi cơ tâm nhĩ tốt hơn tâm thất).
+- Làm chậm dẫn truyền trong nhĩ và n ú t nhĩ th ấ t do ức chế kênh K+ ở nút
+nhĩ - th ấ t và ức chế p - adrenergic.
+- Làm chậm nhịp tim và giãn mạch vành, tăng cung lượng mạch vành.
+Giảm vừa nhu cầu oxy cơ tim, giảm nhẹ sức cản ngoại vi, huyết áp và
+công năng tim.
+Trên thần kinh thực vật:
++ Không ảnh hưỏng đến phản xạ dây X hoặc hệ muscarinic của tim.
++ Đối kháng không tranh chấp trên a và p - adrenergic.
+- Làm giảm hoạt động tuyến giáp vì thuốc giải phóng nguyên tử iođ trong
+cơ thể.
+C hỉ đ ịn h
+Là thuốc chông loạn nhịp tim mạnh rấ t có hiệu quả để:
+- Điều trị rối loạn nhịp nhĩ nhanh, rung nhĩ, cuồng động nhĩ.
+- Ngoại tâm thu thất, rối loạn nhịp th ấ t trong nhồi máu cơ tim.
+- Suy mạch vành, cơn đau th ắ t ngực.
+Tác d ụ n g k h ô n g m o n g m u ố n
+- Trên tim: gây nhịp tim chậm hoặc ức chế tim, n h ất là ở ngươi bị rối loạn
+nú t xoang, nghẽn nhĩ th ấ t có thể dẫn đến suy tim đặc biệt ỏ những
+trường hợp nhạy cảm vối thuốc.
+~ Ngoài tim:
++ Thuốic lắng đọng và lưu lâu trên nhiều mô, cơ quan, như gan, phổi,
+mắt, giáp trạng, mõ, da... nên gây nhiều độc hại.
++ Lắng đọng trên giác mạc những sắc tố mỡ ( 1 - 4 tháng sau dùng), ảnh
+hưởng tối thị lực, nhất là về đêm (cần giảm liều, dùng ngắt quãng,
+khám m ắt trong quá trình điều trị bằng amiodaron).
++ Lắng đọng thuốc trên da: gây viêm da do ánh sáng, da màu xám xanh.
++ Hoại tử tế bào gan, viêm phổi.
++ Rối loạn chức năng tuyến giáp: cưòng hoặc suy giáp.
+
+
+===== [PDF trang 36 ≈ sách trang 38] =====
++ Đị ứng, run, nhức đầu, mất điều hoà.
++ Táo bón.
+Chống ch ỉ đ in h
+- Nhịp tim chậm dưới 50 lần/phút, blôc nhĩ - thất.
+- Không kết hợp với quinidin, các thuốc chẹn p - adrenergic, các gìycosid
+trợ tim ỉoại digitalis, thuốc lợi niệu giảm K+ máu để trán h làm nặng
+thêm sự ức chế tính tự động và dẫn truyền của tim.
+- Không kết hợp với thuốc kháng vitam in K vì làm tăng tác dụng chống
+đông, đe dọa chảy máu.
+- Không dùng cho người mẫn cảm với iod, xơ phổi, huyết áp hạ, rối loạn
+tuyến giáp, người mang thai và thời kỳ con bú.
+C h ế p h ẩ m và liều d ù n g
+Amiodaron (Cordaron, Trangeron): viên nén 200mg; ống 150mg tiêm bắp
+hoặc tiêm tĩnh mạch pha trong glucose 5%. Liều dùng: 400 - 600mg/ngày.
+2.5.2. Sotaỉoỉ, b retyliu m , ib u tilid
+Tác d ụ n g
+Các thuốc thuộc nhóm này đểu có tác dụng làm tăng thời gian trơ và kéo
+dài hiệu th ế hoạt động của các tế bào tim tương tự amiodaron, tuy mức độ tác
+dụng và một vài tác dụng dược lý có khác nhau.
+- Sotalol: kháng P- adrenergic không chọn lọc.
+- Bretylium: lúc đầu giải phóng nor - adrenalin (NA), sau làm cạn kiệt NA
+gây liệt giao cảm, Thuốc kéo dài thòi gian trơ có hiệu lực ở tâm th ấ t mà
+không có tác dụng trên tâm nhĩ. Ngoài ra còn ức chế kênh K+ ở các mô
+thiếu máu.
+- Ibutilid: ức chế kênh K+ mới được hình thành chủ yếu ỏ tâm nhĩ.
+C hỉ đ ịn h
+- Sotalol: điều trị rối loạn nhịp nhanh tâm th ấ t và rối loạn nhịp nhanh
+trên thất.
+- Bretylium: điều trị rối loạn nhịp sau nhồi máu cơ tim khó chữa (rung
+th ất tái phát), do có thể gây rối loạn nhịp tim mới và hạ huyết áp rõ rệt,
+vì th ế ít dùng.
+- Ibutilid: điểu trị cuồng động nhĩ, rung nhĩ.
+Tác d ụ n g k h ô n g m ong m u ố n
+- Các thuốc thuộc nhóm cũng có tác dụng không mong muốn trên tim
+tương tự như amiodaron.
+- Bretylium: lúc đầu giải phóng nor - adrenalin nên làm tăng co bóp cơ
+tim, sau giảm tiết nor- adrenalin làm hạ huyết áp.
+
+
+===== [PDF trang 37 ≈ sách trang 39] =====
+Chống c h ỉ đ ịn h
+- Nhịp tim chậm, blốíc nhĩ - thất.
+- Bretylium: không dùng cho rối loạn nhịp tim do nhiễm độc glycosid trợ
+tim loại digitalis, giảm co bóp cơ tim, hạ huyết áp (nhất là khi đứng).
+C h ế p h ẩ m và liều d ù n g
+- Sotalol: liều 7mg/kg /ngày.
+- Bretylium (Bretyloiy. ống 50mg/lmL, dùng tiêm tĩnh mạch liều 5mg/kg,
+30 phút sau tiêm nhắc lại. Liều duy trì 1 - 2mg/kg, 4 - 6 giờ sau tiêm
+nhắc lại.
+- Ibutilid: ống lmg/ml tiêm tĩnh mạch 0,01mg/kg, cách 4 giò tiêm nhắc lại.
+2.6. Các th u ố c n h ó m IV
+Là các thuốc chẹn kênh Ca++, gồm verapamil, diltiazem. (Chi tiết về
+nhóm thuốíc này xin xem thêm bài Thuốc điều trị cơn đau th ắ t ngực).
+Tác d ụ n g
+Thuốc chống loạn nhịp tim do:
+- Làm chậm sóng xung động của nút dẫn nhịp (nút xoang) do làm giảm
+tính tự động của nút (diltiazem tác dụng tốt hơn verapamil).
+- Làm giảm dẫn truyền nhĩ - th ất và tăng tính trơ ở nút nhĩ - thất
+(diltiazem tác dụng kém hơn verapamil).
+- Làm giảm sức co bóp của cơ tim và chậm nhịp tim do hai nút dẫn truyền
+này kênh Ca++ chiếm ưu thế.
+- ít ảnh hưởng đến thần kinh thực vật.
+C hỉ đ ịn h
+- Điều trị rối loạn nhịp tâm nhĩ.
+- Phòng rối loạn nhịp nhanh nhĩ kịch phát.
+Tác d ụ n g kh ô n g m ong m uốn
+- Hạ huyết áp.
+- Ngừng nhịp xoang ồ những bệnh nhân bị bệnh nút xoang.
+- Mệt mỏi, suy nhược thần kinh, phù ngoại biên.
+- Táo bón.
+(Xem thêm bài Thuốc điều trị tăng huyết áp và Thuốc chống cơn đau
+th ắ t ngực).
+C hống c h ỉ đ ịn h
+- Suy tim, giai đoạn cấp của nhồi máu cơ tim, blôc nhĩ - thất.
+- Không phối hợp với thuốc IMAO.
+C h ế p h ẩ m và liều d ù n g
+
+
+===== [PDF trang 38 ≈ sách trang 40] =====
+- Verapamil: Isoptin, viên nén 120mg, Isoptin LP 240mg, Arpamil LP
+240mg. Uống 120 - 360mg/ngày; ông 5mL chứa 120mg, 1 - 2 ống/ngày,
+tiêm tĩnh mạch.
+- Diltiazem: Tildiem, viên 60mg; Deltazen, viên 300mg; Dilrene, viên
+300mg. Uống 120 - 300mg/ngày..
+2.7. C ác th u ô c k h á c
+A tro p ỉn
+Do ức chế dây X ở nút xoang làm tăng dẫn truyền nhĩ - th ấ t và tăng nhịp
+tim. Được chỉ định trong chậm nhịp xoang đo cường dây X.
+Liều dùng: 0,4 - lmg/ngày. Tiêm tĩnh mạch. Tối đa 2mg/ngày.
+A d en o sin
+- Tác dụng
++ Liều cao làm tăng dẫn truyền nhĩ - thất, giảm được hiện tượng “tái
+nhập” nhĩ - thất. Hồi phục được nhịp xoang ỏ người bị rối loạn nhịp
+nhanh trên th ấ t kịch phát.
++ Thời gian bán thải rấ t ngắn, tiêm tĩnh mạch nhanh mới kịp tác dụng
+và tác dụng không mong muốn ít xảy ra, nên được coi là thuốc điểu trị
+hiệu quả rối loạn nhịp nút nhĩ - thất, rối loạn nhịp trên th ấ t cấp.
+- Tác dụng không mong muôh
+Giảm huyết áp, đỏ bừng mặt, hồi hộp, toát mồ hôi, tức ngực, khó thỏ,
+nhức đầu, buồn nôn, miệng có vị kim loại.
+- Chống chỉ định
+Blốc nhĩ - th ấ t độ 2, 3.
+Hen suyễn.
+Các g ly co sỉd trợ tim loai d ig ita lis
+- Tác dụng
+Cường phó giao cảm ở tim rõ rệt; ức chế Ca++ ở n ú t nhĩ - th ấ t và hoạt
+hoá dòng K+ thông qua acetylcholin ở tâm nhĩ, gây hiện tượng ưu phân cực,
+rú t ngắn điện th ế hoạt động tâm nhĩ, tảng tín h trơ n ú t nhĩ - th ấ t dẫn đến
+làm chậm nhịp tim và có táo dụng “ổn định m àng tế bào” nên một số tác giả
+xếp các glycosid trợ tim loại digitalis là thuốc chống rối loạn nhịp tim thuộc
+nhóm V.
+- Chỉ định
++ Điều trị rối loạn nhịp tim do hiện tượng “tái nhập” ở n ú t nhĩ - thất.
++ Tâm th ấ t suy khi bị rung nhĩ, cuồng động nhĩ.
+(Chi tiết xem bài Thuốc điều trị suy tim).
+

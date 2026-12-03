@@ -1,0 +1,202 @@
+[
+  {
+    "n": 1,
+    "nn": "01",
+    "chapter": "Thuốc trợ tim",
+    "title": "Thuốc điều trị suy tim (trợ tim)",
+    "count": 90,
+    "textbookChars": 20514,
+    "cheatsheetChars": 7434,
+    "existing": 35
+  },
+  {
+    "n": 2,
+    "nn": "02",
+    "chapter": "Thuốc điều trị THA",
+    "title": "Thuốc điều trị tăng huyết áp",
+    "count": 100,
+    "textbookChars": 40851,
+    "cheatsheetChars": 11652,
+    "existing": 37
+  },
+  {
+    "n": 3,
+    "nn": "03",
+    "chapter": "Thuốc chữa CĐTN",
+    "title": "Thuốc chống cơn đau thắt ngực",
+    "count": 65,
+    "textbookChars": 22994,
+    "cheatsheetChars": 6046,
+    "existing": 26
+  },
+  {
+    "n": 4,
+    "nn": "04",
+    "chapter": "Thuốc chống loạn nhịp",
+    "title": "Thuốc điều trị rối loạn nhịp tim",
+    "count": 70,
+    "textbookChars": 30799,
+    "cheatsheetChars": 5069,
+    "existing": 26
+  },
+  {
+    "n": 5,
+    "nn": "05",
+    "chapter": "Thuốc lợi niệu",
+    "title": "Thuốc lợi tiểu (lợi niệu)",
+    "count": 85,
+    "textbookChars": 18043,
+    "cheatsheetChars": 5121,
+    "existing": 25
+  },
+  {
+    "n": 6,
+    "nn": "06",
+    "chapter": "Thuốc điều trị DDTT",
+    "title": "Thuốc điều trị viêm, loét dạ dày - tá tràng",
+    "count": 80,
+    "textbookChars": 17194,
+    "cheatsheetChars": 5969,
+    "existing": 25
+  },
+  {
+    "n": 7,
+    "nn": "07",
+    "chapter": "Thuốc chống giun sán, amibe",
+    "title": "Thuốc diệt amip, Trichomonas và thuốc điều trị giun sán",
+    "count": 85,
+    "textbookChars": 21057,
+    "cheatsheetChars": 9245,
+    "existing": 26
+  },
+  {
+    "n": 8,
+    "nn": "08",
+    "chapter": "Thuốc ĐC RLHH",
+    "title": "Thuốc điều chỉnh rối loạn hô hấp (hen, ho, long đờm)",
+    "count": 65,
+    "textbookChars": 135,
+    "cheatsheetChars": 6634,
+    "existing": 25
+  },
+  {
+    "n": 9,
+    "nn": "09",
+    "chapter": "Thuốc kháng H1",
+    "title": "Histamin và thuốc kháng histamin H1",
+    "count": 60,
+    "textbookChars": 21441,
+    "cheatsheetChars": 5156,
+    "existing": 25
+  },
+  {
+    "n": 10,
+    "nn": "10",
+    "chapter": "Thuốc hạ lipid máu",
+    "title": "Thuốc hạ lipid máu",
+    "count": 75,
+    "textbookChars": 18456,
+    "cheatsheetChars": 5818,
+    "existing": 26
+  },
+  {
+    "n": 11,
+    "nn": "11",
+    "chapter": "Thuốc chống sốt rét",
+    "title": "Thuốc điều trị sốt rét",
+    "count": 85,
+    "textbookChars": 22297,
+    "cheatsheetChars": 6826,
+    "existing": 25
+  },
+  {
+    "n": 12,
+    "nn": "12",
+    "chapter": "KTGHP",
+    "title": "Bài 12 (KTGHP): Đại cương kháng sinh – nguyên tắc phối hợp kháng sinh, hiệp đồng/đối kháng, hiệu chỉnh liều & giám sát nồng độ, tương tác thuốc (theo phạm vi cheatsheet + câu hỏi hiện có)",
+    "count": 60,
+    "textbookChars": 24452,
+    "cheatsheetChars": 5406,
+    "existing": 20
+  },
+  {
+    "n": 13,
+    "nn": "13",
+    "chapter": "Hormon",
+    "title": "Hormon và thuốc điều chỉnh rối loạn nội tiết (trừ thuốc hạ glucose máu)",
+    "count": 110,
+    "textbookChars": 51724,
+    "cheatsheetChars": 6815,
+    "existing": 25
+  },
+  {
+    "n": 14,
+    "nn": "14",
+    "chapter": "Thuốc hạ glucose máu",
+    "title": "Insulin và thuốc hạ glucose máu đường uống",
+    "count": 80,
+    "textbookChars": 16860,
+    "cheatsheetChars": 6908,
+    "existing": 24
+  },
+  {
+    "n": 15,
+    "nn": "15",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "title": "Thuốc tác dụng trên quá trình đông máu, cầm máu và tiêu fibrin",
+    "count": 85,
+    "textbookChars": 25876,
+    "cheatsheetChars": 8258,
+    "existing": 25
+  },
+  {
+    "n": 16,
+    "nn": "16",
+    "chapter": "Vitamin",
+    "title": "Vitamin",
+    "count": 70,
+    "textbookChars": 36098,
+    "cheatsheetChars": 8257,
+    "existing": 22
+  },
+  {
+    "n": 17,
+    "nn": "17",
+    "chapter": "Thuốc chữa thiếu máu",
+    "title": "Thuốc điều trị thiếu máu (sắt, acid folic, vitamin B12, erythropoietin)",
+    "count": 55,
+    "textbookChars": 16224,
+    "cheatsheetChars": 6665,
+    "existing": 20
+  },
+  {
+    "n": 18,
+    "nn": "18",
+    "chapter": "Thuốc kháng virus",
+    "title": "Thuốc kháng virus",
+    "count": 80,
+    "textbookChars": 20955,
+    "cheatsheetChars": 8394,
+    "existing": 22
+  },
+  {
+    "n": 19,
+    "nn": "19",
+    "chapter": "Thuốc chống ung thư",
+    "title": "Thuốc điều trị ung thư",
+    "count": 70,
+    "textbookChars": 32598,
+    "cheatsheetChars": 7564,
+    "existing": 23
+  },
+  {
+    "n": 20,
+    "nn": "20",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "title": "Ngộ độc cấp và thuốc dùng trong điều trị ngộ độc",
+    "count": 70,
+    "textbookChars": 30552,
+    "cheatsheetChars": 12087,
+    "existing": 25
+  }
+]

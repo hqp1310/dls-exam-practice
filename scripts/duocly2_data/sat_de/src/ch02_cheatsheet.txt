@@ -1,0 +1,101 @@
+id="dl2-body-dl2_ch2" style="display: ${dl2OpenAccordions['dl2_ch2'] ? 'block' : 'none'};">
+ 📊 1. Phân Tích Chi Tiết Sơ Đồ Cơ Chế Bệnh Sinh & 5 Nhóm Thuốc Điều Trị THA (Chuẩn Sách Bộ Y Tế):
+ ⚡ Phương trình huyết áp gốc: HA = Cung lượng tim (CO) × Sức cản ngoại vi (TPR)
+ Sơ đồ tự điều hòa huyết áp trong giáo trình chia toàn bộ cơ chế bệnh sinh và vị trí tác động của 5 nhóm thuốc kinh điển thành 2 nhánh lớn:
+ 🫀 Nhánh Trái: Cung Lượng Tim (CO)
+ Quyết định bởi 2 yếu tố:
+&bull; Thể tích tâm thu (V tâm thu): Lượng máu bơm mỗi nhát bóp, phụ thuộc vào tiền gánh (thể tích máu tuần hoàn trở về tâm thất).
+&bull; Tần số tim (Nhịp tim): Số lần co bóp mỗi phút do hệ thần kinh thực vật (giao cảm) điều khiển.
+ 🩸 Nhánh Phải: Sức Cản Ngoại Vi (TPR)
+ Quyết định bởi Đường kính lòng mạch (d lòng mạch) của các tiểu động mạch. Theo định luật Poiseuille, lòng mạch chỉ cần co thắt hoặc phì đại dày cản trở dòng chảy thì sức cản ngoại vi tăng vọt lũy thừa bậc 4, đẩy huyết áp lên rất cao.
+ 🎯 5 Vị trí đích của 5 nhóm thuốc theo số đánh dấu trong sơ đồ:
+ (1) Thuốc Lợi Tiểu
+ Đích tác động: Nhánh Tăng nhập Na⁺ & Thận giữ Na⁺.
+Cơ chế hạ áp: Tăng bài xuất Na⁺ và nước qua đường tiểu → làm giảm thể tích huyết tương (V máu) → giảm lượng máu đổ về tim (giảm tiền gánh) → giảm thể tích tâm thu (V tâm thu) → giảm cung lượng tim → hạ huyết áp. Về lâu dài (sau 4-8 tuần), thuốc còn rút bớt Na⁺ ở thành mạch, làm giảm phù nề thành mạch và giảm nhạy cảm với các chất co mạch → gián tiếp làm tăng d lòng mạch.
+ (2) Thuốc Hủy Giao Cảm
+ Đích tác động: Khóa tình trạng Cường giao cảm (Noradrenaline).
+Cơ chế hạ áp: Khi ức chế giao cảm, thuốc giải quyết đồng thời 3 cơ chế:
+&bull; (a) Giảm Tần số tim và giảm lực co bóp cơ tim (qua thụ thể β₁ ở tim) → giảm cung lượng tim.
+&bull; (b) Giảm Co thắt mạch (qua thụ thể α₁ hoặc hủy giao cảm trung ương) → làm giãn và tăng đường kính d lòng mạch.
+&bull; (c) Giảm tiết Renin tại tế bào cận cầu thận (qua thụ thể β₁ ở thận) → chặt đứt nguồn gốc hoạt hóa hệ RAA ngay từ đầu nguồn!
+ (3) Thuốc Giãn Mạch Trực Tiếp
+ Đích tác động: Tác động trực tiếp vào trương lực cơ trơn mạch máu (Hydralazin, Minoxidil, Natri Nitroprussid).
+Cơ chế hạ áp: Ức chế hiện tượng Co thắt cơ trơn thành tiểu động mạch (thông qua mở kênh K⁺ hoặc giải phóng NO) → làm tăng trực tiếp đường kính lòng mạch (d lòng mạch) → làm giảm nhanh chóng sức cản ngoại vi.
+ (4) Thuốc Chẹn Kênh Calci (CCB - Chẹn Ca⁺⁺)
+ Đích tác động: Kênh Calci type L ở cả màng tế bào cơ tim và cơ trơn thành mạch (mũi tên 2 chiều toàn diện):
+&bull; Mũi tên sang phải (Tác động trên mạch): Ức chế dòng Ca²⁺ vào cơ trơn tiểu động mạch → giãn mạch, làm tăng d lòng mạch → giảm sức cản ngoại vi (ưu thế vượt trội ở phân nhóm DHP: Amlodipin, Nifedipin, Nicardipin).
+&bull; Mũi tên sang trái (Tác động trên tim): Ức chế dòng Ca²⁺ vào nút xoang, nút AV và cơ tim → làm giảm Tần số tim và giảm V tâm thu → giảm cung lượng tim (ưu thế ở phân nhóm Non-DHP: Verapamil, Diltiazem).
+ (5) Thuốc Tác Động Lên Hệ RAA (ACEI & ARB)
+ Đích tác động: Khóa trục nội tiết Tăng renin → Angiotensin → Aldosteron:
+&bull; Ức chế ACE (ACEI): Chặn enzym biến đổi Angiotensin I thành Angiotensin II.
+&bull; Ức chế R_AT (ARB): Chặn chọn lọc thụ thể AT₁ nơi Angiotensin II gắn vào phát huy tác dụng sinh học.
+&bull; 3 Tác động bảo vệ then chốt:
+1. Chống co thắt: Giãn tiểu động mạch → mở rộng d lòng mạch.
+2. Chống phì đại tim mạch: Ngăn Angiotensin II kích thích tăng sinh mô sợi và phì đại tế bào cơ tim/thành mạch → đảo ngược quá trình tái cấu trúc mạch, giữ lòng mạch thông thoáng lâu dài.
+3. Chặn Aldosteron: Giảm tiết aldosteron từ vỏ thượng thận → thận không giữ Na⁺ và nước → hỗ trợ làm giảm V máu.
+ 🎯 2. Chi Tiết 4 Nhóm Thuốc Lựa Chọn Đầu Tay (First-Line):
+ - 1. Thuốc ức chế men chuyển (ACEI - đuôi "-pril"): Captopril, Enalapril, Lisinopril, Perindopril.
+&bull; Cơ chế: Ức chế Angiotensin Converting Enzyme → ngăn chuyển Angiotensin I thành Angiotensin II (chất co mạch mạnh và kích thích tiết Aldosteron); đồng thời ngăn giáng hóa Bradykinin (chất giãn mạch).
+&bull; Tác dụng phụ đặc trưng: Ho khan dai dẳng (5 &minus; 20%) do tích tụ Bradykinin và chất P ở đường hô hấp; phù mạch thần kinh (Angioedema) có thể gây ngạt thở tử vong; tăng K⁺ máu; tụt huyết áp liều đầu.
+&bull; Chống chỉ định tuyệt đối: Phụ nữ mang thai (gây quái thai, suy thận và tử vong thai nhi), tiền sử phù mạch do ACEI, hẹp động mạch thận hai bên, tăng K⁺ máu (> 5.5 mmol/L).
+ - 2. Thuốc chẹn thụ thể Angiotensin II (ARB - đuôi "-sartan"): Losartan, Valsartan, Telmisartan, Candesartan.
+&bull; Cơ chế: Chẹn chọn lọc thụ thể AT₁ của Angiotensin II → giãn mạch, giảm aldosteron.
+&bull; Ưu điểm vượt trội: Không làm tăng Bradykinin → không gây ho khan, rất ít gây phù mạch. Dùng thay thế hoàn hảo cho bệnh nhân không dung nạp ACEI vì ho khan.
+&bull; Chống chỉ định: Giống ACEI (Phụ nữ mang thai, hẹp ĐM thận hai bên). Tuyệt đối không phối hợp ACEI + ARB cùng lúc.
+ - 3. Thuốc chẹn kênh Calci (CCB):
+&bull; Nhóm DHP (Dihydropyridin - đuôi "-dipin"): Amlodipin, Nifedipin, Felodipin, Nicardipin. Tác dụng chọn lọc cao trên cơ trơn mạch máu → giãn tiểu động mạch mạnh. Ưu tiên hàng đầu cho người cao tuổi, THA tâm thu đơn độc. ADR: Phù mắt cá chân (do giãn tiểu ĐM trước mao mạch làm tăng áp lực thủy tĩnh), nhịp tim nhanh phản xạ, bừng đỏ mặt.
+&bull; Nhóm Non-DHP: Verapamil, Diltiazem. Tác dụng chọn lọc trên tim → giảm nhịp tim, giảm sức co bóp cơ tim, giảm dẫn truyền AV. Dùng cho THA kèm đau thắt ngực, rung nhĩ. Chống chỉ định trong suy tim phân suất tống máu giảm (HFrEF), nhịp chậm, block nhĩ thất độ 2-3.
+ - 4. Lợi tiểu Thiazid: Hydrochlorothiazid (HCTZ), Indapamid, Chlorthalidon.
+&bull; Cơ chế: Ức chế đồng vận chuyển Na⁺/Cl⁻ ở đoạn đầu ống lượn xa.
+&bull; ADR: Hạ K⁺ máu, tăng acid uric (khởi phát cơn Gout cấp), tăng đường máu, tăng lipid máu. Riêng Ca²⁺ thì làm tăng calci máu (có lợi cho người già loãng xương).
+ 💊 3. Các Nhóm Thuốc Khác & Tình Huống Đặc Biệt:
+ - Chẹn beta adrenergic: Bisoprolol, Metoprolol, Atenolol (chọn lọc β₁); Propranolol (không chọn lọc); Carvedilol, Labetalol (chẹn cả α₁, β₁, β₂). Ưu tiên khi bệnh nhân THA có kèm: đau thắt ngực, sau nhồi máu cơ tim, suy tim mạn ổn định. CCĐ: Hen phế quản, COPD nặng, block AV độ 2-3.
+ - Tăng huyết áp thai kỳ: Methyldopa (chủ vận α₂ trung ương) là thuốc lựa chọn hàng đầu được chứng minh an toàn nhất qua nhiều thập kỷ; có thể dùng thêm Labetalol, Hydralazin hoặc Nifedipin tác dụng kéo dài. CẤM TUYỆT ĐỐI dùng ACEI và ARB!
+ - Cơn tăng huyết áp cấp cứu (HA ≥ 180/120 mmHg kèm tổn thương cơ quan đích): Dùng thuốc tiêm truyền tĩnh mạch: Nicardipine IV, Labetalol IV, Natri Nitroprussid IV. Không được hạ huyết áp quá nhanh (giảm không quá 25% trong giờ đầu tiên).
+ 🔥 4. Những Điểm Chú Ý Đặc Biệt & Độc Nhất Vô Nhị (Chỉ Có Ở Thuốc THA - Trọng Tâm Đề Thi):
+ - 
+ 1. Ho khan dai dẳng & Phù mạch do tích tụ Bradykinin (Chỉ có ở ACEI):
+&bull; Cơ chế: ACE chính là enzym Kininase II thoái biến Bradykinin. Thuốc ức chế men chuyển (ACEI) ngăn cản quá trình này làm Bradykinin và chất P ứ đọng tại phế quản → gây ho khan dai dẳng (5-20%) và phù mạch thần kinh (Angioedema) có thể gây ngạt thở tử vong.
+&bull; Đặc điểm độc nhất: Nhóm ARB (Losartan, Valsartan) dù cùng ức chế hệ RAA nhưng chẹn thẳng thụ thể AT₁, không tác động lên men ACE → hoàn toàn không làm tăng Bradykinin và không gây ho khan → được dùng thay thế cho ACEI khi bệnh nhân bị ho khan!
+ - 
+ 2. Suy thận cấp vô niệu khi Hẹp động mạch thận hai bên (ACEI & ARB):
+&bull; Cơ chế: Khi hẹp động mạch thận, cơ thể tự cứu bằng cách tiết Angiotensin II làm co tiểu động mạch đi để giữ áp lực lọc cầu thận (GFR). 
+&bull; Hậu quả: Uống ACEI hoặc ARB sẽ làm giãn tiểu động mạch đi → áp lực lọc cầu thận sập về 0 → gây suy thận cấp vô niệu lập tức. Chống chỉ định tuyệt đối!
+ - 
+ 3. Độc tính gây quái thai và chết thai kỳ (Cảnh báo đen ACEI & ARB):
+&bull; Thuốc ức chế hệ RAA gây hạ huyết áp thai nhi, vô niệu thai nhi, thiểu ối, biến dạng sọ mặt và tử vong thai nhi (đặc biệt trong quý 2 và 3). Chống chỉ định tuyệt đối cho phụ nữ mang thai!
+ - 
+ 4. Phù mắt cá chân do CCB (Amlodipin, Nifedipin) — "Phù giả" không dùng thuốc lợi tiểu:
+&bull; Cơ chế: Đây không phải phù do giữ muối nước hay suy tim, mà do thuốc làm giãn mạnh tiểu động mạch trước mao mạch trong khi tiểu tĩnh mạch sau mao mạch không giãn → tăng vọt áp lực thủy tĩnh đẩy dịch thoát ra mô kẽ mắt cá chân.
+&bull; Xử trí độc nhất: Không dùng thuốc lợi tiểu (vô tác dụng), mà phải giảm liều hoặc phối hợp thêm với ACEI hoặc ARB (vì ACEI/ARB làm giãn tiểu tĩnh mạch sau mao mạch, cân bằng lại áp lực mao mạch).
+ - 
+ 5. Quy luật Calci đối nghịch độc nhất: Thiazid làm TĂNG Ca²⁺ vs Quai làm HẠ Ca²⁺:
+&bull; Lợi tiểu Thiazid (HCTZ, Indapamid): Tăng tái hấp thu Ca²⁺ ở ống lượn xa → làm tăng calci máu → Thuốc hạ áp duy nhất được ưu tiên cho người cao tuổi bị tăng huyết áp kèm loãng xương!
+&bull; Lợi tiểu quai (Furosemid): Ức chế đồng vận chuyển Na⁺/K⁺/2Cl⁻ → kéo Ca²⁺ ra nước tiểu → làm hạ calci máu (chuyên dùng cấp cứu tăng calci máu ác tính).
+ - 
+ 6. Ngưỡng lọc cầu thận GFR < 30 mL/phút làm Thiazid mất hoàn toàn tác dụng:
+&bull; Khi bệnh nhân suy thận nặng với GFR < 30 mL/phút, nhóm Thiazid hoàn toàn mất hiệu lực hạ áp → bắt buộc phải chuyển sang Lợi tiểu quai (Furosemid) thì mới tống được muối nước và hạ huyết áp.
+ - 
+ 7. Che giấu triệu chứng hạ đường huyết (Chỉ có ở thuốc chẹn Beta):
+&bull; Bệnh nhân đái tháo đường dùng Insulin khi bị hạ đường huyết sẽ có phản xạ giao cảm cảnh báo: tim đập nhanh, đánh trống ngực, run tay.
+&bull; Dùng thuốc chẹn Beta làm xóa sạch các dấu hiệu tim nhanh và run tay (chỉ còn triệu chứng vã mồ hôi do giao cảm chi phối tuyến mồ hôi qua acetylcholin) → bệnh nhân rơi thẳng vào hôn mê hạ đường huyết tử vong mà không hề hay biết!
+ - 
+ 8. Cơn bão giao cảm & Tăng huyết áp dội ngược (Rebound Hypertension) khi dừng đột ngột Chẹn Beta:
+&bull; Dùng lâu ngày làm thụ thể tăng sinh (Up-regulation). Dừng thuốc đột ngột làm lượng thụ thể trống bị gắn ồ ạt bởi Catecholamin nội sinh → huyết áp tăng vọt dữ dội, nhồi máu cơ tim cấp. Bắt buộc phải giảm liều từ từ (tapering) trong 1-2 tuần.
+ - 
+ 9. Thuốc hạ áp thai kỳ Methyldopa & Tác dụng phụ Thiếu máu tan máu tự miễn (Coombs (+)):
+&bull; Methyldopa (chủ vận α₂ trung ương) là thuốc số 1 an toàn cho thai kỳ, nhưng có tác dụng phụ độc nhất là gây thiếu máu tan máu tự miễn với Test Coombs trực tiếp dương tính, gây trầm cảm và khô miệng.
+ - 
+ 10. Quy tắc vàng 25% trong Cơn Tăng Huyết Áp Cấp Cứu (Hypertensive Emergency):
+&bull; CẤM TUYỆT ĐỐI hạ huyết áp về mức bình thường ngay trong những giờ đầu! Chỉ được hạ tối đa 20 - 25% chỉ số huyết áp trong giờ đầu tiên (dùng Nicardipine IV, Labetalol IV, Nitroprussid IV) để tránh sụt giảm tưới máu não và thận gây nhồi máu não và suy thận cấp.
+ 🛑 Bẫy thi trắc nghiệm Bài 2:
+ &bull; Bẫy phù chân do CCB: Phù chân do Amlodipin là do giãn mạch tại chỗ, không phải phù do ứ trệ dịch hay suy tim/suy thận → không dùng thuốc lợi tiểu để điều trị tác dụng phụ này mà phối hợp với ACEI/ARB (giúp giãn tiểu ĐM sau mao mạch làm cân bằng áp lực mao mạch).
+&bull; Bẫy thuốc hạ áp cho người đái tháo đường / bệnh thận: ACEI hoặc ARB là lựa chọn số 1 vì làm giãn tiểu động mạch đi của cầu thận → giảm áp lực lọc cầu thận, giảm protein niệu, làm chậm suy thận.
+ ${dl2LearnedLessons['dl2_ch2'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 2: Điều Trị Tăng Huyết Áp
+ ${dl2LearnedLessons['dl2_ch3'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch3'] ? 'Đã học' : 'Chưa học'}
+ ⚡ 1 Tiết • 2 Câu
+ Bài 3: Thuốc Chữa Cơn Đau Thắt Ngực (Nitrat Hữu Cơ, Chẹn Beta, CCB)
+ ▼
+ <div class="chapter-accordion-body"

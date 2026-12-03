@@ -1,0 +1,582 @@
+[
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Nhận biết",
+    "question": "Trong chu kỳ phát triển của Entamoeba histolytica, thể bào tử thoát vỏ thành thể minuta tại:",
+    "options": [
+      "Ruột non",
+      "Đại tràng",
+      "Dạ dày",
+      "Nhu mô gan"
+    ],
+    "correct": 0,
+    "explanation": "Bào tử (thể kén) Entamoeba histolytica vào cơ thể qua đường phân – thức ăn, nước uống có lớp vỏ bền vững chống lại acid dịch vị nên đi qua dạ dày và thoát vỏ ở ruột non thành thể minuta. Thể minuta sau đó xuống sống trong đại tràng (chưa hút hồng cầu, chưa gây bệnh) và khi gặp thuận lợi mới phát triển thành thể histolytica xâm nhập mô gây lỵ hoặc áp xe. Mẹo nhớ: thoát vỏ ở ruột non, cư trú và gây lỵ ở đại tràng.",
+    "distractorExplanations": [
+      "Bào tử (thể kén) Entamoeba histolytica vào cơ thể qua đường phân – thức ăn, nước uống có lớp vỏ bền vững chống lại acid dịch vị nên đi qua dạ dày và thoát vỏ ở ruột non thành thể minuta. Thể minuta sau đó xuống sống trong đại tràng (chưa hút hồng cầu, chưa gây bệnh) và khi gặp thuận lợi mới phát triển thành thể histolytica xâm nhập mô gây lỵ hoặc áp xe. Mẹo nhớ: thoát vỏ ở ruột non, cư trú và gây lỵ ở đại tràng.",
+      "Đại tràng là nơi thể minuta cư trú, chuyển thành thể histolytica ăn hồng cầu gây lỵ hoặc ngược lại đóng kén thành bào tử khi gặp điều kiện bất lợi, không phải vị trí thoát vỏ.",
+      "Dạ dày có môi trường acid mạnh nhưng vỏ bào tử có sức bền lớn nên bào tử đi qua dạ dày nguyên vẹn chứ chưa thoát vỏ tại đây.",
+      "Nhu mô gan là cơ quan nội tạng mà thể histolytica trưởng thành theo mạch máu di chuyển tới gây áp xe gan, không phải nơi bào tử thoát vỏ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc diệt amip và Trichomonas vaginalis, Đại cương"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Nhận biết",
+    "question": "Các thuốc sau thuộc nhóm dẫn xuất amid diệt amip trong lòng ruột, TRỪ:",
+    "options": [
+      "Diloxanid",
+      "Clefamid",
+      "Ectofamid",
+      "Paromomycin"
+    ],
+    "correct": 3,
+    "explanation": "Theo phân loại trong giáo trình, thuốc diệt amip trong lòng ruột gồm 4 nhóm: dẫn xuất 5-nitroimidazol, dẫn xuất halogen của hydroxyquinolein, dẫn xuất amid (diloxanid, clefamid, ectofamid, teclosan) và các kháng sinh (paromomycin, tetracyclin, erythromycin). Paromomycin là kháng sinh nhóm aminoglycosid uống hầu như không hấp thu, không thuộc nhóm dẫn xuất amid.",
+    "distractorExplanations": [
+      "Diloxanid là dẫn xuất dicloroacetanilid thuộc nhóm dẫn xuất amid diệt amip trong lòng ruột, đặc biệt hiệu quả trên thể kén.",
+      "Clefamid được xếp cùng nhóm dẫn xuất amid diệt amip trong lòng ruột bên cạnh diloxanid, ectofamid và teclosan.",
+      "Ectofamid là thuốc thuộc nhóm dẫn xuất amid chuyên diệt amip trong lòng ruột tương tự diloxanid và clefamid.",
+      "Theo phân loại trong giáo trình, thuốc diệt amip trong lòng ruột gồm 4 nhóm: dẫn xuất 5-nitroimidazol, dẫn xuất halogen của hydroxyquinolein, dẫn xuất amid (diloxanid, clefamid, ectofamid, teclosan) và các kháng sinh (paromomycin, tetracyclin, erythromycin). Paromomycin là kháng sinh nhóm aminoglycosid uống hầu như không hấp thu, không thuộc nhóm dẫn xuất amid."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc diệt amip và Trichomonas vaginalis, Phân loại thuốc"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Thông hiểu",
+    "question": "Thuốc chỉ diệt amip ở gan, không có tác dụng với amip lòng ruột vì phần lớn được hấp thu ở ruột non:",
+    "options": [
+      "Dehydroemetin",
+      "Chloroquin",
+      "Diloxanid",
+      "Metronidazol"
+    ],
+    "correct": 1,
+    "explanation": "Chloroquin được hấp thu gần như hoàn toàn ở đoạn ruột non nên không đạt nồng độ diệt amip tại đại tràng (nơi amip lòng ruột cư trú). Ngược lại, thuốc tập trung nồng độ rất cao tại nhu mô gan nên chủ yếu dùng điều trị áp xe gan do amip và luôn phải phối hợp với thuốc diệt amip ruột để tránh tái phát. Mẹo nhớ: hấp thu sớm ở ruột non → sạch gan, trượt đại tràng.",
+    "distractorExplanations": [
+      "Dehydroemetin gây kích ứng tiêu hóa mạnh nên thường tiêm bắp sâu diệt amip mô và còn có dạng viên bao để diệt amip ruột, không phải do hấp thu sớm ở ruột non.",
+      "Chloroquin được hấp thu gần như hoàn toàn ở đoạn ruột non nên không đạt nồng độ diệt amip tại đại tràng (nơi amip lòng ruột cư trú). Ngược lại, thuốc tập trung nồng độ rất cao tại nhu mô gan nên chủ yếu dùng điều trị áp xe gan do amip và luôn phải phối hợp với thuốc diệt amip ruột để tránh tái phát. Mẹo nhớ: hấp thu sớm ở ruột non → sạch gan, trượt đại tràng.",
+      "Diloxanid là thuốc diệt amip trong lòng ruột (đặc hiệu thể kén), không có tác dụng điều trị áp xe gan do amip.",
+      "Metronidazol có tác dụng rộng trên cả amip trong ruột lẫn ngoài ruột (gan, phổi, não), không chỉ giới hạn ở gan."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc diệt amip và Trichomonas vaginalis, Chloroquin"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Thông hiểu",
+    "question": "Tương tác thuốc KHÔNG đúng khi phối hợp với metronidazol:",
+    "options": [
+      "Tăng tác dụng của thuốc chống đông warfarin",
+      "Tăng tác dụng của thuốc điều trị hưng cảm lithium",
+      "Rifampicin làm tăng tác dụng metronidazol",
+      "Tăng tác dụng của thuốc giãn cơ chống khử cực"
+    ],
+    "correct": 2,
+    "explanation": "Metronidazol chuyển hóa khoảng 50% ở gan bằng phản ứng oxy hóa; các thuốc gây cảm ứng enzym gan như rifampicin hay phenobarbital làm tăng tốc độ chuyển hóa nên làm GIẢM (chứ không tăng) tác dụng của metronidazol. Ngược lại, metronidazol ức chế chuyển hóa hoặc hiệp đồng độc tính làm tăng tác dụng của warfarin, lithium và các thuốc giãn cơ nhóm chống khử cực.",
+    "distractorExplanations": [
+      "Phối hợp này đúng: metronidazol ức chế chuyển hóa warfarin ở gan nên làm tăng tác dụng chống đông và tăng nguy cơ xuất huyết.",
+      "Phối hợp này đúng: metronidazol làm tăng nồng độ và độc tính của lithium khi dùng đồng thời.",
+      "Metronidazol chuyển hóa khoảng 50% ở gan bằng phản ứng oxy hóa; các thuốc gây cảm ứng enzym gan như rifampicin hay phenobarbital làm tăng tốc độ chuyển hóa nên làm GIẢM (chứ không tăng) tác dụng của metronidazol. Ngược lại, metronidazol ức chế chuyển hóa hoặc hiệp đồng độc tính làm tăng tác dụng của warfarin, lithium và các thuốc giãn cơ nhóm chống khử cực.",
+      "Phối hợp này đúng: giáo trình ghi rõ metronidazol làm tăng tác dụng của các thuốc giãn cơ nhóm chống khử cực."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc diệt amip và Trichomonas vaginalis, Metronidazol"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Vận dụng",
+    "question": "BN động kinh kèm rối loạn đông máu, bị lỵ amip cấp; thuốc CHỐNG CHỈ ĐỊNH:",
+    "options": [
+      "Paromomycin",
+      "Diloxanid",
+      "Erythromycin",
+      "Metronidazol"
+    ],
+    "correct": 3,
+    "explanation": "Metronidazol xâm nhập tốt vào dịch não tủy và có thể gây các tác dụng không mong muốn nặng trên thần kinh trung ương (co giật, mất điều hòa, bệnh não) cũng như trên huyết học (giảm bạch cầu, rối loạn đông máu). Vì vậy, giáo trình chống chỉ định metronidazol cho bệnh nhân động kinh, người rối loạn đông máu, phụ nữ mang thai 3 tháng đầu và thời kỳ cho con bú.",
+    "distractorExplanations": [
+      "Paromomycin là kháng sinh aminoglycosid uống hầu như không hấp thu vào máu, diệt amip tại lòng ruột nên không chống chỉ định ở BN động kinh hay rối loạn đông máu.",
+      "Diloxanid tác dụng chủ yếu trong lòng ruột, dung nạp tốt và không chống chỉ định cho người động kinh hoặc rối loạn đông máu.",
+      "Erythromycin là kháng sinh macrolid hỗ trợ diệt amip lòng ruột, không gây co giật hay rối loạn đông máu làm chống chỉ định như metronidazol.",
+      "Metronidazol xâm nhập tốt vào dịch não tủy và có thể gây các tác dụng không mong muốn nặng trên thần kinh trung ương (co giật, mất điều hòa, bệnh não) cũng như trên huyết học (giảm bạch cầu, rối loạn đông máu). Vì vậy, giáo trình chống chỉ định metronidazol cho bệnh nhân động kinh, người rối loạn đông máu, phụ nữ mang thai 3 tháng đầu và thời kỳ cho con bú."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc diệt amip và Trichomonas vaginalis, Metronidazol"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Vận dụng cao",
+    "question": "BN đang dùng warfarin, nay điều trị áp xe gan amip bằng metronidazol; nguy cơ nổi bật:",
+    "options": [
+      "Chảy máu do tăng tác dụng warfarin",
+      "Huyết khối do giảm hiệu lực warfarin",
+      "Kháng thuốc do cảm ứng enzym gan",
+      "Động kinh do tích lũy warfarin ở não"
+    ],
+    "correct": 0,
+    "explanation": "Metronidazol làm tăng mạnh tác dụng chống đông của warfarin (chủ yếu do ức chế chuyển hóa warfarin tại gan), đồng thời bản thân metronidazol cũng có thể gây rối loạn đông máu. Hệ quả lâm sàng là kéo dài thời gian đông máu (tăng INR) dẫn đến nguy cơ chảy máu nghiêm trọng, đòi hỏi phải theo dõi sát đông máu và chỉnh liều warfarin khi bắt buộc phối hợp.",
+    "distractorExplanations": [
+      "Metronidazol làm tăng mạnh tác dụng chống đông của warfarin (chủ yếu do ức chế chuyển hóa warfarin tại gan), đồng thời bản thân metronidazol cũng có thể gây rối loạn đông máu. Hệ quả lâm sàng là kéo dài thời gian đông máu (tăng INR) dẫn đến nguy cơ chảy máu nghiêm trọng, đòi hỏi phải theo dõi sát đông máu và chỉnh liều warfarin khi bắt buộc phối hợp.",
+      "Huyết khối chỉ xảy ra khi warfarin bị giảm tác dụng bởi thuốc cảm ứng enzym gan như rifampicin hoặc phenobarbital, trái ngược với tương tác của metronidazol.",
+      "Metronidazol không gây cảm ứng enzym gan; trái lại các thuốc cảm ứng enzym mới làm giảm tác dụng của metronidazol.",
+      "Co giật ở BN dùng metronidazol là độc tính thần kinh trung ương trực tiếp của metronidazol liều cao, không phải do warfarin tích lũy trong não."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc diệt amip và Trichomonas vaginalis, Metronidazol"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Thông hiểu",
+    "question": "Dẫn xuất 5-nitroimidazol thế hệ 2 trị amip ruột ở người lớn chỉ cần liều duy nhất 2 g:",
+    "options": [
+      "Tinidazol",
+      "Secnidazol",
+      "Ornidazol",
+      "Metronidazol"
+    ],
+    "correct": 1,
+    "explanation": "Secnidazol (Flagentyl) thuộc dẫn xuất 5-nitroimidazol thế hệ 2, có thời gian bán thải dài hơn, dung nạp tốt hơn và hiệu lực mạnh hơn metronidazol nên rút ngắn đáng kể thời gian điều trị. Theo giáo trình, ở người lớn trị amip ruột secnidazol chỉ cần dùng liều duy nhất 2 g (còn với amip gan dùng 1,5 g/ngày trong 5 ngày).",
+    "distractorExplanations": [
+      "Tinidazol thuộc thế hệ 2 nhưng theo giáo trình trị amip ruột và amip gan dùng 2 g/ngày (nhiều ngày), còn liều duy nhất 2 g áp dụng cho Trichomonas và dự phòng phẫu thuật.",
+      "Secnidazol (Flagentyl) thuộc dẫn xuất 5-nitroimidazol thế hệ 2, có thời gian bán thải dài hơn, dung nạp tốt hơn và hiệu lực mạnh hơn metronidazol nên rút ngắn đáng kể thời gian điều trị. Theo giáo trình, ở người lớn trị amip ruột secnidazol chỉ cần dùng liều duy nhất 2 g (còn với amip gan dùng 1,5 g/ngày trong 5 ngày).",
+      "Ornidazol thuộc thế hệ 2 nhưng phác đồ trị amip ruột và amip gan phải dùng kéo dài 3–5 ngày chứ không dùng liều duy nhất 2 g.",
+      "Metronidazol là dẫn xuất thế hệ 1 có t1/2 ngắn hơn (~8 giờ), trị amip ruột cấp phải uống 500–750 mg/lần x 2–3 lần/24 giờ trong 5–10 ngày."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc diệt amip và Trichomonas vaginalis, Dẫn xuất của metronidazol"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Thông hiểu",
+    "question": "Đặc điểm dược động học của metronidazol đều đúng, TRỪ:",
+    "options": [
+      "Hấp thu nhanh, hoàn toàn qua đường uống",
+      "Qua được dịch não tủy và sữa mẹ",
+      "Gắn mạnh protein huyết tương trên 85%",
+      "Chất chuyển hóa ở gan còn hoạt tính"
+    ],
+    "correct": 2,
+    "explanation": "Metronidazol chỉ liên kết với protein huyết tương rất thấp, khoảng 10–20% (nhờ đó khuếch tán rộng rãi vào hầu hết các mô và dịch cơ thể như nước bọt, dịch âm đạo, tinh dịch, sữa mẹ và dịch não tủy). Mức gắn protein huyết tương cao 80–85% thực chất là đặc điểm của thuốc trị sán praziquantel. Mẹo nhớ: gắn protein thấp → thấm sâu vào não và sữa.",
+    "distractorExplanations": [
+      "Đúng: metronidazol hấp thu nhanh và hoàn toàn qua đường tiêu hóa, sau khi uống 500 mg 1 giờ đạt Cmax khoảng 10 µg/mL.",
+      "Đúng: nhờ gắn protein huyết tương thấp, metronidazol xâm nhập tốt vào dịch não tủy (dùng được trong nhiễm khuẩn kỵ khí TKTW) và sữa mẹ (nên CCĐ khi cho con bú).",
+      "Metronidazol chỉ liên kết với protein huyết tương rất thấp, khoảng 10–20% (nhờ đó khuếch tán rộng rãi vào hầu hết các mô và dịch cơ thể như nước bọt, dịch âm đạo, tinh dịch, sữa mẹ và dịch não tủy). Mức gắn protein huyết tương cao 80–85% thực chất là đặc điểm của thuốc trị sán praziquantel. Mẹo nhớ: gắn protein thấp → thấm sâu vào não và sữa.",
+      "Đúng: khoảng 50% metronidazol được chuyển hóa ở gan bằng phản ứng oxy hóa tạo chất chuyển hóa vẫn còn hoạt tính kháng khuẩn và diệt đơn bào."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc diệt amip và Trichomonas vaginalis, Metronidazol"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Nhận biết",
+    "question": "Dẫn xuất tổng hợp diệt amip mô, tiêm tĩnh mạch gây độc tim nên thường tiêm bắp sâu, t1/2 khoảng 2 ngày:",
+    "options": [
+      "Emetin",
+      "Chloroquin",
+      "Tinidazol",
+      "Dehydroemetin"
+    ],
+    "correct": 3,
+    "explanation": "Dehydroemetin là dẫn xuất tổng hợp có cơ chế ức chế tổng hợp protein của amip tương tự emetin nhưng thời gian bán thải ngắn hơn (khoảng 2 ngày) và ít độc hơn. Vì kích ứng mạnh đường tiêu hóa nên đường uống chỉ dùng viên bao; tiêm tĩnh mạch gây độc tính nặng trên tim (loạn nhịp, suy tim) nên đường tiêm thường chọn tiêm bắp sâu.",
+    "distractorExplanations": [
+      "Emetin là alkaloid tự nhiên từ cây ipeca chứ không phải dẫn xuất tổng hợp, có thời gian bán thải dài hơn và độc tính trên tim cao hơn dehydroemetin.",
+      "Chloroquin là thuốc chống sốt rét dùng đường uống tập trung ở gan trị amip gan, không phải dẫn xuất tổng hợp tiêm bắp sâu có t1/2 2 ngày.",
+      "Tinidazol là dẫn xuất 5-nitroimidazol thế hệ 2 dùng đường uống, ít độc trên tim mạch hơn hẳn nhóm emetin.",
+      "Dehydroemetin là dẫn xuất tổng hợp có cơ chế ức chế tổng hợp protein của amip tương tự emetin nhưng thời gian bán thải ngắn hơn (khoảng 2 ngày) và ít độc hơn. Vì kích ứng mạnh đường tiêu hóa nên đường uống chỉ dùng viên bao; tiêm tĩnh mạch gây độc tính nặng trên tim (loạn nhịp, suy tim) nên đường tiêm thường chọn tiêm bắp sâu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc diệt amip và Trichomonas vaginalis, Dehydroemetin"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Vận dụng",
+    "question": "Để hạn chế độc tính thần kinh cơ của dehydroemetin, giáo trình khuyến cáo dùng kèm:",
+    "options": [
+      "Vitamin B1 và strychnin",
+      "Vitamin B6 và diazepam",
+      "Vitamin K và calci gluconat",
+      "Dexamethason và kháng H1"
+    ],
+    "correct": 0,
+    "explanation": "Ngoài độc tính trên tim mạch và tiêu hóa, dehydroemetin gây độc thần kinh cơ với biểu hiện yếu cơ, mỏi cơ, run (nhất là cơ chi và cổ) và chống chỉ định ở người viêm đa dây thần kinh. Để hạn chế các tác dụng không mong muốn này, giáo trình khuyến cáo phối hợp dùng kèm vitamin B1 (hỗ trợ dẫn truyền thần kinh) và strychnin (kích thích phản xạ tủy, tăng trương lực cơ).",
+    "distractorExplanations": [
+      "Ngoài độc tính trên tim mạch và tiêu hóa, dehydroemetin gây độc thần kinh cơ với biểu hiện yếu cơ, mỏi cơ, run (nhất là cơ chi và cổ) và chống chỉ định ở người viêm đa dây thần kinh. Để hạn chế các tác dụng không mong muốn này, giáo trình khuyến cáo phối hợp dùng kèm vitamin B1 (hỗ trợ dẫn truyền thần kinh) và strychnin (kích thích phản xạ tủy, tăng trương lực cơ).",
+      "Vitamin B6 dùng dự phòng viêm dây thần kinh ngoại biên do isoniazid, còn diazepam gây giãn cơ nên càng làm nặng tình trạng yếu cơ do dehydroemetin.",
+      "Vitamin K dùng xử trí chảy máu do thuốc kháng vitamin K, còn calci gluconat bảo vệ màng cơ tim khi tăng kali máu, không dùng ngừa độc tính dehydroemetin.",
+      "Dexamethason và thuốc kháng histamin H1 được dùng dự phòng phản ứng dị ứng do xác ký sinh trùng khi điều trị bằng diethylcarbamazin hoặc praziquantel."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc diệt amip và Trichomonas vaginalis, Dehydroemetin"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Vận dụng",
+    "question": "BN áp xe gan do amip nhưng mẫn cảm nặng với 5-nitroimidazol; phác đồ thay thế phù hợp:",
+    "options": [
+      "Diloxanid phối hợp paromomycin",
+      "Dehydroemetin phối hợp chloroquin",
+      "Iodoquinol phối hợp erythromycin",
+      "Mebendazol phối hợp praziquantel"
+    ],
+    "correct": 1,
+    "explanation": "Dehydroemetin diệt mạnh amip thể hoạt động ở mô nhưng không nên dùng đơn độc kéo dài vì độc tính cao trên tim và thần kinh cơ. Khi BN áp xe gan amip không dùng được nhóm 5-nitroimidazol, giáo trình chỉ định phối hợp dehydroemetin với chloroquin (thuốc tập trung nồng độ rất cao tại nhu mô gan) để tăng hiệu lực diệt amip mô, sau đó nối tiếp thuốc diệt thể kén.",
+    "distractorExplanations": [
+      "Cả diloxanid và paromomycin đều chỉ diệt amip trong lòng ruột (thể kén), không thấm tới nhu mô gan nên không thể điều trị áp xe gan amip.",
+      "Dehydroemetin diệt mạnh amip thể hoạt động ở mô nhưng không nên dùng đơn độc kéo dài vì độc tính cao trên tim và thần kinh cơ. Khi BN áp xe gan amip không dùng được nhóm 5-nitroimidazol, giáo trình chỉ định phối hợp dehydroemetin với chloroquin (thuốc tập trung nồng độ rất cao tại nhu mô gan) để tăng hiệu lực diệt amip mô, sau đó nối tiếp thuốc diệt thể kén.",
+      "Iodoquinol và erythromycin thuộc nhóm diệt amip trong lòng ruột, không đủ hoạt tính trên thể hoạt động gây áp xe tại gan.",
+      "Mebendazol là thuốc trị giun và praziquantel là thuốc trị sán, cả hai đều không có tác dụng trên đơn bào Entamoeba histolytica."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc diệt amip và Trichomonas vaginalis, Dehydroemetin"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Thông hiểu",
+    "question": "Sau khi uống vào ruột, muối diloxanid furoat trải qua quá trình nào trước khi hấp thu vào máu?",
+    "options": [
+      "Liên hợp acid glucuronic tại niêm mạc ruột",
+      "Khử nhóm nitro tạo gốc tự do diệt kén",
+      "Thủy phân tạo dạng base và acid furoic",
+      "Oxy hóa tạo chất chuyển hóa còn hoạt tính"
+    ],
+    "correct": 2,
+    "explanation": "Diloxanid thường được bào chế dưới dạng este là muối diloxanid furoat ít tan để giữ tác dụng tại chỗ trong lòng ruột. Sau khi uống vào ruột, thuốc bị thủy phân tạo thành diloxanid base và acid furoic; chỉ có phần diloxanid base được hấp thu vào máu rồi thải trừ qua nước tiểu trong vòng 48 giờ, còn thuốc phát huy tác dụng diệt amip lòng ruột và thể kén ngay tại đại tràng.",
+    "distractorExplanations": [
+      "Liên hợp acid glucuronic là phản ứng chuyển hóa pha II xảy ra chủ yếu ở gan trước khi thải trừ, không phải bước biến đổi của diloxanid furoat trong lòng ruột.",
+      "Khử nhóm nitro bởi ferredoxin tạo gốc tự do phá hủy ADN là cơ chế tác dụng của nhóm 5-nitroimidazol (như metronidazol), không phải của diloxanid.",
+      "Diloxanid thường được bào chế dưới dạng este là muối diloxanid furoat ít tan để giữ tác dụng tại chỗ trong lòng ruột. Sau khi uống vào ruột, thuốc bị thủy phân tạo thành diloxanid base và acid furoic; chỉ có phần diloxanid base được hấp thu vào máu rồi thải trừ qua nước tiểu trong vòng 48 giờ, còn thuốc phát huy tác dụng diệt amip lòng ruột và thể kén ngay tại đại tràng.",
+      "Oxy hóa ở gan tạo chất chuyển hóa còn hoạt tính là đặc điểm chuyển hóa của metronidazol, không phải biến đổi của diloxanid furoat ở ruột."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc diệt amip và Trichomonas vaginalis, Diloxanid"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Vận dụng",
+    "question": "BN nữ viêm âm đạo do Trichomonas vaginalis điều trị metronidazol nhiều đợt vẫn tái phát; nguyên nhân dễ bị bỏ sót:",
+    "options": [
+      "Không dùng kèm diloxanid để diệt thể kén",
+      "Không uống thuốc tẩy muối sau dùng thuốc",
+      "Không phối hợp chloroquin diệt mầm ở gan",
+      "Không điều trị đồng thời cho bạn tình nam"
+    ],
+    "correct": 3,
+    "explanation": "Trichomonas vaginalis cư trú ở âm đạo phụ nữ và tuyến tiền liệt nam giới. Nam giới bị nhiễm thường hoàn toàn không có triệu chứng lâm sàng nhưng lại là ổ chứa và nguồn lây ngược lại cho bạn tình nữ, khiến bệnh dai dẳng, khó chữa và tái phát nhiều lần. Do đó nguyên tắc bắt buộc khi dùng metronidazol trị Trichomonas là điều trị đồng thời cho cả bạn tình.",
+    "distractorExplanations": [
+      "Diloxanid dùng diệt thể kén của amip Entamoeba histolytica trong lòng đại tràng; Trichomonas vaginalis không có thể kén và không sống ở đại tràng.",
+      "Thuốc tẩy muối magnesi sulfat dùng sau niclosamid hoặc quinacrin để tống đốt và trứng sán dây ra khỏi ruột, không liên quan đến viêm âm đạo do trùng roi.",
+      "Chloroquin phối hợp điều trị áp xe gan do amip hoặc sán lá gan, không có tác dụng trên Trichomonas vaginalis.",
+      "Trichomonas vaginalis cư trú ở âm đạo phụ nữ và tuyến tiền liệt nam giới. Nam giới bị nhiễm thường hoàn toàn không có triệu chứng lâm sàng nhưng lại là ổ chứa và nguồn lây ngược lại cho bạn tình nữ, khiến bệnh dai dẳng, khó chữa và tái phát nhiều lần. Do đó nguyên tắc bắt buộc khi dùng metronidazol trị Trichomonas là điều trị đồng thời cho cả bạn tình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc diệt amip và Trichomonas vaginalis, Đại cương & Metronidazol"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Thông hiểu",
+    "question": "Về phổ tác dụng và đặc tính của mebendazol, phát biểu SAI là:",
+    "options": [
+      "Hiệu quả trị giun móc cao hơn giun đũa",
+      "Diệt được cả trứng giun và giun trưởng thành",
+      "Chủ yếu thải trừ qua phân từ 90 đến 95%",
+      "Không ảnh hưởng chuyển hóa glucose ở người"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình, mebendazol có phổ chống giun rộng nhưng mức độ nhạy cảm không đồng đều giữa các loài: hiệu quả điều trị với giun đũa, giun kim, giun tóc đạt tới 90–100%, trong khi với giun móc chỉ đạt khoảng 70%. Vì vậy phát biểu hiệu quả trên giun móc cao hơn giun đũa là ngược với thực tế lâm sàng và giáo trình.",
+    "distractorExplanations": [
+      "Theo giáo trình, mebendazol có phổ chống giun rộng nhưng mức độ nhạy cảm không đồng đều giữa các loài: hiệu quả điều trị với giun đũa, giun kim, giun tóc đạt tới 90–100%, trong khi với giun móc chỉ đạt khoảng 70%. Vì vậy phát biểu hiệu quả trên giun móc cao hơn giun đũa là ngược với thực tế lâm sàng và giáo trình.",
+      "Đúng: mebendazol tiêu diệt được cả trứng giun lẫn giun trưởng thành nhờ ức chế tổng hợp vi ống (ức chế sinh sản) và cạn kiệt dự trữ glycogen.",
+      "Đúng: mebendazol có sinh khả dụng đường uống thấp (~20%) và thải trừ chủ yếu qua phân tới 90–95%, chỉ một lượng nhỏ thải qua nước tiểu.",
+      "Đúng: mebendazol ức chế không hồi phục hấp thu glucose ở giun nhưng không ảnh hưởng chuyển hóa glucose ở người nên dung nạp tốt và ít độc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Mebendazol"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Vận dụng",
+    "question": "BN bị ấu trùng giun di chuyển dưới da kèm phản ứng viêm; dẫn xuất benzimidazol có thể uống kết hợp đắp tại chỗ:",
+    "options": [
+      "Albendazol",
+      "Thiabendazol",
+      "Mebendazol",
+      "Flubendazol"
+    ],
+    "correct": 1,
+    "explanation": "Thiabendazol (Mintezol) là dẫn xuất benzimidazol có phổ tác dụng tương tự mebendazol nhưng nổi bật ở hai điểm: diệt tốt giun lươn cùng ấu trùng giun di chuyển dưới da (phác đồ 25 mg/kg x 2 lần/24 giờ x 2 ngày, kết hợp đắp tại chỗ) và giúp làm giảm các triệu chứng viêm do ký sinh trùng gây ra. Thuốc nên uống sau bữa ăn để giảm tác dụng không mong muốn.",
+    "distractorExplanations": [
+      "Albendazol cũng có tác dụng trên ấu trùng di chuyển dưới da nhưng chỉ dùng đường uống, không có đặc điểm kết hợp đắp tại chỗ và giảm phản ứng viêm đặc trưng như thiabendazol.",
+      "Thiabendazol (Mintezol) là dẫn xuất benzimidazol có phổ tác dụng tương tự mebendazol nhưng nổi bật ở hai điểm: diệt tốt giun lươn cùng ấu trùng giun di chuyển dưới da (phác đồ 25 mg/kg x 2 lần/24 giờ x 2 ngày, kết hợp đắp tại chỗ) và giúp làm giảm các triệu chứng viêm do ký sinh trùng gây ra. Thuốc nên uống sau bữa ăn để giảm tác dụng không mong muốn.",
+      "Mebendazol hấp thu kém, chủ yếu trị giun đường ruột (đũa, kim, tóc, móc), không phải thuốc lựa chọn để uống kèm đắp tại chỗ trị ấu trùng dưới da.",
+      "Flubendazol là dẫn xuất cùng nhóm benzimidazol nhưng chỉ được liệt kê cùng họ trong giáo trình, không chỉ định đắp tại chỗ trị ấu trùng dưới da."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Thiabendazol"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Vận dụng",
+    "question": "Trẻ 4 tuổi nhiễm giun kim, đã uống mebendazol liều duy nhất 100 mg; hướng dẫn tiếp theo đúng nhất:",
+    "options": [
+      "Uống thêm 100 mg mỗi tối trong 3 ngày",
+      "Uống thuốc tẩy muối sau 2 giờ",
+      "Lặp lại liều 100 mg sau 2 tuần",
+      "Chuyển sang ivermectin liều duy nhất"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình, trị giun kim bằng mebendazol dùng liều duy nhất 100 mg/lần và nên lặp lại liều tương tự sau 2 tuần. Cơ sở của phác đồ nhắc lại là trứng giun kim bám ở nếp kẽ hậu môn, quần áo và móng tay rất dễ gây tái nhiễm nội sinh sau khoảng 2 tuần nở thành ấu trùng mới, đồng thời nên điều trị vệ sinh cho cả gia đình.",
+    "distractorExplanations": [
+      "Phác đồ 100 mg x 2 lần/ngày trong 3 ngày (hoặc 500 mg liều duy nhất) áp dụng cho giun đũa, giun tóc và giun móc, không phải phác đồ cho giun kim.",
+      "Mebendazol làm giun cạn năng lượng rồi tống dần qua phân mà không cần dùng thuốc tẩy muối; tẩy muối chỉ bắt buộc sau niclosamid hoặc quinacrin trị sán dây.",
+      "Theo giáo trình, trị giun kim bằng mebendazol dùng liều duy nhất 100 mg/lần và nên lặp lại liều tương tự sau 2 tuần. Cơ sở của phác đồ nhắc lại là trứng giun kim bám ở nếp kẽ hậu môn, quần áo và móng tay rất dễ gây tái nhiễm nội sinh sau khoảng 2 tuần nở thành ấu trùng mới, đồng thời nên điều trị vệ sinh cho cả gia đình.",
+      "Ivermectin chống chỉ định cho trẻ em dưới 5 tuổi theo giáo trình và không phải lựa chọn đầu tay cho nhiễm giun kim thông thường."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Mebendazol"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Thông hiểu",
+    "question": "Các ưu điểm của albendazol so với mebendazol đều đúng, TRỪ:",
+    "options": [
+      "Tác dụng trên giun tóc mạnh hơn",
+      "Tác dụng tốt trên giun xoắn và sán dây",
+      "Tác dụng tốt trên ấu trùng sán ở các mô",
+      "An toàn cho phụ nữ mang thai 3 tháng đầu"
+    ],
+    "correct": 3,
+    "explanation": "Albendazol vượt trội mebendazol về phổ tác dụng (mạnh hơn trên giun tóc, diệt tốt giun xoắn, ấu trùng giun di chuyển dưới da/cơ, ấu trùng sán mô và sán dây các loại). Tuy nhiên, cả hai đều là dẫn xuất benzimidazol có nguy cơ gây quái thai do ức chế trùng hợp vi ống nên đều chống chỉ định cho phụ nữ mang thai (đặc biệt 3 tháng đầu).",
+    "distractorExplanations": [
+      "Đúng: giáo trình nêu rõ ưu điểm đầu tiên của albendazol là có tác dụng trên giun tóc mạnh hơn mebendazol.",
+      "Đúng: ngoài trị giun đường ruột, albendazol còn tác dụng tốt trên giun xoắn và sán dây các loại (sán bò, sán lợn).",
+      "Đúng: nhờ hấp thu tốt hơn khi uống cùng bữa ăn béo, albendazol diệt hiệu quả nang sán và ấu trùng sán ở mô (kể cả ấu trùng sán thần kinh).",
+      "Albendazol vượt trội mebendazol về phổ tác dụng (mạnh hơn trên giun tóc, diệt tốt giun xoắn, ấu trùng giun di chuyển dưới da/cơ, ấu trùng sán mô và sán dây các loại). Tuy nhiên, cả hai đều là dẫn xuất benzimidazol có nguy cơ gây quái thai do ức chế trùng hợp vi ống nên đều chống chỉ định cho phụ nữ mang thai (đặc biệt 3 tháng đầu)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Albendazol"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Vận dụng",
+    "question": "BN nhiễm giun tóc đơn thuần, thuốc tẩy giun KHÔNG có hiệu lực điều trị:",
+    "options": [
+      "Pyrantel",
+      "Mebendazol",
+      "Albendazol",
+      "Thiabendazol"
+    ],
+    "correct": 0,
+    "explanation": "Pyrantel là thuốc tẩy giun phổ rộng có hiệu quả trên 90% đối với giun đũa, giun kim, giun móc và giun xoắn, nhưng hoàn toàn KHÔNG có tác dụng trên giun tóc (Trichuris trichiura) cũng như các ấu trùng giun di chuyển dưới da và ở mô. Do đó khi xét nghiệm phân thấy nhiễm giun tóc, phải chọn nhóm benzimidazol (mebendazol hoặc albendazol).",
+    "distractorExplanations": [
+      "Pyrantel là thuốc tẩy giun phổ rộng có hiệu quả trên 90% đối với giun đũa, giun kim, giun móc và giun xoắn, nhưng hoàn toàn KHÔNG có tác dụng trên giun tóc (Trichuris trichiura) cũng như các ấu trùng giun di chuyển dưới da và ở mô. Do đó khi xét nghiệm phân thấy nhiễm giun tóc, phải chọn nhóm benzimidazol (mebendazol hoặc albendazol).",
+      "Mebendazol có hiệu quả rất cao (90–100%) trên giun đũa, giun kim và giun tóc nên hoàn toàn thích hợp cho bệnh nhân này.",
+      "Albendazol thậm chí có tác dụng trên giun tóc mạnh hơn cả mebendazol, là lựa chọn hàng đầu khi nhiễm giun tóc.",
+      "Thiabendazol thuộc nhóm benzimidazol có phổ chống giun đường ruột tương tự mebendazol, vẫn có hoạt tính trên giun tóc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Pyrantel"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Nhận biết",
+    "question": "Thuốc trị giun đũa, giun kim còn làm giảm acid uric huyết nên từng được dùng điều trị bệnh gút:",
+    "options": [
+      "Pyrantel",
+      "Piperazin",
+      "Mebendazol",
+      "Ivermectin"
+    ],
+    "correct": 1,
+    "explanation": "Piperazin là thuốc tẩy giun phổ hẹp chủ yếu tác dụng trên giun đũa và giun kim (tỉ lệ diệt >90%) theo cơ chế liệt giun kiểu cura chống khử cực. Ngoài tác dụng chống giun, giáo trình ghi nhận một đặc tính riêng biệt của piperazin là làm giảm nồng độ acid uric trong máu, nên thuốc còn được dùng trong điều trị bệnh gút.",
+    "distractorExplanations": [
+      "Pyrantel chỉ dùng tẩy giun đường ruột (đũa, kim, móc, xoắn) do hầu như không hấp thu qua tiêu hóa, không có tác dụng hạ acid uric huyết.",
+      "Piperazin là thuốc tẩy giun phổ hẹp chủ yếu tác dụng trên giun đũa và giun kim (tỉ lệ diệt >90%) theo cơ chế liệt giun kiểu cura chống khử cực. Ngoài tác dụng chống giun, giáo trình ghi nhận một đặc tính riêng biệt của piperazin là làm giảm nồng độ acid uric trong máu, nên thuốc còn được dùng trong điều trị bệnh gút.",
+      "Mebendazol ức chế tổng hợp vi ống và hấp thu glucose của giun, không có tác dụng làm giảm acid uric huyết hay điều trị bệnh gút.",
+      "Ivermectin tác dụng chủ yếu trên ấu trùng giun chỉ Onchocerca volvulus và một số giun tròn, không có chỉ định điều trị bệnh gút."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Piperazin"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Vận dụng cao",
+    "question": "Hai thuốc tẩy giun đối lập cơ chế tại khớp nối thần kinh – cơ (gây khử cực lâu bền so với chống khử cực) lần lượt là:",
+    "options": [
+      "Piperazin và pyrantel",
+      "Mebendazol và albendazol",
+      "Pyrantel và piperazin",
+      "Ivermectin và suramin"
+    ],
+    "correct": 2,
+    "explanation": "Pyrantel phong bế thần kinh cơ theo kiểu cura gây khử cực lâu bền làm cơ giun co cứng rồi bất động; ngược lại, piperazin làm giảm đáp ứng với acetylcholin và ngăn thấm ion qua màng theo kiểu cura chống khử cực gây liệt mềm cơ giun. Vì hai cơ chế này đối kháng trực tiếp tại bản vận động cơ giun nên không được phối hợp pyrantel với piperazin. Mẹo nhớ: Pyrantel cứng (khử cực), Piperazin mềm (chống khử cực).",
+    "distractorExplanations": [
+      "Thứ tự bị đảo ngược: piperazin gây liệt mềm kiểu cura chống khử cực, còn pyrantel mới gây liệt cứng kiểu cura khử cực lâu bền.",
+      "Cả mebendazol và albendazol đều cùng nhóm benzimidazol, tác động bằng cơ chế ức chế vi ống và hấp thu glucose, không tác động kiểu cura trên thần kinh cơ.",
+      "Pyrantel phong bế thần kinh cơ theo kiểu cura gây khử cực lâu bền làm cơ giun co cứng rồi bất động; ngược lại, piperazin làm giảm đáp ứng với acetylcholin và ngăn thấm ion qua màng theo kiểu cura chống khử cực gây liệt mềm cơ giun. Vì hai cơ chế này đối kháng trực tiếp tại bản vận động cơ giun nên không được phối hợp pyrantel với piperazin. Mẹo nhớ: Pyrantel cứng (khử cực), Piperazin mềm (chống khử cực).",
+      "Ivermectin làm liệt giun qua kích thích GABA/kênh Cl-, còn suramin trị giun chỉ không thuộc cặp đối lập khử cực – chống khử cực."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Pyrantel & Piperazin"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Vận dụng cao",
+    "question": "Thời gian bán thải của diethylcarbamazin kéo dài rõ rệt (đến 10 giờ) khi gặp điều kiện:",
+    "options": [
+      "pH nước tiểu acid",
+      "Uống cùng bữa ăn béo",
+      "Phối hợp với corticoid",
+      "pH nước tiểu kiềm"
+    ],
+    "correct": 3,
+    "explanation": "Diethylcarbamazin là dẫn xuất piperazin có tính base yếu, thải trừ chủ yếu qua nước tiểu với t1/2 dao động 2–10 giờ tùy thuộc pH nước tiểu. Khi pH nước tiểu kiềm, thuốc tồn tại chủ yếu ở dạng không ion hóa nên tăng tái hấp thu thụ động qua ống thận, làm chậm thải trừ và kéo dài t1/2; ngược lại nước tiểu acid làm tăng ion hóa nên thải nhanh hơn.",
+    "distractorExplanations": [
+      "Trong nước tiểu acid, diethylcarbamazin (base yếu) bị ion hóa mạnh nên khó tái hấp thu ở ống thận và thải trừ nhanh, làm rút ngắn t1/2 xuống khoảng 2 giờ.",
+      "Bữa ăn giàu chất béo làm tăng hấp thu đường uống của nhóm benzimidazol (mebendazol, albendazol), không phải yếu tố làm chậm thải trừ diethylcarbamazin.",
+      "Corticoid được dùng trước để giảm phản ứng dị ứng do xác giun chỉ phân hủy, không làm thay đổi pH nước tiểu để kéo dài t1/2 của thuốc.",
+      "Diethylcarbamazin là dẫn xuất piperazin có tính base yếu, thải trừ chủ yếu qua nước tiểu với t1/2 dao động 2–10 giờ tùy thuộc pH nước tiểu. Khi pH nước tiểu kiềm, thuốc tồn tại chủ yếu ở dạng không ion hóa nên tăng tái hấp thu thụ động qua ống thận, làm chậm thải trừ và kéo dài t1/2; ngược lại nước tiểu acid làm tăng ion hóa nên thải nhanh hơn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Diethylcarbamazin"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Vận dụng",
+    "question": "BN nhiễm giun chỉ Onchocerca volvulus dùng diethylcarbamazin; để dự phòng phản ứng dị ứng do xác giun, nên dùng trước:",
+    "options": [
+      "Corticoid hoặc kháng histamin H1",
+      "Vitamin B1 hoặc strychnin",
+      "Thuốc tẩy muối magnesi sulfat",
+      "Kháng sinh aminoglycosid uống"
+    ],
+    "correct": 0,
+    "explanation": "Diethylcarbamazin làm bộc lộ bề mặt phôi giun chỉ để kháng thể vật chủ tiêu diệt và làm tăng phản ứng viêm – miễn dịch; xác ấu trùng phân hủy giải phóng kháng nguyên gây phù, ngứa, sốt, tổn thương thị giác. Do đó giáo trình khuyến cáo khởi đầu liều thấp tăng dần và dùng trước corticoid hoặc thuốc kháng histamin H1 để dự phòng phản ứng dị ứng nặng này.",
+    "distractorExplanations": [
+      "Diethylcarbamazin làm bộc lộ bề mặt phôi giun chỉ để kháng thể vật chủ tiêu diệt và làm tăng phản ứng viêm – miễn dịch; xác ấu trùng phân hủy giải phóng kháng nguyên gây phù, ngứa, sốt, tổn thương thị giác. Do đó giáo trình khuyến cáo khởi đầu liều thấp tăng dần và dùng trước corticoid hoặc thuốc kháng histamin H1 để dự phòng phản ứng dị ứng nặng này.",
+      "Vitamin B1 và strychnin là bộ đôi dùng kèm dehydroemetin nhằm hạn chế độc tính thần kinh cơ, không dự phòng phản ứng miễn dịch do xác giun chỉ.",
+      "Magnesi sulfat là thuốc tẩy muối dùng sau niclosamid hoặc quinacrin để tống đốt và trứng sán trong lòng ruột, không tác dụng trên giun chỉ ở mô.",
+      "Kháng sinh aminoglycosid đường uống (paromomycin) chỉ diệt thể kén amip tại chỗ trong lòng ruột, không ức chế phản ứng dị ứng toàn thân."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Diethylcarbamazin"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Nhận biết",
+    "question": "Thuốc diệt được cả ấu trùng lẫn giun chỉ trưởng thành, độc tính cao trên gan và thận nên chỉ tiêm tĩnh mạch dưới giám sát chặt:",
+    "options": [
+      "Ivermectin",
+      "Suramin",
+      "Diethylcarbamazin",
+      "Thiabendazol"
+    ],
+    "correct": 1,
+    "explanation": "Khác với diethylcarbamazin và ivermectin vốn chỉ diệt mạnh ấu trùng mà ít tác dụng trên giun chỉ Onchocerca volvulus trưởng thành, suramin diệt được cả ấu trùng lẫn giun chỉ trưởng thành nên thường được phối hợp để điều trị triệt để. Tuy nhiên, suramin gây độc tính rất cao trên gan và thận nên chỉ tiêm tĩnh mạch với liều tăng dần (0,2 đến 1 g/24 giờ) dưới sự giám sát chặt của thầy thuốc.",
+    "distractorExplanations": [
+      "Ivermectin dùng đường uống (1–2 lần/năm), tương đối an toàn nhưng ít có tác dụng trên giun chỉ trưởng thành.",
+      "Khác với diethylcarbamazin và ivermectin vốn chỉ diệt mạnh ấu trùng mà ít tác dụng trên giun chỉ Onchocerca volvulus trưởng thành, suramin diệt được cả ấu trùng lẫn giun chỉ trưởng thành nên thường được phối hợp để điều trị triệt để. Tuy nhiên, suramin gây độc tính rất cao trên gan và thận nên chỉ tiêm tĩnh mạch với liều tăng dần (0,2 đến 1 g/24 giờ) dưới sự giám sát chặt của thầy thuốc.",
+      "Diethylcarbamazin dùng đường uống, ít tác dụng trên giun chỉ Onchocerca volvulus trưởng thành nằm ở các hạch nhỏ nên cần phối hợp với suramin.",
+      "Thiabendazol là dẫn xuất benzimidazol uống trị giun lươn và ấu trùng di chuyển dưới da, không phải thuốc tiêm tĩnh mạch diệt giun chỉ trưởng thành."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Suramin"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Nhận biết",
+    "question": "Thuốc phân lập từ Streptomyces avermitilis, chủ yếu trị ấu trùng giun chỉ dưới da, chống chỉ định trẻ dưới 5 tuổi:",
+    "options": [
+      "Diethylcarbamazin",
+      "Suramin",
+      "Ivermectin",
+      "Pyrantel"
+    ],
+    "correct": 2,
+    "explanation": "Ivermectin (Mectizan, Stromectol) được phân lập từ nấm Streptomyces avermitilis, có phổ trên nhiều giun tròn nhưng chủ yếu dùng điều trị ấu trùng giun chỉ Onchocerca volvulus di trú dưới da (uống liều duy nhất 2,5–10 mg vào buổi sáng trước khi ăn, 1–2 lần/năm). Theo giáo trình, thuốc không dùng cho trẻ em dưới 5 tuổi và không có tác dụng trên sán.",
+    "distractorExplanations": [
+      "Diethylcarbamazin là dẫn xuất tổng hợp của piperazin, không phân lập từ Streptomyces avermitilis và phải uống nhiều đợt kéo dài nhiều tuần.",
+      "Suramin là thuốc tiêm tĩnh mạch độc tính cao trên gan thận dùng diệt giun chỉ trưởng thành, không phải hoạt chất nguồn gốc từ Streptomyces avermitilis.",
+      "Ivermectin (Mectizan, Stromectol) được phân lập từ nấm Streptomyces avermitilis, có phổ trên nhiều giun tròn nhưng chủ yếu dùng điều trị ấu trùng giun chỉ Onchocerca volvulus di trú dưới da (uống liều duy nhất 2,5–10 mg vào buổi sáng trước khi ăn, 1–2 lần/năm). Theo giáo trình, thuốc không dùng cho trẻ em dưới 5 tuổi và không có tác dụng trên sán.",
+      "Pyrantel là thuốc tổng hợp trị giun đường ruột, không tác dụng trên ấu trùng giun di chuyển dưới da hay giun chỉ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Ivermectin"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Vận dụng cao",
+    "question": "Nhận định SAI về phổ tác dụng của các thuốc điều trị giun chỉ:",
+    "options": [
+      "Diethylcarbamazin ít tác dụng trên O. volvulus trưởng thành",
+      "Ivermectin không có tác dụng trên các loài sán",
+      "Suramin diệt được cả ấu trùng và giun chỉ trưởng thành",
+      "Diethylcarbamazin diệt W. bancrofti trong thể thủy tinh"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình, diethylcarbamazin diệt được giun trưởng thành và ấu trùng của Wuchereria bancrofti, Brugia malayi, Brugia timori và Loa loa, NHƯNG không có tác dụng với Wuchereria bancrofti nằm trong thể thủy tinh. Cần nắm rõ giới hạn mô đích này cùng với hạn chế trên O. volvulus trưởng thành để phối hợp thuốc hợp lý.",
+    "distractorExplanations": [
+      "Đúng: với Onchocerca volvulus, diethylcarbamazin diệt tốt ấu trùng di chuyển dưới da nhưng ít tác dụng trên giun trưởng thành ở các hạch nhỏ.",
+      "Đúng: ivermectin chỉ tác dụng trên các loài giun tròn (đặc biệt ấu trùng giun chỉ dưới da) và hoàn toàn không có tác dụng trên sán.",
+      "Đúng: suramin là thuốc diệt được cả ấu trùng lẫn giun chỉ trưởng thành, thường phối hợp với diethylcarbamazin dù độc tính trên gan thận cao.",
+      "Theo giáo trình, diethylcarbamazin diệt được giun trưởng thành và ấu trùng của Wuchereria bancrofti, Brugia malayi, Brugia timori và Loa loa, NHƯNG không có tác dụng với Wuchereria bancrofti nằm trong thể thủy tinh. Cần nắm rõ giới hạn mô đích này cùng với hạn chế trên O. volvulus trưởng thành để phối hợp thuốc hợp lý."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Thuốc trị giun ngoài ruột"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Thông hiểu",
+    "question": "Thuốc trị sán vốn là thuốc chống sốt rét, diệt được sán cả trong và ngoài ruột nhưng gắn mạnh vào mô làm mô có màu vàng:",
+    "options": [
+      "Quinacrin",
+      "Chloroquin",
+      "Niclosamid",
+      "Praziquantel"
+    ],
+    "correct": 0,
+    "explanation": "Quinacrin ban đầu là thuốc trị sốt rét, nhưng do hiệu lực chống sốt rét kém nên ngày nay chủ yếu dùng điều trị amip và sán, có tác dụng trên cả sán trong ruột lẫn sán ngoài ruột (uống 1 g kèm thuốc tẩy muối, có thể phối hợp niclosamid). Nhược điểm đặc trưng của quinacrin là tồn tại lâu trong cơ thể và gắn mạnh vào mô làm nhuộm vàng da, mô.",
+    "distractorExplanations": [
+      "Quinacrin ban đầu là thuốc trị sốt rét, nhưng do hiệu lực chống sốt rét kém nên ngày nay chủ yếu dùng điều trị amip và sán, có tác dụng trên cả sán trong ruột lẫn sán ngoài ruột (uống 1 g kèm thuốc tẩy muối, có thể phối hợp niclosamid). Nhược điểm đặc trưng của quinacrin là tồn tại lâu trong cơ thể và gắn mạnh vào mô làm nhuộm vàng da, mô.",
+      "Chloroquin cũng là thuốc chống sốt rét nhưng trong trị sán chỉ chủ yếu tác dụng trên sán lá gan (sán ngoài ruột) và không có nhược điểm nhuộm vàng mô đặc trưng như quinacrin.",
+      "Niclosamid không phải thuốc chống sốt rét, hấp thu rất ít nên chỉ diệt sán dây trong lòng ruột và không nhuộm vàng mô.",
+      "Praziquantel là thuốc đặc trị sán phổ rộng, hấp thu nhanh và thải trừ nhanh (t1/2 1–1,5 giờ), không phải thuốc sốt rét và không nhuộm vàng mô."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Quinacrin"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Vận dụng cao",
+    "question": "Hướng dẫn sử dụng thuốc điều trị sán sau đây KHÔNG đúng theo giáo trình:",
+    "options": [
+      "Niclosamid nhai viên thuốc buổi sáng lúc đói",
+      "Praziquantel nhai kỹ viên thuốc lúc đói",
+      "Niclosamid kiêng rượu ít nhất 1 ngày trước và sau uống",
+      "Quinacrin uống kèm thuốc tẩy muối để tống sán"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình, praziquantel phải uống TRONG BỮA ĂN và KHÔNG ĐƯỢC NHAI (vì viên thuốc rất đắng dễ gây nôn ói khi nhai, còn thức ăn giúp tăng hấp thu và giảm kích ứng tiêu hóa). Ngược lại, niclosamid mới cần nhai kỹ viên thuốc vào buổi sáng lúc đói với ít nước để tăng tiếp xúc trực tiếp với đầu và đốt sán trong lòng ruột. Mẹo nhớ: Praziquantel nuốt no, Niclosamid nhai đói.",
+    "distractorExplanations": [
+      "Đúng: niclosamid hấp thu rất ít nên cần nhai viên thuốc lúc đói vào buổi sáng và uống với ít nước để tạo nồng độ cao tại chỗ diệt sán dây.",
+      "Theo giáo trình, praziquantel phải uống TRONG BỮA ĂN và KHÔNG ĐƯỢC NHAI (vì viên thuốc rất đắng dễ gây nôn ói khi nhai, còn thức ăn giúp tăng hấp thu và giảm kích ứng tiêu hóa). Ngược lại, niclosamid mới cần nhai kỹ viên thuốc vào buổi sáng lúc đói với ít nước để tăng tiếp xúc trực tiếp với đầu và đốt sán trong lòng ruột. Mẹo nhớ: Praziquantel nuốt no, Niclosamid nhai đói.",
+      "Đúng: giáo trình lưu ý rõ không uống rượu trong, trước và sau khi uống niclosamid ít nhất 1 ngày để tránh tăng hấp thu và tác dụng phụ.",
+      "Đúng: quinacrin dùng liều 1 g kèm thuốc tẩy muối để tống nhanh xác sán ra ngoài và có thể phối hợp với niclosamid."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Praziquantel, Niclosamid & Quinacrin"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Thông hiểu",
+    "question": "Thuốc điều trị sán dây hấp thu rất ít qua ruột, ức chế tổng hợp ATP ở ty thể và không tác dụng trên ấu trùng sán ở mô:",
+    "options": [
+      "Praziquantel",
+      "Albendazol",
+      "Niclosamid",
+      "Quinacrin"
+    ],
+    "correct": 2,
+    "explanation": "Niclosamid hầu như không hấp thu qua niêm mạc ruột nên chỉ phát huy hiệu quả cao (85–95%) trên các loài sán dây ký sinh trong lòng ruột và không tác dụng với ấu trùng sán ở mô ngoài ruột. Cơ chế tác dụng là đánh vào chuyển hóa năng lượng của sán: ức chế tổng hợp ATP ở ty thể và ức chế hấp thu glucose, làm đầu và đốt sán chết rồi bị tống ra theo phân.",
+    "distractorExplanations": [
+      "Praziquantel hấp thu nhanh và gần hoàn toàn (>80%), diệt được cả ấu trùng lẫn sán trưởng thành ở mô nhờ làm rối loạn tính thấm màng với Ca2+ và tạo không bào vỡ da sán.",
+      "Albendazol hấp thu tốt khi uống cùng bữa ăn béo, ức chế trùng hợp vi ống nên có tác dụng tốt trên nang sán và ấu trùng sán ở mô.",
+      "Niclosamid hầu như không hấp thu qua niêm mạc ruột nên chỉ phát huy hiệu quả cao (85–95%) trên các loài sán dây ký sinh trong lòng ruột và không tác dụng với ấu trùng sán ở mô ngoài ruột. Cơ chế tác dụng là đánh vào chuyển hóa năng lượng của sán: ức chế tổng hợp ATP ở ty thể và ức chế hấp thu glucose, làm đầu và đốt sán chết rồi bị tống ra theo phân.",
+      "Quinacrin tác dụng trên sán cả trong và ngoài ruột, tích lũy lâu trong các mô gây vàng mô chứ không phải thuốc hấp thu rất ít chỉ tác dụng trong lòng ruột."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Niclosamid"
+  },
+  {
+    "chapter": "Thuốc chống giun sán, amibe",
+    "level": "Vận dụng cao",
+    "question": "Trẻ 3 tuổi nặng 14 kg nhiễm sán dây bò trong lòng ruột; thuốc lựa chọn phù hợp nhất theo giáo trình:",
+    "options": [
+      "Praziquantel",
+      "Mebendazol",
+      "Ivermectin",
+      "Niclosamid"
+    ],
+    "correct": 3,
+    "explanation": "Ở trẻ 3 tuổi (14 kg) nhiễm sán dây bò trong ruột, praziquantel tuy hiệu quả trên sán dây nhưng bị chống chỉ định cho trẻ em dưới 4 tuổi theo giáo trình. Trong khi đó, niclosamid diệt sán dây trong lòng ruột rất hiệu quả (85–95%), hấp thu rất ít nên an toàn và có liều rõ ràng cho trẻ 11–34 kg (uống liều duy nhất 1 g). Mẹo nhớ mốc tuổi CCĐ giáo trình: Mebendazol <2t, Praziquantel <4t, Ivermectin <5t.",
+    "distractorExplanations": [
+      "Praziquantel tuy diệt tốt sán dây nhưng theo giáo trình chống chỉ định cho trẻ em dưới 4 tuổi, phụ nữ mang thai và đang cho con bú.",
+      "Mebendazol là thuốc trị giun tròn (đũa, kim, tóc, móc), chỉ dùng liều cao kéo dài cho nang sán chứ không phải lựa chọn điều trị sán dây bò ở ruột.",
+      "Ivermectin hoàn toàn không có tác dụng trên các loài sán, đồng thời cũng chống chỉ định cho trẻ em dưới 5 tuổi theo giáo trình.",
+      "Ở trẻ 3 tuổi (14 kg) nhiễm sán dây bò trong ruột, praziquantel tuy hiệu quả trên sán dây nhưng bị chống chỉ định cho trẻ em dưới 4 tuổi theo giáo trình. Trong khi đó, niclosamid diệt sán dây trong lòng ruột rất hiệu quả (85–95%), hấp thu rất ít nên an toàn và có liều rõ ràng cho trẻ 11–34 kg (uống liều duy nhất 1 g). Mẹo nhớ mốc tuổi CCĐ giáo trình: Mebendazol <2t, Praziquantel <4t, Ivermectin <5t."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị giun sán, Praziquantel & Niclosamid"
+  }
+]

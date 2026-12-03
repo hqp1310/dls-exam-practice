@@ -1,0 +1,536 @@
+
+===== [PDF trang 111 ≈ sách trang 113] =====
+C h ư ơ n g 5
+THUỐC TÁC DỤNG TRÊN QUÁ TRÌNH ĐÔNG MÁU
+VÀ TIÊU FIBRIN
+MỤC TIÊU
+1. Trình bày được đặc điểm dược động học, tác dụng, cơ chế tác d ụ n g c h ỉ định, tác
+dụng không mong muốn, chôhg chỉ định của vitamin K.
+2. Trình bày được đặc điểm dược động học, tác dụng, cơ chế tác dụng, chỉ định, tác
+dụng không mong muốn, chống chỉ định của các thuốc chống đông máu được để
+cập đến trong bài.
+3. Trình bày được tác dụng, cơ chế tác dụng, chỉ định, tác dụng không mong muôn
+của các thuốc tiêu fibrin được, đề cập đến trong bài.
+• '■■■■ . . . . . . ’ ’ ;; .
+1. ĐẠI CƯƠNG
+1.1. Cơ ch ê đ ô n g m á u
+Đông máu là trạng th ái tự bảo vệ của cơ thế khi có chảy máu. Sau khi ra
+khỏi lòng mạch 2 - 4 phút, máu đông lại. Đông máu nghĩa là máu chuyển từ
+thê lỏng sang thê đặc nhờ chuyến fibrinogen hoà tan trong huyết tương thành
+fibrin không hoà tan dưối xúc tác của throm bin. Throm bin được th àn h lập từ
+prothrom bin nhồ xúc tác của prothrom binase (hay thrombokinase).
+Thrombokinase được sinh ra theo hai đường:
+- Ngoại sinh: khi mô bị tổn thương, giải phóng throm boplastin (yếu tô" III)
+và phospholipid của mô. Hai yếu tố trên kết hợp với Ca++ hoạt hoá yếu tố
+VII. Yếu tô" VII kết hợp với Ca++ hoạt hoá yếu tố IX. Yếu tô" IX hoạt hoá
+kết hợp với Ca++ và phospholipid mô hoạt hoá yếu tô" V. Yếu tô" V hoạt hoá
+tạo throm bokinase ngoại sinh.
+- Nội sinh (chất hoạt hoá ở máu): khi thành mạch bị tổn thương, các sợi
+collagen hoạt hoá XII trong máu. Yếu tô" XII hoạt hoá IX. Yếu tố IX hoạt
+hoá VIII; phospholipid tiểu cầu hoạt hoá XI. Yếu tố XI hoạt hoá IX. Yếu
+tô" IX hoạt hoá X. Yếu tố X hoạt hoá V. Yếu tô" V hoạt hoá kết hợp với Ca++
+tạo throm bokinase nội sinh.
+
+
+===== [PDF trang 112 ≈ sách trang 114] =====
+Hai loại throm bokinase trê n nhò các yếu tố X, V và Ca++ được hoạt hoá
+xúc tác prothrom bin chuyển th à n h throm bin. Throm bin chuyển fibrinogen
+th àn h fibrin. Fibrin có tác dụng kìm huyết cầu trong m ạng lưới dần dần co
+th ắ t lại làm cho m áu đông (Sơ đồ 5.1).
+Quá trình đông m áu diễn ra qua 3 giai đoạn:
+- Giai đoạn I: hình th à n h throm bokinase.
+- Giai đoạn II: hình th à n h throm bin.
+- Giai đoạn III: hình th à n h fibrin.
+Prothrombin
+Fibrinogen
+Throm bin
+ị /
+Fibrin ì
+;
+Giai đoạn
+Giai đoan II
+Giai đoạn
+Sơ đồ 5.1. Tóm tắt quá trình đông máu
+1.2. P h â n lo ạ i
+• Thuốc làm đông m áu
+- Thuốc làm đông m áu toàn thân: vitam in K, calci clorid.
+- Thuốc làm đông m áu tạ i chỗ: throm bokinase.
+• Thuốc chống đông m áu (ngăn chặn không cho m áu đông):
+- Thuốc chống đông m áu toàn thân:
++ Thuốc ức chế các yếu tố đông máu: heparin.
++ Thuốc kháng vitam in K: dẫn xuất coumarin, indandion.
++ Thuốc chống ngưng kết tiểu cầu: aspirin, dipyridamol, ticlopidin,
+clopidogrel.
+- Thuốc chốhg đông máu tạ i chỗ: n atri citrat.
+• Thuốc tiêu fibrin (thuốc làm ta n cục m áu đông): streptokinase.
+• Thuốc chống tiêu fibrin: aprotinin, acid £ aminocaproic (EACA).
+
+
+===== [PDF trang 113 ≈ sách trang 115] =====
+2 . CÁC THUỐC
+2 .1 . T h u ố c là m đ ô n g m á u
+Thuốc làm đông máu có tác dụng cầm máu nhanh, chông sự phân giải
+fibrin, giảm tính thấm của thành mao mạch, làm cho m áu ngừng chảy.
+2.1.1. T h u ố c là m đ ô n g m á u to à n th ả n
+2.1.1.1. N hóm vitam in K (K= Koagulation)
+N g u ồ n gốc: là vitam in tan trong dầu, được tổng hợp ở gan. Có 4 loại:
+- Vitamin Ki (phetomenadion): có ở thực vật, như bắp cải, cà chua...
+- Vitamin K2: do vi khuẩn ruột tổng hợp.
+- Vitamin K3 và vitam in K4: tổng hợp. Vào cơ the vitam in K3 chuyển thành
+vitam in K2 có hoạt tính vì th ế vitam in K3 có tác dụng chậm.
+Dược đ ộ n g học
+Vitam in K tan trong dầu, cần acid mật, dịch tụy nhũ hoá mới hấp thu
+qua ruột được. Loại vitam in K tổng hợp tan được ở trong nước, vào được tuần
+hoàn. Thuốc qua m áu tới gan. X uất hiện tác dụng sau tiêm 1 - 2 giờ hoặc sau
+uống 6 - 1 2 giờ và kéo dài 8 - 1 2 giò. Vitamin K th ải qua mật, dưới dạng liên
+hợp với acid glucuronic và một phần thải qua th ận (15%).
+Tác d ụ n g và cơ c h ế
+Vitamin K có tác dụng làm đông máu bằng cách:
+Các tiền chất của yếu tố đông máu II, VII, IX, X - gọi là PIVKA (Protein
+induced by vitam in K absence) chỉ có hoạt tính khi gốc glutam at trong cấu
+trúc hoá học của nó được carboxyl hoá bởi hệ enzym ở microsom gan. Khi
+huyết tương chưa đủ vitam in K, các tiền chất đó chưa chuyển thành các yếu tô"
+đông máu có hoạt tính được. Khi có m ặt vitam in K thì vitam in K hoạt hoá hệ
+thông enzym ở microsom gan, nên PIVKA được carboxyl hoá, chuyển thành
+các yếu tô" đông máu II, VII, IX, X có hoạt tính và kết hợp với Ca++ trên bề mặt
+tiểu cầu, chuyển fibrinogen th àn h fibrin cùng với xúc tác của throm bin tạo
+nên quá trìn h đông máu.
+C hi đ ịn h
+- Chảy máu do giảm prothrom bin máu thứ phát như: sau ngộ độc các
+thuốc coumarin, indandion, salicylat...
+- Chảy máu ở trẻ sơ sinh.
+- Chảy máu do dùng thuốc chống đông.
+- Cơ thể kém hấp thu vitam in K (bệnh gan, m ật... ) hoặc thiếu vitam in K
+do loạn khuẩn.
+- Chuẩn bị cho người bệnh sắp mổ.
+
+
+===== [PDF trang 114 ≈ sách trang 116] =====
+Tác d ụ n g k h ô n g m o n g m u ố n
+Vùng điều trị rộng; vitam in Ky liều độc gấp 100 lần liều điều trị.
+- Tiêm bắp: có thể gây chai cứng vùng tiêm.
+- Tiêm tĩnh mạch: phải tiêm th ậ t chậm, nếu nhanh sẽ gây co th ắ t khí
+quản, tim đập nhanh, tím tái, tụ t huyết áp, toát mồ hôi, đỏ bừng mặt.
+- Trẻ sơ sinh thiếu tháng dùng liều cao (> 5mg/ kg/ngày) gây tăng bilirubin
+huyết, thiếu máu tan máu.
+- Vitamin K3, K4 hay gây rối loạn tiêu hoá: kích ứng niêm mạc tiêu hoá,
+buồn nôn, nôn. Kích ứng niêm mạc th ận gây album in niệu và làm nặng
+thêm bệnh gan ở người suy gan.
+C hống c h í d in h
+Không dùng vitam in K khi chảy máu mà nguyên nhân không phải do
+thiếu vitam in K, ví dụ chảy máu mất máu trong chấn thương, trong chảy máu
+đường tiêu hoá nặng do viêm, loét dạ dàv - tá tràng hoặc thủng dạ dày; sốc
+mất máu...
+Chê p h ẩ m
+- Phytonadion (Vitam in K ị, Phyỉloquinon, Phytomenadion)'. viên nén 5mg,
+ống tiêm 2mg/ lm L, 10mg/lmL. Tuỳ theo từng chỉ định mà sử dụng vối
+liều khác nhau. Trung bình 10 - 20mg/ngày.
+- Menadion (Vitamin K3): viên nén 5mg, ông tiêm 2mg/lmL.
+- M enadiol n a tri diphosphat (V itam in K,ị): viên nén 5mg, ống tiêm
+2mg/ lm L. Uống, tiêm dưới da, tiêm bắp, tiêm tĩn h mạch, liều tru n g
+bình 15 - 20mg/ngày.
+2.1.1.2. Calci clorid
+- Ca++ cần để hoạt hoá các yếu tố đông máu, nhất là yếu tô" VIII, IX, X và
+chuvển prothrombin thành thrombin để tham gia vào quá trình đông máu.
+- Liều trung bình: uống 2 - 4g/ngày. Dùng cách quãng 3 - 4 ngày/đợt.
+2.1.1.3. Coaguỉen
+- Là tinh chất máu toàn phần, đặc biệt có tinh chất của tiểu cầu có tác
+dụng làm đông máu và cầm máu.
+- Coagulen ống 20mL, uống 1 - 5 ống/ngày.
+- Hemocoagulen: ống 5ml, tiêm tĩnh mạch 1 - 2 ống/ngày. Trường hợp
+nặng có thể dùng tới 4 ống/ngày.
+2.1.1.4. Adrenoxyl (Carbazochrom)
+Tác d ụ n g
+Làm tăng sức đề kháng của mao mạch, giảm tính thấm th àn h mạch nên
+giảm thời gian chảy máu. Tác dụng kéo dài 6 - 2 4 giò sau tiêm.
+
+
+===== [PDF trang 115 ≈ sách trang 117] =====
+C hi đ ịn h
+Điều trị chảy máu do mao mạch kém bền vững. Phòng chảy máu sau phẫu
+thuật tạo hình, phẫu thuật tai mũi họng, cắt bỏ tiền liệt tuyến, rong kinh.
+2. ĩ. 1.5. Etham sylat ưà dobesylat caỉci
+Tác dụng và cơ chế tương tự adrenoxyl.
+Uống 750 - 1500mg/ngày, tiêm bắp 250 - 500mg/ngày.
+2.1.2. T huốc là m đ ô n g m á u ta i ch ỗ
+Gồm các enzym làm đông máụ
+- Thrombokinase: là tinh chất não và phổi của động vật, có throm bokinase
+và các yếu tố đông máu khác. Dùng khi chảy máu ít, tại chỗ, thường
+xuyên (chảy máu cam, ràng miệng). Nếu chảy máu nhiều kết hợp với
+băng chặt.
+- Thrombin: chuyển fibrinogen thành fibrin đơn phân, sau đó fibrin đơn
+phân kết hợp thành fibrin polyme không tan trong huyết tương. Thuốc
+chỉ dùng tại chỗ, không dùng tiêm tĩnh mạch, trán h đông máu trong lòng
+mạch. Uống đê điều trị chảy máu dạ dày.
+2.2. C ác th u ố c ch ô n g đ ô n g m áu
+2.2.1. H e p a rin
+Dược d ộ n g hoc
+- Thuốc không hấp thu qua tiêu hoá, nên phải tiêm. Sinh khả dụng theo
+đưòng tiêm tĩnh mạch, heparin phân tử lượng thấp tốt hơn heparin phân
+tử lượng cao (90% so với 20%).
+- Thuốc không qua được rau thai và sữa mẹ.
+- Thòi gian bán thải của heparin tuỳ vào phân tử lượng. Phân tử lượng
+càng cao thì càng nhanh thải trừ. H eparin phân tử lượng cao (10.000
+- 30.000 DA) có thời gian bán thải theo đường tiêm tĩnh mạch tuỳ thuộc
+vào liều: liều 1 0 0 |ag/ kg, thời gian bán th ải là 1 giờ; liều 2 0 0 |.ig/ kg thì thời
+gian bán thải là 1,6 giò; liều 400|ig/ kg thời gian bán thải là 2,5 giờ.
+H eparin phân tỏ lượng thấp có thời gian bán thải dài hơn 2 - 3 lần
+(khoảng 4 - 6 giò).
+- Chuyên hoá ở gan bởi hệ võng nội mô và thải trừ qua thận phụ thuộc vào liều.
+Tác d ụ n g và cơ c h ế
+Heparin có tác dụng chống đông máu nhanh cả in vitro và in vivo theo cở
+chế sau:
+Bình thường trong máu antithrom bin III (kháng thrombin. III) có tác
+dụng chống đông máu do làm m ất hiệu lực của throm bin III và các yếu tố đông
+máu IX, X, XI, XII đã hoạt hoá. Khi có m ặt heparin, heparin tạo phức với
+antithrom bin III, phức này tăng cường tác dụng của antithrom bin III lên 1000
+
+
+===== [PDF trang 116 ≈ sách trang 118] =====
+lần, nên các yếu tố đông máu trên và throm bin m ất nhanh hiệu lực dẫn đên
+máu không đông được.
+- H eparin có thể bám vào thành tê bào nội mạc mạch, kích thích tống hợp
+và bài tiết yếu tô" hoạt hoá plasminogen của mô (tissue riasm inogen
+Activator - tPA), do đó có khả năng chống huyết khối nhẹ.
+- Liều cao heparin làm tăng liên kết fibrinogen với tiểu cầu hình th àn h các
+vi kết tập tiểu cầu gây giảm tiểu cầu...
+- H eparin phân tử lượng thấp có hoạt tính cao hơn và chuyên biệt hơn, ít
+tương tác với tiểu cầu và chỉ ức chế yếu tố X hoạt hoá, không ức chế
+throm bin nên giảm được nguy cơ chảy máu.
+- H eparin còn có tác dụng chống viêm, ức chế các phản ứng quá mẫn,
+kháng histam in, serotonin, bradykinin, ức chế tiết aldosteron và làm giải
+phóng lipoproteinlipase ỏ mô.
+- Thuốc làm hạ triglycerid huyết tương.
+C hỉ đ ịn h
+- Phòng và chữa các bệnh tắc nghến mạch, như viêm tĩnh mạch huyết
+khối, tắc mạch phổi, viêm mạch vành, nghẽn mạch sau mổ, nhồi máu
+(heparin được dùng trong 1 - 2 tu ầ n ngay sau nhồi máu cơ tim). Do tác
+dụng nhanh nên heparin được dùng ngay khi bắt đầu điều trị khi có tắc
+mạch. Thuốc dùng được cho người mang thai và thòi kỳ cho con bú.
+- H eparin phân tử lượng thấp dùng ngăn huyết khối ở các mô (các cơ bắp
+sâu, các tạ n g ...) sau phẫu th u ậ t (dùng sau phẫu th u ậ t 3 - 4 ngày).
+- Dùng trong các thử nghiệm in vitro.
+- Các trường hợp tăng lipid máu.
+Tác d ụ n g k h ô n g m o n g m u ố n
+- Chảy máu: đái ra máu, chảy máu các khốp, chảy m áu đường tiêu hoá.
+Khi có tai biến nên ngừng thuốc; trung hoà bằng protam in: lm g
+protam in sulfat tru n g hoà được 100 đơn vị heparin.
+- Dị ứng; giảm tiểu cầu. H eparin phân tử lượng thấp ít làm giảm tiểu cầu
+hơn heparin phân tử lượng cao và ít độc hơn.
+- Rụng tóc, loãng xương và gãy xương tự ph át (nếu dùng kéo dài).
+C hống c h ỉ đ ịn h
+- Có vết thương, vết loét bên ngoài hoặc bên trong cơ thể: chảy máu trong
+loét dạ dày - tá tràng; chảy máu não; bệnh nhân mối mô hoặc sau mô
+não, tuỷ sống, mắt.
+- Bệnh về máu: bệnh ưa chảy máu, giảm tiểu cầu.
+- Tăng huyết áp khó kiểm soát (tăng huyết áp không ổn định).
+- Suy gan, thận.
+
+
+===== [PDF trang 117 ≈ sách trang 119] =====
+T ư ơ ng tá c th u ố c
+- Phối hợp với các thuốc chống đông khác và các thuốc chống kết dính tiểu
+cầu làm tăng tác dụng chảy máu.
+- Kết tủa, m ất tác dụng khi trộn lẫn với gentamicin, colistin, cephaloridin.
+C h ế p h ẩ m và liê u d ù n g
+- H eparin phân tử lượng thấp (1000 - 1 0 0 0 0 DA):
++ Enoxaparin (Lovenox): ống 2 0 mg/0 >2 ml, ông 40mg/0,2mL.
+Phòng bệnh: tiêm dưối da 20mg/lần/ngày.
+Điều trị: tiêm dưới da lm g/ kg/lần X 2 lần/ngày,
++ Dalteparin (Fragmin): ống 2500 IƯ/0,2mL, 5000 IƯ/0 ,2 mL, 10000IU/ mL.
+Phòng bệnh: tiêm dưới da 2500 IU/lần/ngày.
+Điều tri: tiêm dưới da 100 IU/ kg X 2 lần/ngày, hoăc truyền tĩnh mach
+15 000 IU/24 giò.
++ N adroparin (.Fraxiparin): ông 0,2; 0,3; 0,4; 0,6; 0,8, lm L (lm L chứa
+25000 IU).
+Phòng bệnh: tiêm dưối da 5000 - 7500 IU/lần/ngày.
+Điều trị: tiêm dưối da 225 IU /lần X 2 lần/ngày, hoặc truyền tĩnh mạch
+1000 Ili/24 giò.
+- H eparin phân tử lượng cao (10 000 - 30 000DA):
++ N atri heparin: lọ 5mL chứa 25 000 IƯ.
++ Calci heparin: ống lm L/ 1000, 5000, 10.000, 20.000, 25000 IU.
+Thường truyền tĩnh mạch liều đầu 3000 - 5000 IU, sau đó truyền 400 - 500
+IU/ kg/24 giò. 4 - 6 giờ sau khi bắt đầu truyền xét nghiệm kiểm tra tình hình
+đông máu. Liều tiếp theo căn cứ vào kết quả xét nghiệm trên.
+2.2.2. Các d ẫ n x u ấ t c o u m a r ỉn và in d a n d io n
+Còn gọi là các thuốc chống đông kháng vitam in K.
+Các dẫn xuất 4 - hydroxy coum arin gồm: dicumarol, , w arfarin, ethyl
+bicoumacetat, phenprocoumon.
+Các dẫn xuất indandion gồm: phenyl - mdandion, fluorophenyl -indandion,
+clophenindion.
+Dược đ ộ n g học
+- Hấp th u tốt qua tiêu hoá. Liên kết m ạnh vối protein huyết tương:
+dicoumarol, m arcoum ar 99%, w arfarin 97%, trem oxan 90%.
+
+
+===== [PDF trang 118 ≈ sách trang 120] =====
+Thòi gian bán thải của các thuốíc nhìn chung hơi dài: dicoumarol khoảng 24
+- 96 giờ, marcoumar là 156 giờ, warfarin natri là 37 giờ, acenocoumarin là
+24 giờ, riêng tromexan thòi gian bán thải ngắn ( 1 - 2 giò).
+Thời gian tác dụng kéo dài thường là 2 - 5 ngày.
+Chuyển hoá qua microsom gan tạo chất chuyển hoá m ất hoạt tính. Có
+chu kỳ gan - ruột.
+Thuôc qua được rau thai và sữa mẹ. Nếu dùng thuốc trong ba tháng đầu
+của thai kỳ, có thê gây cho trẻ sơ sinh một số dị thường ở mắt, mũi, xương.
+Thải trừ qua thận, một phần được thải qua phân.
+Tác d ụ n g và cơ c h ế
+Các dẫn xuất coum arin và indandion có cấu trúc gần giông vitam in K, ức
+chế cạnh tran h enzym epoxid - reductase, làm cản trở việc khử vitam in
+K - epoxid thành vitam in K cần cho sự carboxyl hoá các chất tiền yếu tố
+đông máu II, VII, IX, X th àn h các yếu tố II, VII, IX, X có hoạt tính để
+tham gia vào quá trình đông máu. Vì vậy thuốc có tác dụng chống đông
+(Sơ đồ 5.2).
+Vì thuốc kháng lại tác dụng của vitam in K, tác động trên các yếu tố đông
+máu ỏ gan nên thuốc chỉ tác dụng in vivo.
+Thuốc kháng vitamin K
+Epoxid - reductase
+j Tiến yếu tô đông máu
+Vitam in K - e p o x id -----------> Vitamin K ----------------- >
+V
+Yếu tố đông máu có hoạt tính
+(II, VII, IX, X)
+Sơ đồ 5.2. Cơ chế tác dụng của thuốc kháng vitamin K
+C hỉ đ ịn h
+Phòng hoặc điểu trị các bệnh huyết khối tắc mạch tương tự heparin.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Chảy máu khi quá liều hoặc khi có tổn thương từ trước như loét dạ dày,
+tai biến chảy máu của tăng huyết áp, chấn thương.
+Khi mang thai: có thể sảy thai, thai lưu, chảy máu ở trẻ sơ sinh.
+Dùng lâu, liều cao gây rối loạn thẩm thấu mao mạch, có thế hoại tử da
+vùng ngực, chi dưối.
+
+
+===== [PDF trang 119 ≈ sách trang 121] =====
+- DỊ ứng: viêm da, viêm niêm mạc (họng, hầu), sốt, nối mẩn, rụng tóc, viêm
+gan, thận. Các dẫn xuất indandion hay gây dị ứng hơn.
+- Tăng bạch cầu ưa eosin, giảm bạch cầu hạt, nưốc tiểu đỏ.
+T ư ơng tá c th u ố c
+- Một sô" thuốc làm tăng tác dụng và tăng độc tính của coum arin và
+indandion:
++ Kháng sinh neomycin, tetracyclin, sulfam id..., nhiễm độc thyroxin
+làm tăng chuyến hoá các yếu tô' đông máu.
++ Các thuốc đẩy thuốc chống đông ra khỏi protein huyết tương: aspirin,
+salicylat, phenylbutazon, cloral hydrat, sulfamid, acid ethacrynic...
++ Các thuốc ức chê chuyên hoá coum arin ở gan: cloramphenicol,
+nortriptylin, allopurinol, cimetidin, diazepam, m etronidazol...
++ Các thuốc chống kết dính tiểu cầu: aspirin, các thuổc chống viêm
+không steroid (NSAIDs), dipj’ridam ol.
+- Ngược lại một số thuốc làm giảm tác dụng và giảm độc tính của coum arin
+và indandion:
++ Thuốc làm tăng pH dạ dày, thuốc nhuận tràng, thuôc kháng
+cholinergic, th an hoạt, cholestyram in (tạo phức vối coumarin) làm
+giảm hấp thu coum arin qua tiêu hoá.
++ Thuốc gây cảm ứng enzym microsom gan như: barbiturat,
+glutethim id, spironolacton, meprobamat, griseofulvin, rifampicin.
++ Bản thân các coum arin cũng là những chất ức chê microsom gan, nên
+cũng kìm hãm chuyền hoá của nhiều thuốc khác như: tolbutamid,
+diphenvlhydantoin và làm tăng độc tính của nó.
+C hống c h ỉ đ ịn h
+- Người cao tuổi (trên 70 tuổi), yếu, cao huyết áp, loét dạ dày - tá tràng
+tiến triển; chảy máu đường tiêu hoá, viêm tụy cấp.
+- Tai biến mạch máu não, chấn thương.
+- Suy gan, thận, người mang thai, thời kỳ cho con bú.
+C h ế p h ẩ m và liê u d ù n g
+Các thuốc chông đông này liều dùng phụ thuộc vào từng cá the, vì vậy
+trong điều trị cần duy trì tỉ lệ prothrom bin là 2 0 % so với bình thường.
+- Dicoumarol: liều cho người lớn: 2 - 3 ngày đầu 0,05 - 0,lg/lần X (2 - 3)
+lần/ngày. Những ngày sau: 0,15 - 0 ,2 g/lần/ngày. Sau đó duy trì 0,05
+- 0,lg/ngày. Tối đa 0,lg/lần; 0,3g/ngày.
+
+
+===== [PDF trang 120 ≈ sách trang 122] =====
+- W arfarin n atri {Coumadin): viên nén 2mg; 2,5mg; 5mg; 7,5mg; lOmg.
+Uống 2 - 6 mg/ngày, dung 5 - 6 ngày. Tuỳ theo tỉ lệ prothrom bin giữ liều
+duy trì 2 - 5mg/ngày.
+- Acenocoumarol (Sintrom ): viên nén 4mg. Uống 2 - 12mg/ngày.
+- Phenprocoumon (Marcoumar): viên nén lm g, 2 mg. uống 1 - 6 mg/ngày
+chia 2 lần.
+- Ethyl bicoumacetat (Tromexan): uống ngày đầu 0,9g; ngày thứ hai: 0,6 - 0,9g;
+những ngày sau: 0,3 - 0,45g/ngày. Tuỳ theo tỉ lệ prothrombin giữ liều duy trì
+0,45 - 0,6g/ngày.
+- Phenyl indandion (Pindion): uống hai ngày đầu 0,03 - 0,04g/lần X (3 - 4)
+lần/ngày. Những ngày sau 0,03 - 0,04g/lần X (2 - 3) lần/ngày. Sau đó mỗi
+ngày 1 lần liều 0,03 - 0,04g.
+- Fluorophenyl - indandion 0Preuican): viên nén 20mg. uống 3 - 4 ngày
+đầu liều 1 viên/ngày, sau đó chỉnh liều theo tỷ lệ prothrom bin.
+2.2.3. Các th u ố c c h ổ n g k ế t tậ p tiể u cầ u
+2.2.3.1. Một số nét về hiện tượng tập kết tiểu cầu
+Tiểu cầu có chức năng làm đông máu. Bình thường nó không bám vào
+thành mạch và không tập kết được, do bề mặt của nó có một lớp glycoprotein
+ngăn cản tiểu cầu dính vào nội mạc bình, thường. Khi th àn h mạch bị tổn
+thương, tiểu cầu nhanh chóng được hoạt hoá, dính vào collagen ở lớp dưới nội
+mạc, phủ chỗ nội mạc bị tổn thương, đồng thời giải phóng các chất, như
+adenosin diphosphat (ADP), serotonin, fibronectin, yếu tố W illebrand làm
+tăng Ca++ trong tiểu cầu, hoạt hoá receptor GP IIb/IIIa trên màng tiểu cầu,
+giúp cho việc gắn fibrin vào màng tiểu cầu, làm chúng tập kết lại, tham gia
+vào quá trìn h đông máu.
+Các thuốc chống kết tập tiểu cầu có tác dụng chống đông máu, được dùng
+để phòng, chống huyết khối - nghẽn mạch.
+2.2.3.2. Aspirin
+Tuy với tác dụng kinh điển là chống viêm, hạ sốt, giảm đau, song nhiều
+năm gần đây, aspirin đang được quan tâm dùng trong các bệnh tim mạch với
+tác dụng ngăn kết tập tiểu cầu để phòng, chống huyết khối - nghẽn mạch.
+• Tác dụng và cơ chế
+Aspirin có tác dụng chống kết tập tiểu cầu bằng cách:
+- Aspirin và các thuốc chống viêm không steroid (NSAIDs) ức chế enzym
+throm boxan synthetase, dẫn đến giảm tổng hợp throm boxan A2 (TXA2)
+của tiểu cầu làm cho tiểu cầu không kết tập được (vì TXA2 có tác dụng
+làm ngưng kết tiểu cầu).
+- Aspirin còn acetyl hoá phần có hoạt tính của cyclooxygenase, làm m ất tác
+dụng của enzym này nên làm giảm tổng hợp throm boxan A2 của tiểu cầu.
+Vì vậy máu không đông được (Sơ đồ 5.3).
+This is triai version
+
+
+===== [PDF trang 121 ≈ sách trang 123] =====
+Liều 300mg - lg thuốc đã ức chế m ạnh cyclooxygenase của tiểu cầu, làm
+giảm tổng hợp TXA2 nên có tác dụng chống đông máu.
+Liều cao (> 2g) ức chế cả cyclooxygenase của th àn h mạch, làm giảm tổng
+hợp prostaglandin I2 (PGI2). PGI2 là chất đối kháng tác dụng vâi TXA2
+nên tác dụng ức chế kết tập tiểu cầu của thuốc bị hạn chế.
+Liều cao aspirin cũng làm giảm tổng hợp prothrom bin, có thể do đối
+kháng với vitam in K.
+Aspirin còn có ái lực với receptor ở màng tiểu cầu giúp ổn định màng,
+làm cho ADP không giải phóng ra được khỏi màng và không tham gia
+được vào kết tập tiểu cầu.
+Lipid màng tế bào
+<--------- Phospholipase A2
+Acid arachidonic Aspirin
+iH
+PG - cyclooxygenase
+Nội mô mạch máu PG - endoperoxid Tiểu cầu
+Aspirin
+ị (-)
+Prostacyclin synthetase
+Aspirin
+Prostacyclin (PGI2)
+ị (•)
+Throm boxan synthetase
+Throm boxan A 2 (TXA2)
+Sơ đổ 5.3. Cơ chế chống kết dính tiểu cầu của aspirin
+T ư ơng tá c th u ố c
+Phối hợp nhiều loại thuốc chống kết tập tiểu cầu cho tác dụng hiệp đồng,
+có thể gây chảy máu, ví dụ: aspirin phối hợp dipyridamol.
+Những thuốc khi dùng đơn lẻ thì ức chế yếu sự kết tập tiểu cầu, nhưng khi
+kết hợp với thuốc tác dụng mạnh cũng có thể gậy chảy máu nguy hiểm, như
+aspirin, các dẫn xuất indandion dùng cùng clopromazin, imipramin,
+amitriptylin, prometazin, cloroquin, furosemid, nitrofurantoin, penicillin
+liều cao, dextran.
+Tăng tác dụng chống đông máu khi dùng thuốc chống kết dính tiểu cầu
+vối các thuốc chống đông có cơ chế khác như coumarin, heparin... có thể
+gây chảy máu nguy hiểm.
+
+
+===== [PDF trang 122 ≈ sách trang 124] =====
+C hỉ đ ịn h
+- Dự phòng trong huyết khối tim mạch.
+- Dự phòng trong đau thắt ngực, đặc biệt trong đau thắt ngực không ổn định.
+- Dự phòng trán h tái phát của cơn đột quị (thiếu máu não, thiếu m áu tim
+cục bộ).
+C hống c h ỉ đ ịn h
+- Loét đường tiêu hoá, những tốn thương có thể gây chảy máu (chấn
+thương, tai biến mạch máu não... ), tăng huyết áp.
+- Rối loạn cầm máu do mọi nguyên nhân.
+- Suy gan, tổn thương gan.
+- Ngưòi mang thai.
+Chê p h â tn và liề u d ù n g
+Chê phẩm: xem bài thuô^c hạ sốt, giảm đau, chống viêm.
+Liêu dùng: thường dùng liều thấp 100 - 160mg/ngày.
+2.2.3.2. Các thuốc khác
+- D ip y rỉd a m o l (Persantin, Curantyl):
+Ưc chê sát nhập adenosin vào tiểu cầu và vào tế bào nội mô mao mạch,
+ức chế phosphodiesterase, làm tăng AMPVtiểu cầu nên có tác dụng chổng kết
+dính tiêu cầu.
+Viên 25, 75 mg. uống 75 - 150mg/ngày chia 2 lần.
+- T ic lo p id in (Ticlid):
+Là dẫn xuất thienopyridin.
+Hấp thu nhanh qua tiêu hoá. Thời gian bán thải khoảng 30 giò. Tác dụng
+kéo dài 4 ngày sau dùng thuổc và còn kéo dài 4 ngày sau ngừng thuốc.
+ưc chế gán ADP vào receptor của nó trên màng tiểu cẩu, nên cản trở hoạt
+hoá receptor GP II,/ IIIa, là một loại receptor giúp cho fibrin gắn vào màng tiểu
+cầu đế ngưng kết tiểu cầu. Do vậy làm giảm quá trình kết tụ tiểu cầu.
+Làm tăng lượng PGD2 và PGẼ! trong tiểu cầu, có tác dụng chống kết
+dính tiểu cầu và kéo dài thời gian chảy máu.
+Viên 125mg. Uống 2 viên/ngày, trong bữa ăn.
+- C lopidogrel:
+Là dẫn xuất thienopyridin, có cấu trúc hoá học giống ticlopidin, củng có
+tácdụng chông kết tập tiểu cầu cơ chế như ticlopidin.
+Liều thưòng dùng uổng 75mg/lần/ngày.
+
+
+===== [PDF trang 123 ≈ sách trang 125] =====
+- Các c h ấ t ức ch ê recep to r GP l l ị j ĩ l ĩ a c ủ a tiể u cầu: tiroíìban và
+lam iíìban đang được ứng dụng ở lâm sàng. Dùng phôi hợp với heparin có
+hiệu quả tốt trong nhồi máu cơ tim, cơn đau th ắ t ngực không ổn định.
+2.3. C ác th u ổ c là m tiê u fib rin
+Các thuốc này làm tiêu fibrin giúp cho cục máu đông mối hình th àn h có
+thể tan trở lại, như vậy sẽ trán h được tắc nghẽn mạch, máu đọng ở phổi, màng
+phối, nhồi máu cơ tim.
+S ự p h â n h u ỷ fib rin
+Fibrin phân huỷ được là nhờ plasmin. Bình thường trong máu chỉ có
+plasminogen chưa có hoạt tính. Trong điều kiện nh ất định các chất hoạt hoá
+sẽ giải phóng khỏi các mô và hoạt hoá được plasm inogen th à n h plasm in làm
+tiêu fibrin và fibrinogen.
+2.3.1. S tr e p to k in a s e
+Tác d ụ n g và cơ c h ế
+- Streptokinase phân lập từ liên cầu khuan tail máu nhóm A. Thuốc tạo
+phức với tiền chất plasminogen đê xúc tác phản ứng chuyển plasminogen
+thành plasm in đế plasm in làm tiêu fibrin.
+- Streptokinase còn xúc tác phản ứng thuỷ phân nucleoproein thành base purin
+tự do và pyrimidin nucleotid giúp cho việc làm tan sợi huyết, tiêu fibrin.
+- Streptokinase là “protein lạ” nên có tính kháng nguyên.
+C hỉ đ ịn h
+- Tắc động mạch cấp ỏ chân, tay; huyết khối mạch vành cấp; nghẽn mạch
+phổi thể nặng. Huyết khối tĩnh mạch ỏ sâu; nhồi máu cơ tim.
+- Viêm mủ màng phổi; đọng máu màng phổi, ỏ khớp xương, hạch viêm
+(dùng tạ i chỗ).
+- Thông Ống dẫn lưu mủ khỏi tắc.
+Tác d ụ n g k h ô n g m o n g m u ố n
+- Chảy máu, đặc biệt là chảy máu não rấ t nguy hiểm.
+- Dị ứng: sốt, lạnh, ban đỏ, sốc phản vệ; liều cao tiêm tĩnh mạch gây hạ
+huyết áp.
+C hống c h ỉ đ ịn h
+- Sau phẫu th u ậ t chưa quá 8 ngày; mới đẻ hoặc sảy thai chưa quá 4 ngày.
+- Tăng huyết áp nghiêm trọng, rối loạn huyết động; có ổ nhiễm khuẩn.
+- Dị ứng, dùng streptokinase chưa quá 6 tháng; mới bị bệnh do liên cầu.
+- Tuổi cao; m ang th ai (thuốc không qua rau thai, nhưng đề phòng bong
+rau sớm).
+This is triai version
+
+
+===== [PDF trang 124 ≈ sách trang 126] =====
+L iê u d ù n g
+Liều khởi đầu: tiêm truyền tĩnh mạch 250 000 - 600 000 IU pha trong
+nước muối sinh lý 0,9% (1500 000 IU trong lOOmL) trong 30phút.
+Sau đó mỗi giò 100 000 - 150 000 IU. Dùng 24 - 48 giờ, có thể dùng tới 1 tuần.
+2.3.2. Các th u ố c k h á c
+Urokinase, A nistreplase (Aminase), Alteplase (tissue Plasminogen
+Activator tPA).
+2.4. T h u ố c c h ô n g tiê u fib rin
+Trong một sô" các trạng thái bệnh lý làm tiêu nhanh fibrin gây chảy máu
+trầm trọng, như bệnh tăng plasm in trong máu; rối loạn đông máu; tiêu fibrin
+cấp; những trường hợp này cần phải dùng các thuốc chống tiêu fibrin.
+2.4.1. T h u ố c ức c h ế p r o te a s e (A p ro tin ỉn )
+- Là các đa peptid lấy từ tụy, tuyến mang tai, phổi, gan của động vật, điều
+chế đắt tiền.
+- Thòi gian bán thải ngắn, uống m ất tác dụng nên phải tiêm. Thuốc thải
+qua thận, dưới dạng m ất hoạt tính, không dùng chống tiêu fibrin đường
+tiết niệu.
+- Thuốc tạo phức với plasm in - “aprotinin - plasm in” không còn hoạt tính
+của plasmin.
+- Aprotinin còn ức chế được các enzym huỷ protein khác: trypsin,
+chymotrypsin, kalikrein.
+Thuốc có thể gây dị ứng.
+2.4.2. T h u ố c tổ n g hợp có tá c d ụ n g ch ố n g tiê u fib r in
+- EACA: acid £ aminocaproic.
+- PAMBA: acid para aminometylbenzoic.
+- AMCA: acid tran s - 4 aminometylcyclohexacarbonic.
+Các Ihuổc tổng hợp chống tiêu fibrin bằng cách:
+- Thuốc ức chế hoạt hoá của plasminogen.
+- Kìm hãm không cho plasm in tác động lên fibrin, làm cho fibrin không bị
+giáng hoá bởi plasm in nữa.
+Thuốc được dùng: phòng chảy m áu sau phẫu th u ậ t tạo hình; phẫu th u ậ t
+tai, mũi, họng; cắt bỏ tiền liệt tuyến, trạng thái thiếu fibrin nguyên phát, tiêu
+fibrin cấp.
+This is triai version
+

@@ -1,0 +1,369 @@
+
+===== [PDF trang 100 ≈ sách trang 102] =====
+C h ư ơ n g 4
+THUỐC ĐIỀU TRỊ VIÊM, LOÉT DẠ DÀY - TÁ TRÀNG	■ * 5
+1 . ĐẠI CƯƠNG
+1.1. S in h lý b ệ n h củ a lo é t dạ dày
+Dạ dày hoạt động được bình thường nhò sự cân bằng giữa hai quá trình:
+Q uá tr ìn h bài tiế t d ịc h vị
+Đe tiêu hoá thức ăn, dạ dày sẽ tiết dịch vị. Dịch vị gồm: các men tiêu hoá
+như: pepsin, lipase, gelatinase; nhóm các chất vô cơ: HC1, các ion N a \ K+, c r ,
+Mg++, H P 0 4" ", S 0 4“ chất nhày và yếu tô" nội, song một số yếu tô" như: HC1,
+pepsin chính nó lại là yếu tố ăn mòn niêm mạc dạ dày.
+Điều hòa tiết HC1 do histamin, acetylcholin, gastrin thông qua H7 K+
+ATPase (còn được gọi là bơm proton) là khâu cuốĩ cùng của quá trình bài tiết HC1:
+- Histamin có tác dụng lên receptor H2 - histam in ( R i I2) , hoạt hóa
+adenylcyclase (AC) làm tăng tổng hợp AMPVdẫn đến tăng bài xuất H+
+qua bơm proton.
+- Acetylcholin và thuốc cưòng phó giao cảm làm tăng tính thấm của màng
+tế bào với Ca++ làm Ca++ vào trong tế bào tăng cao, kích thích H+ / K+
+ATPase, tăng tiết H+.
+- G astrin làm tăng tiết HC1: cơ chế như acetylcholin (xem Hình 4.1)
+Q uá tr ìn h bảo vệ
+Để khắc phục những hạn chế của HC1 và pepsin, bảo vệ niêm mạc dạ
+dày, vùng môn vị, tâm vị có các tuyến và tế bào tiết chất nhày, giữ NaHCOg để
+trung hoà acid dịch vị.
+
+
+===== [PDF trang 101 ≈ sách trang 103] =====
+PGE2 ức chế adenylcyclase (AC), làm giảm tổng hợp AMPVvà ức chế giải
+thóng gastrin để điều hòa ngược.
+Bệnh loét dạ dày xảy ra khi tăng quá trình bài tiết dịch vị, giảm quá
+rình bảo vệ.
+N h ữ n g y ế u t ổ ả n h h ư ở n g đ ến loét da d à y - tá tr à n g
+- Yếu tố xã hội: căng thẳng thần kinh (những người trí thức chiếm tỉ lệ
+nhiều hơn những ngưòi nông dân).
+- Yếu tô" thể trạng: tính gia đình, bệnh có thể do mẫn cảm đối với một
+kháng nguyên nào đó.
+- Yếu tô" nội tiết: rối loạn nội tiết gây tăng tiết dịch vị, thậm chí có thể gây
+loét (nhất là tăng tiết corticoid).
+- Yếu tố thần kinh: cưòng phó giao cảm làm tăng tiết dịch vị.
+- Yếu tố thuốc: corticoid, các thuốc chống viêm không steroid, rượu làm
+giảm quá trình bảo vệ.
+- Do nhiễm khuẩn Helicobacter pylori (HP).
+Hình 4.1. Sự điều hoà bài tiết H+ của tế bào thành dạ dày
+Các receptor: M = Muscarin, H2 = Histamin, PG = Prostaglandin, G = Gastrin.
+
+
+===== [PDF trang 102 ≈ sách trang 104] =====
+1.2. P h â n lo ại th u ố c c h ữ a viêm , lo é t d ạ d ày - tá tr à n g
+• Nhóm thuốc hạn chế quá trình bài tiết dịch vị:
+- Thuốc kháng acid (antacid): maalox, gastropulgit...
+- Thuốc kháng receptor H2 - histam in: cimetidin, ranitidin...
+- Thuốc kháng acetylcholin ở receptor M1 - cholinecgic (RM1): pirenzepin,
+telenzepin...
+- Thuốc kháng gastrin: proglumid.
+- Thuốc ức chế bơm proton: omeprazol, lansoprazol...
+• Nhóm tăng cường yếu tô' bảo vệ: prostaglandin, sucralfat, các chế phẩm
+của bismuth.
+Nhóm trị nhiễm khuẩn HP: kháng sinh (amoxycilin, clarithrom ycin...)
+kết hợp với thuốc ức chế bơm proton.
+2 . CÁC THUỐC
+2.1. T h u ố c k h á n g r e c e p to r H 2 - h is ta m in
+Gồm: cimetidin, ranitidin, famotidin, nizatidin...
+Dược đ ộ n g hoc
+- Hấp thu nhanh và hoàn toàn qua đưòng tiêu hóa. Đ ạt nồng độ cao trong
+huyết tương sau 1 - 2 giờ. Gắn với protein huyết tương ở mức tru n g bình:
+50%. Cimetidin có sinh khả dụng qua đường uống khoảng 30 - 80%. Thòi
+gian bán thải 1,5 - 2,3 giờ. Nizatidin có sinh khả dụng qua đường uống
+khoảng 75 - 100%. Thòi gian bán thải 1,1 - 1>6 giờ. R anitidin và
+famotidin có thời gian bán thải khoảng 2 - 3 giò và tăng khi suy thận.
+- Chuyển hóa qua gan khoảng 30%.
+- Qua được dịch não tủy, rau thai và sữa mẹ.
+- Thải trừ qua th ậ n trên 60% dưới dạng không chuyển hóa.
+Cơ c h ế tá c d u n g
+- Do công thức gần giống histam in nên các thuốc kháng H2 - histam in
+tran h chấp với histam in tại receptor H2 (RH2) ở tế bào thành dạ dày, làm
+ngăn cản tiết dịch vị bởi các nguyên nhân gây tăng tiết histam in ở dạ dày
+(ví dụ: cường phó giao cảm, thức ăn, tăng tiết g a s trin ...).
+- Các thuốc kháng H2 không có tác dụng trên RH1) mà chỉ tác dụng chọn lọc
+trên RH2 ở dạ dày (mặc dù RH2 có nhiều ở thành mạch, khí, phế quản, tim ...).
+Tác d ụ n g
+Làm giảm bài tiết acid dịch vị mà acid này được kích thích tăng tiết bởi
+histam in, gastrin, thuốc cưòng phó giao cảm và kích thích dây th ầ n kinh X.
+
+
+===== [PDF trang 103 ≈ sách trang 105] =====
+Khả năng làm giảm tiết acid dịch vị tăng dần: cimetidin (50%) < ranitidin
+(70%) < famotidin (94%).
+Thuốc làm giảm tiết cả số lượng và nồng độ HC1 của dịch vị. Sự bài tiết
+các dịch tiêu hóa khác và chức năng của dạ dày ít bị ảnh hưởng.
+C hỉ đ ịn h
+- Loét dạ dày - tá tràng: rấ t hiệu quả với loét cấp tính.
+- Hội chứng Zollinger - Ellison (hội chứng tăng tiết acid do các khối u gây
+tăng tiết gastrin ở tuyến tụy).
+- Điều trị chứng trào ngược dạ dày - thực quản.
+- Làm giảm tiết dịch vị trong các trường hợp loét đưòng tiêu hóa có liên
+quan đến tăng tiết dịch vị (viêm loét thực quản, loét miệng nối dạ dày
+- ru ộ t...).
+Tác d ụ n g k h ô n g m o n g m u ố n
+Thuốc dùng tương đối an toàn, ít có biến chứng. Các tác dụng không
+mong muôn thường gặp ở cimetidin, thấy ít n h ất ở nizatidin.
+- Thưòng gặp:
++ Chóng mặt, nhức đầu.
++ Rối loạn tiêu hoá: buồn nôn, phân lỏng hay táo bón.
++ Đau khốp, đau cơ.
++ Cimetidin có thể gây hạ huyết áp, loạn nhịp tim khi tiêm tĩnh mạch.
+- ít gặp hơn:
++ Trên th ầ n kinh trung ương: mê sảng, rối loạn ý thức (lú lẫn) - thường
+gặp với cimetidin.
++ Nội tiết: cim etidin kháng androgen và tăng tiết prolactin gây chứng
+vú to ỏ nam, chảy sữa không do sinh đẻ, giảm tinh dịch, liệt dương
+(giảm tình dục) ỏ liều cao (sử dụng thuốc hơn 8 tuần).
++ Rối loạn tạo máu: thiếu máu, giảm bạch cầu (suy tủy) có hồi phục.
++ Gan: ứ m ật do cimetidin, viêm gan do ranitidin.
++ Gây ung thư dạ dày: thuốc có thể gây ung thư dạ dày, do giảm độ acid
+nên một sô" vi khuẩn có thể ph át triển được, tạo nitrosam in từ thức ăn
+gây ung thư.
+T ư ơng tá c th u ố c
+- Cim etidin ức chế Cyt P450 rõ rệt, làm thay đổi sinh khả dụng, tăng tác
+dụng, tăng độc tính của các thuốíc chuyển hoá qua Cyt P450 gan. Các
+thuốc sẽ có thời gian bán thải dài hơn khi dùng chung với cim etidin là
+phenytoin, theophylin, phenobarbital, m exiletin... Các thuốc khác ít hoặc
+không ức chế Cyt P450.
+- Antacid làm giảm hấp th u các thuốíc kháng H2, vì vậy nên uống cách
+nhau 1 - 2 gid.
+This is triad version
+
+
+===== [PDF trang 104 ≈ sách trang 106] =====
+T h ậ n trọ n g
+- Người mang thai: thuốc qua được rau thai nên chỉ định cho ngưòi mang
+thai khi th ậ t cần thiết.
+- Qua được sữa mẹ (cả 4 thuốc), có thể gây độc cho trẻ. Do đó, cần thận
+trọng với phụ nữ trong thời kỳ cho con bú.
+- Thận trọng khi tiêm cimetidin theo đường tĩnh mạch đề phòng tụ t huyết
+áp và loạn nhịp tim.
+C h ế p h ẩ m và liề u d ù n g
+- Cimetidin (Tagamet): viên nén 200, 300, 400, 800mg. Dung dịch uống:
+300mg/15mL. Dung dịch tiêm: 200mg/2mL. Uống: 200mg X 3 lần và
+400mg trước khi đi ngủ/ngày. Đợt điều trị khoảng 4 - 8 tuần. Liều duy
+trì: 400mg/ngày vào buổi chiều.
+Hiện nay có xu hưống chỉ dùng 800mg/ lần trước khi đi ngủ vì nhiều
+nghiên cứu cho thấy thuốc ức chế m ạnh bài tiết acid vào ban đêm.
+Khi loét đang tiến triển, có chảy máu dạ dày, hay có nôn thì tiêm bắp
+hoặc tiêm tĩnh mạch, liều 4 - 8 ông/ngày. Sau 7 ngày chuyển sang uống.
+- R anitidin (Zantac, Azantac, Ranỉplex): m ạnh gấp 4 - 1 0 lần cimetidin.
+Viên nén, viên sủi bọt: 100 - 300mg. uống: 300mg/ lần vào buổi tối.
+- Famotidin {Pepcid): m ạnh gấp 30 lần cimetidin.
+Viên nén 20, 40mg. Liều dùng: 20mg X 2 lần/ngày hay 40mg/ngày X 1 lần
+vào buổi tối.
+- Nizatidin (Acid): viên nén 150 - 300mg. Liều uống: 300mg 1 lần/ngày vào
+buổi tối.
+2.2. T h u ô c ức c h ế H 7K + A T P ase
+Gồm: omeprazol, lansoprazol, pantoprazol, rabeprazol...
+Dược đ ô n g học
+- Hấp th u nhanh qua đường tiêu hóa, nhưng thay đổi tùy thuộc theo liều
+dùng và pH dạ dày.
+- Sinh khả dụng theo đường uống có thể tối 70% nếu dùng lặp lại. Thuốc
+gắn m ạnh vào protein huyết tương.
+- Chuyển hóa qua gan, thời gian bán th ả i khoảng 30 - 90 phút. Thải qua
+th ận 80%.
+Cơ c h ế tá c d ụ n g
+Các thuốc thuộc nhóm này có cùng cơ chế tác dụng là ức chế H7K+ATPase
+nên xét omeprazol làm đại diện. Omeprazol là dẫn xuất của benzimidazol, khi
+
+
+===== [PDF trang 105 ≈ sách trang 107] =====
+vào trong cơ th ể ở pH < 5 nó được proton hóa th à n h 2 dạng: acid sulphenic
+và sulphenam ic. H ai ch ất này gắn th u ậ n nghịch với nhóm sulfhydryl của
+H7K+ ATPase ở tế bào th à n h dạ dày nên ức chế bài tiế t acid do b ất kì
+nguyên n h ân nào.
+Tác d ụ n g
+- Thuốíc ức chế đặc hiệu và không hồi phục bơm proton do tác dụng chọn
+lọc trên tế bào thành dạ dày nên thuốc tác dụng nhanh và hiệu quả hơn
+các thuốc khác. Tỉ lệ liền sẹo (làm lành vết lóét) có thể đạt 95% sau 8
+tu ần điều trị.
+- R ất ít ảnh hưồng đến khối lượng dịch vị, sự bài tiết pepsin, yếu tố nội dạ
+dày và sự co bóp dạ dày.
+C hỉ đ ịn h
+- Loét dạ dày - tá tràn g tiến triển hay các trường hợp loét mà dùng thuốc
+kháng H2 không hiệu quả.
+- Hội chứng Zollinger - Ellison.
+- Chứng trào ngược dạ dày - thực quản.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Nhìn chung thuốc dung nạp tốt. Có thể gây:
+- Rối loạn tiêu hóa: buồn nôn, táo bón hay tiêu chảy.
+- Rốì loạn thần kinh trung ương: chóng mặt, nhức đầu, ngủ gà (ít gặp).
+- Do ức chế tiết acid, pH dạ dày có thể tăng lên, làm cho một số vi khuẩn
+phát triển gây ung thư.
+- Omeprazol ức chế Cyt P450 nên có thể ảnh hưởng đến tác dụng của các
+thuốc khác khi dùng đồng thời.
+C hống c h ỉ đ ịn h
+- Mẫn cảm với thuốc.
+- Loét dạ dày ác tính.
+- Thận trọng: khi mang th ai và thòi kỳ cho con bú.
+C h ế p h ẩ m và liề u d ù n g
+- Omeprazol (Losec, Mopral): viên nén, viên bao tan trong ruột 20mg.
+Điều trị loét dạ dày - tá tràng: dùng 20 - 40mg/ngày X 4 - 6 tuần.
+Điều trị trào ngược dạ dày - thực quản: 4 - 1 2 tuần, liều dùng như trên.
+Điều trị hội chứng Zollinger - Ellison liều > 120mg/ngày chia 2 - 3 lần
+vào buổi sáng trước khi ăn, dùng trong 4 tuần.
+
+
+===== [PDF trang 106 ≈ sách trang 108] =====
+- Lansoprazol (Lanzor): viên nang 30mg, 1 viên/ngày X 4 tu ầ n để điều trị
+loét dạ dày - tá tràng.
+- Pantoprazol (.Pantoloc): viên tan trong ruột 40mg, lọ chứa bột pha tiêm
+40mg pha trong 1 0 ml dung dịch NaCl 0,9% tiêm tĩnh mạch chậm. Uống
+40mg/ngày. Dùng không quá 8 tuần.
+- Rabeprazol (Pariet): viên bao phim lOmg. Uống 20mg/ngày.
+2.3. T h u ố c k h á n g a c id (a n ta c id )
+Antacid là những thuốc có tác dụng trung hòa acid dịch vị, nâng pH của
+dạ dày lên xấp xỉ bằng 4. Thuốc hiện đang được dùng là các hydroxyd
+magnesi, nhôm, calci hoặc natri.
+Dươc đ ộ n g hoc
+Mức độ hấp thu ở ruột của các antacid là khác nhau. Các antacid chứa
+Mg++, Al+++ được hấp th u rấ t ít nên có tác dụng tại chỗ.
+Tác d ụ n g và cơ c h ế
+- Trung hòa acid dịch vị.
+- Làm tăng pH dịch vị, ức chế hoạt tính của pepsin, tăng tác dụng của
+hàng rào chất nhày, kích thích khả năng đề kháng của niêm mạc dạ dày.
+- Tác dụng cắt cơn đau và giảm triệu chứng nhanh nhưng ngắn (15 - 30
+phút), nên phải dùng nhiều lần trong ngày.
+C hỉ đ ịn h
+- Loét dạ dày - tá tràng. Al(OH)g kết tủ a pepsin nên điều trị tốt trong loét
+dạ dày do tăng pepsin.
+- Hội chứng Zollinger - Ellison và trào ngược dạ dày - thực quản: antacid
+kết hợp vối thuốc kháng H2 và omeprazol.
+Tác d ụ n g k h ô n g m o n g m u ố n
+- Mg (OH)2:
++ Rất ít tan trong nước, xuống ruột tác dụng với S 0 4“ ■ hoặc C 0 3~ ~
+carbonat tạo muối ít tan, trán h được hấp th u base nên không gây
+nhiễm base máu.
++ Dùng lâu, Mg++ sẽ giữ nước, có tác dụng nhuận tràng.
+- AKOH)':
++ Dùng lâu do kết hợp với protein niêm mạc ruột, làm săn niêm mạc
+ruột và gây táo bón.
++ Không gây base máu nhưng do kết hdp với gốc phosphat nên có thể
+phải huy động gốc phosphat ở xương ra dễ gây nhuyễn xương, cần ăn
+chế độ nhiều phosphat và protid.
+This is triaả version
+
+
+===== [PDF trang 107 ≈ sách trang 109] =====
+Tương tá c th u ố c
+Các antacid làm giảm hấp thu nhiều thuốc khi dùng cùng như: thuốc
+kháng H2, digoxin, tetracyclin, atenolol, propranolol, cloroquin, quinidin,
+fluoroquinolon, indometacin, glucocorticoid, INH, etham butol, thuốc an thần
+nhóm phenothiazin...
+C hống c h ỉ đ ịn h
+- Suy th ận nặng.
+- Có thể làm giảm hấp th u các thuốc khác khi dùng cùng với antacid.
+- Không nên dùng antacid quá m ạnh và kéo dài vì dễ gây viêm dạ dày do
+base hóa.
+C h ế p h ẩ m
+Trong thực tế dùng chế phẩm kết hợp.
+- M aalox: viên nén chứa 0,4g Al(OH) 3 và Q,4g Mg(OH)2. Ngậm hoặc nhai 1
+- 2 viên, 1 giò sau bữa ăn hoặc khi khó chịu lúc đau.
+- Gastropulgỉte: gói bột uống có 2,5g attapulgite hoạt hoá + 0,5g gen khô
+nhôm hydroxyd và magnesi carbonat. Liều dùng: 2 - 4g/ngày.
+- Phosphalugel: gói lOOg có chứa 13g nhôm phosphat ở dạng keo. uống 1 -
+2 gói/ lần X 2 - 3 lần/ngày.
+Nên uống 1 - 2 giờ sau khi ăn thì tác dụng của antacid kéo dài hơn ( 3 - 4 giờ).
+2.4. C ác thucTc k h á c
+2.4.1. T h u ố c k h á n g c h o lin e rg ic
+- Có tác dụng kháng acetylcholin, làm giảm tiết acid dịch vị. Thuốíc làm
+giảm tiết dịch 40 - 50%, có thể phối hợp vối các thuốíc kháng H2.
+- Có nhiều tác dụng không mong muốn như: khô miệng, táo bón, bí tiểu
+tiện, tăng nhãn áp, tim đập nhanh...
+- Hai thuốc đang được dùng có tác dụng chọn lọc trê n receptor Mj -
+M uscarinic (Rmi)> ít độc hơn: pirenzepin, telenzepin.
+Liều dùng: 50mg/lần X 2 - 3 lần/ngày.
+2.4.2. T huốc k h á n g g a s tr in
+G astrin tiết ra ỏ hang vị do tác dụng cùa thức ăn hay do kích thích dây
+thần kinh X. G astrin gắn vào receptor trên tế bào th àn h làm tiết dịch vị,
+pepsin và yếu tố nội dạ dày.
+Thuốc thường dùng: proglumid (Mỉỉid, Promit) 200 - 400mg/ lần X 3
+lần/ngày, uống trước bữa ăn.
+This is triad version
+
+
+===== [PDF trang 108 ≈ sách trang 110] =====
+2.4.3. S u c r a lfa t (Ulcar)
+Là một disaccarid được sulfat hóa (Aluminium sucrose sulfat).
+Công thức: C12H60 n [S 03A l(0H)5+]8.H20
+Tác d ụ n g
+- Tạo hàng rào bảo vệ dạ dày: do tan trong acid, giải phóng Al+++, phần
+anion sulfat sẽ polimer hóa (trùng hợp) tạo gel nhày, dính, bao bọc ổ loét.
+- Kích thích sản xuất prostaglandin tại chỗ.
+- Nâng pH của dịch vị.
+- Tác dụng kéo dài khoảng 6 giò.
+C hỉ đ ịn h
+Điểu trị loét dạ dày - tá tràng.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Thuốc gây táo bón.
+T ư ơng tá c th u ố c
+Sucralfat làm giảm hấp thu các thuốc khi dùng cùng như: digoxin,
+tetracyclin, phenytoin, sulpirid... nên dùng cách xa các thuốc này khoảng 2 giò.
+C hống c h ỉ đ ịn h
+Suy thận nặng.
+C h ế p h ẩ m và liề u d ù n g
+Sucralfat: viên lg. uống 1 viên/lần X 3 lần/ngày, trước mỗi bữa ăn và 1
+viên trưốc khi đi ngủ. Dùng 4 - 6 tuần.
+2.4.4. Hợp c h ấ t b is m u th
+Tác d ụ n g
+- Tạo hàng rào bảo vệ niêm mạc dạ dày trá n h tác động của acid.
+- Tăng bài tiết chất nhày bảo vệ,
+- Kích thích tổng hợp prostaglandin.
+- Chống lại vi khuẩn Helicobacter pylori (HP).
+Tác d ụ n g k h ô n g m o n g m u ô n
+- Dùng lâu có thể gây suy nhược th ần kinh tru n g ương.
+- Loạn dưỡng xương, đen vòm miệng.
+C hống c h ỉ đ ịn h
+- Người m ang thai, trẻ dưới 16 tuổi.
+- Suy thận.
+This is triai version
+
+
+===== [PDF trang 109 ≈ sách trang 111] =====
+C h ế p h ẩ m và liề u d ù n g
+- Bismuth subsalicylat (Pepto - Bism ol) có lõ lm g bism uth + 102mg
+salicylat.
+Người lỏn uống 2 - lOg/ngày dưới dạng potio hoặc dạng bột. Trẻ em:
+0 , 1 - 0 ,2 g/mỗi tuổi/ngày.
+- Bism uth subcitrat (tripotassium dicitrato bism uthat, Bimex, Telen,
+Trymo): viên nén 1 2 0 mgs lọ 560m L (5mL chứa 1 2 0 mg) dung dịch uống.
+Liều dùng: người lớn uống 2 viên/lần X 2 lần/ngày, hoặc lOmL dung dịch,
+khoảng nửa giò trưốc ăn. Nhai kĩ viên thuốc và uống kèm với một cốc
+nước. Đợt dùng 28 ngày. Nếu cần có thể dùng thêm đợt nữa cách 1 tháng.
+Do thuốc có phân tử lượng cao, không bị hấp th u nên ít gây tác dụng phụ.
+- Bism uth alum inat (ư ltin , A lm uth I): viên nén lg, gói bột lOg.
+Điều trị đau - loét dạ dày do tăng tiết dịch vị: 1 gói/lần X 2 lần/ngày.
+Điều trị tiêu chảy: 2 viên/lần X 3 lần/ngày.
+2.4.5. Các d ẫ n x u ấ t củ a p r o s ta g la d ỉn
+Các PGEj, PGI2 có khả năng chống loét do kích thích tiết dịch nhày ở dạ
+dày; kích thích tiết bicarbonat ở dạ dày và tá tràng, duy trì lưu lượng máu đến
+niêm mạc dạ dày, kích thích tăng sinh tế bào niêm mạc dạ dày.
+M iso p ro sto l (Cytotec): dùng rộng rãi ở châu Âu để điều trị loét dạ dày -
+tá tràng do dùng thuốc chông viêm không steroid.
+- Liều dùng: 200jig/lần X 4 lần/ngày, uống lúc no để trá n h tiêu chảy.
+- Tác dụng không mong muốn: đau bụng, tiêu chảy, chuột rút.
+- Không dùng cho phụ nữ có thai (tránh sảy thai).
+E n p r o s til (Gardrin): tác dụng kéo dài hơn misoprostol.
+2.4.6. N h ó m th u ố c d iề u tr ị n h iễ m H e lic o b a c te r p y lo ri (HP)
+- HP trước đây gọi là Campylobacter pylori là vi khuẩn hình xoắn Gram
+âm (Gr -) cư trú ở ổ loét dạ dày - tá tràng, làm tổn thương các tế bào
+niêm mạc và thoái hóa lớp dịch nhày bảo vệ niêm mạc, do sản xuất độc tô'
+và amoniac gây viêm m ạnh niêm mạc dạ dày, tá tràng.
+- Các thuốc có tác dụng diệt vi khuẩn HP là:
++ Bismuth.
++ Kháng sinh: amoxicilin, tetracyclin, clarithrom ycin.
++ Nhóm imidazol: metronidazol, tinidazol.
+This is triai version
+
+
+===== [PDF trang 110 ≈ sách trang 112] =====
+Tùy theo từng phác đồ, điều trị nhiễm khuẩn này thường dùng hai loại
+thuốc diệt HP kết hợp thuốc ức chế tiết acid dịch vị, hiệu quả đạt 85 - 90%.
+- Một sô" chê phẩm phối hợp:
+P y lo k it (Dorokit): f Omeprazol20mg
+■ị Tinidazol 500mg
+Clarithrom ycin 250mg
+" Pantoprazol 40mg
+•< Amoxicillin lOOOmg
+w Clarithrom ycin 500mg
+r Pantoprazol 40mg
+J Amoxicillin lOOOmg
+^ M etronidazol 500mg
+

@@ -1,0 +1,602 @@
+[
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Nhận biết",
+    "question": "Cung lượng tim phụ thuộc trực tiếp vào các yếu tố sinh lý sau, TRỪ:",
+    "options": [
+      "Tiền gánh tâm thất",
+      "Hậu gánh ngoại biên",
+      "Sức co bóp cơ tim",
+      "Áp lực keo huyết tương"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình, cung lượng tim phụ thuộc trực tiếp vào 4 yếu tố chính là tiền gánh, hậu gánh, sức co bóp cơ tim và tần số tim. Mọi nhóm thuốc điều trị suy tim đều nhằm tăng cung lượng tim bằng cách tác động vào một hay nhiều yếu tố trong 4 thông số này. Áp lực keo huyết tương liên quan đến trao đổi dịch qua mao mạch, không phải 1 trong 4 yếu tố trực tiếp cấu thành cung lượng tim.",
+    "distractorExplanations": [
+      "Tiền gánh (thể tích/áp lực máu đổ đầy tâm thất cuối tâm trương) là một trong 4 yếu tố trực tiếp quyết định cung lượng tim.",
+      "Hậu gánh (sức cản mà tâm thất phải vượt qua để tống máu vào động mạch) là một trong 4 yếu tố trực tiếp chi phối cung lượng tim.",
+      "Sức co bóp cơ tim (tính co cơ nội tại) là yếu tố trực tiếp quyết định thể tích nhát bóp và cung lượng tim.",
+      "Theo giáo trình, cung lượng tim phụ thuộc trực tiếp vào 4 yếu tố chính là tiền gánh, hậu gánh, sức co bóp cơ tim và tần số tim. Mọi nhóm thuốc điều trị suy tim đều nhằm tăng cung lượng tim bằng cách tác động vào một hay nhiều yếu tố trong 4 thông số này. Áp lực keo huyết tương liên quan đến trao đổi dịch qua mao mạch, không phải 1 trong 4 yếu tố trực tiếp cấu thành cung lượng tim."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, cơ chế bệnh sinh của suy tim"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Nhận biết",
+    "question": "Thuốc giãn mạch trực tiếp được xếp cùng hydralazin trong nhóm làm giảm hậu gánh suy tim:",
+    "options": [
+      "Natri nitroprussiat",
+      "Nitroglycerin",
+      "Spironolacton",
+      "Hydroclorothiazid"
+    ],
+    "correct": 0,
+    "explanation": "Trong mục các thuốc giãn mạch trực tiếp điều trị suy tim, giáo trình xếp hydralazin và natri nitroprussiat vào nhóm làm giảm hậu gánh (do giãn mạch ngoại vi mạnh, giảm sức cản động mạch giúp thất trái tống máu thuận lợi hơn), phân biệt với nitroglycerin chủ yếu giãn tĩnh mạch làm giảm tiền gánh.",
+    "distractorExplanations": [
+      "Trong mục các thuốc giãn mạch trực tiếp điều trị suy tim, giáo trình xếp hydralazin và natri nitroprussiat vào nhóm làm giảm hậu gánh (do giãn mạch ngoại vi mạnh, giảm sức cản động mạch giúp thất trái tống máu thuận lợi hơn), phân biệt với nitroglycerin chủ yếu giãn tĩnh mạch làm giảm tiền gánh.",
+      "Nitroglycerin là thuốc giãn mạch trực tiếp nhưng tác động ưu thế trên tĩnh mạch ngoại vi để giảm tiền gánh.",
+      "Spironolacton là thuốc lợi niệu giữ kali đối kháng aldosteron giúp giảm ứ muối nước, không thuộc nhóm giãn mạch trực tiếp.",
+      "Hydroclorothiazid là thuốc lợi niệu thiazid giúp giảm ứ muối nước và thể tích tuần hoàn, không phải thuốc giãn mạch trực tiếp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, các thuốc giãn mạch trực tiếp"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Vận dụng",
+    "question": "BN suy tim mạn dùng enalapril bị ho khan không dung nạp, nhóm thay thế vẫn giảm tiền – hậu gánh và phì đại cơ tim:",
+    "options": [
+      "Lợi niệu quai tác dụng mạnh",
+      "Chẹn receptor AT1 angiotensin II",
+      "Glycosid trợ tim đường uống",
+      "Giãn mạch trực tiếp hydralazin"
+    ],
+    "correct": 1,
+    "explanation": "Các thuốc chẹn receptor AT1 của angiotensin II (ARB như losartan, valsartan) ngăn trực tiếp tác dụng của angiotensin II tại thụ thể nên vẫn mang lại đầy đủ lợi ích huyết động và cấu trúc tương tự thuốc ức chế men chuyển: giảm cả tiền gánh lẫn hậu gánh, giảm ứ muối nước và giảm phì đại cơ tim trong suy tim mạn, đồng thời không làm tích tụ bradykinin nên không gây ho khan.",
+    "distractorExplanations": [
+      "Lợi niệu quai chỉ giảm ứ muối nước và tiền gánh để cải thiện triệu chứng sung huyết, không thay thế được vai trò chống phì đại cơ tim và giảm hậu gánh toàn diện.",
+      "Các thuốc chẹn receptor AT1 của angiotensin II (ARB như losartan, valsartan) ngăn trực tiếp tác dụng của angiotensin II tại thụ thể nên vẫn mang lại đầy đủ lợi ích huyết động và cấu trúc tương tự thuốc ức chế men chuyển: giảm cả tiền gánh lẫn hậu gánh, giảm ứ muối nước và giảm phì đại cơ tim trong suy tim mạn, đồng thời không làm tích tụ bradykinin nên không gây ho khan.",
+      "Glycosid trợ tim làm tăng co bóp và giảm nhịp thất nhưng không có cơ chế giảm đồng thời tiền gánh, hậu gánh và hạn chế phì đại cơ tim.",
+      "Hydralazin chỉ giãn trực tiếp tiểu động mạch làm giảm hậu gánh đơn thuần, không giảm trực tiếp tiền gánh và không ức chế trực tiếp hệ RAA chống phì đại cơ tim."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, thuốc ức chế men chuyển và chẹn AT1"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Vận dụng",
+    "question": "BN suy tim mạn ổn định đang dùng lợi tiểu và ức chế men chuyển, thuốc phù hợp phối hợp liều thấp để cải thiện suy tim:",
+    "options": [
+      "Verapamil",
+      "Diltiazem",
+      "Bisoprolol",
+      "Isoprenalin"
+    ],
+    "correct": 2,
+    "explanation": "Giáo trình nêu rõ một số thuốc chẹn β-adrenergic gồm metoprolol, atenolol, bisoprolol và carvedilol giúp cải thiện tình trạng suy tim mạn tính khi khởi trị liều thấp phối hợp với các thuốc nền kinh điển (lợi tiểu, ức chế men chuyển, digitalis). Bisoprolol chẹn chọn lọc β1 giúp bảo vệ cơ tim khỏi cường giao cảm mạn tính kéo dài.",
+    "distractorExplanations": [
+      "Verapamil là thuốc chẹn kênh Ca2+ ức chế mạnh sức co bóp cơ tim, có nguy cơ làm nặng thêm tình trạng suy tim tâm thu mạn tính.",
+      "Diltiazem thuộc nhóm chẹn kênh Ca2+ tác động trên tim làm giảm co bóp cơ tim, không được dùng phối hợp nền cải thiện suy tim giảm phân suất tống máu.",
+      "Giáo trình nêu rõ một số thuốc chẹn β-adrenergic gồm metoprolol, atenolol, bisoprolol và carvedilol giúp cải thiện tình trạng suy tim mạn tính khi khởi trị liều thấp phối hợp với các thuốc nền kinh điển (lợi tiểu, ức chế men chuyển, digitalis). Bisoprolol chẹn chọn lọc β1 giúp bảo vệ cơ tim khỏi cường giao cảm mạn tính kéo dài.",
+      "Isoprenalin là thuốc cường β không chọn lọc làm tăng mạnh nhịp tim và nhu cầu oxy cơ tim, chỉ dùng cấp cứu sốc hoặc blốc nhĩ – thất chứ không dùng điều trị suy tim mạn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, các thuốc chẹn β-adrenergic"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Nhận biết",
+    "question": "Cây Dương địa hoàng (Digitalis purpurea và D. lanata) chiết xuất glycosid trợ tim thuộc họ thực vật:",
+    "options": [
+      "Apocynaceae",
+      "Solanaceae",
+      "Rubiaceae",
+      "Scrophulariaceae"
+    ],
+    "correct": 3,
+    "explanation": "Các glycosid trợ tim loại digitalis (digitoxin, gitoxin, digoxin) được chiết xuất từ lá cây Dương địa hoàng gồm hai loài Digitalis purpurea và Digitalis lanata Ehrh., thuộc họ Scrophulariaceae (họ Hoa mõm chó). Cần phân biệt với cây sừng dê (Strophantus gratus, S. kombe) thuộc họ Apocynaceae (họ Trúc đào).",
+    "distractorExplanations": [
+      "Họ Apocynaceae (họ Trúc đào) là họ thực vật của cây sừng dê (Strophantus gratus, S. kombe) và cây trúc đào, không phải họ của cây Dương địa hoàng.",
+      "Họ Solanaceae (họ Cà) chứa các dược liệu giàu alcaloid tropan như cà độc dược (atropin, scopolamin), không chứa cây Dương địa hoàng.",
+      "Họ Rubiaceae (họ Cà phê) chứa các dược liệu như canh-ki-na (quinin, quinidin) hoặc cà phê (cafein), không phải họ của Digitalis.",
+      "Các glycosid trợ tim loại digitalis (digitoxin, gitoxin, digoxin) được chiết xuất từ lá cây Dương địa hoàng gồm hai loài Digitalis purpurea và Digitalis lanata Ehrh., thuộc họ Scrophulariaceae (họ Hoa mõm chó). Cần phân biệt với cây sừng dê (Strophantus gratus, S. kombe) thuộc họ Apocynaceae (họ Trúc đào)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, nguồn gốc glycosid loại digitalis"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Nhận biết",
+    "question": "Tên biệt dược kinh điển của digoxin và desacetyl lanatosid C dạng ống tiêm tương ứng là:",
+    "options": [
+      "Lanoxin và Isolanid",
+      "Inocor và Corotrope",
+      "Isuprel và Aleudrin",
+      "Dobutrex và Perfane"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình, digoxin có biệt dược kinh điển là Lanoxin (viên nén, viên nang, cồn thuốc, ống tiêm), còn desacetyl lanatosid C (dẫn chất từ Lanatosid C của Digitalis lanata) có biệt dược ống tiêm là Isolanid. Việc nắm vững biệt dược giúp tránh nhầm lẫn nhóm thuốc khi đọc đơn hoặc xử trí cấp cứu tim mạch.",
+    "distractorExplanations": [
+      "Theo giáo trình, digoxin có biệt dược kinh điển là Lanoxin (viên nén, viên nang, cồn thuốc, ống tiêm), còn desacetyl lanatosid C (dẫn chất từ Lanatosid C của Digitalis lanata) có biệt dược ống tiêm là Isolanid. Việc nắm vững biệt dược giúp tránh nhầm lẫn nhóm thuốc khi đọc đơn hoặc xử trí cấp cứu tim mạch.",
+      "Inocor và Corotrope lần lượt là biệt dược của amrinon và milrinon thuộc nhóm ức chế phosphodiesterase F III.",
+      "Isuprel (isoprenalin hydroclorid) và Aleudrin (isoprenalin sulfat) là hai biệt dược của isoproterenol thuộc nhóm cường β không chọn lọc.",
+      "Dobutrex là biệt dược của dobutamin (cường β1) còn Perfane là biệt dược của enoximon (ức chế PDE-3)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, sơ đồ nguồn gốc và chế phẩm digitalis"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Thông hiểu",
+    "question": "Thứ tự GIẢM DẦN tính tan trong lipid và mức độ tích lũy trong cơ thể của các glycosid trợ tim:",
+    "options": [
+      "Ouabain > Digoxin > Digitoxin",
+      "Digitoxin > Digoxin > Ouabain",
+      "Digoxin > Digitoxin > Ouabain",
+      "Digitoxin > Ouabain > Digoxin"
+    ],
+    "correct": 1,
+    "explanation": "Số nhóm -OH trên phần genin tăng dần từ digitoxin (ít nhất) → digoxin (trung bình) → ouabain (5 nhóm -OH), do đó tính tan trong lipid, khả năng gắn protein huyết tương, chu kỳ ruột – gan và mức độ tích lũy GIẢM DẦN theo thứ tự Digitoxin > Digoxin > Ouabain. Mẹo nhớ: càng ít -OH → càng tan dầu → càng tích lũy lâu (t1/2 110h > 36–48h > 6h).",
+    "distractorExplanations": [
+      "Thứ tự này hoàn toàn đảo ngược (đây là thứ tự tăng dần tính tan trong lipid hoặc giảm dần tính tan trong nước).",
+      "Số nhóm -OH trên phần genin tăng dần từ digitoxin (ít nhất) → digoxin (trung bình) → ouabain (5 nhóm -OH), do đó tính tan trong lipid, khả năng gắn protein huyết tương, chu kỳ ruột – gan và mức độ tích lũy GIẢM DẦN theo thứ tự Digitoxin > Digoxin > Ouabain. Mẹo nhớ: càng ít -OH → càng tan dầu → càng tích lũy lâu (t1/2 110h > 36–48h > 6h).",
+      "Digitoxin tan trong lipid mạnh hơn và tích lũy lâu hơn nhiều so với digoxin (lưu lại 2–4 tuần so với 1 tuần), không thể đứng sau digoxin.",
+      "Ouabain phân cực nhất và hầu như không tan trong lipid, không tích lũy nên phải đứng cuối cùng chứ không đứng trước digoxin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, dược động học glycosid trợ tim"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Thông hiểu",
+    "question": "Theo bảng thông số dược động học của digoxin, tỷ lệ hấp thu qua đường uống và thời gian bán thải là:",
+    "options": [
+      "Trên 90% và 110 giờ",
+      "Dưới 10% và 6 giờ",
+      "60–75% và 36–48 giờ",
+      "60–75% và 3,6 giờ"
+    ],
+    "correct": 2,
+    "explanation": "Theo Bảng 1.1 của giáo trình, digoxin tan vừa phải trong lipid nên hấp thu qua đường tiêu hóa đạt 60–75%, đạt nồng độ đỉnh sau khoảng 90 phút, gắn protein huyết tương 25–50%, thải chủ yếu qua thận (85%) với thời gian bán thải 36–48 giờ và lưu lại trong cơ thể khoảng 1 tuần.",
+    "distractorExplanations": [
+      "Hấp thu trên 90% và thời gian bán thải khoảng 110 giờ là các thông số dược động học đặc trưng của digitoxin.",
+      "Hấp thu đường uống gần như bằng không và thời gian bán thải khoảng 6 giờ là đặc trưng của ouabain (nhóm strophantus).",
+      "Theo Bảng 1.1 của giáo trình, digoxin tan vừa phải trong lipid nên hấp thu qua đường tiêu hóa đạt 60–75%, đạt nồng độ đỉnh sau khoảng 90 phút, gắn protein huyết tương 25–50%, thải chủ yếu qua thận (85%) với thời gian bán thải 36–48 giờ và lưu lại trong cơ thể khoảng 1 tuần.",
+      "Thời gian bán thải khoảng 3,6 giờ là thông số của amrinon (nhóm ức chế PDE-3), không phải digoxin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, bảng thông số dược động học digitalis"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Thông hiểu",
+    "question": "Các yếu tố góp phần làm glycosid trợ tim loại digitalis dễ tích lũy trong cơ thể, TRỪ:",
+    "options": [
+      "Gắn tương đối bền vào các mô ái lực cao",
+      "Tái hấp thu kéo dài qua chu kỳ ruột – gan",
+      "Hạ K+ máu và tăng Ca2+ máu tăng gắn cơ tim",
+      "Không gắn protein huyết tương, thải nhanh"
+    ],
+    "correct": 3,
+    "explanation": "Giáo trình tổng kết 3 nguyên nhân khiến digitalis tích lũy mạnh trong cơ thể: (1) gắn tương đối bền với các mô ái lực cao (thận, tim, gan, phổi); (2) có chu kỳ ruột – gan gây tái hấp thu thuốc; và (3) rối loạn điện giải (Ca2+ máu cao, K+ máu hạ) làm tăng gắn thuốc vào cơ tim. Đặc điểm không gắn protein huyết tương và thải nhanh là của ouabain giúp thuốc KHÔNG tích lũy.",
+    "distractorExplanations": [
+      "Liên kết tương đối bền với các mô đích ái lực cao (tim, thận, gan, phổi) làm kéo dài thời gian lưu thuốc là nguyên nhân tích lũy quan trọng của digitalis.",
+      "Chu kỳ ruột – gan giúp thuốc bài tiết qua mật rồi tái hấp thu trở lại ở ruột, làm kéo dài rõ rệt thời gian tồn lưu (nhất là digitoxin).",
+      "Hạ K+ máu và tăng Ca2+ máu đều làm tăng ái lực gắn của glycosid tim vào tế bào cơ tim, làm tăng tích lũy tại đích và tăng độc tính.",
+      "Giáo trình tổng kết 3 nguyên nhân khiến digitalis tích lũy mạnh trong cơ thể: (1) gắn tương đối bền với các mô ái lực cao (thận, tim, gan, phổi); (2) có chu kỳ ruột – gan gây tái hấp thu thuốc; và (3) rối loạn điện giải (Ca2+ máu cao, K+ máu hạ) làm tăng gắn thuốc vào cơ tim. Đặc điểm không gắn protein huyết tương và thải nhanh là của ouabain giúp thuốc KHÔNG tích lũy."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, dược động học glycosid loại digitalis"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Thông hiểu",
+    "question": "Ngày nay, để hạn chế độc tính của glycosid loại digitalis khi khởi trị suy tim mạn, thường áp dụng cách nào?",
+    "options": [
+      "Bắt đầu bằng liều thấp tương đương liều duy trì",
+      "Tiêm tĩnh mạch liều tấn công cao trong ngày đầu",
+      "Uống liên tục liều cao không cần ngày nghỉ thuốc",
+      "Phối hợp sẵn thuốc lợi niệu quai tăng thải thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Các glycosid trợ tim là thuốc độc bảng A có khoảng điều trị rất hẹp và dễ tích lũy. Vì vậy giáo trình khuyến cáo trong điều trị suy tim mạn hiện nay thường dùng đường uống, bắt đầu ngay bằng liều thấp tương đương với liều duy trì (nồng độ thuốc đạt trạng thái ổn định sau ~4–5 t1/2 mà tránh được đỉnh độc tính của liều nạp cao) và có thể dùng ngắt quãng từng đợt.",
+    "distractorExplanations": [
+      "Các glycosid trợ tim là thuốc độc bảng A có khoảng điều trị rất hẹp và dễ tích lũy. Vì vậy giáo trình khuyến cáo trong điều trị suy tim mạn hiện nay thường dùng đường uống, bắt đầu ngay bằng liều thấp tương đương với liều duy trì (nồng độ thuốc đạt trạng thái ổn định sau ~4–5 t1/2 mà tránh được đỉnh độc tính của liều nạp cao) và có thể dùng ngắt quãng từng đợt.",
+      "Dùng liều tấn công cao đường tĩnh mạch dễ đẩy nồng độ huyết tương vượt ngưỡng ngộ độc và gây loạn nhịp nặng, không phải cách khởi trị hạn chế độc tính ở suy tim mạn.",
+      "Uống liên tục liều cao càng làm tăng tốc độ tích lũy digitalis trong cơ tim và sớm gây ngộ độc nặng.",
+      "Thuốc lợi niệu quai gây hạ K+ máu và hạ Mg2+ máu, ngược lại làm TĂNG mạnh độc tính của digitalis chứ không giúp giảm độc tính."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, dược động học glycosid loại digitalis"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Nhận biết",
+    "question": "Khoảng liều duy trì đường uống thông thường mỗi ngày của digoxin theo giáo trình là:",
+    "options": [
+      "1,25 – 3,75 mg/ngày",
+      "0,125 – 0,375 mg/ngày",
+      "5,0 – 10,0 mg/ngày",
+      "25,0 – 50,0 mg/ngày"
+    ],
+    "correct": 1,
+    "explanation": "Digoxin là thuốc độc bảng A có hoạt lực cao và khoảng điều trị cực hẹp (chế phẩm viên nén hàm lượng chỉ 0,125 mg; 0,25 mg; 0,5 mg). Theo giáo trình, liều duy trì đường uống thông thường của digoxin chỉ từ 0,125 đến 0,375 mg/ngày (phổ biến là 0,125–0,25 mg/ngày ở người lớn, giảm liều ở người cao tuổi và suy thận).",
+    "distractorExplanations": [
+      "Liều 1,25–3,75 mg/ngày cao gấp 10 lần liều duy trì chuẩn, sẽ gây ngộ độc digitalis nặng đe dọa tính mạng.",
+      "Digoxin là thuốc độc bảng A có hoạt lực cao và khoảng điều trị cực hẹp (chế phẩm viên nén hàm lượng chỉ 0,125 mg; 0,25 mg; 0,5 mg). Theo giáo trình, liều duy trì đường uống thông thường của digoxin chỉ từ 0,125 đến 0,375 mg/ngày (phổ biến là 0,125–0,25 mg/ngày ở người lớn, giảm liều ở người cao tuổi và suy thận).",
+      "Mức 5–10 mg/ngày là liều gây tử vong của digoxin, dễ nhầm lẫn với đơn vị µg/kg/phút của thuốc truyền tĩnh mạch.",
+      "Mức 25–50 mg/ngày tương đương liều của các thuốc tim mạch khác như captopril hay spironolacton, không phải liều tính theo phần nghìn gam của digoxin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, chế phẩm và liều dùng digitalis"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Vận dụng cao",
+    "question": "Phụ nữ mang thai bị suy tim dùng glycosid loại digitalis ở liều cao có nguy cơ sẩy thai chủ yếu do:",
+    "options": [
+      "Thuốc ức chế mạnh tổng hợp progesteron thai kỳ",
+      "Thuốc giãn mạch tử cung gây tụt áp thai nhi",
+      "Thuốc qua rau thai và co thắt cơ trơn tử cung",
+      "Thuốc gây hạ Ca2+ máu làm mất trương lực cơ"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình, các glycosid trợ tim loại digitalis qua được hàng rào rau thai; đồng thời ở liều cao thuốc làm tăng Ca2+ nội bào trên cơ trơn tạng, gây co thắt cơ trơn khí – phế quản, tăng nhu động dạ dày – ruột và đặc biệt gây co thắt cơ trơn tử cung nên có thể dẫn đến sẩy thai. Do đó phải kiểm soát liều thật chặt khi buộc phải dùng ở phụ nữ có thai.",
+    "distractorExplanations": [
+      "Glycosid trợ tim không có cơ chế ức chế tổng hợp progesteron của hoàng thể hay bánh rau để gây sẩy thai.",
+      "Digitalis ở liều cao gây co thắt cơ trơn chứ không gây giãn mạch tử cung dẫn đến tụt huyết áp thai nhi.",
+      "Theo giáo trình, các glycosid trợ tim loại digitalis qua được hàng rào rau thai; đồng thời ở liều cao thuốc làm tăng Ca2+ nội bào trên cơ trơn tạng, gây co thắt cơ trơn khí – phế quản, tăng nhu động dạ dày – ruột và đặc biệt gây co thắt cơ trơn tử cung nên có thể dẫn đến sẩy thai. Do đó phải kiểm soát liều thật chặt khi buộc phải dùng ở phụ nữ có thai.",
+      "Glycosid trợ tim làm TĂNG Ca2+ nội bào gây tăng trương lực và co thắt cơ trơn tử cung, ngược với hạ Ca2+ làm mất trương lực."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, phân bố và tác dụng ngoài tim digitalis"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Vận dụng",
+    "question": "BN viêm cơ tim cấp do thương hàn có nhịp tim chậm 58 lần/phút, thuốc trợ tim bị CHỐNG CHỈ ĐỊNH sử dụng:",
+    "options": [
+      "Atropin",
+      "Isoproterenol",
+      "Dobutamin",
+      "Digoxin"
+    ],
+    "correct": 3,
+    "explanation": "Bệnh nhân này đồng thời có hai chống chỉ định kinh điển của digitalis theo giáo trình: viêm cơ tim cấp do thương hàn (hoặc bạch hầu) khiến cơ tim tổn thương rất dễ loạn nhịp nặng khi dùng digitalis, và nhịp tim chậm dưới 70 lần/phút (58 lần/phút) sẽ bị chậm nặng hơn hoặc dẫn tới blốc nhĩ – thất hoàn toàn nếu dùng digoxin.",
+    "distractorExplanations": [
+      "Atropin là thuốc hủy phó giao cảm giúp nâng tần số tim, được sử dụng xử trí nhịp tim chậm chứ không bị chống chỉ định.",
+      "Isoproterenol là thuốc cường β-adrenergic giúp tăng nhịp tim và tăng dẫn truyền nhĩ – thất, có chỉ định trong nhịp chậm hoặc blốc nhĩ – thất.",
+      "Dobutamin tăng co bóp cơ tim và tăng nhịp tim vừa phải qua thụ thể β1, không nằm trong nhóm chống chỉ định do nhịp chậm < 70 lần/phút như digoxin.",
+      "Bệnh nhân này đồng thời có hai chống chỉ định kinh điển của digitalis theo giáo trình: viêm cơ tim cấp do thương hàn (hoặc bạch hầu) khiến cơ tim tổn thương rất dễ loạn nhịp nặng khi dùng digitalis, và nhịp tim chậm dưới 70 lần/phút (58 lần/phút) sẽ bị chậm nặng hơn hoặc dẫn tới blốc nhĩ – thất hoàn toàn nếu dùng digoxin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, chống chỉ định digitalis"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Thông hiểu",
+    "question": "Phối hợp thuốc điều trị suy tim nào sau đây KHÔNG hợp lý do tăng mạnh nguy cơ loạn nhịp tim?",
+    "options": [
+      "Digoxin và isoproterenol",
+      "Digoxin và spironolacton",
+      "Enalapril và furosemid",
+      "Carvedilol và enalapril"
+    ],
+    "correct": 0,
+    "explanation": "Các thuốc kích thích β-adrenergic (như isoproterenol) làm tăng dòng Ca2+ vào tế bào cơ tim, tăng tính tự động và tính chịu kích thích của cơ thất. Khi phối hợp với digoxin (vốn cũng làm tăng Ca2+ nội bào và tăng tính kích thích cơ thất), hai thuốc hiệp đồng làm tăng mạnh nguy cơ ngoại tâm thu thất, nhịp nhanh thất và rung thất.",
+    "distractorExplanations": [
+      "Các thuốc kích thích β-adrenergic (như isoproterenol) làm tăng dòng Ca2+ vào tế bào cơ tim, tăng tính tự động và tính chịu kích thích của cơ thất. Khi phối hợp với digoxin (vốn cũng làm tăng Ca2+ nội bào và tăng tính kích thích cơ thất), hai thuốc hiệp đồng làm tăng mạnh nguy cơ ngoại tâm thu thất, nhịp nhanh thất và rung thất.",
+      "Phối hợp digoxin với spironolacton rất hợp lý vì spironolacton giúp giữ K+ máu, giảm nguy cơ hạ K+ thúc đẩy ngộ độc digoxin.",
+      "Phối hợp thuốc ức chế men chuyển (enalapril) và lợi niệu quai (furosemid) là nền tảng kinh điển trong điều trị suy tim có sung huyết, đồng thời giúp cân bằng K+ máu.",
+      "Phối hợp chẹn β liều thấp (carvedilol) với thuốc ức chế men chuyển (enalapril) là phác đồ chuẩn cải thiện tiên lượng suy tim mạn tính."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, tương tác thuốc của digitalis"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Vận dụng",
+    "question": "BN suy tim đang uống digoxin bị tiêu chảy cấp, dùng hỗn dịch kaolin – pectin cùng lúc sẽ gây tương tác:",
+    "options": [
+      "Tăng nồng độ digoxin do giảm thanh thải",
+      "Giảm hấp thu digoxin tại đường tiêu hóa",
+      "Ức chế CYP450 làm tích lũy digoxin ở gan",
+      "Tăng độ gắn digoxin với protein huyết tương"
+    ],
+    "correct": 1,
+    "explanation": "Kaolin – pectin là chất hấp phụ bảo vệ niêm mạc ruột được dùng trị tiêu chảy; khi uống đồng thời, chúng hấp phụ trực tiếp phân tử digoxin và digitoxin ngay trong lòng ruột (tương tự cholestyramin, antacid, neomycin, sulfasalazin) làm giảm rõ rệt sinh khả dụng đường uống và giảm hiệu quả điều trị suy tim. Cần tách thời điểm uống hai thuốc ít nhất 2 giờ.",
+    "distractorExplanations": [
+      "Tăng nồng độ digoxin do giảm độ thanh thải là cơ chế của verapamil, diltiazem, amiodaron và quinidin, không phải kaolin – pectin.",
+      "Kaolin – pectin là chất hấp phụ bảo vệ niêm mạc ruột được dùng trị tiêu chảy; khi uống đồng thời, chúng hấp phụ trực tiếp phân tử digoxin và digitoxin ngay trong lòng ruột (tương tự cholestyramin, antacid, neomycin, sulfasalazin) làm giảm rõ rệt sinh khả dụng đường uống và giảm hiệu quả điều trị suy tim. Cần tách thời điểm uống hai thuốc ít nhất 2 giờ.",
+      "Kaolin – pectin không hấp thu vào tuần hoàn toàn thân nên không tác động lên hệ enzym CYP450 tại gan.",
+      "Kaolin – pectin chỉ tác động tại chỗ trong lòng ống tiêu hóa, không vào máu nên không ảnh hưởng tỷ lệ gắn protein huyết tương của digoxin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, tương tác thuốc của digitalis"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Vận dụng cao",
+    "question": "BN rung nhĩ đang duy trì digoxin 0,25 mg/ngày được thêm amiodaron, xử trí hợp lý với liều digoxin là:",
+    "options": [
+      "Tăng gấp đôi liều digoxin do cảm ứng gan",
+      "Giữ nguyên liều vì không có tương tác",
+      "Giảm liều digoxin và theo dõi độc tính",
+      "Chỉ cần uống cách xa nhau tối thiểu 2 giờ"
+    ],
+    "correct": 2,
+    "explanation": "Amiodaron làm giảm mạnh độ thanh thải qua thận và ngoài thận của digoxin (ức chế P-glycoprotein), đẩy nồng độ digoxin trong huyết tương tăng cao và làm tăng nguy cơ ngộ độc cũng như nhịp chậm/blốc nhĩ – thất. Vì tương tác xảy ra ở khâu thải trừ chứ không phải hấp thu, uống cách 2 giờ không giải quyết được mà phải chủ động GIẢM liều digoxin (thường giảm 50%) và theo dõi chặt ECG cùng độc tính.",
+    "distractorExplanations": [
+      "Amiodaron không cảm ứng enzym chuyển hóa digoxin; tăng liều digoxin khi thêm amiodaron sẽ gây ngộ độc nặng đe dọa tính mạng.",
+      "Amiodaron là một trong bốn thuốc kinh điển (cùng quinidin, verapamil, diltiazem) gây tương tác tăng mạnh nồng độ digoxin huyết tương.",
+      "Amiodaron làm giảm mạnh độ thanh thải qua thận và ngoài thận của digoxin (ức chế P-glycoprotein), đẩy nồng độ digoxin trong huyết tương tăng cao và làm tăng nguy cơ ngộ độc cũng như nhịp chậm/blốc nhĩ – thất. Vì tương tác xảy ra ở khâu thải trừ chứ không phải hấp thu, uống cách 2 giờ không giải quyết được mà phải chủ động GIẢM liều digoxin (thường giảm 50%) và theo dõi chặt ECG cùng độc tính.",
+      "Uống cách xa 2 giờ chỉ có ý nghĩa với các thuốc cản trở hấp thu tại ruột (như antacid, kaolin – pectin), hoàn toàn không khắc phục được tương tác giảm thanh thải của amiodaron."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, tương tác thuốc của digitalis"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Vận dụng",
+    "question": "Theo giáo trình, kháng sinh nào ngoài erythromycin làm tăng nồng độ và độc tính của digitalis?",
+    "options": [
+      "Neomycin",
+      "Rifampicin",
+      "Amoxicillin",
+      "Tetracyclin"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình Dược lý 2, erythromycin và tetracyclin là hai kháng sinh làm tăng nồng độ và độc tính của digitoxin và digoxin trong huyết tương (giáo trình ghi nhận cơ chế kìm hãm chuyển hóa/vi khuẩn đường ruột phân hủy digoxin), trái ngược với neomycin làm giảm hấp thu digitalis tại ống tiêu hóa.",
+    "distractorExplanations": [
+      "Neomycin đường uống làm GIẢM hấp thu digitoxin và digoxin tại đường tiêu hóa, ngược lại với làm tăng nồng độ thuốc.",
+      "Rifampicin là chất cảm ứng mạnh enzym gan và P-glycoprotein nên làm GIẢM nồng độ digitoxin và digoxin trong máu.",
+      "Amoxicillin không phải kháng sinh gây tương tác làm tăng nồng độ và độc tính digitalis kinh điển như erythromycin và tetracyclin.",
+      "Theo giáo trình Dược lý 2, erythromycin và tetracyclin là hai kháng sinh làm tăng nồng độ và độc tính của digitoxin và digoxin trong huyết tương (giáo trình ghi nhận cơ chế kìm hãm chuyển hóa/vi khuẩn đường ruột phân hủy digoxin), trái ngược với neomycin làm giảm hấp thu digitalis tại ống tiêu hóa."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, tương tác thuốc của digitalis"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Vận dụng",
+    "question": "BN suy tim có K+ máu 3,4 mmol/L đang dùng digoxin, thuốc lợi niệu làm tăng mạnh nhất nguy cơ ngộ độc digoxin:",
+    "options": [
+      "Furosemid",
+      "Spironolacton",
+      "Amilorid",
+      "Triamteren"
+    ],
+    "correct": 0,
+    "explanation": "Bệnh nhân đã có mức K+ máu giảm nhẹ (3,4 mmol/L). Furosemid là thuốc lợi niệu quai gây thải mạnh K+ (và cả Mg2+) qua nước tiểu nên sẽ làm tụt K+ máu nặng thêm nhanh chóng; do K+ cạnh tranh vị trí gắn với digoxin trên Na+/K+-ATPase, hạ K+ máu sẽ làm digoxin gắn chặt hơn vào cơ tim và bùng phát ngộ độc loạn nhịp thất nguy hiểm.",
+    "distractorExplanations": [
+      "Bệnh nhân đã có mức K+ máu giảm nhẹ (3,4 mmol/L). Furosemid là thuốc lợi niệu quai gây thải mạnh K+ (và cả Mg2+) qua nước tiểu nên sẽ làm tụt K+ máu nặng thêm nhanh chóng; do K+ cạnh tranh vị trí gắn với digoxin trên Na+/K+-ATPase, hạ K+ máu sẽ làm digoxin gắn chặt hơn vào cơ tim và bùng phát ngộ độc loạn nhịp thất nguy hiểm.",
+      "Spironolacton là thuốc lợi niệu giữ kali (đối kháng aldosteron), giúp nâng và ổn định K+ máu nên làm giảm nguy cơ ngộ độc digoxin.",
+      "Amilorid là thuốc lợi niệu giữ kali nhờ chẹn kênh Na+ ống lượn xa, không gây hạ K+ máu nên không thúc đẩy ngộ độc digoxin.",
+      "Triamteren là thuốc lợi niệu giữ kali tương tự amilorid, hạn chế mất K+ qua thận nên không làm tăng độc tính digoxin do hạ K+ máu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, tương tác thuốc của digitalis"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Nhận biết",
+    "question": "Phần aglycon (genin) thu được khi thủy phân G-strophantin (ouabain) được gọi là:",
+    "options": [
+      "Digoxigenin",
+      "Uabaigenin",
+      "Digitoxigenin",
+      "Gitoxigenin"
+    ],
+    "correct": 1,
+    "explanation": "Theo Sơ đồ 1.2 của giáo trình, hai glycosid trợ tim thuộc nhóm strophantus là G-strophantin (ouabain) và K-strophantin khi cắt bỏ phần đường sẽ giải phóng phần aglycon tương ứng là G-strophantidin (hay uabaigenin) và K-strophantidin. Phần genin này mang 5 nhóm -OH quyết định tính tan rất mạnh trong nước của nhóm strophantus.",
+    "distractorExplanations": [
+      "Digoxigenin là phần genin của digoxin (thuộc nhóm digitalis chiết từ Digitalis lanata).",
+      "Theo Sơ đồ 1.2 của giáo trình, hai glycosid trợ tim thuộc nhóm strophantus là G-strophantin (ouabain) và K-strophantin khi cắt bỏ phần đường sẽ giải phóng phần aglycon tương ứng là G-strophantidin (hay uabaigenin) và K-strophantidin. Phần genin này mang 5 nhóm -OH quyết định tính tan rất mạnh trong nước của nhóm strophantus.",
+      "Digitoxigenin là phần genin của digitoxin (thuộc nhóm digitalis).",
+      "Gitoxigenin là phần genin của gitoxin (thuộc nhóm digitalis)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, sơ đồ nguồn gốc strophantus"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Vận dụng",
+    "question": "Liều tiêm tĩnh mạch tối đa của dung dịch K-strophantin 0,05% trong một lần và trong 24 giờ là:",
+    "options": [
+      "1 mg/lần và 4 mg/24 giờ",
+      "2 mg/lần và 6 mg/24 giờ",
+      "0,5 mg/lần và 1 mg/24 giờ",
+      "5 mg/lần và 10 mg/24 giờ"
+    ],
+    "correct": 2,
+    "explanation": "K-strophantin (chiết từ hạt Strophantus kombe) có khoảng điều trị rất hẹp và tác dụng cực nhanh khi tiêm tĩnh mạch, dễ gây rung thất nếu quá liều. Theo giáo trình, dung dịch K-strophantin 0,05% tiêm tĩnh mạch có giới hạn liều tối đa nghiêm ngặt là 0,5 mg/lần và 1 mg/24 giờ (tương đương liều tối đa của ouabain 4 ống 0,25 mg/ngày).",
+    "distractorExplanations": [
+      "Liều 1 mg/lần và 4 mg/24 giờ vượt gấp đôi liều tối đa một lần và gấp 4 lần liều tối đa 24 giờ, nguy cơ rung thất rất cao.",
+      "Liều 2 mg/lần và 6 mg/24 giờ vượt xa giới hạn an toàn của thuốc trợ tim độc bảng A nhóm strophantus.",
+      "K-strophantin (chiết từ hạt Strophantus kombe) có khoảng điều trị rất hẹp và tác dụng cực nhanh khi tiêm tĩnh mạch, dễ gây rung thất nếu quá liều. Theo giáo trình, dung dịch K-strophantin 0,05% tiêm tĩnh mạch có giới hạn liều tối đa nghiêm ngặt là 0,5 mg/lần và 1 mg/24 giờ (tương đương liều tối đa của ouabain 4 ống 0,25 mg/ngày).",
+      "Liều 5 mg/lần và 10 mg/24 giờ cao gấp 10 lần mức tối đa cho phép của K-strophantin theo giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, chế phẩm và liều dùng strophantus"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Thông hiểu",
+    "question": "Các đặc điểm sau đều đúng với glycosid trợ tim loại strophantus (ouabain), TRỪ:",
+    "options": [
+      "Không gắn protein huyết tương trong máu",
+      "Có tác dụng lợi niệu ngoài tác dụng trợ tim",
+      "Không có chu kỳ ruột – gan nên không tích lũy",
+      "Chuyển hóa chủ yếu qua hệ microsom gan"
+    ],
+    "correct": 3,
+    "explanation": "Ouabain rất phân cực (5 nhóm -OH) nên trong máu không liên kết với protein huyết tương, không có chu kỳ ruột – gan nên không tích lũy, có thêm tác dụng lợi niệu và đặc biệt KHÔNG chuyển hóa ở gan mà thải trừ nhanh qua thận dưới dạng còn hoạt tính (t1/2 ~6 giờ). Chuyển hóa chủ yếu qua gan (> 90%) là đặc điểm của digitoxin.",
+    "distractorExplanations": [
+      "Đúng với ouabain: do rất ưa nước nên thuốc không liên kết với protein huyết tương, khuếch tán nhanh và khởi phát sau 5–10 phút.",
+      "Đúng với ouabain: ngoài tăng co bóp cơ tim, giáo trình nêu rõ thuốc nhóm strophantus còn có tác dụng lợi niệu.",
+      "Đúng với ouabain: do không gắn protein huyết tương, không có chu kỳ ruột – gan và thải nhanh nên thuốc không tích lũy trong cơ thể.",
+      "Ouabain rất phân cực (5 nhóm -OH) nên trong máu không liên kết với protein huyết tương, không có chu kỳ ruột – gan nên không tích lũy, có thêm tác dụng lợi niệu và đặc biệt KHÔNG chuyển hóa ở gan mà thải trừ nhanh qua thận dưới dạng còn hoạt tính (t1/2 ~6 giờ). Chuyển hóa chủ yếu qua gan (> 90%) là đặc điểm của digitoxin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, các glycosid trợ tim loại strophantus"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Thông hiểu",
+    "question": "Isoproterenol giúp cải thiện tưới máu các tạng bị ảnh hưởng trong suy tim do sốc nhờ:",
+    "options": [
+      "Tăng lưu lượng tim kết hợp giãn mạch",
+      "Co mạch ngoại biên mạnh nâng huyết áp",
+      "Làm chậm nhịp tim kéo dài tâm trương",
+      "Ức chế trực tiếp bơm Na+/K+-ATPase"
+    ],
+    "correct": 0,
+    "explanation": "Isoproterenol kích thích cả hai thụ thể β1 và β2-adrenergic: tác dụng cường β1 làm tăng mạnh lực co bóp và tần số tim giúp tăng lưu lượng tim, trong khi tác dụng cường β2 gây giãn mạch ngoại biên làm giảm sức cản ngoại vi và giảm hậu gánh. Nhờ kết hợp tăng lưu lượng tim với giãn mạch, các vùng tạng thiếu máu trong sốc được tưới máu tốt hơn.",
+    "distractorExplanations": [
+      "Isoproterenol kích thích cả hai thụ thể β1 và β2-adrenergic: tác dụng cường β1 làm tăng mạnh lực co bóp và tần số tim giúp tăng lưu lượng tim, trong khi tác dụng cường β2 gây giãn mạch ngoại biên làm giảm sức cản ngoại vi và giảm hậu gánh. Nhờ kết hợp tăng lưu lượng tim với giãn mạch, các vùng tạng thiếu máu trong sốc được tưới máu tốt hơn.",
+      "Co mạch ngoại biên mạnh qua thụ thể α-adrenergic là tác dụng của dopamin liều cao hoặc noradrenalin, không phải của isoproterenol (không kích thích α).",
+      "Làm chậm nhịp tim và kéo dài thời kỳ tâm trương là tác dụng đặc trưng của glycosid trợ tim; isoproterenol ngược lại làm tim đập rất nhanh.",
+      "Ức chế trực tiếp bơm Na+/K+-ATPase là cơ chế của glycosid trợ tim, trong khi isoproterenol hoạt hóa adenylcyclase làm tăng AMP vòng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, tác dụng của isoproterenol"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Vận dụng",
+    "question": "Trong cấp cứu ngừng tim, ngoài xoa bóp tim ngoài lồng ngực và máy tạo nhịp, isoproterenol có thể dùng đường:",
+    "options": [
+      "Uống viên nén liều tấn công",
+      "Tiêm trực tiếp vào tim",
+      "Tiêm dưới da vùng cánh tay",
+      "Ngậm dưới lưỡi liều cao"
+    ],
+    "correct": 1,
+    "explanation": "Trong suy tim do sốc, isoproterenol (Isuprel, Aleudrin ống 0,2 mg/1 mL) được pha truyền tĩnh mạch 2–6 ống trong 250–500 mL glucose 5%. Riêng trong tình huống cấp cứu ngừng tim (khi tuần hoàn đã ngừng lưu thông), giáo trình nêu rõ cách dùng phối hợp xoa bóp tim ngoài lồng ngực, máy tạo nhịp và tiêm 2 ống trực tiếp vào tim để nhanh chóng phục hồi hoạt động điện – cơ tim.",
+    "distractorExplanations": [
+      "Isoproterenol bị chuyển hóa mạnh qua thành ruột và gan nên không dùng đường uống trong cấp cứu ngừng tim.",
+      "Trong suy tim do sốc, isoproterenol (Isuprel, Aleudrin ống 0,2 mg/1 mL) được pha truyền tĩnh mạch 2–6 ống trong 250–500 mL glucose 5%. Riêng trong tình huống cấp cứu ngừng tim (khi tuần hoàn đã ngừng lưu thông), giáo trình nêu rõ cách dùng phối hợp xoa bóp tim ngoài lồng ngực, máy tạo nhịp và tiêm 2 ống trực tiếp vào tim để nhanh chóng phục hồi hoạt động điện – cơ tim.",
+      "Khi ngừng tim không còn tuần hoàn ngoại vi nên thuốc tiêm dưới da không thể hấp thu để đi đến cơ tim kịp thời.",
+      "Đường ngậm dưới lưỡi không được sử dụng trong cấp cứu ngừng tim khi bệnh nhân đã mất ý thức và ngừng tuần hoàn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, chế phẩm và liều dùng isoproterenol"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Vận dụng",
+    "question": "Thuốc mê được giáo trình nêu cùng fluothan là CHỐNG CHỈ ĐỊNH dùng chung với isoproterenol:",
+    "options": [
+      "Thiopental",
+      "Propofol",
+      "Cyclopropan",
+      "Etomidat"
+    ],
+    "correct": 2,
+    "explanation": "Giáo trình quy định chống chỉ định dùng isoproterenol cùng các thuốc mê đường hô hấp như fluothan (halothan) và cyclopropan. Nguyên nhân là các thuốc mê này làm cơ tim trở nên cực kỳ nhạy cảm với catecholamin, khi gặp isoproterenol (cường β mạnh) sẽ dễ kích phát loạn nhịp thất ác tính và tăng độc tính trên tim mạch, huyết áp.",
+    "distractorExplanations": [
+      "Thiopental là thuốc mê tĩnh mạch dẫn chất barbiturat, không phải thuốc mê nhạy cảm hóa cơ tim được nêu chống chỉ định cùng isoproterenol.",
+      "Propofol là thuốc mê tĩnh mạch không gây nhạy cảm hóa cơ tim với catecholamin như fluothan và cyclopropan.",
+      "Giáo trình quy định chống chỉ định dùng isoproterenol cùng các thuốc mê đường hô hấp như fluothan (halothan) và cyclopropan. Nguyên nhân là các thuốc mê này làm cơ tim trở nên cực kỳ nhạy cảm với catecholamin, khi gặp isoproterenol (cường β mạnh) sẽ dễ kích phát loạn nhịp thất ác tính và tăng độc tính trên tim mạch, huyết áp.",
+      "Etomidat là thuốc mê tĩnh mạch ít ảnh hưởng đến tim mạch, không nằm trong cặp chống chỉ định với isoproterenol."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, chống chỉ định isoproterenol"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Thông hiểu",
+    "question": "Phát biểu SAI khi so sánh dobutamin với isoproterenol trong điều trị suy tim:",
+    "options": [
+      "Dobutamin chọn lọc trên thụ thể β1 hơn",
+      "Dobutamin gây tăng nhịp tim ít hơn rõ rệt",
+      "Dobutamin có thể gây tăng huyết áp nhẹ",
+      "Dobutamin làm tăng mạnh nhu cầu oxy hơn"
+    ],
+    "correct": 3,
+    "explanation": "Dobutamin tác dụng chọn lọc trên thụ thể β1-adrenergic nên tăng mạnh sức co bóp và cung lượng tim trong khi chỉ làm tăng nhịp tim vừa phải, nhờ đó làm tăng ÍT nhu cầu sử dụng oxy của cơ tim hơn nhiều so với isoproterenol. Trái lại, isoproterenol kích thích mạnh không chọn lọc cả β1 và β2 gây nhịp tim rất nhanh, tăng mạnh nhu cầu oxy cơ tim và dễ gây nhồi máu cơ tim.",
+    "distractorExplanations": [
+      "Phát biểu này đúng: dobutamin chọn lọc trên β1-adrenergic, còn isoproterenol kích thích không chọn lọc cả β1 và β2.",
+      "Phát biểu này đúng: so với isoproterenol làm tim đập rất nhanh, dobutamin chỉ làm tăng nhịp tim vừa phải ở liều điều trị.",
+      "Phát biểu này đúng: dobutamin có thể gây tăng huyết áp trong tác dụng không mong muốn, khác isoproterenol gây hạ huyết áp tối thiểu do giãn mạch β2.",
+      "Dobutamin tác dụng chọn lọc trên thụ thể β1-adrenergic nên tăng mạnh sức co bóp và cung lượng tim trong khi chỉ làm tăng nhịp tim vừa phải, nhờ đó làm tăng ÍT nhu cầu sử dụng oxy của cơ tim hơn nhiều so với isoproterenol. Trái lại, isoproterenol kích thích mạnh không chọn lọc cả β1 và β2 gây nhịp tim rất nhanh, tăng mạnh nhu cầu oxy cơ tim và dễ gây nhồi máu cơ tim."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, isoproterenol và dobutamin"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Vận dụng cao",
+    "question": "Phát biểu SAI về tác dụng theo liều và chống chỉ định của dopamin:",
+    "options": [
+      "Liều cao làm giãn hệ động mạch phổi",
+      "Liều thấp giãn mạch thận và mạc treo",
+      "Liều trung bình tác dụng giống dobutamin",
+      "Chống chỉ định trong ngoại tâm thu thất"
+    ],
+    "correct": 0,
+    "explanation": "Ở liều cao, dopamin kích thích mạnh receptor α-adrenergic ngoại biên gây co mạch, làm tăng sức cản ngoại biên và TĂNG áp lực động mạch phổi chứ KHÔNG làm giãn động mạch phổi (tác dụng giãn hệ động mạch phổi thuộc về dobutamin). Còn liều thấp dopamin kích thích D1 giãn mạch thận/mạc treo, liều trung bình kích thích β1 giống dobutamin và thuốc chống chỉ định trong ngoại tâm thu thất, nhịp nhanh thất, u tế bào ưa crom.",
+    "distractorExplanations": [
+      "Ở liều cao, dopamin kích thích mạnh receptor α-adrenergic ngoại biên gây co mạch, làm tăng sức cản ngoại biên và TĂNG áp lực động mạch phổi chứ KHÔNG làm giãn động mạch phổi (tác dụng giãn hệ động mạch phổi thuộc về dobutamin). Còn liều thấp dopamin kích thích D1 giãn mạch thận/mạc treo, liều trung bình kích thích β1 giống dobutamin và thuốc chống chỉ định trong ngoại tâm thu thất, nhịp nhanh thất, u tế bào ưa crom.",
+      "Phát biểu này đúng: ở liều thấp 1–3 µg/kg/phút, dopamin kích thích receptor dopaminergic D1 làm giãn mạch thận và mạch mạc treo gây lợi niệu.",
+      "Phát biểu này đúng: ở liều trung bình, dopamin kích thích thụ thể β1-adrenergic của tim gây tác dụng tăng co bóp tương tự dobutamin.",
+      "Phát biểu này đúng: ngoại tâm thu thất, nhịp nhanh thất và u tế bào ưa crom là các chống chỉ định chính của dopamin theo giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, dopamin"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Vận dụng cao",
+    "question": "Cặp thuốc trợ tim – tác dụng không mong muốn đặc trưng nào sau đây ĐÚNG?",
+    "options": [
+      "Digoxin – giãn phế quản, tăng đường huyết",
+      "Amrinon – giảm tiểu cầu, tổn thương gan",
+      "Dobutamin – nhịp chậm xoang, blốc nhĩ thất",
+      "Isoproterenol – co thắt phế quản nặng"
+    ],
+    "correct": 1,
+    "explanation": "Amrinon (cùng milrinon, enoximon thuộc nhóm ức chế phosphodiesterase F III) có các tác dụng không mong muốn đặc trưng gồm giảm tiểu cầu khi dùng kéo dài, tổn thương gan, rối loạn nhịp nhĩ/thất, sốt, nhức đầu và giảm vị giác – khứu giác. Các cặp còn lại đều gán sai ngược hoàn toàn cơ chế dược lý của từng thuốc.",
+    "distractorExplanations": [
+      "Giãn phế quản và tăng glucose máu là tác dụng của isoproterenol (cường β2); còn digoxin liều cao gây co thắt khí – phế quản chứ không giãn phế quản.",
+      "Amrinon (cùng milrinon, enoximon thuộc nhóm ức chế phosphodiesterase F III) có các tác dụng không mong muốn đặc trưng gồm giảm tiểu cầu khi dùng kéo dài, tổn thương gan, rối loạn nhịp nhĩ/thất, sốt, nhức đầu và giảm vị giác – khứu giác. Các cặp còn lại đều gán sai ngược hoàn toàn cơ chế dược lý của từng thuốc.",
+      "Nhịp chậm xoang và blốc nhĩ – thất là độc tính điển hình của digoxin; dobutamin (cường β1) ngược lại gây nhịp tim nhanh và tăng dẫn truyền nhĩ – thất.",
+      "Isoproterenol kích thích mạnh thụ thể β2 nên gây GIÃN phế quản (thậm chí được chỉ định trong hen phế quản), không gây co thắt phế quản."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, tác dụng không mong muốn các nhóm trợ tim"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Vận dụng cao",
+    "question": "Thuốc ức chế phosphodiesterase F III gắn protein huyết tương thấp nhất nhóm (10–22%) và t1/2 khoảng 3,6 giờ:",
+    "options": [
+      "Milrinon",
+      "Enoximon",
+      "Amrinon",
+      "Digitoxin"
+    ],
+    "correct": 2,
+    "explanation": "Theo dược động học nhóm phong tỏa phosphodiesterase F III trong giáo trình, amrinon (biệt dược Inocor) có tỷ lệ gắn protein huyết tương thấp nhất nhóm là 10–22% và thời gian bán thải khoảng 3,6 giờ. Trong khi đó milrinon gắn protein huyết tương 70% và enoximon gắn cao nhất tới 85% với t1/2 kéo dài 4,2–6,2 giờ.",
+    "distractorExplanations": [
+      "Milrinon có tỷ lệ gắn protein huyết tương tới 70%, cao hơn nhiều so với mức 10–22% của amrinon.",
+      "Enoximon có tỷ lệ gắn protein huyết tương cao nhất nhóm (85%) và thời gian bán thải dài hơn (4,2–6,2 giờ).",
+      "Theo dược động học nhóm phong tỏa phosphodiesterase F III trong giáo trình, amrinon (biệt dược Inocor) có tỷ lệ gắn protein huyết tương thấp nhất nhóm là 10–22% và thời gian bán thải khoảng 3,6 giờ. Trong khi đó milrinon gắn protein huyết tương 70% và enoximon gắn cao nhất tới 85% với t1/2 kéo dài 4,2–6,2 giờ.",
+      "Digitoxin thuộc nhóm glycosid trợ tim (không phải ức chế PDE-3), gắn protein huyết tương tới 90% và t1/2 lên tới 110 giờ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, dược động học nhóm ức chế PDE"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Thông hiểu",
+    "question": "Nhóm thuốc trợ tim vừa tăng sức co bóp cơ tim vừa giãn mạch làm giảm cả tiền gánh và hậu gánh:",
+    "options": [
+      "Glycosid trợ tim loại digitalis",
+      "Glycosid trợ tim loại strophantus",
+      "Thuốc lợi niệu giữ kali máu",
+      "Ức chế phosphodiesterase F III"
+    ],
+    "correct": 3,
+    "explanation": "Các thuốc ức chế phosphodiesterase F III (amrinon, milrinon, enoximon) ngăn giáng hóa AMP vòng ở cả hai mô đích: tăng AMP vòng ở tế bào cơ tim làm tăng Ca2+ nội bào gây tăng sức co bóp cơ tim, đồng thời tăng AMP vòng ở cơ trơn thành mạch gây giãn cả tĩnh mạch lẫn động mạch nên làm giảm đồng thời tiền gánh và hậu gánh (tác dụng kép inodilator).",
+    "distractorExplanations": [
+      "Glycosid loại digitalis làm tăng sức co bóp cơ tim và chậm nhịp nhưng không có tác dụng giãn mạch trực tiếp giảm cả tiền gánh và hậu gánh.",
+      "Glycosid loại strophantus (ouabain, K-strophantin) tác dụng tương tự digitalis qua ức chế Na+/K+-ATPase, không phải thuốc giãn mạch kép inodilator.",
+      "Thuốc lợi niệu giữ kali giúp giảm ứ muối nước (giảm tiền gánh) và giữ K+ máu, không có tác dụng tăng trực tiếp sức co bóp cơ tim.",
+      "Các thuốc ức chế phosphodiesterase F III (amrinon, milrinon, enoximon) ngăn giáng hóa AMP vòng ở cả hai mô đích: tăng AMP vòng ở tế bào cơ tim làm tăng Ca2+ nội bào gây tăng sức co bóp cơ tim, đồng thời tăng AMP vòng ở cơ trơn thành mạch gây giãn cả tĩnh mạch lẫn động mạch nên làm giảm đồng thời tiền gánh và hậu gánh (tác dụng kép inodilator)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, tác dụng nhóm phong tỏa phosphodiesterase"
+  },
+  {
+    "chapter": "Thuốc trợ tim",
+    "level": "Vận dụng cao",
+    "question": "BN suy tim cấp kèm suy thận nặng và giảm tiểu cầu, thuốc trợ tim tiêm truyền KHÔNG NÊN sử dụng nhất:",
+    "options": [
+      "Amrinon",
+      "Dobutamin",
+      "Dopamin",
+      "Isoproterenol"
+    ],
+    "correct": 0,
+    "explanation": "Amrinon thuộc nhóm ức chế phosphodiesterase F III thải trừ chủ yếu qua thận nên bị CHỐNG CHỈ ĐỊNH trong suy thận nặng do dễ tích lũy gây độc; đồng thời một trong những tác dụng không mong muốn đặc trưng của amrinon là gây giảm tiểu cầu (đặc biệt khi dùng kéo dài). Ngược lại, các catecholamin (dobutamin, dopamin, isoproterenol) chuyển hóa nhanh ngoài thận và không gây giảm tiểu cầu.",
+    "distractorExplanations": [
+      "Amrinon thuộc nhóm ức chế phosphodiesterase F III thải trừ chủ yếu qua thận nên bị CHỐNG CHỈ ĐỊNH trong suy thận nặng do dễ tích lũy gây độc; đồng thời một trong những tác dụng không mong muốn đặc trưng của amrinon là gây giảm tiểu cầu (đặc biệt khi dùng kéo dài). Ngược lại, các catecholamin (dobutamin, dopamin, isoproterenol) chuyển hóa nhanh ngoài thận và không gây giảm tiểu cầu.",
+      "Dobutamin là catecholamin chuyển hóa nhanh ngoài thận nên không bị chống chỉ định vì suy thận nặng và không gây tác dụng phụ giảm tiểu cầu.",
+      "Dopamin bị bất hoạt rất nhanh bởi MAO và COMT, không chống chỉ định tuyệt đối do suy thận nặng (thậm chí liều thấp giúp tăng tưới máu thận) và không gây giảm tiểu cầu.",
+      "Isoproterenol không thải trừ phụ thuộc lọc cầu thận như amrinon và không có tác dụng phụ đặc trưng là giảm tiểu cầu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị suy tim, ADR và CCĐ nhóm ức chế PDE"
+  }
+]

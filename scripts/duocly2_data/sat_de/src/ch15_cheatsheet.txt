@@ -1,0 +1,83 @@
+id="dl2-body-dl2_ch15" style="display: ${dl2OpenAccordions['dl2_ch15'] ? 'block' : 'none'};">
+ 🩸 1. THUỐC CHỐNG ĐÔNG MÁU: PHÂN LOẠI & CƠ CHẾ SINH HỌC
+ Nhóm / Hoạt chất
+ Cơ chế tác động phân tử
+ Xét nghiệm theo dõi
+ Chất giải độc đặc hiệu (Antidote)
+ Đặc điểm dược lý lâm sàng nổi bật
+ | Heparin không phân đoạn (UFH)
+ | Gắn kết với Antithrombin III (AT-III) làm tăng hoạt tính ức chế Thrombin (IIa) và Yếu tố Xa lên gấp 1000 lần (tỷ lệ ức chế IIa:Xa = 1:1).
+ | aPTT (duy trì 1.5 - 2.5 lần chứng); đếm tiểu cầu theo dõi HIT.
+ | Protamin sulfat (1 mg Protamin trung hòa ~100 IU UFH).
+ | Khởi đầu ngay lập tức khi tiêm TM; thời gian bán thải ngắn (~90 phút); an toàn cho suy thận nặng vì thanh thải qua hệ võng nội mô; biến chứng nặng: Giảm tiểu cầu do Heparin (HIT type II do kháng thể kháng phức hợp Heparin-PF4).
+ | Heparin trọng lượng phân tử thấp (LMWH)
+(Enoxaparin, Dalteparin)
+ | Chuỗi polysaccharid ngắn hơn (< 18 gốc đường), tạo phức với AT-III chủ yếu ức chế chọn lọc yếu tố Xa (tỷ lệ ức chế Xa:IIa từ 2:1 đến 4:1).
+ | Không cần theo dõi thường quy; xét nghiệm nồng độ Anti-Xa ở bệnh nhân béo phì, suy thận, phụ nữ có thai.
+ | Protamin sulfat (chỉ trung hòa một phần khoảng 60% hoạt tính Anti-Xa).
+ | SKD tiêm dưới da cao (>90%), thời gian bán thải dài (uống 1-2 lần/ngày); đào thải qua thận (chống chỉ định hoặc phải giảm liều khi CrCl < 30 mL/phút); tỷ lệ gây HIT type II thấp hơn UFH.
+ | Fondaparinux
+ | Pentasaccharide tổng hợp gắn đặc hiệu AT-III, ức chế gián tiếp 100% chọn lọc yếu tố Xa (hoàn toàn không ức chế Thrombin IIa).
+ | Đo nồng độ Anti-Xa chuyên biệt (nếu cần).
+ | Chưa có chất giải độc đặc hiệu (Andexanet alfa có thể thử nghiệm; rFVIIa dùng khi nguy kịch).
+ | Tuyệt đối không gây phản ứng chéo với kháng thể HIT, dùng thay thế an toàn khi BN có tiền sử HIT; chống chỉ định CrCl < 30 mL/phút.
+ | Kháng Vitamin K (VKA)
+(Warfarin, Acenocoumarol - Sintrom)
+ | Ức chế enzym VKORC1 (Vitamin K epoxide reductase) -> ngăn khử Vitamin K -> ức chế gamma-carboxyl hóa các yếu tố đông máu II, VII, IX, X và 2 protein chống đông tự nhiên Protein C, Protein S.
+ | PT / INR (Mục tiêu INR 2.0 - 3.0 trong rung nhĩ, DVT; 2.5 - 3.5 trong van tim cơ học).
+ | Vitamin K1 (Phytomenadion) đường uống hoặc tiêm TM chậm; phối hợp huyết tương tươi đông lạnh (FFP) hoặc phức hợp prothrombin cô đặc (PCC) khi chảy máu cấp nguy kịch.
+ | Khởi đầu tác dụng chậm (đòi hỏi 3-5 ngày để các yếu tố đông máu cũ cạn kiệt, cần gối đầu Heparin); nguy cơ Hoại tử da do Warfarin trong vài ngày đầu (do Protein C có t1/2 ngắn tụt nhanh trước các yếu tố đông máu); qua được nhau thai gây Hội chứng Warfarin bào thai (quái thai dị tật mũi, xương).
+ | DOACs: Ức chế trực tiếp Thrombin
+(Dabigatran - Pradaxa)
+ | Ức chế trực tiếp, thuận nghịch phân tử Thrombin tự do và Thrombin đã gắn vào cục máu đông mà không phụ thuộc AT-III.
+ | Không cần theo dõi thường quy; đo ECT hoặc dTT nếu khẩn cấp.
+ | Idarucizumab (Praxbind) - kháng thể đơn dòng nhân hóa liên kết Dabigatran với ái lực mạnh gấp 350 lần Thrombin.
+ | Là tiền dược dabigatran etexilate; đào thải 80% qua thận; bảo quản nguyên trong vỉ nhôm vì rất nhạy cảm với độ ẩm.
+ | DOACs: Ức chế trực tiếp yếu tố Xa
+(Rivaroxaban, Apixaban, Edoxaban)
+ | Gắn chọn lọc vào vị trí hoạt động của yếu tố Xa tự do và phức hợp prothrombinase, ức chế trực tiếp quá trình chuyển prothrombin thành thrombin.
+ | Không cần theo dõi thường quy; xét nghiệm Anti-Xa đã hiệu chuẩn nếu cấp cứu.
+ | Andexanet alfa (Andexxa) - protein mồi nhử mô phỏng yếu tố Xa bất hoạt gắn chặt các thuốc nhóm xaban.
+ | Rivaroxaban phải uống cùng thức ăn (ở liều 15-20mg) để tối đa hóa sinh khả dụng; Apixaban thải trừ qua thận ít nhất (27%) nên an toàn nhất trên BN suy thận mạn.
+ 🩸 2. THUỐC CHỐNG KẾT TẬP TIỂU CẦU & TIÊU SỢI HUYẾT
+ Nhóm dược lý
+ Hoạt chất đại diện
+ Cơ chế tác động sinh học
+ Đặc điểm lâm sàng & Cảnh báo then chốt
+ | Ức chế COX-1 không hồi phục
+ | Aspirin (Liều thấp 75 - 100 mg/ngày)
+ | Acetyl hóa không thuận nghịch vị trí Serin 529 của enzym COX-1 tiểu cầu -> ức chế vĩnh viễn tổng hợp Thromboxane A2 (TXA2) trong suốt vòng đời tiểu cầu (7-10 ngày).
+ | Liều thấp ức chế chọn lọc TXA2 tiểu cầu mà ít ảnh hưởng PGI2 (Prostacyclin giãn mạch chống đông) ở nội mạc mạch máu; cần ngừng trước mổ phiên 5-7 ngày.
+ | Kháng thụ thể P2Y12 (Thienopyridin)
+ | Clopidogrel (Plavix), Prasugrel
+ | Tiền dược được enzym gan (chủ yếu CYP2C19 với Clopidogrel) chuyển hóa thành chất có hoạt tính gắn cộng hóa trị không thuận nghịch vào thụ thể P2Y12 của ADP trên màng tiểu cầu.
+ | Bệnh nhân mang alen biến thể mất chức năng CYP2C19*2 hoặc CYP2C19*3 bị kháng Clopidogrel (tăng nguy cơ tái tắc stent); tránh dùng chung thuốc ức chế CYP2C19 như Omeprazol. Prasugrel mạnh hơn nhưng chống chỉ định ở người có tiền sử đột quỵ não.
+ | Kháng thụ thể P2Y12 (Non-thienopyridin)
+ | Ticagrelor (Brilinta)
+ | Gắn thuận nghịch trực tiếp vào thụ thể P2Y12 tại vị trí allosteric mà không cần chuyển hóa qua gan.
+ | Khởi đầu tác dụng nhanh hơn Clopidogrel; tác dụng phụ đặc thù: Khó thở cơ năng (dyspnea) và ngưng xoang thất do ức chế thu hồi Adenosin nội sinh.
+ | Kháng thụ thể Glycoprotein IIb/IIIa
+ | Abciximab, Tirofiban, Eptifibatide
+ | Ngăn cản Fibrinogen và yếu tố von Willebrand gắn vào thụ thể GPIIb/IIIa - con đường chung cuối cùng của sự kết tập tiểu cầu.
+ | Dùng đường tiêm tĩnh mạch trong can thiệp mạch vành qua da (PCI) cấp cứu nhồi máu cơ tim; nguy cơ xuất huyết nặng và giảm tiểu cầu cấp.
+ | Thuốc tiêu sợi huyết (Fibrinolytics)
+ | Streptokinase, Alteplase (t-PA tái tổ hợp), Tenecteplase
+ | Chuyển Plasminogen thành Plasmin - enzym thủy phân phân hủy lưới Fibrin làm tan cục máu đông đang tồn tại.
+ | Streptokinase có nguồn gốc từ liên cầu khuẩn, có tính kháng nguyên cao: CHỈ ĐƯỢC DÙNG 1 LẦN DUY NHẤT trong đời hoặc không dùng lại sau 5 ngày do kháng thể trung hòa và nguy cơ sốc phản vệ; Alteplase chọn lọc trên Fibrin cục máu đông, dùng trong cấp cứu nhồi máu não cấp (trong vòng 4.5h) và NMCT cấp.
+ | Thuốc kháng tiêu sợi huyết / Cầm máu
+ | Acid Tranexamic, Acid aminocaproic
+ | Gắn cạnh tranh vào vị trí liên kết lysine của Plasminogen, ngăn cản Plasminogen tiếp cận và phá hủy mạng lưới Fibrin.
+ | Chỉ định xuất huyết sau nhổ răng ở BN rối loạn đông máu, rong kinh nguyên phát, chấn thương nặng chảy máu; chống chỉ định tiền sử huyết khối tắc mạch.
+ ⭐ BẢNG VÀNG ĐIỂM CHÚ Ý ĐẶC BIỆT - BÀI 15: THUỐC ĐÔNG CẦM MÁU
+ - Hội chứng Giảm tiểu cầu do Heparin (HIT type II): Là phản ứng miễn dịch dị ứng qua trung gian kháng thể IgG kháng phức hợp Heparin-PF4. Xảy ra sau 5-10 ngày dùng thuốc, tiểu cầu giảm > 50% kèm theo NGHỊCH LÝ XUẤT HIỆN HUYẾT KHỐI TẮC MẠCH DỮ DỘI đe dọa hoại tử chi và tử vong! Xử trí khẩn cấp: Ngừng ngay toàn bộ Heparin (kể cả tráng catheter), tuyệt đối không truyền tiểu cầu, chuyển sang dùng thuốc ức chế trực tiếp Thrombin đường tiêm (Argatroban, Bivalirudin) hoặc Fondaparinux!
+ - Hiện tượng Hoại tử da do Warfarin (Warfarin-induced skin necrosis): Trong 48-72h đầu dùng Warfarin, nồng độ Protein C (protein chống đông nội sinh) giảm rất nhanh do t1/2 chỉ có 6-8 giờ, trong khi Prothrombin (yếu tố II) t1/2 tới 60 giờ vẫn còn lưu hành. Giai đoạn này cơ thể rơi vào trạng thái tăng đông tạm thời gây tắc vi mạch hoại tử mô mỡ/da (vú, đùi, mông). Do đó LUÔN BẮT BUỘC gối đầu Heparin ít nhất 5 ngày cho đến khi INR đạt mục tiêu > 2.0 trong 2 ngày liên tiếp!
+ - Cặp đôi Thuốc giải độc DOACs thế hệ mới: Idarucizumab (Praxbind) là kháng thể đặc hiệu giải độc cho Dabigatran (IIa). Andexanet alfa là protein mồi nhử Xa giải độc cho các thuốc nhóm -xaban (Rivaroxaban, Apixaban).
+ - Quy tắc dùng Streptokinase một lần duy nhất: Do Streptokinase chiết xuất từ liên cầu khuẩn Streptococcus, cơ thể sẽ sinh hiệu giá kháng thể kháng Streptokinase rất cao sau khi dùng. Nếu tiêm lại sau 5 ngày đến 12 tháng, thuốc sẽ bị kháng thể trung hòa mất sạch tác dụng và gây sốc phản vệ nguy kịch!
+ ${dl2LearnedLessons['dl2_ch15'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 15: Thuốc Đông Cầm Máu
+ ${dl2LearnedLessons['dl2_ch16'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch16'] ? 'Đã học' : 'Chưa học'}
+ ⚡ 0 Tiết • 2 Câu
+ Bài 16: Thuốc Vitamin (Vitamin Tan Trong Dầu & Tan Trong Nước)
+ ▼
+ <div class="chapter-accordion-body"

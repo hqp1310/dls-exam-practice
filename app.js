@@ -126,8 +126,9 @@ function applySubjectUI() {
   const btnUnseen = document.getElementById('btn-exam-unseen');
   const textUnseen = document.getElementById('btn-text-unseen');
   if (btnUnseen) {
+    const dl2Count = (typeof DUOCLY2_EXAM_BANK !== 'undefined') ? DUOCLY2_EXAM_BANK.length : 1698;
     btnUnseen.title = isDL2
-      ? 'Tạo đề thi 60 câu chưa từng làm để quét sạch toàn bộ 507 câu trong ngân hàng Dược lý 2'
+      ? `Tạo đề thi 60 câu chưa từng làm để quét sạch toàn bộ ${dl2Count.toLocaleString('vi-VN')} câu trong ngân hàng Dược lý 2`
       : 'Tạo đề thi 80 câu chưa từng làm để quét sạch toàn bộ 1.589 câu trong ngân hàng đề';
   }
   if (textUnseen) {
@@ -251,7 +252,10 @@ const EXAM_MODE_DEFINITIONS = {
     nameDls: 'Đề 80 Câu Chưa Từng Làm',
     pillDuocly2: '✓ 100% Câu Mới Toanh',
     pillDls: '✓ 100% Câu Mới Toanh',
-    descDuocly2: 'Lọc và bốc chính xác 60 câu bạn chưa từng gặp lần nào để quét sạch 507 câu trong kho đề Dược lý 2.',
+    get descDuocly2() {
+    const cnt = (typeof DUOCLY2_EXAM_BANK !== 'undefined') ? DUOCLY2_EXAM_BANK.length.toLocaleString('vi-VN') : '1.698';
+    return `Lọc và bốc chính xác 60 câu bạn chưa từng gặp lần nào để quét sạch ${cnt} câu trong kho đề Dược lý 2.`;
+  },
     descDls: 'Lọc và bốc chính xác 80 câu bạn chưa từng gặp lần nào để quét sạch 1.589 câu trong kho đề.'
   },
   'graded': {
@@ -1494,7 +1498,7 @@ function generateUnseenExam(force = false) {
     const unseenPool = DUOCLY2_EXAM_BANK.filter(q => !seenIds.has(q.id));
 
     if (unseenPool.length === 0) {
-      alert('🎉 Tuyệt vời! Bạn đã hoàn thành 100% toàn bộ 507 câu hỏi trong ngân hàng đề Dược Lý 2!\n\nHiện tại không còn câu nào chưa làm. Bạn có thể làm lại đề ngẫu nhiên hoặc luyện tập theo chuyên đề.');
+      alert(`🎉 Tuyệt vời! Bạn đã hoàn thành 100% toàn bộ ${DUOCLY2_EXAM_BANK.length.toLocaleString('vi-VN')} câu hỏi trong ngân hàng đề Dược Lý 2!\n\nHiện tại không còn câu nào chưa làm. Bạn có thể làm lại đề ngẫu nhiên hoặc luyện tập theo chuyên đề.`);
       return;
     }
 
@@ -3561,7 +3565,7 @@ const TOPIC_ORDER_DUOCLY2 = [
 ];
 
 const TOPIC_CHIP_LABELS_DUOCLY2 = {
-  "Tất cả": "Toàn Bộ 20 Bài (507 câu)",
+  "Tất cả": "Toàn Bộ 20 Bài",
   "Thuốc trợ tim": "Bài 1. Thuốc trợ tim (2h)",
   "Thuốc điều trị THA": "Bài 2. Điều trị THA (2h)",
   "Thuốc chữa CĐTN": "Bài 3. Chữa CĐTN (1h)",

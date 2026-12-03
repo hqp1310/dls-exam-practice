@@ -1,0 +1,418 @@
+
+===== [PDF trang 77 ≈ sách trang 79] =====
+C h ư ơ n g 2
+THUỐC LỢI TIỂU
+X. ĐẠI CƯƠNG
+1.1. K hái n iệ m về th u ố c lợi tiể u
+Thuốc lợi tiểu làm tăng khối lượng nước tiểu, chủ yếu bằng cách làm tăng
+thải trừ Na+ và nước ở dịch ngoại bào gây lợi tiểu.
+1.2. C hức n ă n g sin h lý th ậ n liê n q u a n tới th u ô c lợi tiể u
+Vận ch u yển Na*
+Na+ được tái hấp thu ở hầu hết các vị trí cuả ống thận:
+- Tại ống lượn gần: Na+ được tái hấp thu 65% theo cơ chế:
++ Vận chuyển ngược chiều với H+.
++ Vận chuyển cùng chiều với H C 03" và các chất hữu cơ hoà tan (ose, acid
+am in... ), vối các anion (Cl-, citrat, phosphat, acetat).
+- Tại nhánh lên của quai Henle: Na+ tiếp tục được tái hấp thu theo cơ chế
+đồng vận chuyển lNa+/lK+/2Cl-.
+- Tại Ống lượn xa:
++ Phần đầu của ống lượn xa (đoạn pha loãng): Na+ được tái hấp thu theo
+cơ chế đồng vận chuyển lN a71K 72C r.
++ Phần sau của ống lượn xa và ống góp: Na+ được tái hấp thu phụ thuộc
+vào aldosteron. Cụ thể, aldosteron là tăng tái hấp thu Na+ và tăng bài
+xuất K+.
+
+
+===== [PDF trang 78 ≈ sách trang 80] =====
++ Bài xuất K+ và H+ ở ống lượn xa còn có sự cạnh tranh.
++ Trao đổi giữa Na+ và H+ phụ thuộc vào trạng thái cân bằng acid - base:
+khi nhiễm acid có tăng thải trừ H+ nên tăng tái hấp thu Na+ và ngược lại.
+V ận c h u yể n K +
+Tại ông lượn xa: K+ được bài xuất vào lòng ống thận, phụ thuộc vào các yếu tố:
++ Aldosteron: tăng thải K+.
++ Trạng thái cân bằng acid- base. Nhiễm acid làm giảm bài xuất K+ và
+ngược lại.
++ Bài xuất cạnh tran h với H+.
+V ận c h u y ể n HCOs
+Tại ống lượn gần: nhờ enzym carbonic anhydrase (CA) mà 80% H C 0 3-
+được tạo ra trong tế bào ống thận và tái hấp th u trở lại máu cùng với Na+.
+Phần còn lại được tái hấp thu ở ống lượn xa.
+Nước
+Nưốc được tái hấp thu thụ động ở ống lượn gần theo N a+, tái hấp thu đơn
+thuần không kèm theo điện giải (nhánh xuống của quai Henle). Tại ống lượn
+xa và Ống góp, nước được tái hấp thu phụ thuộc vào ADH. ADH giúp tái hấp
+thu nước mạnh, không kèm theo ion mà phụ thuộc vào áp suất thẩm thấu của
+dịch ngoại bào. Vì vậy nước tiểu cô đặc và trỏ nên ưu trương.
+Trong quá trình hình thành nước tiểu, lưu lượng lọc cầu th ận là
+130mL/phút nhưng lượng nước tiểu chỉ bài xuất là lm L/phút. Như vậy,
+khoảng 99% nưốc tiểu lọc qua cầu thận được tái hấp th u trở lại, cho nên muốn
+có tác dụng lợi tiểu nhanh không phải là làm tăng sức lọc cầu thận mà cần ức
+chế quá trìn h tái hấp thu trên từng vị trí của ống thận.
+2 . CÁC THUỐC LƠ I t i ể u
+Theo mục đích điều trị, chia thuốc lợi tiểu thành 2 nhóm lớn:
+- Thuốc lợi tiểu giảm K+ máu.
+- Thuốc lợi tiểu giữ K+ máu.
+Ngoài ra còn các thuốc lợi tiểu thẩm thấu và không gây rối loạn ion.
+2.1 T h u ố c lợi tiể u g iả m K+ m á u
+2.1.1 T huốc p h o n g toả c a rb o n ic a n h y d r a s e (CA)
+Gồm: acetazolamid, diclophenamid, methazolamid.
+
+
+===== [PDF trang 79 ≈ sách trang 81] =====
+Hình 2.1. Sự vận chuyển các ion qua ống thận và vị trí tác dụng của thuốc lợi tiểu:
+©Acetazolamid; <D Lợi niệu thẩm thấu; (D Lợi niệu quai (furosemid);
+© Thiazid; <D Kháng aldosteron; © Kháng ADH
+Tác d ụ n g và cơ c h ế
+- Trong tế bào ống thận, enzym CA xúc tác cho việc giải phóng ion H+ theo
+phản ứng sau:
+CA
+ị
+H20 + C 0 2 H2C 03 HCO3- + H+
+Sau khi được giải phóng, H+ sẽ bài xuất vào lòng ống thận và trao đổi với
+Na+ được tái hấp thu (hình 2.1).
+Khi enzym CA bị phong toả, lượng H+ giảm hoặc không được giải phóng.
+Vì vậy, Na+ giảm hoặc không được tái hấp thu, thải trừ ra ngoài nước tiểu, kéo
+theo nước nên lợi tiểu. Mặt khác, do sự tran h chấp bài xuất giữa H+ và K+, khi
+thiếu H+ thì K+ tăng thải trừ và hạn chế chuyển NH3 thành N H /. Như vậy,
+thuốc phong toả CA làm tăng thải trừ Na+, K+, HCOg", giảm K+ máu và gậy
+nhiễm acid chuyển hoá (nếu dùng thuốc kéo dài) (hình 2 .2 ).
+- Trên thần kinh trung ương và mắt cũng có CA. Thuốcphong toả CA làm
+giảm sản xuất dịch não tuỷ và giảm tiết thuỷ dịch.
+Thuốíc tác dụng ở mức độ vừa phải; tăng khi có nhiễm base chuyển hoá,
+giảm khi có nhiễm acid chuyển hóa.
+C hỉ đ ịn h
+- Đạt hiệu quả tốt trong điều trị tăng nhãn áp.
+- Điều trị động kinh.
+- Điều trị nhiễm base chuyển hóa mạn do thuốc làm giảm dự trữ base.
+- Lợi tiểu trong phù do các bệnh của tim, gan, thận... (hiện nay ít dùng).
+
+
+===== [PDF trang 80 ≈ sách trang 82] =====
+Hình 2.2. Cơ chế tác dụng của thuốc lợi tiểu phong tỏa CA
+Tác d ụ n g k h ô n g m o n g m u ố n
+- Gây acid huyết do làm giảm dự trữ base.
+- Giảm K+ máu gây rối loạn điện giải.
+- Sỏi thận do tăng phosphat niệu và tăng Ca++ niệu.
+- Rối loạn thần kinh trung ương (nhất là ở người bị xơ gan), có thể gây biến
+chứng não- gan.
+- Quá mẫn: sốt, phát ban, tổn thương thận giống như sulfamid.
+C hống ch ỉ đ ịn h
+- Xơ gan và suy gan.
+- Bệnh tim phổi mạn hoặc bệnh phổi mạn có suy hô hấp và tăng C 0 2 máu.
+- Thận trọng: mẫn cảm vói sulfamid và người có sỏi tiết niệu.
+C h ế p h ẩ m và liều d ù n g
+Acetazolamid (Diamox, Fonurit, Sulfadiurin): viên nén 0,25g, 0,125g,
+viên nang 0,5g tác dụng kéo dài. Dạng tiêm: bột lọ chứa 0,5g.
+Liều dùng:
+Lợi tiểu: 0,25 - 0,5g/ngày X 1 lần/ngày.
+Chữa tăng nhãn áp: 0,25g/lần X 1 - 4 lần /ngày.
+
+
+===== [PDF trang 81 ≈ sách trang 83] =====
+Là nhóm có tác dụng m ạnh so vối các thuốc lợi tiểu khác. Vị trí tác dụng
+của thuốc ở quai Henle.
+Gồm: furosemid, acid ethacrynic và bum etanicl
+Dược đ ộ n g hoc
+- Hấp thu dễ qua đường tiêu hoá, mức độ hấp th u thay đổi giữa các thuốc,
+sinh khả dụng theo đường uống của furosemid là 60%; bum etanid
+khoảng 1 0 0 %.
+- Cả ba thuốc đều gắn nhiều vào protein huyết tương (90 - 98%).
+- Xuất hiện tác dụng nhanh: furosemid 3 - 5 phút sau tiêm tĩnh mạch, 10 - 20
+phút sau uống. Bumetanid 30 phút sau uống.
+- Đạt nồng độ đỉnh trong máu 1,5 giờ sau uống đôi với furosemid và 75 - 90
+phút đôi vối bumetanid.
+- Thời gian tác dụng 4 - 6 giò đối với furosemid và 4 - 5 giờ đối với
+bumetanid.
+- Thời gian bán thải của furosemid và của bum etanid từ 1 - 1,5 giò. Thải
+m ạnh qua thận (65 - 80%), một phần qua mật (18 - 30%).
+Tác d ụ n g và cơ c h ế
+Tác dụng lợi tiểu nhanh, mạnh, thòi gian tác dụng ngắn.
+Các thuốc nhóm này có tác dụng lợi tiểu bằng cách:
+- Phong toả cơ chế đồng vận chuyển ở nhánh lên của quai Henle, làm tăng
+thải trừ Na+, Cl', K+ kéo theo nưốc nên lợi tiểu (xem phần 1 .2 ).
+Giãn mạch thận, tăng lưu lượng máu qua thận, tăng độ lọc cầu thận, phân
+phối lại máu có lợi cho các vùng sâu ở vỏ thận, kháng ADH tại ống lượn xa.
+- Giãn tĩnh mạch, giảm ứ máu ỏ phổi, giảm áp suất th ấ t trái.
+- Tăng đào thải Ca++, Mg++ làm giảm Ca++ và Mg++ máu. Tác dụng này
+ngược với thiazid.
+C hỉ đ ịn h
+- Trong cấp cứu: dùng trong phù phổi cấp, phù nặng, cơn tăng huyết áp.
+- Phù: do các bệnh gan, thận, phổi, phòng và điều trị sản giật ở người
+mang thai.
+- Suy tim trái cấp và suy tim mạn tính có phù đã kháng với các thuốc lợi
+tiểu khác.
+- Điều trị chứng Ca++ máu cao.
+- Thuốc đạt hiệu quả tốt trong suy thận urê huyết cao.
+2.1.2 Thuốc lợi tiể u "quaỉ"
+
+
+===== [PDF trang 82 ≈ sách trang 84] =====
+Tác d ụ n g k h ô n g m o n g m u ố n
+Rốì loạn điện giải: do tác dụng nhanh, m ạnh nên thuốc th ả i n h an h nưốc
+và điện giải gây mỏi mệt, chuột rú t, tiền hôn mê gan, có thể hạ huyết áp
+th ế đứng.
+Nhiễm base giảm cr, giảm K+, giảm Ca++, giảm H+ huyết.
+Rối loạn chuyển hoá: thuốc làm tăng acid uric máu, tăng glucose máu,
+tăng cholesterol máu.
+Rối loạn tiêu hoá: nặng có th ể x u ất huyết đường tiêu hoá.
+RỐI loạn tạo máu: giảm số lượng bạch cầu, tiểu cầu.
+Rối loạn chức năng gan, thận.
+Độc đối vói dây th ầ n kinh số VIII: chóng m ặt, ù ta i (có th ể gây điếc).
+DỊ ứng: nổi mẩn, đau cơ, đau khớp.
+C h ố n g c h ỉ đ ịn h
+Mẫn cảm với thuốc.
+Bệnh gút, xơ gan.
+Trường hợp giảm K+ máu, giảm th ể tích m áu gây hạ huyết áp.
+Acid ethacrynic không dùng cho ngươi mang thai và thòi kỳ cho con bú.
+Bumetanid không dùng cho người mang thai trong 3 tháng đầu của thai kỳ.
+T ư ơ ng tá c th u ố c
+Phối hợp vói kháng sinh nhóm aminoglycosid làm tă n g độc tín h với dây
+th ầ n kinh so VIII.
+Các thuốc gây xoắn đỉnh: quinidin, am iodaron, disopyram id, astem isoỉ,
+terfen ad in , erythrom ycin tiêm tĩn h m ạch làm tă n g nguy cơ rốỉ loạn
+nhịp tim .
+Phối hợp với thuốc ức chê men chuyển gây cơn hạ huyết áp đột ngột.
+Phenytoin làm giảm tác dụng lợi tiểu của thuốc.
+Dùng đồng thời với glycosid trợ tim loại digitalis làm tăng độc tính của
+các glycosid này.
+Các antacid làm giảm hấp thư bum etanid qua đường uống.
+C h ế p h ẩ m và liề u d ù n g
+Furosem id (Lasix, Lasilix, Trofurid): Viên 2 0 mg, 40mg, 80mg. uống
+2 0 mg - 80mg/ngày; ống 20mg/2mL. Tiêm bắp, tiêm tĩn h mạch 1 - 2
+ống/lần/ngày.
+B um etanid (Bumex): viên 0,5mg, lm g, 2mg. Uống 0,5 - 2mg/ngày, ống
+0,5mg, lm g/2mL. Tiêm bắp, tiêm tĩn h mạch 0,5 - lm g/ngày
+
+
+===== [PDF trang 83 ≈ sách trang 85] =====
+- Acid ethacrynic (Edecrin, Uregyt): viên 25mg, 50mg. Uống 50 -
+200mg/ngày. Ông bột pha tiêm chứa 53,6mg natri ethacrynat tương đương
+vối 50mg acid ethacrynic. Tiêm tĩnh mạch 50mg hoặc 0,5mg/kg/ngày.
+Không tiêm bắp và tiêm dưối da vì thuốc kích ứng gây đau.
+2.1.3.Thuốc lợi tiể u n h ó m th ia z id
+Gồm: chlorothiazid, hydrochlorothiazid, metylchlorothiazid, polythiazid,
+indapamid, chlorthalidon...
+Dược đ ộ n g học
+- Tất cả các thiazid đều hấp thu tốt qua đường uống, nhưng ỏ mức độ khác
+nhau. Thường có tác dụng sau uống 1 giờ. Tác dụng kéo dài 6 - 1 2 giờ với
+hydrochlorothiazid, chlorothiazid... dài nh ất là với chlorthalidon từ
+48- 72 giờ, và dài hơn thuốc lợi tiểu “quai”.
+- Thuốc qua được rau thai và sữa mẹ.
+- Các thuốc thuộc nhóm đều thải trừ qua thận và cạnh tran h bài tiết với
+acid uric, làm giảm bài xuất acid uric.
+Tác d ụ n g và cơ c h ế
+- Thiazid ức chế tái hấp thu Na+ và C1 ở đoạn pha loãng của ống lượn xa,
+theo cơ chế đồng vận chuyển như nhánh lên quai Henle. Thuốc làm tăng
+thải lượng Na+ và Cl' tương đưdng nhau nên còn được gọi là thuốc thải
+trừ muối.
+- Liều cao ức chế CA nhưng ức chế kém acetazolamid.
+- Tăng thải trừ K+ theo hai cơ chế:
++ Thuốc ức chế CA, H+ giảm thải trừ, nên K+ tăng thải (do tran h chấp
+vối H+).
++ Do ức chế tái hấp thu Na+ nên nồng độ Na+ tăng cao ở ống lượn xa, gây
+phản ứng bù trừ tăng thải K+ để kéo Na+ lại.
+- Không tăng thải trừ H C 03" nên không gây nhiễm acid máu.
+- Tác dụng lợi tiểu trung bình (làm tăng thải 5 - 10% lượng Na+ lọc qua
+cầu thận). Tác dụng cả ở môi trường acid và base; ít làm rối loạn thành
+phần dịch ngoại bào hơn các thuốc lợi tiểu khác.
+- Dùng lâu làm giảm Ca^ niệu, tăng thải trừ Mg^, do đó gây giảm Mg^ huyết.
+- Làm hạ huyết áp trên nhủng bệnh nhân tăng huyết áp, vì ngoài tác dụng
+thải muối, thuốc còn ức chế tại chỗ tác dụng của chất co mạch như
+vasopressin, nor - adrenalin.
+C hỉ đ ịn h
+- Phù do các loại bệnh về tim, gan, thận và nhiễm độc thai nghén.
+- Tăng huyết áp: thường phối hợp với các thuốc hạ huyết áp khác.
+- Trường hợp tăng Ca++ niệu không rõ nguyên nhân dễ dẫn đến sỏi thận.
+
+
+===== [PDF trang 84 ≈ sách trang 86] =====
+Tác d ụ n g k h ô n g m o n g m u ố n
+- Rối loạn điện giải: dùng lâu gây giảm N a+, giảm K \ giảm Mg++ và tăng
+Ca++ máu dẫn đến mệt mỏi, nhức đầu, buồn nôn, chuột rú t. Nhiễm base
+chuyển hoá.
+- Rối loạn chuyển hoá: tăng acid uric m áu nên tạo điều kiện th u ậ n lợi cho
+phát sinh bệnh gút hoặc làm cho bệnh gút nặng thêm.
+- Làm nặng thêm bệnh đái đường tụy: có thể do ức chế giải phóng insulin và
+làm tăng bài xuất catecholamin nên tăng glucose máu, cholesterol huyết.
+- Thuốc có thể gây dị ứng.
+C hống c h ỉ đ ịn h
+- Trạng th ái giảm K+ máu trên người bị xơ gan (đề phòng xuất hiện hôn
+mê gan).
+- Bệnh nhân đang điều trị bằng các chế phẩm của digitalis (phòng tăng
+độc tính của các chế phẩm này).
+- Bệnh gút.
+- Suy gan, thận.
+- Dị ứng vối sulfamid.
+C h ế p h ẩ m và liề u d ù n g
+- Clorothiazid (Diurilix): viên nén 500 mg. Ưông 0,5 - lg/ngày chia 2 lần.
+- Hydroclorothiazid (H ypothiazid): viên nén 25mg, lOOmg. Uống 0,025 -
+lg/ngày chia 2 lần.
+- Metylclorothiazid (Enduron): 5 - lOmg/lần/ngày.
+- Polythiazid (Renese): viên lm g. uống 1 - 2 mg/lần/ngày.
+- Triclomethiazid (Trichlorex, Triazid): 2 - 8 mg/lần/ngày.
+- Indapam id (Fludex): viên nén 2,5mg. Uống 2,5 - lOmg/ngày chia 2 lần.
+- Chlothalidon (Hygroton): viên 0 ,lg. Uống 1 - 2 viên/ngày.
+- Cyclothiazid (Fluidil, Doburil): viên nén 2 mg. Uống 1 - 2 mg/lần/ngày.
+2.2. T h u ố c lợi tiể u g iữ K+ m á u
+Các thuốc lợi tiểu thuộc nhóm này đều tác dụng trên ống lượn xa, ống
+góp, do ức chế tái hấp thu Na+ bằng cơ chế trao đổi với K+, vì th ế giảm thải trừ
+K+. Hiệu lực lợi tiểu yếu và gây tăng K+ m áu nên thường phối hợp vối thuốc lợi
+tiểu giảm K+ máu, để giữ được tác dụng của thuôc và khắc phục tăng K+ máu.
+2.2.1. S p iro n o la c to n
+Dược đ ô n g hoc
+- Hấp th u dễ qua đường uống (khoảng 70 - 90%). Đ ạt nồng độ đỉnh trong {
+máu sau khi uống 2 - 4 giờ. Liên kết với protein huyết tương 90%. Tác I
+dụng xuất hiện chậm (sau uống 2 - 4 giò) và kéo dài 4 8 - 72 giờ.
+
+
+===== [PDF trang 85 ≈ sách trang 87] =====
+- Qua được rau thai và sữa mẹ.
+- Chuyển hoá qua gan lần đầu cao. Chất chuyển hóa là canrenone có tác
+dụng tương tự như chất mẹ. Có chu kỳ gan - ruột.
+- Thải qua thận, phân. Thòi gian bán thải khoảng 1 2 - 2 4 giờ.
+Tác d ụ n g và cơ c h ế
+Do công thức tương tự aldosteron nên tranh chấp với aldosteron tại
+receptor ở ông lượn xa, vì vậy được gọi là thuốc kháng aldosteron, làm tăng
+thải Na+ gây lợi tiểu. Sự tăng thải Na+ này phụ thuộc vào lượng aldosteron
+táng hoặc giảm bài tiết. Thuốc làm giảm thải K+ và H \
+Chỉ đ ịn h
+- Phôi hợp với thuốc lợi tiểu giảm K+ máu để điều trị phù do suy tim mạn,
+xơ gan, tăng huyết áp, bệnh thận.
+- Tăng aldosteron huyết nguyên phát và thứ phát.
+Tác d ụ n g kh ô n g m ong m uốn
+- Tăng K+ máu.
+- Nhiễm acid chuyển hoá.
+- Rối loạn tiêu hoá, mệt mỏi, buồn ngủ, nổi mẩn da.
+- Dùng lâu có tKe gây tác dụng ngoại ý giống hormon: vú to ở nam giới, nữ
+bị rối loạn kinh nguyệt, nhiều lông như nam.
+Chống c h ỉ đ ịn h
+- Nhiễm acid chuyển hóa, tăng K+ máu.
+- Suy thận mạn.
+- Suy gan, loét dạ dày - tá tràng.
+- Thận trọng: người mang thai, thòi kỳ cho con bú.
+C h ế p h ẩ m và liều d ù n g
+Spironolacton (Aldacton, Alaton, Verospiron): viên nén 25mg, 50mg,
+lOOmg. Uống 50 - lOOmg/ngày chia 2 lần.
+2.2.2. T ria m teren và a m ỉlo rid
+Triamteren là dẫn chất của pteridin, amilorid là dẫn chất của amiprazimid.
+Dược đ ô n g hoc
+Thuốc hấp thu vừa phải theo đường uống (50%). Triamteren liên kết với
+protein huyết tương khoảng 60%. Amilorid liên kết ít hơn, đạt nồng độ đỉnh
+trong huyết tương 4 giờ sau uống và kéo dài tác dụng 24 giờ, thòi gian bán thải
+khoảng 6 giờ. Triamteren đạt nồng độ đỉnh trong huyết tương 2 giờ sau uống và
+kéo dài tác dụng 8 - 1 2 giờ, thời gian bán thải ngắn hơn. Thải qua thận.
+
+
+===== [PDF trang 86 ≈ sách trang 88] =====
+Tác d ụ n g và cơ c h ế
+Thuốc ức chế tái hấp thu Na+ do làm giảm tính thấm của ống lượn xa và
+ống góp. Làm. giảm bài xuất K+và H+, tăng thải H C03" nên nưốc tiểu hơi base.
+Chỉ đ ỉn h
+Phôi hợp với thuốc lợi tiểu giảm K+ máu để điều hoà nồng độ K+ huyết
+trong suy tim.
+Tác d ụ n g không m ong m uốn
+- Tăng K+ huyết (thường xảy ra và nguy hiểm).
+- Nhiễm acid huyết chuyển hoá.
+- Rối loạn thần kinh trung ương: chóng mặt, buồn nôn, nôn, chuột rút, ngủ lịm.
+- Dị ứng: ngứa, nổi mẩn.
+- Rối loạn tiêu hoá: chán ăn, buồn nôn, nôn, đau bụng hoặc tiêu chảy.
+- Rối loạn ehức năng gan.
+- Có thể sỏi thận.
+Chống chỉ đ ịn h
+- Suy thận, tăng K+ máu.
+- Xơ gan, suy gan nặng.
+- Người mang thai, thời kỳ cho con bứ.
+- Thận trọngr cho bệnh nhân tiểu đường.
+Tương tác thuốc
+- Phối hợp với thuốc ức chế men chuyển làm tăng K+ máu, rất nguy hiểm.
+- Phôi hợp các thuốc lợi tiểu cùng giữ K+máu gây tăng K+máu nghiêm trọng.
+C hế p h ẩ m và liều dùng
+- Triamteren {Dyazid, Teriamterỉỉ): viên nang 50mg, 75mg, lOOmg. Uống
+50mg - 20Gmg/ngày.
+- Amiỉorid (Modamid): viên 2,5mg; 5mg. Ưống 5 - 20mg/ngày.
+2.3. Các th u ấ c lợi tiểu khác
+Thuốc lợi tiể u th ẩ m th â u
+Gồm: mannitol, sorbitol, isosorbid... trong đó, mannitol là thuốc hay được
+sử dụng nhất.
+
+
+===== [PDF trang 87 ≈ sách trang 89] =====
+Bảng 2.1. Một số chế phẩm phối hợp của thuốc lợi tiểu
+C hế phẩm Thuốc
+phối hợp
+Hàm lượng
+(mg)
+Liều dùng
+(viên/ngày)
+Dyazid (Dytenzid,
+prestol)
+Hydrochlorothiazid
++ Triamteren
+25
+50
+1viên
+Tối đa 4 viên
+Moduretic Hydrochlorothiazid
++ Amilorid
+50
+5
+1/4 - 1 / 2 viên
+Tối đa 2 viên
+Aldactazid (Aldactil) Hydrochlorothiazid
++ Spironolacton
+25
+25 1 - 4 viên
+Frumil Furosemid + Amilorid 40
+5
+1 - 2 viên
+Maxzid
+Hydrochlorothiazid
++ Triamteren 50
+75
+1/4 - 1 / 2 viên
+Maxzid- 25 Hydrochlorothiazid
++ Triamteren
+25
+37,5
+1 / 2 - 2 viên
+M an n ito l
+Tác d ụ n g
+Mannitol được lọc tự do qua cầu thận, ít hấp th u qua ống thận do phân
+tử lượng lớn, làm tăng áp lực thẩm thấu ở ống thận nên kéo nước vào lòng ống,
+gây lợi tiểu. Thuốc làm giảm áp lực nội sọ trong tăng áp lực nội sọ.
+C hỉ đ ịn h
+- Tăng lợi tiểu để thải độc trong nhiễm độc.
+- Duy trì chức năng tạo nưốc tiểu trong trường hợp suy thận cấp, hoại tử
+ống thận, phòng đái ít sau mổ, sau chấn thương.
+- Lợi tiểu bắt buộc trong thẩm phân phúc mạc
+- Phù não, tăng nhãn áp.
+Tác d ụ n g k h ô n g m ong m u ố n
+- Mannitol gây giảm Na+ huyết do thừa dịch thể. Người suy tim có thể bị
+phù phổi cấp.
+- Nhức đầu, buồn nôn, nôn.
+C hống c h ỉ đ in h
+- Suy tim.
+- Mất nước trong tế bào.
+- Không được uống vì gây tiêu chảy do tăng áp lực thẩm thấu.
+C h ế p h ẩ m và liều d ù n g
+Mannitol lọ 250mL, 500mL, lOOOmL dung dịch 10 - 20%, truyền nhỏ giọt
+tĩnh mạch.
+
+
+===== [PDF trang 88 ≈ sách trang 90] =====
+3. PHỐI H ỢP THUỐC
+- Thuốc lợi tiểu dùng để lợi tiểu trong các trường hợp có phù là chính. Tuy
+nhiên, hiện nay trong điều trị tăng huyết áp và suy tim, thuốc lợi tiểu
+thưòng được phối hợp với thuốc điều trị tảng huyết áp và điều trị suy tim
+để đạt hiệu quả tốt hơn. Trong các trường hợp này, thuốc lợi tiểu phải
+dùng dài ngày, dễ gây tăng acid uric máu, nên dùng kết hợp với thuốc
+làm tăng thải trừ acid uric máu như: allopurinol, probenecid.
+Phối hợp thuốc điều trị tăng huyết áp và suy tim có hạ K+ máu vối
+thuốc lợi tiểu giảm K+ máu có thể gây hạ K+ máu quá mức. Để khắc phục
+tình trạng này, có thể phối hợp các thuốc lợi tiểu giảm K+ máu vối thuốc lợi
+tiểu giữ K+ máu.
+- Không nên phối hợp hai thuốc cùng cơ chế để tránh tăng tác dụng ngoại
+ý mà tác dụng lợi tiểu cũng không tăng thêm.
+- Phối hợp thuốc lợi tiểu “quai” với kháng sinh độc với thính giác có thể gây
+điếc vĩnh viễn.
+

@@ -1,0 +1,46 @@
+id="dl2-body-dl2_ch11" style="display: ${dl2OpenAccordions['dl2_ch11'] ? 'block' : 'none'};">
+ 💊 Dược Lý Học Trọng Tâm: Bài 11
+ 1. Chu Kỳ Sinh Học Ký Sinh Trùng Sốt Rét & Mục Tiêu Tác Động
+ 🦟 Chu Trình Phát Triển Trong Cơ Thể Người
+ - Giai đoạn tiền hồng cầu (Trong gan): Muỗi Anopheles đốt truyền thoa trùng (Sporozoite) vào máu &rarr; xâm nhập tế bào gan phát triển thành thể phân chia (Schizont mô). Sau 6-16 ngày, tế bào gan vỡ giải phóng hàng nghìn thể liệt trùng (Merozoite) vào máu.
+ - Thể ngủ trong gan (Hypnozoite): Chỉ xuất hiện ở Plasmodium vivax và Plasmodium ovale. Thể này không hoạt động, nằm im lìm trong nhu mô gan nhiều tháng hoặc nhiều năm &rarr; nguyên nhân gây ra sốt rét tái phát xa. Đích tác động của Primaquin và Tafenoquine.
+ - Giai đoạn trong hồng cầu (Gây cơn sốt rét lâm sàng): Merozoite xâm nhập hồng cầu, tiêu thụ Hemoglobin để lấy acid amin, phát triển qua các giai đoạn: thể nhẫn &rarr; thể tư dưỡng (Trophozoite) &rarr; thể phân chia (Schizont hồng cầu). Hồng cầu vỡ đồng loạt giải phóng độc tố, sắc tố sốt rét hemozoin và các merozoite mới &rarr; gây cơn sốt rét kinh điển (rét run, sốt nóng, vã mồ hôi). Đích tác động của Artemisinin, Chloroquin, Quinin, Mefloquin (thuốc cắt cơn).
+ - Thể giao bào (Gametocyte): Một số merozoite trong hồng cầu biến đổi thành giao bào đực và cái. Khi muỗi hút máu, giao bào thụ tinh trong dạ dày muỗi &rarr; duy trì chu kỳ truyền bệnh trong cộng đồng. Đích tác động diệt giao bào: Primaquin, Artemisinin.
+ 2. Các Thuốc Diệt Thể Hồng Cầu (Cắt Cơn Sốt Rét)
+ 🧪 Artemisinin, Chloroquin & Quinin
+ - Artemisinin và các dẫn xuất (Artesunat, Artemether, Dihydroartemisinin - DHA):
+&bull; Nguồn gốc & Cơ chế: Chiết xuất từ cây Thanh hao hoa vàng (Artemisia annua). Cấu trúc phân tử chứa cầu nối nội peroxyd (Endoperoxide bridge). Khi thuốc vào không bào tiêu hóa của ký sinh trùng, sắt tự do (Fe²⁺) từ thoái biến hemoglobin sẽ xúc tác bẻ gãy cầu nối peroxyd sinh ra các gốc tự do có độc tính cao (carbon-centered free radicals) làm alkyl hóa và phá hủy cấu trúc protein, enzym và màng lipid của ký sinh trùng.
+&bull; Đặc điểm dược động học: Diệt ký sinh trùng trong máu nhanh nhất và mạnh nhất trong tất cả các thuốc sốt rét, làm sạch ký sinh trùng máu chỉ sau 24-48 giờ. Tuy nhiên bán thải rất ngắn (1 - 2 giờ) &rarr; nếu dùng đơn độc tỷ lệ tái phát rất cao.
+&bull; Phác đồ phối hợp chuẩn ACT (Artemisinin-based Combination Therapy): Luôn phối hợp một dẫn xuất artemisinin (diệt nhanh) với một thuốc sốt rét khác có thời gian bán thải dài (dọn sạch KST sót lại và chống kháng thuốc). Ví dụ: DHA + Piperaquin (Arterakine, CV-Artecan); Artemether + Lumefantrin (Coartem); Artesunat + Mefloquin.
+&bull; Artesunat tiêm tĩnh mạch: Thuốc lựa chọn số 1 thế giới điều trị Sốt rét ác tính có biến chứng đe dọa tử vong (thể não, suy thận, toan chuyển hóa).
+ - Chloroquin:
+&bull; Cơ chế: Thuốc là base yếu, khuếch tán vào không bào tiêu hóa có tính acid cao của ký sinh trùng và bị bẫy ion tại đó (nồng độ tích lũy cao gấp 1000 lần máu). Thuốc ức chế enzym Heme Polymerase (Biocrystallization) &rarr; ngăn chuyển đổi Heme tự do độc hại thành sắc tố Hemozoin trơ &rarr; tích tụ Heme tự do gây ly giải màng tế bào và tiêu diệt ký sinh trùng.
+&bull; Hiện tượng kháng thuốc: Đột biến gen Pfcrt (mã hóa protein vận chuyển màng không bào P. falciparum chloroquine resistance transporter) làm bơm Chloroquin ra ngoài không bào tiêu hóa &rarr; làm mất tác dụng của thuốc.
+&bull; Độc tính tích lũy: Gắn chặt vào melanin ở võng mạc gây Bệnh lý thoái hóa võng mạc hình mắt bò (Bull's-eye retinopathy) gây mất thị lực không hồi phục khi dùng liều cao kéo dài trị bệnh tự miễn (Lupus, viêm khớp dạng thấp).
+ - Quinin (Alkaloid từ vỏ cây Cinchona):
+&bull; Cơ chế tương tự Chloroquin. Dùng cấp cứu sốt rét ác tính khi không có sẵn Artesunat tiêm.
+&bull; Tác dụng phụ kinh điển:
+&bull; Hội chứng Cinchonism: Ù tai, điếc thoáng qua, đau đầu dữ dội, buồn nôn, chóng mặt, rối loạn điều tiết thị giác (hồi phục khi ngừng thuốc).
+&bull; Hạ đường huyết nặng: Kích thích trực tiếp các tế bào &beta; tiểu đảo tụy tăng cường tiết Insulin &rarr; bắt buộc theo dõi đường huyết và truyền kèm Glucose 10% khi tiêm truyền quinin.
+&bull; Độc tính tim mạch: Kéo dài khoảng QT gây loạn nhịp tim.
+ - Mefloquin: Thuốc diệt thể hồng cầu hiệu lực cao, bán thải rất dài (2-3 tuần). Tác dụng phụ đặc thù: Độc tính thần kinh tâm thần (lo âu, trầm cảm, ác mộng kinh hoàng, ảo giác và co giật; chống chỉ định người có tiền sử bệnh tâm thần hoặc động kinh).
+ 3. Thuốc Diệt Thể Ẩn Trong Gan & Chống Tái Phát
+ 🛡️ Primaquin & Tafenoquine (Dẫn Chất 8-Aminoquinolin)
+ - Cơ chế tác dụng: Ức chế chức năng ty thể của ký sinh trùng, tạo chất chuyển hóa oxy hóa gây độc chọn lọc trên các thể ký sinh trùng nằm trong tế bào gan.
+ - Phổ tác dụng duy nhất:
+&bull; Diệt thể ngủ (Hypnozoite) trong gan của P. vivax và P. ovale &rarr; thuốc tiệt căn sốt rét chống tái phát xa.
+&bull; Diệt thể giao bào (Gametocyte) của tất cả 4 loài kể cả P. falciparum &rarr; chặn đứng chu kỳ lây truyền bệnh từ người sang muỗi.
+&bull; Hoàn toàn không có hiệu lực diệt thể vô tính trong hồng cầu &rarr; không dùng để cắt cơn sốt rét lâm sàng.
+ - Primaquin: Bán thải ngắn, bắt buộc phải uống liên tục 14 ngày sau khi đã cắt cơn sốt bằng thuốc diệt thể hồng cầu.
+ - Tafenoquine: Dẫn xuất 8-aminoquinolin thế hệ mới, bán thải sinh học kéo dài từ 14 đến 20 ngày. Ưu thế vượt trội: Chỉ cần uống 1 liều duy nhất 300 mg để tiệt căn thể ngủ P. vivax, khắc phục triệt để nhược điểm quên thuốc của phác đồ Primaquin 14 ngày.
+ 🎯 ĐIỂM CHÚ Ý ĐẶC BIỆT & BẪY THI BÀI 11:
+ - Bẫy Tan Máu Cấp Ở Người Thiếu Men G6PD: Nhóm 8-aminoquinolin (Primaquin và Tafenoquine) là các chất oxy hóa mạnh. Ở người thiếu hụt enzym Glucose-6-Phosphate Dehydrogenase (G6PD), tế bào hồng cầu không sản xuất đủ NADPH để duy trì Glutathione khử &rarr; màng hồng cầu bị oxy hóa vỡ hàng loạt dẫn đến Cơn tan máu cấp tính nội mạch ồ ạt, vàng da, đái huyết cầu tố và suy thận cấp đe dọa tử vong. Bắt buộc phải xét nghiệm sàng lọc men G6PD trước khi kê đơn! Chống chỉ định cho phụ nữ mang thai vì không thể biết được tình trạng G6PD của thai nhi.
+ - Sốt Tiểu Đen (Blackwater Fever): Biến chứng kinh hoàng xảy ra khi dùng Quinin ở bệnh nhân sốt rét ác tính có cơ địa mẫn cảm. Biểu hiện: tan máu nội mạch cấp dữ dội, hồng cầu vỡ giải phóng hemoglobin ồ ạt làm nước tiểu chuyển sang **màu đen sẫm như nước vối/coca**, kèm sốt cao kịch phát, vàng da sẫm và suy thận cấp vô niệu.
+ ${dl2LearnedLessons['dl2_ch11'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 11: Thuốc Chống Sốt Rét
+ ${dl2LearnedLessons['dl2_ch12'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch12'] ? 'Đã học' : 'Chưa học'}
+ ⚡ 1 Tiết • 2 Câu
+ Bài 12: KTGHP • Tương Tác Dược Lực Học & Dược Động Học CYP450
+ ▼
+ <div class="chapter-accordion-body"

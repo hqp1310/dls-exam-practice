@@ -1,0 +1,95 @@
+id="dl2-body-dl2_ch19" style="display: ${dl2OpenAccordions['dl2_ch19'] ? 'block' : 'none'};">
+ 🔬 1. PHÂN LOẠI THEO CHU KỲ TẾ BÀO & CƠ CHẾ SINH HỌC
+ Nhóm dược lý
+ Pha tác động
+ Hoạt chất đại diện
+ Cơ chế tác động phân tử
+ Độc tính cơ quan đặc thù & Chất bảo vệ
+ | Chất kháng chuyển hóa (Antimetabolites)
+ | Pha S (Tổng hợp DNA)
+ | Methotrexate (MTX)
+ | Ức chế cạnh tranh men Dihydrofolate Reductase (DHFR) ngăn cản tổng hợp Tetrahydrofolate (THF) -> phong bế tổng hợp dTMP và purin.
+ | Ức chế tủy xương, viêm loét niêm mạc miệng, suy thận cấp.
+Chất giải cứu độc tế bào lành: LEUCOVORIN (Acid folinic) bù trực tiếp folate hoạt tính cho tế bào tủy xương mà không cần qua men DHFR.
+ | Chất kháng chuyển hóa Pyrimidine
+ | Pha S
+ | 5-Fluorouracil (5-FU), Capecitabine
+ | Chuyển thành 5-FdUMP ức chế không hồi phục enzym Thymidylate Synthase (TS) ngăn tạo dTMP.
+Lưu ý: Dùng chung Leucovorin làm TĂNG độc tính của 5-FU lên khối u.
+ | Tiêu chảy phân tóe nước, loét đường tiêu hóa; Hội chứng bàn tay - bàn chân (Palmar-plantar erythrodysesthesia): đỏ rát, phồng rộp, bong tróc da lòng bàn tay và chân.
+ | Chất kháng chuyển hóa Purine
+ | Pha S
+ | 6-Mercaptopurine (6-MP), Azathioprine
+ | Ức chế men PRPP amidotransferase phong bế tổng hợp purin de novo. Thuốc bị bất hoạt bởi enzym Xanthine Oxidase tại gan.
+ | TƯƠNG TÁC TỬ VONG: Khi dùng chung Allopurinol (chất ức chế Xanthine Oxidase), BẮT BUỘC giảm liều 6-MP xuống còn 25 - 33% liều chuẩn để tránh ức chế tủy suy tủy toàn bộ đe dọa tử vong!
+ | Tác nhân Alkyl hóa (Alkylating agents)
+ | CCNS (Không đặc hiệu chu kỳ)
+ | Cyclophosphamide, Ifosfamide
+ | Gắn nhóm alkyl vào vị trí N7 của Guanin trên DNA, tạo liên kết chéo (cross-linking) giữa hai sợi đơn làm đứt gãy DNA khi tế bào nhân đôi.
+ | Chuyển hóa tại gan tạo chất độc Acrolein bài tiết qua nước tiểu gây Viêm bàng quang xuất huyết dữ dội.
+Chất bảo vệ đặc hiệu: MESNA (Natri 2-mercaptoethanesulfonate) liên kết bất hoạt Acrolein trong lòng bàng quang + truyền nhiều dịch.
+ | Hợp chất phối trí Platin
+ | CCNS
+ | Cisplatin, Carboplatin, Oxaliplatin
+ | Tạo liên kết chéo nội sợi và liên phân tử trên chuỗi xoắn kép DNA, ức chế sao chép và phiên mã tế bào u.
+ | Cisplatin: Độc tính hoại tử ống thận cấp cực nặng (phải truyền dịch muối đẳng trương liều cao và dùng Amifostine bảo vệ thận); độc ốc tai thần kinh thính giác.
+Oxaliplatin: Độc thần kinh cảm giác ngoại biên nhạy cảm lạnh (tiếp xúc đồ lạnh gây co thắt thanh quản dị cảm).
+ | Kháng sinh Anthracycline
+ | CCNS (Mạnh nhất ở S và G2)
+ | Doxorubicin (Adriamycin), Daunorubicin
+ | Chèn giữa các cặp base DNA, ức chế enzym Topoisomerase II và tạo các gốc tự do oxy hóa (ROS) gây đứt gãy sợi kép DNA.
+ | ĐỘC TÍNH TIM MẠCH ĐẶC THÙ: Bệnh cơ tim giãn và Suy tim sung huyết phụ thuộc liều tích lũy (> 450 - 550 mg/m2).
+Thuốc bảo vệ cơ tim đặc hiệu: DEXRAZOXANE chelat hóa ion sắt ngăn hình thành gốc tự do ROS; thuốc làm nước tiểu có màu đỏ cam.
+ | Kháng sinh Glycopeptide
+ | Pha G2
+ | Bleomycin
+ | Phức hợp Fe2+-Bleomycin tạo gốc tự do oxy phản ứng gây đứt gãy đơn và kép chuỗi DNA.
+ | XƠ PHỔI TIẾN TRIỂN (Pulmonary fibrosis) ho khan, khó thở đe dọa tính mạng; ưu điểm độc đáo: GẦN NHƯ HOÀN TOÀN KHÔNG GÂY ỨC CHẾ TỦY XƯƠNG.
+ | Alkaloid cây Dừa cạn (Vinca)
+ | Pha M (Nguyên phân)
+ | Vincristin, Vinblastin
+ | Gắn vào tubulin, ỨC CHẾ QUÁ TRÌNH TRÙNG HỢP vi ống, làm tan rã thoi phân bào ngăn tế bào phân chia ở kỳ giữa.
+ | Vincristin: Độc tính thần kinh ngoại biên, liệt ruột táo bón nhưng ít ức chế tủy.
+CẢNH BÁO TỬ VONG: CHỈ ĐƯỢC TIÊM TĨNH MẠCH, TUYỆT ĐỐI CẤM TIÊM TỦY SỐNG (INTRATHECAL) VÌ GÂY HOẠI TỬ NÃO TỬ VONG 100%!
+ | Nhóm Taxane
+ | Pha M
+ | Paclitaxel, Docetaxel
+ | Gắn và làm ổn định vi ống, ỨC CHẾ QUÁ TRÌNH THÁO XOẮN / KHỬ TRÙNG HỢP, làm đông cứng thoi phân bào khiến tế bào chết.
+ | Ức chế tủy xương; phản ứng quá mẫn sốc phản vệ nặng (do dung môi Cremophor EL -> bắt buộc tiền mê bằng Dexamethason + Kháng Histamin H1 trước khi truyền).
+ 🎯 2. LIỆU PHÁP NHẮM TRÚNG ĐÍCH & HỘI CHỨNG LY GIẢI KHỐI U (TLS)
+ Tên thuốc
+ Đích phân tử
+ Chỉ định ung thư kinh điển
+ Điểm lưu ý dược lý lâm sàng đặc thù
+ | Imatinib (Gleevec)
+ | Ức chế Tyrosine Kinase của protein lai Bcr-Abl (nhiễm sắc thể Philadelphia t(9;22)); ức chế thụ thể c-Kit.
+ | Bệnh bạch cầu tủy mạn tính (CML); U mô đệm đường tiêu hóa (GIST có đột biến c-Kit).
+ | Thuốc nhắm trúng đích phân tử đầu tiên biến ung thư máu CML thành bệnh mạn tính có thể kiểm soát lâu dài; ADR: phù quanh hốc mắt, giữ nước.
+ | Trastuzumab (Herceptin)
+ | Kháng thể đơn dòng gắn vào miền ngoại bào của thụ thể HER2/neu (ErbB2).
+ | Ung thư vú và ung thư dạ dày di căn có thụ thể HER2 biểu hiện quá mức (HER2+).
+ | Độc tính trên tim (giảm phân suất tống máu thất trái EF, suy tim); không phụ thuộc liều tích lũy và có thể hồi phục sau khi ngừng thuốc; tránh dùng chung Anthracycline.
+ | Rituximab
+ | Kháng thể đơn dòng gắn đặc hiệu lên kháng nguyên CD20 trên bề mặt tế bào lympho B.
+ | U lympho không Hodgkin tế bào B, bệnh bạch cầu lympho mạn (CLL), viêm khớp dạng thấp kháng thuốc.
+ | Hội chứng giải phóng cytokine nặng khi truyền lần đầu; nguy cơ bùng phát viêm gan B tái hoạt và nhiễm virus JC gây bệnh não chất trắng đa ổ tiến triển (PML).
+ | Rasburicase (Elitek)
+ | Enzym Urate Oxidase tái tổ hợp; xúc tác chuyển hóa trực tiếp Acid Uric thành Allantoin tan gấp 10 lần trong nước.
+ | Dự phòng và xử trí cấp cứu Hội chứng ly giải khối u (TLS) khi hóa trị liệu ung thư máu / u lympho kích thước lớn.
+ | Hạ acid uric máu nhanh chóng trong vài giờ (vượt trội so với Allopurinol chỉ ngăn tạo mới); chống chỉ định bệnh nhân thiếu hụt men G6PD do nguy cơ tan máu nặng và Methemoglobin máu.
+ ⭐ BẢNG VÀNG ĐIỂM CHÚ Ý ĐẶC BIỆT - BÀI 19: THUỐC CHỐNG UNG THƯ
+ - Cảnh báo tử vong 100% của Vincristin tiêm tủy sống: Vincristin CHỈ ĐƯỢC TIÊM TĨNH MẠCH. Nếu sơ suất tiêm nhầm vào dịch não tủy (Intrathecal) thay cho Methotrexate, thuốc sẽ phá hủy toàn bộ thoi thần kinh của tủy sống và thân não, gây liệt mềm tiến triển tăng dần và dẫn đến cái chết đau đớn không thể cứu vãn trong 100% trường hợp! Mọi ống tiêm Vincristin bắt buộc dán nhãn cảnh báo đỏ "FATAL IF GIVEN INTRATHECALLY"!
+ - Bộ ba Cặp Độc tính - Chất Giải độc hóa trị kinh điển:
+ 1. Methotrexate (độc tủy) -> Leucovorin (Acid folinic giải cứu).
+ 2. Cyclophosphamide (viêm bàng quang xuất huyết do Acrolein) -> MESNA bảo vệ.
+ 3. Doxorubicin (suy tim do gốc tự do sắt) -> Dexrazoxane chelat sắt bảo vệ cơ tim.
+ - Tương tác chí mạng giữa 6-MP và Allopurinol: Thuốc hóa trị 6-Mercaptopurine được chuyển hóa thải độc bởi men Xanthine Oxidase. Nếu bệnh nhân dùng kèm Allopurinol (để hạ acid uric) mà không giảm liều 6-MP, nồng độ thuốc tự do trong máu sẽ tăng vọt gấp 4-5 lần, triệt tiêu toàn bộ tủy xương và tử vong do nhiễm trùng huyết! Bắt buộc giảm 70-75% liều 6-MP!
+ - Hội chứng Ly giải khối u (Tumor Lysis Syndrome - TLS): Khi hóa trị các khối u nhạy cảm, hàng tỷ tế bào u vỡ đồng loạt giải phóng chất nội bào vào máu tạo tứ chứng: Tăng K+, Tăng Acid Uric, Tăng Phosphat và Hạ Canxi máu. Acid Uric kết tinh làm tắc nghẽn ống thận gây suy thận cấp vô niệu. Rasburicase là cứu tinh phân giải acid uric thành allantoin ngay lập tức!
+ ${dl2LearnedLessons['dl2_ch19'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 19: Thuốc Chống Ung Thư
+ ${dl2LearnedLessons['dl2_ch20'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch20'] ? 'Đã học' : 'Chưa học'}
+ ⚡ 1 Tiết • 2 Câu • CỰC KỲ QUAN TRỌNG
+ Bài 20: Thuốc Trong Điều Trị Ngộ Độc & Thuốc Giải Độc Đặc Hiệu (Antidotes)
+ ▼
+ <div class="chapter-accordion-body"

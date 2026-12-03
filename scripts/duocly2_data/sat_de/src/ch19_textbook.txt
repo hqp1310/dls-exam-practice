@@ -1,0 +1,679 @@
+
+===== [PDF trang 239 ≈ sách trang 241] =====
+Chương 14
+THUỐC ĐIỀU TRỊ UNG THƯ
+1. ĐẠI CƯƠNG
+1.1. Đ ại cư ơ n g về b ệ n h u n g th ư
+1.1.1. V ài n é t v ề b ện h u n g th ư
+- Ung thư là bệnh lý ác tính của tế bào. Khi bị kích thích bởi các tác nhân
+sinh ung thư, tế bào tăng sinh một cách vô h ạn độ, vô tổ chức, không
+tu ân theo các cơ chế kiểm soát về phát triển cơ thể.
+- Tê bào ung thư có 4 đặc điểm khác với tế bào bình thường:
++ Tế bào tăng sinh không kiểm soát được.
++ Tế bào m ất biệt hoá và m ất chức năng trong khi tế bào bình thường có
+sự biệt hoá để thực hiện các chức năng đã được chương trìn h hoá.
++ Có sự xâm lấn: tế bào ung thư có thể phát triển xâm lấn sang các mô
+lân cận, tiết ra các enzym để phá huỷ các mô xung quanh và th à n h lập
+mạch máu riêng nuôi dưỡng khối u.
++ Có sự di căn: các tế bào ung thư ở mô nguyên phát có thể theo máu
+hoặc hệ bạch huyết đến th àn h lập mô thứ p h át ở một cơ quan khác.
+- Có 2 loại ung thư thường gặp:
++ Ung thư biểu mô (carcinom): xuất phát từ các tế bào biểu mô của các
+tạng, các cơ quan. Ưng thư biểu mô thường di căn theo đường bạch huyết.
++ Ung thư tổ chức liên kết (sarcom): xuất phát từ các tế bào của tổ chức liên
+kết của cơ thể. Ung thư tổ chức liên kết thường di căn theo đường máu.
+This is triai version
+
+
+===== [PDF trang 240 ≈ sách trang 242] =====
+- Quá trìn h tiến triển của bệnh ung th ư thường chậm và kéo dài. Các rối
+loạn chức năng của cơ thể chỉ xuất hiện khi khối u phát triến to đủ đê
+phát hiện được trên lâm sàng. Triệu chứng đau thường chỉ xuất hiện ở
+giai đoạn cuối của bệnh.
+1.1.2. C hu k ỳ t ế bào
+Giống như chu kỳ của tế bào bình thưòng, chu kỳ phân chia của tế bào
+ung thư gồm 4 pha theo thứ tự (xem hình 13.1):
+- Pha Gj (tiền tổng hợp ADN): tổng hợp các th à n h phần cần th iết chuẩn bị
+cho tổng hợp ADN.
+- Pha S: tổng hợp ADN.
+- Pha G2 (tiền gián phân): nhân được sắp xếp lại chuẩn bị cho gián phân.
+- Pha M (gián phân): tế bào mẹ táeh ra th à n h 2 tế bào con.
+Trong các mô, đa số tế bào ung thư sau khi tạo th à n h lại tiếp tục phân
+chia để nhân lên. Một số tế bào không phân chia được xếp vào pha G0 (pha
+nghỉ) chờ cơ hội th u ận lợi sẽ trở lại chu kỳ tế bào gây tái phát. Thuốc rấ t khó
+tác động vào pha này, nên đây chính là nguyên nhân gây th ấ t bại trong hoá
+trị ung thư.
+Hình 14.1. C h u kỳ tế b à o
+1.1.3. Đ ộ n g hoc c ủ a sự p h á t tr iể n t ế bào u n g th ư
+• S ự p h á t triển của tế bào ung thư
+Tỉ lệ tăng trưỏng của tế bào ung thư được xác định bởi thời gian thể tích
+khôi u tăng gấp đôi. Nếu thòi gian này ngắn thì tỉ lệ tăng trưởng cao chứng tỏ
+khối u đó p h át triển nhanh. Do các thuốc trị ung th ư tác động chủ yếu lên tế
+bào đang phân chia nên loại u nào có tỉ lệ tăng trưởng cao sẽ chịu tác dụng của
+thuôc nhiều hơn. Sự khác biệt tỉ lệ tăng trưởng giữa tế bào khối u và tế bào
+bình thường là yếu tô' quan trọng cho sự th àn h công của hoá trị. Đường cong
+tăng trưởng gồm 3 giai đoạn:
+
+
+===== [PDF trang 241 ≈ sách trang 243] =====
+Pha lag: tế bào ung thư phát triển chậm.
+Pha log: tế bào ung thư p h át triển rấ t nhanh. Giai đoạn này tế bào ung
+thư đáp ứng tốt n h ất với hóa trị liệu. Tuy nhiên, ở giai đoạn này kích thước
+khối u còn nhỏ chưa phát hiện được trên lâm sàng nên đa số bệnh nhân không
+được điều trị ở giai đoạn này.
+Pha bình nguyên: sự phát triển của tế bào ung thư chậm lại, tỉ lệ tăng
+trưởng thấp. Giai đoạn này kích thước khối u có thể phát hiện được trên lâm
+sàng nhưng tế bào ung thư ít đáp ứng vối thuốc.
+Vì vậy, để việc điều trị ung thư có hiệu quả, cần phát hiện ung thư sớm
+và điều trị bằng các hoá trị liệu sốm, tốt n h ất là ở pha log.
+Sô' lươna tế bào
+Hình 14.2. Đường biểu diễn sự tăng trưởng của khối u
+• Giả thuyết diệt tế bào theo tỉ lệ (giả thuyết log kill)
+Các thuốc trị ung thư tác dụng theo động học bậc 1 (diệt tế bào ung thư
+theo hàm số logarid), nghĩa là ỏ một liều n h ất định thuốc trị ung thư thường
+diệt tế bào theo một tỉ lệ hơn là một số lượng n h ất định. Ví dụ, với một liều
+n h ất định, một thuốíc có khả năng diệt được 3 log tế bào (3 log kill) tức là ở
+liều đó thuốc có thể là giảm khôi u 1010 tế bào xuống 107 tế bào (diệt được 999
+X 107 tê bào). Cũng liều trên sẽ làm giảm khối u 106 tê bào xuống còn 103 tế
+bào (diệt được 999 X 103 tế bào). Như vậy, cùng một liều thuốc, khối u nào có
+nhiều tế bào hơn sẽ bị tiêu diệt nhiều hơn.
+Vì thuốc diệt tế bào theo tỉ lệ nên cuối cùng vẫn còn một tỉ lệ tế bào chưa
+bị tiêu diệt. Ví dụ, nếu khối u có 109 tế bào, sau khi diệt được 99,999% thì còn
+0 ,0 0 1 % (tương đương 1 0 4 tế bào) còn sống sót. ở thòi điểm này bệnh nhân
+dường như không có triệu chứng lâm sàng. Tuy nhiên, nếu không tiếp tục điều
+trị tế bào ung thư phát triển trở lại rấ t nhanh gây tái phát.
+
+
+===== [PDF trang 242 ≈ sách trang 244] =====
+Hình 14.3. Động học sự phát triển của tế bào ung thư
+1.2. P h â n lo ạ i th u ô c đ iề u t r ị u n g th ư
+1.2.1. D ựa vào vị tr í tá c đ ộ n g tr ê n c h u k ỳ t ế bào
+• Thuốc tác động đặc hiệu theo một pha
+Các thuôc nhóm này tác dụng trên các tê bào ở một pha n h ất định của
+chu kỳ tế bào:
+- Tác động trên pha M: alcaloid dừa cạn, các dẫn xuất taxan.
+- Tác động trên pha S: các thuốc kháng chuyển hoá.
+- Tác động trên pha Gp asparangin.
+- Tác động trên pha G2: podophyllotoxin, bleomycin.
+• Thuốc tác động trên nhiều pha của chu kỳ tế bào
+Các thuốc này tác dụng trên nhiều pha của chu kỳ tê bào. Gồm các nhóm
+alkyl hóa, các kháng sinh, dẫn xuất nitrourea.
+• Thuốc tác động không đặc hiệu trên chu kỳ tế bào
+Thuốíc không chỉ tác dụng trên các pha của chu kỳ tế bào mà còn tác
+dụng cả trên pha G0 tức là diệt cả tế bào đang phân chia và không phân chia,
+ví dụ: cytarabin. Nhóm thuốc này nên lựa chọn để điều trị khối u có tỉ lệ tăng
+trưởng thấp nhưng có nhược điểm là diệt tế bào ung thư và tế bào bình
+thưòng ở cùng mức độ.
+
+
+===== [PDF trang 243 ≈ sách trang 245] =====
+1.2.2. D ự a vào c ấ u tr ú c h o á hoc và cơ c h ế
+Dựa vào cấu trúc hoá học và cơ chế chia th à n h các nhóm:
+- Nhóm kháng chuyển hoá.
+- Nhóm alkyl hoá.
+- Nhóm chống phân bào.
+- Nhóm kháng sinh.
+- Nhóm hormon và kháng hormon.
+- Nhóm thay đổi đáp ứng miễn dịch.
+- Các thuốc khác.
+1.3. Cơ c h ế tá c d ụ n g c ủ a th u ố c t r ị u n g th ư
+- Nhóm kháng chuyển hoá: do có cấu trúc tương tự các chất nội sinh, nên khi
+vào cơ thể chúng ức chế cạnh tranh hoặc ức chế tổng hợp purin, pyrimidin
+hoặc acid folic là những chất quan trọng trong tổng hợp acid nucleic.
+- Nhóm alkyl hoá: khi vào cơ thể, chuyển hoá tạo ra gốc alkyl. Các gốc
+alkyl sẽ liên kết cộng họá trị với guanin ở vị trí N7 của cả 2 mạch trên
+phân tử ADN tạo liên kết chéo giữa 2 mạch của phân tử ADN hoặc giữa 2
+phân tử trên cùng 1 mạch, ngăn cản sự tách đôi và sao chép, do đó ức chế
+tổng hợp ADN, AEN. H ậu quả là tế bào ung thư không nhân lên, không
+phát triển được. Thuốc tác dụng trên nhiều pha của chu kỳ tế bào. Ngoài
+ra, các thuốc này còn có tác dụng ức chế miễn dịch.
+- Nhóm chống phân bào: các thuốc gắn chọn lọc vào các tubulin nên ngăn
+cản sự tập hớp các dimer tubulin th àn h các cấu trúc vi ông là th àn h phần
+quan trọng của thoi gián phân, làm tan rã thoi gián phân và ức chế sự
+tách đôi của các nhiễm sắc th ể làm tế bào ung thư bị tiêu diệt.
+- Nhóm 'kháng sinh: Các kháng sinh thường xen vào giữa phân tử ADN
+hoặc tạo liên kết chéo giữa 2 phân tử ADN, gây tổn thương ADN nên ức
+chế sự phân chia tế bào.
+- Nhóm hormon và kháng hormon: ức chế bài tiết hoặc đối kháng tác dụng
+hormon.
+- Nhóm thay đổi đáp ứng miễn dịch: gồm nhiều thuốc với các cơ chế khác
+nhau: interferon kích thích tế bào NK của lympho bào và kích thích hoạt
+tính diệt khối u của bạch cầu đơn nhân. Interleukin kích thích miễn dịch
+ức chế sự tăng trưỏng và lan truyền của khối u.
+1.4. S ự k h á n g th u ố c c ủ a t ế b à o u n g th ư
+Việc điều trị ung thư bằng các hoá trị liệu th ấ t bại là do các tế bào ung
+thư có khả nàng kháng thuốc. Sự kháng thuốc có thể xảy ra theo nhiều cơ chế
+khác nhau.
+
+
+===== [PDF trang 244 ≈ sách trang 246] =====
+- Tăng cưòng sửa chữa ADN bị tổn thương.
+- Tạo các bẫy gắn vào thuốc làm m ất tác dụng của thuốc.
+- Giảm tích luỹ thuốc, làm cho không đạt nồng độ diệt tế bào ung thư.
+- Thay đổi đích enzym hoặc hoạt tính enzym chuyển hoá làm giảm hoặc
+m ất tác dụng của thuốc.
+1.5. T ác d ụ n g k h ô n g m o n g m u ô n
+Các thuốc trị ung thư hầu hết đều là chất gây độc tế bào, hơn nữa tính
+đặc hiệu không cao như các thuốc kháng khuẩn. Vì vậy, chúng có thể gây độc
+cho tế bào ngay ở liều điều trị. Các mô tảng sinh nhanh như tuỷ xương, hệ tiêu
+hoá, nang tóc là các nơi thường biểu hiện độc tính cấp của thuốc trị ung thư.
+Các tác dụng không mong muốn thường gặp là:
+- Trên tuỷ xương: độc với tuỷ xương, biểu hiện là giảm hồng cầu, bạch cầu,
+tiểu cầu.
+- Trên hệ tiêu hoá: buồn nôn, nôn, tiêu chảy, liệt ruột, loét miệng.
+- Trên hệ th ần kinh: dị cảm, rối loạn hành vi, cư xử, ngủ lịm, điếc.
+- Với da, tổc: xạm da, rụng tóc, hói đầu.
+- Trên sinh sản: dị dạng bào thai.
+- Các tác dụng không mong muôn khác: suy tim, loạn nhịp, viêm phổi...
+1.6. N g u y ê n tắ c sử d ụ n g th u ố c t r ị u n g th ư
+- Chỉ dùng thuốc khi có chẩn đoán rõ ràng bằng mô bệnh học.
+- Dùng thuốc phải kết hợp vối phẫu th u ậ t và chiếu xạ.
+- Dùng phối hợp nhiều thuốc để tăng hiệu quả, giảm kháng thuốc và giảm
+tác dụng không mong muốn. Tuy nhiên khi phối hợp cần lưu ý không
+phối hợp các thuốc, có độc tính trên cùng một cơ quan và phải giảm liều so
+với khi dùng đơn độc.
+- Lựa chọn thuốc phải phù hợp vổi loại ung thư, giai đoạn bệnh và tình
+trạn g của bệnh nhân.
+- Chọn liều đùng và đường dùng thích hợp.
+2. THUỐC KHÁNG CHUYÊN HOÁ
+
+
+===== [PDF trang 245 ≈ sách trang 247] =====
+Sơ đồ 14.1. Phân loại thuốc kháng chuyển hóa
+2.1. T h u ố c k h á n g ac id folic
+M e th o tre x a t
+Dược đ ô n g học
+Thuốc hấp thu qua đưồng tiêu hoá, đưòng tiêm, đạt nồng độ tối đa sau
+khi uống 1 giờ, sau khi tiêm 30 phút. Thuốc liên kết vối protein huyết tương
+50 - 60%. Phân bố tốt vào các mô, ít vào dịch não tuỷ (< 10%). Chuyển hoá
+chủ yếu ở tế bào ung thư và gan, tạo 2 chất chuyển hoá chính là
+polyglutam in và 7 - hydroxy m ethotrexat. Thuốc th ải trừ qua nưốc tiểu.
+Tác d ụ n g và cơ c h ế
+M ethotrexat ức chế cạnh tran h vối enzym dihydrofolat reductase làm
+giảm tổng hớp acid tetrahydrofolic, thym idylat, methionin, serin và purin là
+các chất cần cho tổng hợp ADN và protein, do đó tế bào không nhân lên được
+(vì th ế nhóm thuốc này còn gọi là thuốc ức chế sự tăng sinh tế bào).
+
+
+===== [PDF trang 246 ≈ sách trang 248] =====
+C hỉ đ ịn h
+- Điều trị ung thư nhau, ung thư vú, ung thư buồng trứng, ung thư xương,
+và ung thư phổi tế bào nhỏ.
+- Điều trị các bệnh' bạch cầu lympho cấp, u lympho không Hodgkin.
+Tác d ụ n g k h ô n g m o n g m u ố n
+- Thường gặp: viêm miệng, buồn nôn, nôn, tiêu chảy, suy tuỷ, phát ban, mày
+đay, rụng tóc. Đe giảm các tác dụng này, nên dùng bổ sung leucovorin.
+- Các tác dụng không mong muốn khác: suy gan, suy thận, độc với phổi và
+hệ th ần kinh.
+C hổng c h ỉ đ ịn h
+Người mang thai vì thuốc có thể gây quái thai.
+C h ế p h ẩ m và liê u d ù n g
+Viên nén 2,5mg. Ông, bột pha tiêm 5 - 50mg.
+Liều khởi đầu: 25 - 50mg/m2/24h tiêm bắp hoặc tĩnh mạch.
+Duy trì: 15 - 25mg/m2/24h uống.
+2.2. T h u ổ c k h á n g p y rim id in
+2.2.1. F lu o ro u r a c il
+Dược đ ộ n g hoc
+Dùng đưòng tiêm tĩnh mạch hoặc bôi ngoài da. Sau khi tiêm, thuốc
+khuếch tá n nhanh vào các mô, đặc biệt thấm tốt vào các mô u, mô tăng trưỏng
+nhanh như tuỷ xương, niêm mạc ruột (nồng độ thuốc ở các nơi này gấp 6 - 8
+lần ở các mô bình thường) và vào được dịch não tuỷ. Thuốc chuyển hoá ở gan
+và thải trừ chủ yếu qua đường hô hấp (60%), một phần th ải qua thận.
+Tác d ụ n g và cơ chê'
+Fluorouracil khi vào cơ thể chuyển thành 5 íluoro 2 deroxyuridin
+- 5’monophosphat (5 - FdUMP). Chất này cạnh tranh với deroxyuridin
+monophosphat (dUMP) nên ức chế thymidylat synthetase gây thiếu thymidin cho
+quá trình tổng hợp ADN làm cho tế bào ung thư bị tiêu diệt.
+C hỉ đ ịn h
+Khối u ở đường tiêu hoá (ung thư thực quản, dạ dày, tụy, gan), ung thư
+biểu mô đường hô hấp, ung thư vú, buồng trứng và ung thư da.
+Tác d u n g k h ô n g m o n g m u ố n
+Thường gặp là viêm loét da và niêm mạc, tiêu chảy, xuất huyết tiêu hoá,
+buồn nôn, nôn, độc vối máu, rụng tóc, đau ngực và thay đổi điện tim.
+This is triai version
+
+
+===== [PDF trang 247 ≈ sách trang 249] =====
+Ong tiêm 250mg/5mL, 500mg/10mL. Thuốíc mỡ 5% - tuýp 20 gam.
+Liều dùng: 6 - 12mg/kg/24h. Liều tối đa 80mg/24h.
+F lo x u rid in
+Tương tự như fluorouracil nhưng chủ yếu dùng điều trị ung thư đại tràn g
+vá dùng đường tiêm động mạch.
+2.2.2. C yta ra b in
+Dược đ ộ n g học
+Hấp th u kém qua đường tiêu hoá (< 20%), chủ yếu dùng đường tiêm.
+Khuếch tán tốt vào các mô và dịch não tuỷ. Chuyển hoá ở gan và th ả i trừ qua
+nước tiểu, 80% thuốc thải trong 24 giò đầu.
+Tác d u n g và cơ c h ế
+Thuốc chống chuyển hoá tác dụng đặc hiệu vối pha s của chu kỳ tế bào.
+Cơ chế: khi vào cơ thể, cytarabin chuyển th àn h arabino furanosyl cytosin
+triphosphat là chất có hoạt tính. Chất này liên kết với ADN tạo nên cấu trúc
+bất thường làm rối loạn chuyển hoá và ức chế sinh sản tế bào.
+Ngoài ra, còn ức chế ADN polymerase và ảnh hưởng tối các enzym kinase.
+C hỉ d in h
+Các bệnh tăng bạch cầu cấp và bạch cầu thứ phát, các u lympho không
+Hodgkin và các u rắn.
+Tác d ụ n g k h ô n g m o n g m u ố n
+- Thường gặp là ức chế tuỷ xương, buồn nôn, nôn, rối loạn chức năng gan.
+- Khi dùng liều cao hoặc tiêm trực tiếp vào tuỷ sống có thể gây co giật và
+rối loạn tâm thần.
+C h ế p h ẩ m và liề u d ù n g
+Chế phẩm: bột pha tiêm lOOmg, 500mg, lg và 2g.
+Khởi đầu 100 - 200mg/m2/24h X 5 - 7 ngày, tijêm hoặc truyền tĩnh mạch.
+Duy trì lm g/kg/tuần tiêm dưới da.
+2.3. T h u ố c k h á n g p u r in
+2.3.1. M e rc a p to p u rin
+Tác d ụ n g và cơ c h ế
+Thuốc tạo ra nucleotid không điển hình xen vào các acid nucleic của tế
+bào ung thư gây ức chế tổng hợp nucleotid. ị
+I
+C h ế p h ẩ m và liều d ù n g
+
+
+===== [PDF trang 248 ≈ sách trang 250] =====
+Ngoài ra, m ercaptopurin còn có tác dụng ức chế miễn dịch dịch thể.
+C hỉ đ ịn h
+Điều trị các bệnh bạch cầu cấp dòng lympho và dòng tuỷ.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Thường gặp là buồn nôn, nôn, ức chế tuỷ xương.
+Ngoài ra: thuôc gây loét miệng, loét đương tiêu hóa và độc với gan.
+L iê u d ù n g
+Bệnh bạch cầu cấp: 1 - l,2mg/kg/24h X 8 - 15 ngày.
+Bạch cầu mạn: 1,5 - 2,5mg/kg/24h.
+2.3.2. Các th u ố c tư ơ n g tự m e r c a p to p u r in
+- Thioguanin: là dẫn xuất của m ercaptopurin có các đặc điểm tác dụng và
+chỉ định tương tự như m ercaptopurin. Liều dùng 2 - 3mg/kg/24h.
+- A zathioprin: là dẫn xuất của m ercaptopurin nhưng tác dụng ức chế miễn
+dịch m ạnh nên chủ yếu dùng làm thuốíc ức chế miễn dịch.
+3. NHÓM ALKYL HOÁ
+3.1. D ẩn x u ấ t n itr o g e n m u s ta r d (các m ù tạ c n itơ )
+3.1.1. C ycloph o s p h a m id và ifo sfa m id
+Thuốc chông ung thư kìm tế bào, có tác dụng trên nhiều pha nhưng
+mạnh trên pha s và G2 của chu kỳ tế bào.
+Dược đ ộ n g học
+Cyclophosphamid dùng đường uông và đường tiêm (sinh khả dụng đường
+uống trên 70%). Ifosfamid chỉ dùng đường tiêm. P hân bô' rộng rãi vào các mô,
+vào được dịch não tuỷ, nhau thai và sữa mẹ. Chuyển hoá ở gan tạo thành chất
+chuyển hoá có hoạt tính và thải trừ chủ yếu qua nước tiểu, thòi gian bán thải
+của cyclophosphamid là 6 —8 giừ, của ifosfamid khoảng 15 giò.
+C hỉ đ ịn h
+- Các loại ung thư carcinom và sarcom, như ung thư buồng trứng, urig thư
+vú, ung thư tử cung, ung thư phế quản, u nguyên bào th ần kinh...
+- Các bệnh bạch cầu, u lympho Hodgkin và không Hodgkin.
+Viêm đa khớp dạng thấp, lupus ban đỏ, bệnh tự miễn và cấy ghép cơ quan.
+
+
+===== [PDF trang 249 ≈ sách trang 251] =====
+Sơ đồ 14.2. Phân loại thuốc alkyl hóa
+Tác d u n g k h ô n g m o n g m u ố n
+Thuốíc gây độc vối máu, như giảm bạch cầu hạt, giảm tiểu cầu. Ngoài ra
+gây buồn nôn, nôn và xuất huyết bàng quang.
+Liều cao gây độc với tim, rối loạn nội tiết.
+C hống c h ỉ đ ịn h
+Người mang thai, thòi kỳ cho con bú, suy tuỷ, suy th ậ n nặng, viêm bàng
+quang và viêm đường niệu cấp.
+
+
+===== [PDF trang 250 ≈ sách trang 252] =====
+L iê u d ù n g
+Cyclophosphamid: uống 50 - 240mg/m2/24h.
+Tiêm tĩnh mạch: 400 - 600mg/m2, 2 - 5 ngày 1 lần hoặc 800 - 160Ọmg/m2,
+10 - 20 ngày dùng 1 lần.
+Ifosfamid: 1 - 2mg/m2/24h X 5 ngày. Cứ 3 - 4 tu ầ n truyền 1 đợt.
+Dùng kèm M esna với liều bằng 2 0 % liều ifosfamid để giảm xuất huyết
+bàng quang.
+3.1.2. Các n itro g e n m u s ta r d k h á c
+M e c h lo re th a m in
+Có tác dụng trên nhiều pha nhưng m ạnh n h ất là trên pha s và Gv Gây
+kích ứng m ạnh nên chỉ dùng đưòng tiêm tĩnh mạch. Có thời gian xuất hiện tác
+dụng nhanh nhất. Thường dùng điếu trị u lympho không Hodgkin và bệnh
+bạch cầu. Dùng ngoài để điều trị bệnh vẩy nến và một số bệnh nấm.
+Liều dùng: 6 mg/m2/lần, cứ 1 - 2 tu ần tiêm 1 lần.
+M e lp h a ỉa n
+Trị đa u tuỷ, ưng thư vú, buồng trứng và các loại ung thư tiến triển khác.
+Liều dùng: 0,2 - 0,3mg/kg (6mg/m2/24h).
+Kết hợp vối prednisolon 40mg, đợt 4 ngày.
+C lo ra m b u c il
+Trị các u lympho Hodgkin và không Hodgkin.
+Liều dùng: 2 - 10mg/24h, liên tục hoặc 6 - 10mg/m2/24h X 5 ngày.
+3.2. D ần x u ấ t n itr o u r e
+3.2.1. C a rm u stin , lo m u s tin và s e m u s tỉn
+Dược đ ộ n g hoc
+C arm ustin không bền trong nước và dịch cơ thể. Chuyển hoá rấ t nhanh,
+tạo chất chuyển hoá có hoạt tính. Lom ustin và sem ustin hấp th u tốt qua
+đường tiêu hoá. Thuốc dễ dàng qua hàng rào m áu não. Thải trừ chủ yếu qua
+nước tiểu, thời gian bán thải của carm ustin từ 15 - 90 phút, của lomustin
+khoảng 6 giờ.
+Tác d ụ n g
+Có tác dụng trên tấ t cả các pha của chu kỳ tế bào.
+C hỉ đ ịn h
+Trị các khối u ỏ th ầ n kinh trung ương: u não, u đa tuỷ...
+Các u lympho Hodgkin và không Hodgkin, u sắc tô', u tiêu hoá...
+This is triai version
+
+
+===== [PDF trang 251 ≈ sách trang 253] =====
+Tác d ụ n g k h ô n g m o n g m u ố n
+Suy tuỷ, buồn nôn, nôn, độc với thận, phổi, tăng acid uric máu.
+C hống c h ỉ đ ịn h
+Ngưòi mang thai, cho con bú, mẫn cảm với thuốc
+Không phối hợp với các thuốc trị ung thư gây độc cho tuỷ xương khác.
+L iề u d ù n g
+C arm ustin 150 - 2 0 0 mg/m2/lần.
+Lomustin: 130mg/m2/lần.
+Semustin: 2 0 :0 mg/m2/lần. Cứ 6 - 8 tuần dùng 1 lần.
+3.2.3. S tre p to zo c in
+Streptozocin là nitroure thiên nhiên, có ái lực cao với tê bào beta đảo
+Langerhans, tác dụng trên nhiều pha của chu kỳ tế bào.
+Thuốc chủ yếu dùng điều trị ung thư đảo tụy. Ngoài ra, streptozocin còn
+dùng để gây đái đường thực nghiệm.
+Liều dùng: tiêm tĩnh mạch: 500mg/m2/24h X 5 ngày, 6 tu ầ n dùng 1 đợt;
+hoặc 1000 - 1500mg/m2/tuần.
+3.3. D ẩn x u ấ t tr ia z e n
+D a c a rb a z in
+Dacarbazin tác động lên nhiều pha của chu kỳ tế bào. Thuốc vừa ức chế
+tổng hợp ADN như các thuôc kháng chuyển hóa, vừa liên kết vối ADN giống
+như thuốc alkyl hóa.
+Chỉ định: u hắc tô" ác tính, u lympho Hodgkin và không Hodgkin.
+Đơn trị liệu: 150 - 250mg/m2/24h X 4 - 5 ngày, 3 tu ầ n dùng 1 đ ợ t .
+Phối hợp: 100mg/m2/24h X 4 - 5 ngày, 3 tuần/đợt.
+3.4. D ẩn x u ấ t a lk y l s u lfo n a t
+B u su lfa n
+Busulfan là chất duy nhất của dẫn xuất alkylsulfonat còn dùng điều trị. Thuốc
+hấp thu qua đường uống và thải trừ qua nước tiểu, thời gian bán thải 2 - 3 giờ.
+Thuốc có tác dụng ức chế chọn lọc tuỷ xương, n h ấ t là sự tăng sinh của
+bạch cầu h ạt nên chủ yếu điều trị hội chứng tăng sinh tuỷ như bệnh bạch cầu
+m ạn dòng tuỷ, tăng hồng cầu nguyên phát, tăng tiểu cầu.
+Tác dụng không mong muốn: thường liên quan đến tác dụng ức chế
+tuỷ xưởng như giảm bạch cầu đa n h ân tru n g tính, giảm tiểu cầu, xơ hoá
+tuỷ th ứ phát.
+
+
+===== [PDF trang 252 ≈ sách trang 254] =====
+Ngoài ra dùng lâu gây nhiễm sắc tố da, ban đỏ, rối loạn nội tiết, đục thể
+thuỷ tinh, suy thận.
+Liều dùng: uống 2 - 10mg/24h, chia 2 - 3 lần. Duy trì 0,5 - 2mg/24h
+(viên 2 mg).
+3.5. D ẩn x u ấ t p la tin
+C is p la tin v à c a r b o p la tin
+Carboplatin là dẫn xuất th ế hệ 2 của platin có hoạt tính m ạnh hơn
+cisplatin.
+Dược đ ộ n g học
+Dùng đường tiêm tĩnh mạch, phân bô" tốt vào các mô, n h ất là gan, thận,
+ruột, ít vào hệ th ần kinh. Liên kết với protéin huyết tương 90%, thải trừ chủ
+yếu qua nước tiểu.
+C hỉ đ in h
+Trị ung thư tinh hoàn, buồng trứng, cổ tử cung, bàng quang.
+Trị các ung thư biểu mô miệng, tai mũi họng, ung thư phổi tế bào nhỏ.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Độc với thận, giảm thính lực, ức chế tuỷ xương gây giảm bạch cầu, giảm
+tiếu cầu, thiếu máu, buồn nôn, nôn, rổi loạn thần kinh ngoại vi, rối loạn nhịp tim.
+So với cisplatin thì carboplatin ít độc với thận, th ầ n kinh, ít gây nôn
+nhưng độc với tuỷ xương nhiều hơn.
+C hống c h ỉ đ ịn h
+Tổn thương thận.
+Ngưòi mang thai, thời kỳ cho con bú.
+Không dùng cùng các thuốc độc vói th ín h giác.
+L iề u d ù n g
+Cisplatin (Neoplatin): 2 0 - 100mg/m2/24h, tiêm tĩn h mạch.
+Carboplatin: 360mg/m2/24h, thưòng phối hợp với cyclophosphamid.
+Các th u ố c tư ơ n g tự: om aplatin, oxaliplatin, enoplatin, laboplatin.
+4. THUỐC CHỐNG PHÂN BÀO
+4.1. C ác a lc a lo id d ừ a c ạ n
+Gồm các thuốc: vincristin, vinblastin, vinorelbin, vindesin.
+This is triai version
+
+
+===== [PDF trang 253 ≈ sách trang 255] =====
+Sơ đồ 14.3. Phân loại thuốc chống phân bào
+Dược đ ộ n g hoc
+Dùng đường tiêm tĩnh mạch (trừ vinorelbin có thể dùng đường uống). Sau
+khi tiêm, thuốc phân bô" rộng rãi khắp cơ thể, tập trung nhiều ở gan, lách, mật,
+nhưng không vào dịch não tuỷ. Chuyển hoá ở gan và thải trừ qua m ật (40 - 70%),
+một phần thải qua nưốc tiểu.
+T ác d ụ n g và cơ c h ế
+Thuốc chống ung thư kìm tế bào, ức chế đặc hiệu pha M của chu kỳ tế bào.
+Cơ chế:. Thuốc gắn đặc hiệu vào tubulin nên ngăn cản tạo vi cấu trúc
+hình ống, là th à n h phần quan trọng của thoi gián phân và ức chế sự tách đôi
+của nhiễm sắc thể.
+C hỉ đ ịn h
+Điều trị bệnh bạch cầu cấp, bệnh Hodgkin, u lympho không Hodgkin,
+sarcom xương, sarcom cơ vân, u bướu Wilm, u nguyên bào th ầ n kinh, ung thư
+vú, tử cung, ung thư phổi tế bào nhỏ, ung thư tuyến giáp...
+This is triaỉ version
+
+
+===== [PDF trang 254 ≈ sách trang 256] =====
+Thường gặp, độc vối th ần kinh, như co giật, dị cảm, giảm hoặc mất
+trương lực cơ, m ất phản xạ sâu.
+Tác dụng không mong muốn khác: rối loạn tiêu hoá, hô hấp, giảm bạch
+cầu, tiểu cầu, viêm lợi, rụng tóc, viêm da, viêm cò, rối loạn kinh nguyệt, mất
+tinh trùng...
+C hông c h ỉ đ in h
+Suy tuỷ, bệnh ở th ần kinh, chiếu xạ tia X vùng tĩnh mạch cửa và gan.
+Nhiễm khuẩn, nhiễm virus.
+Người mang thai, thời kỳ cho con bú và mẫn cảm với thuốc.
+Không nên dùng cùng với mytomycin vì gây suy hô hấp nặng, với
+phenytoin gây cơn động kinh.
+L iề u d ù n g
+V incristin 1 - 2mg/m2/tuần, 4 - 6 tuần.
+Vinblastin: 5,5 - 7,4mg/m2/tuần.
+4.2. D an x u ấ t ta x a n
+Gồm hai chất là paclitaxel và docetaxel.
+Dược đ ộ n g hoc
+Đều dùng đường tiêm tĩnh mạch, phân bố tốt vào các mô. Chuyển hoá ỏ
+gan và thải trừ chủ yếu qua mật, paclitaxel có thời gian bán th ả i 3 - 5 giờ còn
+docetaxel khoảng 1 1 giò.
+T ác d ụ n g và cơ c h ế
+Thuốc gắn đặc hiệu với tiểu đơn vị p của tubulin của vi cấu trúc hình
+Ống, ức chế sự tháo ròi vi cấu trúc hình ống th àn h dạng monomer, là quá trìn h
+cần th iết đế cung cấp năng lượng cho chu kỳ phân bào.
+C hỉ đ ịn h
+Điều trị ung thư biểu mô buồng trứng, ung thư vú khi bệnh nhân không
+dùng được các thuốc dòng đầu.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Hay gặp: viêm dây th ần kinh ngoại vi, độc với tuỷ xương (giảm bạch cầu,
+tiểu cầu).
+Ngoài ra, gây rối loạn tu ầ n hoàn như tăng huyết áp, hạ huyết áp, loạn
+nhịp tim, huyết khối tĩnh mạch đầu chi, đau cơ, đau khớp, rối loạn tiêu hoá,
+buồn nôn, nôn, viêm gan, rụng tóc, kích ứng và hoại tử nơi tiêm.
+Tác d ụ n g k h ô n g m o n g m u ô n
+This is triai version
+
+
+===== [PDF trang 255 ≈ sách trang 257] =====
+L iều d ù n g
+Paclitaxel (Taxol): 135 - 175mg/m2/tuần X 3 tuần, tiêm truyền tĩnh mạch.
+Docetaxel: 60 - 100mg/m2/tu ần X 3 tuần.
+Nên dự phòng bằng corticoid hoặc kháng histam in Hi trước khi điều trị.
+4.3. D ẩn x u ấ t p o d o p h y llo to x in
+Podophyllotoxin có nguồn gốc tự nhiên, được chiết xuất từ rễ cây
+Podophyllum peỉtatum . Dẫn xuất bán tổng hợp là etoposid và teniposid.
+Thuốc tác dụng vào cuối pha s và đầu pha G2. Thuốc thường dùng điều
+trị bệnh bạch cầu cấp, u lympho, bệnh Hodgkin, ung thư phổi tế bào nhỏ, ung
+thư tinh hoàn và tiền liệt.
+Liều dùng:
+- Etoposid: 50 - 100mg/m2/24h X 5 ngày, cứ 3 - 4 tu ầ n dùng 1 đợt.
+- Teniposid: 165m g/m 2/lần X 2 lần /tu ần .
+5. KHÁNG SIN H T R Ị ƯNG THƯ
+Các kháng sinh trị ung thư chủ yếu được phân lập từ Streptomyces. Chất
+đầu tiên được tìm ra là actinomycin A. Các thuốc này ức chế đặc hiệu trên quá
+trìn h tổng hợp ADN.
+Gồm các thuốc: các anthracyclin (daunorubicin và doxorubicin), dactinomycin,
+bleomycin...
+Tác d ụ n g và cơ c h ế
+Các anthracyclin và dactinomycin xen vào giữa chuỗi xoắn kép ADN và
+gắn vào phân tử ADN ở vị trí giữa cặp base guanin - cytosin, tạo phức hợp bền
+vững, ức chế ADN phụ thuộc ARN - polymerase, gây rối loạn tổng hợp và chức
+năng của ADN. Ngoài ra, các thuốc này còn có tác dụng ức chế miễn dịch.
+Bleomycin tác dụng trên pha G2 của chu kỳ tế bào. Thuốc tạo phức vối
+ADN và Fe ++, rồi oxy hoá Fe++ th àn h Fe+++, đồng thòi tạo gốc tự do, xen vào
+giữa 2 phân tử ADN làm gãy, đứt chuỗi ADN.
+C hỉ đ ịn h
+Ung thư tinh hoàn, tử cung, buồng trứng.
+Ung thư xương, lympho hạt, u hắc tố...
+Thuốc thường phối hợp vối vincristin, m ethotrexat, cyclophosphamid.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Gây suy tuỷ, viêm miệng, buồn nôn, nôn, rụng tóc và đau nơi tiêm.
+Bleomycin có độc tính cao vối phổi, gây suy hô hấp.
+This is triai version
+
+
+===== [PDF trang 256 ≈ sách trang 258] =====
+C hống c h ỉ đ ịn h
+Nhiễm virus Herpes.
+Giảm tiểu cầu và giảm bạch cầu nặng, bệnh gan, th ậ n nặng.
+Người mang thai và mẫn cảm vói thuốc.
+L iề u d ù n g
+- Dactinomycin 500|ig/24h X 5 ngày, cứ 2 - 4 tu ầ n dùng 1 đợt.
+- D aunorubicin (Daunoxome, Daunobicin): 40 - 60mg/m2/ngày X 3 lần.
+- Doxorubicin: 30 - 75mg/m2, 21 ngày tiêm 1 lần.
+- Bleomycin:
++ Đơn trị liệu: 10 - 20 IU/m2, 1 - 2 tu ầ n dùng 1 lần hoặc truyền tĩnh
+mạch 1 5 - 2 0 IU/m2/24h, trong 4 - 5 ngày. Tổng liều tối đa 400 IU.
++ Điều trị phối hợp: 3 - 4 IU/m2X 5 ngày/tuần.
+6. HORM ON VÀ KHÁNG HORM ON
+Ở phần này chỉ trìn h bày riêng về tác dụng chống ung thư, các tác dụng
+khác xin đọc phần hormon.
+Các thuốc trong nhóm được dùng điều trị các loại ung thư liên quan tối
+rối loạn hormon như ung thư buồng trứng, ung thư tử cung, ung th ư vú, ung
+thư tiền liệt.
+6.1. C ác g lu c o c o rtic o id
+Thuốíc thường dùng là dexam ethason và prednisolon, có tác dụng ức chế
+phân bào và tiêu diệt tế bào lympho, nên thưòng dùng điều trị bệnh bạch cầu
+cấp, u lympho, chứng thiếu m áu tan m áu ác tín h và các biến chứng chảy máu
+do giảm tiểu cầu.
+6.2. C ác e s tro g e n
+Các thuốc: ethinylestradiol, diethylstilbestrol...
+ức chế sự phát triển quá mức của tuyến tiền liệt do ức chế sản xuất LH,
+làm giảm tổng hợp androgen ở tế bào tinh hoàn. Thuốc được chỉ định điều trị
+ung thư tuyến tiền liệt phụ thuộc hormon.
+6.3. T a m o x ife n
+Tamoxifen là kháng estrogen, có cấu trúc tương tự estrogen, khi vào cơ
+thể cạnh tra n h vị trí liên kết trên receptor của estrogen.
+Thuốic dùng điều trị ung thư vú phụ thuộc hormon.
+This is triai version
+
+
+===== [PDF trang 257 ≈ sách trang 259] =====
+Tác dụng không mong muốn hay gặp là nhức đầu, chóng mặt, rối loạn thị
+giác, buồn nôn, nôn, rối loạn kinh nguyệt, xuất huyết âm đạo, phù...
+Liều dùng: 20 - 40mg/24h chia 2 lần.
+6.4. C ác p ro g e s te ro n
+Là các thuốc lựa chọn thứ 2 cho điều trị ung thư vú, ung thư nội mạc tử
+cung phụ thuộc hormon.
+Liều dùng: Međroxyprogesteron: 400 - 1000mg/24h.
+Hydroxyprogesteron: lOOOmg/lần X 1 - 2 lần/tuần.
+Megestrol acetat 40 - 320mg/24h đường uống.
+6.5. A n d ro g e n
+Thuốc thưòng dùng là íluoxymesteron, có tác dụng kháng estrogen, dùng
+điều trị ung th ư vú phụ thuộc hormon. Thuốc tương đối an toàn so với các
+thuốc trị ung thư khác.
+6.6. C ác k h á n g a n d ro g e n k h ô n g p h ả i s te ro id
+F lu ta m id và f in a s te r id
+Flutamid là chất đối kháng androgen do cạnh tranh ở receptor của androgen.
+Finasterid là chất ức chế chuyển hoá testosteron thành dihydrotestosteron.
+Các thuốc được dùng điều trị ung thư tuyến tiền liệt sau khi cắt tinh hoàn.
+6.7. D an x u ấ t c ủ a h o rm o n g iả i p h ó n g g o n a d o tro p in (G nG H )
+Các thuốc leucoprolid, goserelin, dùng đường uống và nafarelin dùng
+đường tiêm. Các thuốc này có tác dụng 2 pha trên tuyến yên. Đầu tiên thuốc
+kích thích bài tiết LH và FSH. Nếu dùng kéo dài sẽ ức chế giải phóng LH làm
+giảm tổng hớp androgen. Thuốc dùng điều trị ung thư tuyến tiền liệt.
+7. THUỐC ẢNH HƯỞNG TỚ I HỆ M IEN d ị c h
+7.1. I n te r f e ro n
+Interferon là các glucoprotein nội sinh, do các tế bào khác nhau sản sinh
+ra sau khi tiếp xúc với các tác nhân gây cảm ứng, như virus, ARN, endotoxin
+hoặc polycarboxylat tổng hợp. Ngày nay đã tạo ra các interferon nhò kỹ th u ật
+tái tổ hợp gen. Dựa vào tính kháng nguyên, chia 3 loại interferon là a, p, Ỵ.
+Trong đó interferon a hay được dùng điều trị ung thư.
+Tác d ụ n g
+Interferon có nhiều tác dụng như kháng virus, chống tăng sinh và điều
+hoà miễn dịch.
+
+
+===== [PDF trang 258 ≈ sách trang 260] =====
+Thuốc có tác dụng chống tăng sinh một sô" loại ung thư như sarcoau 1
+xương, u hắc tô', ung thư vú... • . r
+Cơ chê chưa rõ ràng nhưng có thể các interferon kích thích tế bào NK của
+lympho bào và kích thích hoạt tính diệt khối u của bạch cầu đơn nhân.
+C hỉ đ ịn h
+Điều trị các bệnh bạch cầu: bạch cầu có lông, bạch cầu m ạn dòng tuỷ, u
+lympho tế bào T, u hắc tố, u tuỷ, ung thư thận, viêm gan và các ung thư kèm
+suy giảm miễn dịch.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Độc với tuỷ xương, thần kinh, có hội chứng “giả cúm”.
+Tác dụng không mong muốn khác: rối loạn tiêu hoá, rối loạn chức năng
+gan thận, các phản ứng da, rụng tóc.
+C h ế p h ẩ m và liề u d ù n g
+Interferon a bột pha tiêm 3MƯ, 5MU, 10MU và 18MU.
+Dung dịch tiêm các hàm lượng từ 3MU/mL - 36MU/mL.
+Liều khỏi đầu 3MƯ/ngày X 3 lần/tuần, sau tăng dần lên đến 18MƯ/ngày.
+Duy trì 16 - 36MƯ X 3 lần/tuần. Dùng liên tục 16 - 24 tuần.
+7.2. I n te r le u k in II
+Interleukin là protein có trọng lượng phân tử 15.600 dalton, hiện nay
+được sản xuất nhò kỹ th u ậ t tá i tô hợp gen. Thuốíc có tác dụng điều hoà miễn
+dịch, làm giảm tăng trưởng và sự lan truyền khối u.
+C hỉ đ ịn h
+Điều trị bệnh bạch cầu cấp dòng tuỷ, ung thư tuyến ở th ậ n có di căn.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Trên tim mạch như: hạ huyết áp, loạn nhịp, nhịp tim nhanh, đau th ắ t ngực.
+T rên hô hấp: khó thở, ho, phù phổi.
+Ngoài ra độc với gan, máu, th ầ n kinh, da và tóc.
+L iề u d ù n g r
+600.000 IU/kg, 8 giờ truyền 1 lần , đợt 14 liều.
+8 . CÁC THUỐC KHÁC
+8.1. A s p a ra g in a s e
+Asparaginaseđược chiết từ Escherichia coli và các vi khuẩn khác.
+This is triai version
+
+
+===== [PDF trang 259 ≈ sách trang 261] =====
+Thuốc dùng đường tiêm bắp và tĩnh mạch. Nồng độ tối đa trong huyêt
+tương đạt được sau 14 - 24 giò. Thời gian bán th ải từ 8 - 30 giờ.
+Cơ c h ế tá c d ụ n g
+A sparagin là acid am in cần th iết để tổng hợp protein của các tế bào
+lympho ác tính nhậy cảm.
+A sparaginase xúc tác cho p h ản ứng th u ỷ phân asp arag in . Vì vậy, khi
+th iếu asp arag in tế bào ung th ư sẽ không tổng hợp được pro tein và sẽ bị
+tiêu diệt.
+Các tế bào bình thường có thể tự tổng hợp được aprangin nên ít bị ảnh
+hưởng bởi asparanginase.
+C hỉ đ ịn h
+Điều trị các bệnh bạch cầu cấp dòng lympho, bạch cầu cấp dòng tuỷ, 11
+lympho.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Rối loạn tiêu hoá: buồn nôn, nôn, tiêu chảy.
+Rối loạn đông máu, giảm fibrin máu.
+Rốì loạn chức năng gan:-vàng da, tăng enzym gan, tăng bilirubin.
+Rối loạn chức năng tụy: viêm tụy, tiểu đường.
+L iề u d ù n g
+Liều tấ n công: 50 - 200 Uĩ/kg/24h, cứ 1 - 2 ngày dùng 1 lần X 8 - 21 lần.
+Liều duy trì: 50 - 200 UI/kg/24h, cứ 1 - 2 lần/tuần.
+8.2. H y d ro x y u re (Hydroxycarbamid, Hydrea)
+Có tác dụng đặc hiệu trên pha s nhờ ức chê enzym ribonucleic reductase,
+do đó ức chế tồng hợp AÍ)N.
+Dùng điều trị chứng tảng sinh tủy xương, như bệnh bạch cầu m ạn dòng
+tủy, lách to do tủy tăng sinh tiểu cầu, tăng hồng cầu...
+Liều dùng: 80mg/kg/24h, 3 ngày uống 1 lần hoặc ngày 20 - 30mg/kg/24h,
+dùng hàng ngày.
+8.3. P r o c a r b a z in (M atulan, N atulan)
+Procarbazin vào cơ thể, tự oxy hoá th à n h azoprocarbazin, phản ứng này
+tạo ra các gốc tự do tác động vào chuỗi ADN gây đứt, gãy và độc với tế bào.
+Thuốc dùng trị bệnh Hodgkin tiến triển hoặc tái p h át và một sô" ung thư
+khác như não, phổi tế bào nhỏ, ung thư phế quản. Thuốc có nhiều độc tính nên
+ít dùng.
+Liều dùng: 100mg/m2 X 10 - 14 ngày, dùng nhắc lại sau 4 - 6 tuần.
+This is triai version
+
+
+===== [PDF trang 260 ≈ sách trang 262] =====
+8.4. M ito x a n tro n (Novantron)
+M itoxantron là dẫn xuất của anthraquinon tổng hợp có cấu trúc và cơ chế
+tác dụng giống nhóm kháng sinh anthracyclin. Trị bệnh bạch cầu cấp dòng
+tuỷ, u lympho không Hodgkin, ung thư vú kể cả đã di căn.
+Liều dùng: 12mg/m2/24h X 2 - 3 ngày, phối hợp vối cytosin.
+8.5. M ito ta n (Lysodren)
+M itotan ức chế tuyến làm. giảm hormon adrenocorticosteroid và chất
+chuyển hoá của chúng, chủ yếu dùng điều trị ung thư tuyến thượng thận.
+This is triaA version
+

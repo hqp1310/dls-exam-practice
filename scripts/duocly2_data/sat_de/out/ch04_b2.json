@@ -1,0 +1,462 @@
+[
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Nhận biết",
+    "question": "Trên điện tâm đồ, thời gian dẫn truyền xung động từ tâm nhĩ xuống tâm thất tương ứng với:",
+    "options": [
+      "Khoảng PR",
+      "Phức bộ QRS",
+      "Khoảng QT",
+      "Sóng T"
+    ],
+    "correct": 0,
+    "explanation": "Xung động từ nút xoang lan qua cơ tâm nhĩ (tạo sóng P) rồi đi chậm qua nút nhĩ – thất trước khi xuống tâm thất; toàn bộ thời gian dẫn truyền nhĩ – thất này được biểu thị bằng khoảng PR trên điện tâm đồ. Các thuốc làm chậm dẫn truyền nút nhĩ – thất như chẹn β (nhóm II), chẹn kênh Ca2+ (nhóm IV) và digoxin đều làm kéo dài khoảng PR, dễ gây blốc nhĩ – thất nếu quá liều.",
+    "distractorExplanations": [
+      "Xung động từ nút xoang lan qua cơ tâm nhĩ (tạo sóng P) rồi đi chậm qua nút nhĩ – thất trước khi xuống tâm thất; toàn bộ thời gian dẫn truyền nhĩ – thất này được biểu thị bằng khoảng PR trên điện tâm đồ. Các thuốc làm chậm dẫn truyền nút nhĩ – thất như chẹn β (nhóm II), chẹn kênh Ca2+ (nhóm IV) và digoxin đều làm kéo dài khoảng PR, dễ gây blốc nhĩ – thất nếu quá liều.",
+      "Phức bộ QRS biểu thị thời gian dẫn truyền xung động và khử cực trong tâm thất (từ nội tâm mạc ra ngoại tâm mạc), giãn rộng mạnh khi dùng thuốc nhóm IC.",
+      "Khoảng QT biểu thị tổng độ dài điện thế hoạt động của tâm thất (cả khử cực lẫn tái cực), kéo dài khi dùng thuốc nhóm IA hoặc nhóm III.",
+      "Sóng T chỉ phản ánh quá trình tái cực của tâm thất (pha 3 của điện thế hoạt động), không phản ánh thời gian dẫn truyền nhĩ – thất."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Sự lan truyền xung động điện tim"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Thông hiểu",
+    "question": "Quinidin cắt cơn loạn nhịp do hiện tượng tái nhập (re-entry) bằng cách:",
+    "options": [
+      "Phục hồi dẫn truyền hai chiều ở nhánh nghẽn",
+      "Biến nghẽn một nhánh thành nghẽn hai nhánh",
+      "Tăng tốc độ dẫn truyền qua vùng cơ tim trơ",
+      "Rút ngắn thời gian trơ để xóa vòng vào lại"
+    ],
+    "correct": 1,
+    "explanation": "Hiện tượng tái nhập (re-entry) xuất hiện khi một nhánh dẫn truyền bị tắc nghẽn một chiều, khiến xung động đi vòng qua nhánh còn lại rồi quay ngược trở về vùng bị nghẽn để tạo vòng xoáy phát xung liên tục. Quinidin làm tăng thời gian trơ và giảm tốc độ dẫn truyền (chẹn kênh Na+ và K+) → biến nghẽn một nhánh (một chiều) thành nghẽn hai nhánh (hai chiều hoàn toàn), nhờ đó dập tắt vòng tái nhập.",
+    "distractorExplanations": [
+      "Quinidin ức chế kênh Na+ nên làm chậm dẫn truyền chứ không phục hồi hay làm nhanh dẫn truyền qua nhánh đã bị nghẽn.",
+      "Hiện tượng tái nhập (re-entry) xuất hiện khi một nhánh dẫn truyền bị tắc nghẽn một chiều, khiến xung động đi vòng qua nhánh còn lại rồi quay ngược trở về vùng bị nghẽn để tạo vòng xoáy phát xung liên tục. Quinidin làm tăng thời gian trơ và giảm tốc độ dẫn truyền (chẹn kênh Na+ và K+) → biến nghẽn một nhánh (một chiều) thành nghẽn hai nhánh (hai chiều hoàn toàn), nhờ đó dập tắt vòng tái nhập.",
+      "Thuốc nhóm IA như quinidin làm giảm tốc độ dẫn truyền (giảm pha 0) chứ không làm tăng tốc độ dẫn truyền qua vùng cơ tim trơ.",
+      "Quinidin kéo dài thời gian tái cực và làm TĂNG thời gian trơ có hiệu lực, không rút ngắn thời gian trơ như các thuốc nhóm IB."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Quinidin"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Nhận biết",
+    "question": "Thuốc nhóm IA chuyển hóa ở gan thành 2-hydroxy, có thêm tác dụng diệt ký sinh trùng sốt rét:",
+    "options": [
+      "Procainamid",
+      "Disopyramid",
+      "Quinidin",
+      "Propafenon"
+    ],
+    "correct": 2,
+    "explanation": "Quinidin là đồng phân quang học của quinin, chiết xuất từ vỏ cây Canh-ki-na (họ Rubiaceae). Nhờ chung khung cấu trúc với quinin, ngoài tác dụng chống loạn nhịp nhóm IA, quinidin còn diệt ký sinh trùng sốt rét, hạ sốt, giảm đau, co thắt cơ trơn tử cung và gây tê nhẹ. Về dược động học, thuốc chuyển hóa chủ yếu ở gan thành 2-hydroxyquinidin và thải qua nước tiểu khoảng 95% ở dạng đã chuyển hóa.",
+    "distractorExplanations": [
+      "Procainamid chuyển hóa bằng phản ứng acetyl hóa tạo N-acetylprocainamid (NAPA) còn hoạt tính và không có tác dụng diệt ký sinh trùng sốt rét.",
+      "Disopyramid là thuốc tổng hợp nhóm IA có tính kháng muscarinic rất mạnh, không có nguồn gốc từ Canh-ki-na và không diệt ký sinh trùng sốt rét.",
+      "Quinidin là đồng phân quang học của quinin, chiết xuất từ vỏ cây Canh-ki-na (họ Rubiaceae). Nhờ chung khung cấu trúc với quinin, ngoài tác dụng chống loạn nhịp nhóm IA, quinidin còn diệt ký sinh trùng sốt rét, hạ sốt, giảm đau, co thắt cơ trơn tử cung và gây tê nhẹ. Về dược động học, thuốc chuyển hóa chủ yếu ở gan thành 2-hydroxyquinidin và thải qua nước tiểu khoảng 95% ở dạng đã chuyển hóa.",
+      "Propafenon thuộc nhóm IC (không phải nhóm IA) và không có tác dụng diệt ký sinh trùng sốt rét hay tạo chất chuyển hóa 2-hydroxyquinidin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Quinidin"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Thông hiểu",
+    "question": "Thuốc nhóm IA giảm sức co bóp cơ tim mạnh hơn quinidin do tác dụng liệt hạch:",
+    "options": [
+      "Disopyramid",
+      "Lidocain",
+      "Flecainid",
+      "Procainamid"
+    ],
+    "correct": 3,
+    "explanation": "So với quinidin, procainamid có ba điểm khác biệt dược lý quan trọng trong giáo trình: ít kháng muscarinic hơn (ít gây tăng nhịp xoang và tăng dẫn truyền nhĩ – thất), ít kháng α-adrenergic hơn (ít giảm sức cản ngoại biên và ít hạ huyết áp hơn), nhưng lại làm GIẢM sức co bóp cơ tim mạnh hơn quinidin do tác dụng liệt hạch. Do đó procainamid chống chỉ định ở người loạn nhịp kèm phù phổi cấp và suy tim nặng.",
+    "distractorExplanations": [
+      "Disopyramid tuy gây rối loạn chức năng tâm thất rõ rệt nhưng cơ chế không phải do liệt hạch; điểm nổi bật của disopyramid là kháng muscarinic mạnh hơn quinidin.",
+      "Lidocain thuộc phân nhóm IB (không phải IA), ít làm thay đổi huyết động và không gây liệt hạch như procainamid.",
+      "Flecainid thuộc phân nhóm IC (chẹn kênh Na+ rất mạnh), không thuộc nhóm IA và không có đặc điểm giảm co bóp do liệt hạch.",
+      "So với quinidin, procainamid có ba điểm khác biệt dược lý quan trọng trong giáo trình: ít kháng muscarinic hơn (ít gây tăng nhịp xoang và tăng dẫn truyền nhĩ – thất), ít kháng α-adrenergic hơn (ít giảm sức cản ngoại biên và ít hạ huyết áp hơn), nhưng lại làm GIẢM sức co bóp cơ tim mạnh hơn quinidin do tác dụng liệt hạch. Do đó procainamid chống chỉ định ở người loạn nhịp kèm phù phổi cấp và suy tim nặng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Procainamid"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Thông hiểu",
+    "question": "Thuốc nhóm IA gây rối loạn chức năng tâm thất rõ nhất, có thể dùng chung với digoxin:",
+    "options": [
+      "Disopyramid",
+      "Quinidin",
+      "Procainamid",
+      "Amiodaron"
+    ],
+    "correct": 0,
+    "explanation": "Disopyramid có tác dụng kháng muscarinic mạnh hơn quinidin nên làm tăng dẫn truyền nhĩ – thất; theo giáo trình, chính vì vậy thuốc có thể dùng chung với các thuốc làm chậm dẫn truyền nhĩ – thất như verapamil hoặc digoxin. Tuy nhiên, về huyết động, disopyramid ức chế co bóp cơ tim mạnh và gây rối loạn chức năng tâm thất nhiều hơn các thuốc chống loạn nhịp tim khác, nên phải rất thận trọng ở người suy thất.",
+    "distractorExplanations": [
+      "Disopyramid có tác dụng kháng muscarinic mạnh hơn quinidin nên làm tăng dẫn truyền nhĩ – thất; theo giáo trình, chính vì vậy thuốc có thể dùng chung với các thuốc làm chậm dẫn truyền nhĩ – thất như verapamil hoặc digoxin. Tuy nhiên, về huyết động, disopyramid ức chế co bóp cơ tim mạnh và gây rối loạn chức năng tâm thất nhiều hơn các thuốc chống loạn nhịp tim khác, nên phải rất thận trọng ở người suy thất.",
+      "Quinidin không phải thuốc gây rối loạn chức năng tâm thất nặng nhất nhóm; ngoài ra quinidin làm tăng nồng độ digoxin huyết tương mạnh, dễ gây ngộ độc digitalis.",
+      "Procainamid ít kháng muscarinic hơn quinidin và disopyramid, không có đặc điểm nổi bật là gây rối loạn chức năng tâm thất nhiều hơn mọi thuốc chống loạn nhịp khác.",
+      "Amiodaron thuộc nhóm III (không phải nhóm IA) và theo giáo trình không được phối hợp với glycosid trợ tim loại digitalis vì tăng ức chế dẫn truyền và độc tính."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Disopyramid"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Nhận biết",
+    "question": "Thuốc chẹn β-adrenergic được thải trừ qua cả hai đường mật và thận:",
+    "options": [
+      "Atenolol",
+      "Timolol",
+      "Propranolol",
+      "Nadolol"
+    ],
+    "correct": 1,
+    "explanation": "Giáo trình chia đường thải trừ của các thuốc chẹn β-adrenergic thành 3 nhóm rõ rệt: nhóm tan mạnh trong lipid (propranolol, metoprolol, oxprenolol, alprenolol) thải trừ chủ yếu qua mật sau chuyển hóa ở gan; nhóm tan trong nước (atenolol, sotalol, nadolol) thải gần hoàn toàn qua thận; còn pindolol và timolol có tính thân dầu trung gian nên được thải trừ qua CẢ mật và thận. Mẹo nhớ thải cả 2 đường: Pindolol – Timolol.",
+    "distractorExplanations": [
+      "Atenolol thuộc nhóm chẹn β tan trong nước, chuyển hóa gan kém và thải trừ gần như hoàn toàn qua thận nên dễ ứ đọng khi suy thận.",
+      "Giáo trình chia đường thải trừ của các thuốc chẹn β-adrenergic thành 3 nhóm rõ rệt: nhóm tan mạnh trong lipid (propranolol, metoprolol, oxprenolol, alprenolol) thải trừ chủ yếu qua mật sau chuyển hóa ở gan; nhóm tan trong nước (atenolol, sotalol, nadolol) thải gần hoàn toàn qua thận; còn pindolol và timolol có tính thân dầu trung gian nên được thải trừ qua CẢ mật và thận. Mẹo nhớ thải cả 2 đường: Pindolol – Timolol.",
+      "Propranolol tan mạnh trong lipid, chuyển hóa mạnh ở gan và thải trừ chủ yếu qua mật, giảm độ thanh thải rõ rệt ở người suy gan.",
+      "Nadolol là thuốc chẹn β tan trong nước, gần như không chuyển hóa ở gan mà thải trừ chủ yếu qua thận dưới dạng nguyên vẹn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Dược động học nhóm II"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Nhận biết",
+    "question": "Thuốc chẹn β tan trong nước có tỷ lệ gắn protein huyết tương thấp nhất (< 5%), sinh khả dụng 95%:",
+    "options": [
+      "Propranolol",
+      "Tertatolol",
+      "Sotalol",
+      "Alprenolol"
+    ],
+    "correct": 2,
+    "explanation": "Theo bảng dược động học các thuốc chẹn β-adrenergic trong giáo trình, sotalol là thuốc tan trong nước có nhiều thông số nổi bật nhất: hấp thu qua đường tiêu hóa 90%, hầu như không chuyển hóa qua gan lần đầu nên sinh khả dụng đạt tới 95%, tỷ lệ liên kết protein huyết tương thấp nhất bảng (< 5%) và thời gian bán thải kéo dài 15–17 giờ (thải trừ chủ yếu qua thận).",
+    "distractorExplanations": [
+      "Propranolol tan trong lipid, liên kết protein huyết tương rất cao (90–95%) và sinh khả dụng đường uống chỉ 10–40% do chuyển hóa qua gan lần đầu mạnh.",
+      "Tertatolol liên kết protein huyết tương tới 95% và sinh khả dụng khoảng 60%, trái ngược hoàn toàn với tỷ lệ gắn protein cực thấp của sotalol.",
+      "Theo bảng dược động học các thuốc chẹn β-adrenergic trong giáo trình, sotalol là thuốc tan trong nước có nhiều thông số nổi bật nhất: hấp thu qua đường tiêu hóa 90%, hầu như không chuyển hóa qua gan lần đầu nên sinh khả dụng đạt tới 95%, tỷ lệ liên kết protein huyết tương thấp nhất bảng (< 5%) và thời gian bán thải kéo dài 15–17 giờ (thải trừ chủ yếu qua thận).",
+      "Alprenolol tan trong lipid, liên kết protein huyết tương cao (80–85%) và có sinh khả dụng đường uống thấp nhất bảng (chỉ khoảng 10%)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Bảng 1.3 Dược động học nhóm II"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Thông hiểu",
+    "question": "Thuốc chẹn chọn lọc β1-adrenergic ở tim, ít gây co thắt khí quản và co mạch ngoại biên:",
+    "options": [
+      "Propranolol",
+      "Nadolol",
+      "Sotalol",
+      "Acebutolol"
+    ],
+    "correct": 3,
+    "explanation": "Receptor β1 tập trung chủ yếu ở cơ tim và hệ dẫn truyền, còn receptor β2 chi phối giãn cơ trơn phế quản và giãn mạch ngoại biên. Giáo trình nêu rõ acebutolol (cùng practolol, metoprolol, atenolol, bisoprolol) chẹn chọn lọc trên β1-adrenergic ở tim, không tác động trên β2 ở liều điều trị → giúp chống loạn nhịp tim mà hạn chế nguy cơ co thắt phế quản và co mạch ngoại biên so với nhóm không chọn lọc.",
+    "distractorExplanations": [
+      "Propranolol là thuốc chẹn β không chọn lọc (ức chế cả β1 và β2) nên dễ gây co thắt phế quản ở người hen và co mạch ngoại biên (hội chứng Raynaud).",
+      "Nadolol chẹn β không chọn lọc trên cả thụ thể β1 và β2, có thể gây co thắt khí quản và làm nặng bệnh mạch máu ngoại biên.",
+      "Sotalol vừa chẹn kênh K+ (nhóm III) vừa chẹn β-adrenergic KHÔNG chọn lọc nên vẫn có nguy cơ gây co thắt phế quản do ức chế β2.",
+      "Receptor β1 tập trung chủ yếu ở cơ tim và hệ dẫn truyền, còn receptor β2 chi phối giãn cơ trơn phế quản và giãn mạch ngoại biên. Giáo trình nêu rõ acebutolol (cùng practolol, metoprolol, atenolol, bisoprolol) chẹn chọn lọc trên β1-adrenergic ở tim, không tác động trên β2 ở liều điều trị → giúp chống loạn nhịp tim mà hạn chế nguy cơ co thắt phế quản và co mạch ngoại biên so với nhóm không chọn lọc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Các thuốc nhóm II"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Thông hiểu",
+    "question": "Thuốc nhóm III chuyển hóa ở gan thành chất N-desethyl còn hoạt tính, có thêm chỉ định đau thắt ngực:",
+    "options": [
+      "Amiodaron",
+      "Sotalol",
+      "Bretylium",
+      "Ibutilid"
+    ],
+    "correct": 0,
+    "explanation": "Amiodaron ban đầu được phát triển làm thuốc chống cơn đau thắt ngực (từ năm 1968) nhờ khả năng giãn mạch vành, tăng cung lượng mạch vành và giảm nhu cầu oxy cơ tim, sau mới nổi tiếng trong chống loạn nhịp tim. Thuốc chuyển hóa chủ yếu ở gan thành N-desethyl-amiodaron vẫn còn hoạt tính chống loạn nhịp, góp phần kéo dài tác dụng hàng tuần sau khi ngừng thuốc.",
+    "distractorExplanations": [
+      "Amiodaron ban đầu được phát triển làm thuốc chống cơn đau thắt ngực (từ năm 1968) nhờ khả năng giãn mạch vành, tăng cung lượng mạch vành và giảm nhu cầu oxy cơ tim, sau mới nổi tiếng trong chống loạn nhịp tim. Thuốc chuyển hóa chủ yếu ở gan thành N-desethyl-amiodaron vẫn còn hoạt tính chống loạn nhịp, góp phần kéo dài tác dụng hàng tuần sau khi ngừng thuốc.",
+      "Sotalol hầu như không chuyển hóa ở gan mà thải nguyên vẹn qua thận, không tạo chất chuyển hóa N-desethyl còn hoạt tính.",
+      "Bretylium chỉ dùng đường tiêm tĩnh mạch trong rung thất tái phát khó chữa sau nhồi máu cơ tim, không tạo chất N-desethyl và không chỉ định trị đau thắt ngực.",
+      "Ibutilid chỉ tiêm tĩnh mạch ngắn hạn để chuyển nhịp rung nhĩ/cuồng nhĩ cấp, không dùng điều trị đau thắt ngực hay tạo N-desethyl-amiodaron."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Amiodaron"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Vận dụng",
+    "question": "Thuốc nhóm III kéo dài thời gian trơ có hiệu lực ở tâm thất nhưng KHÔNG tác dụng trên tâm nhĩ:",
+    "options": [
+      "Ibutilid",
+      "Bretylium",
+      "Amiodaron",
+      "Sotalol"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình, bretylium có tính chọn lọc buồng tim rất đặc biệt trong nhóm III: thuốc kéo dài thời gian trơ có hiệu lực ở tâm thất và ức chế kênh K+ ở các mô thiếu máu, nhưng hoàn toàn KHÔNG có tác dụng trên tâm nhĩ. Vì vậy bretylium không dùng cho rung nhĩ hay cuồng nhĩ mà chỉ dùng trong loạn nhịp thất khó chữa sau nhồi máu cơ tim (rung thất tái phát).",
+    "distractorExplanations": [
+      "Ibutilid ngược lại hoàn toàn với bretylium: thuốc ức chế kênh K+ mới hình thành chủ yếu ở TÂM NHĨ và chỉ định chuyên biệt cho rung nhĩ, cuồng động nhĩ.",
+      "Theo giáo trình, bretylium có tính chọn lọc buồng tim rất đặc biệt trong nhóm III: thuốc kéo dài thời gian trơ có hiệu lực ở tâm thất và ức chế kênh K+ ở các mô thiếu máu, nhưng hoàn toàn KHÔNG có tác dụng trên tâm nhĩ. Vì vậy bretylium không dùng cho rung nhĩ hay cuồng nhĩ mà chỉ dùng trong loạn nhịp thất khó chữa sau nhồi máu cơ tim (rung thất tái phát).",
+      "Amiodaron có phổ rộng trên cả nhĩ và thất; thậm chí giáo trình nhấn mạnh amiodaron ức chế các sợi cơ tâm nhĩ tốt hơn tâm thất.",
+      "Sotalol kéo dài thời gian trơ ở cả tầng nhĩ và tầng thất, được chỉ định trong cả rối loạn nhịp nhanh trên thất lẫn rối loạn nhịp nhanh tâm thất."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Bretylium"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Nhận biết",
+    "question": "Thuốc nhóm III ức chế chọn lọc kênh K+ mới được hình thành chủ yếu ở tâm nhĩ:",
+    "options": [
+      "Bretylium",
+      "Sotalol",
+      "Ibutilid",
+      "Amiodaron"
+    ],
+    "correct": 2,
+    "explanation": "Ibutilid thuộc nhóm III, tiêm tĩnh mạch liều nhỏ (0,01 mg/kg, nhắc lại sau 4 giờ) với cơ chế đặc trưng trong giáo trình là ức chế kênh K+ mới được hình thành chủ yếu ở tâm nhĩ → kéo dài thời gian trơ và điện thế hoạt động ở cơ nhĩ, giúp cắt cơn và chuyển nhịp hiệu quả trong cuồng động nhĩ và rung nhĩ cấp.",
+    "distractorExplanations": [
+      "Bretylium chỉ kéo dài thời gian trơ ở tâm thất (đặc biệt mô thiếu máu) và không có tác dụng trên tâm nhĩ.",
+      "Sotalol kết hợp chẹn β không chọn lọc và ức chế kênh K+ ở cả tâm nhĩ lẫn tâm thất, không tác động chọn lọc chủ yếu trên kênh K+ ở tâm nhĩ.",
+      "Ibutilid thuộc nhóm III, tiêm tĩnh mạch liều nhỏ (0,01 mg/kg, nhắc lại sau 4 giờ) với cơ chế đặc trưng trong giáo trình là ức chế kênh K+ mới được hình thành chủ yếu ở tâm nhĩ → kéo dài thời gian trơ và điện thế hoạt động ở cơ nhĩ, giúp cắt cơn và chuyển nhịp hiệu quả trong cuồng động nhĩ và rung nhĩ cấp.",
+      "Amiodaron tác động đa kênh rộng trên cả sợi Purkinje, cơ nhĩ, cơ thất và nút nhĩ – thất, không phải thuốc chỉ ức chế kênh K+ mới hình thành chủ yếu ở tâm nhĩ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Sotalol, bretylium, ibutilid"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Thông hiểu",
+    "question": "Phát biểu nào sau đây SAI về điện sinh lý tế bào cơ tim?",
+    "options": [
+      "Điện thế nghỉ bên trong màng khoảng -90 mV",
+      "Nồng độ K+ trong tế bào cao gấp 30 lần bên ngoài",
+      "Xung động lan truyền dọc nhanh hơn ngang 2–3 lần",
+      "Nút nhĩ – thất dẫn truyền nhanh nhờ dòng Ca2+ lớn"
+    ],
+    "correct": 3,
+    "explanation": "Tại nút nhĩ – thất, sự khử cực phụ thuộc vào dòng Ca2+ đi vào qua kênh Ca2+ chậm có biên độ NHỎ hơn rất nhiều so với dòng Na+ nhanh ở tâm nhĩ, tâm thất hay hệ His – Purkinje → vì thế xung động qua nút nhĩ – thất bị dẫn truyền CHẬM lại rõ rệt (không phải nhanh). Sự chậm trễ sinh lý này giúp tâm nhĩ kịp co bóp tống hết máu xuống tâm thất trước khi tâm thất co, tối ưu hóa hiệu suất bơm máu.",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: ở trạng thái nghỉ, điện thế bên trong màng tế bào cơ tim khoảng -90 mV nhờ sự chênh lệch nồng độ Na+, K+, Ca2+ qua màng.",
+      "Đúng theo giáo trình: ngoài màng giàu Na+ (5–10 lần) và Ca2+ (100–1000 lần), ngược lại bên trong tế bào giàu K+ gấp khoảng 30 lần bên ngoài.",
+      "Đúng theo giáo trình: do các tế bào cơ tim nối với nhau bằng khe protein tiếp nối dọc dày đặc hơn khe ngang, xung động lan truyền dọc nhanh hơn ngang 2–3 lần.",
+      "Tại nút nhĩ – thất, sự khử cực phụ thuộc vào dòng Ca2+ đi vào qua kênh Ca2+ chậm có biên độ NHỎ hơn rất nhiều so với dòng Na+ nhanh ở tâm nhĩ, tâm thất hay hệ His – Purkinje → vì thế xung động qua nút nhĩ – thất bị dẫn truyền CHẬM lại rõ rệt (không phải nhanh). Sự chậm trễ sinh lý này giúp tâm nhĩ kịp co bóp tống hết máu xuống tâm thất trước khi tâm thất co, tối ưu hóa hiệu suất bơm máu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Sinh lý hoạt động tim"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Thông hiểu",
+    "question": "Các yếu tố sau thường gây rối loạn tính tự động ở tim, TRỪ:",
+    "options": [
+      "Thuốc chẹn β-adrenergic",
+      "Nhiễm độc glycosid tim",
+      "Thuốc lợi niệu hạ K+ máu",
+      "Catecholamin và atropin"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình, rối loạn tạo xung động (tính tự động ở nút xoang và các cấu trúc dưới nút xoang) thường do nhiễm độc digitalis, catecholamin, atropin, thuốc lợi niệu làm giảm K+ máu và thiếu máu cơ tim tại chỗ gây ra. Ngược lại, thuốc chẹn β-adrenergic đối kháng catecholamin, làm giảm độ dốc pha 4 và giảm tính tự động → là thuốc ĐIỀU TRỊ loạn nhịp do tăng tính tự động.",
+    "distractorExplanations": [
+      "Theo giáo trình, rối loạn tạo xung động (tính tự động ở nút xoang và các cấu trúc dưới nút xoang) thường do nhiễm độc digitalis, catecholamin, atropin, thuốc lợi niệu làm giảm K+ máu và thiếu máu cơ tim tại chỗ gây ra. Ngược lại, thuốc chẹn β-adrenergic đối kháng catecholamin, làm giảm độ dốc pha 4 và giảm tính tự động → là thuốc ĐIỀU TRỊ loạn nhịp do tăng tính tự động.",
+      "Nhiễm độc glycosid trợ tim loại digitalis làm quá tải Ca2+ nội bào, gây tăng tính tự động bất thường (ngoại tâm thu, nhịp đôi, nhịp ba).",
+      "Thuốc lợi niệu làm hạ K+ máu gây thay đổi điện thế nghỉ và tăng tính kích thích tự phát của cơ tim, dễ khởi phát loạn nhịp tạo xung.",
+      "Catecholamin trực tiếp tăng độ dốc pha 4, còn atropin ức chế dây X làm mất phanh phó giao cảm nên đều gây tăng tính tự động và nhịp nhanh."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Rối loạn tạo xung động"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Vận dụng",
+    "question": "Các trường hợp sau là chống chỉ định của procainamid theo giáo trình, TRỪ:",
+    "options": [
+      "Bệnh nhân nhược cơ nặng",
+      "Rung thất sau sốc điện",
+      "Phù phổi cấp và suy tim nặng",
+      "Blốc nhĩ – thất độ 2–3"
+    ],
+    "correct": 1,
+    "explanation": "Procainamid là thuốc nhóm IA có chỉ định rất tốt trong ngoại tâm thu và đặc biệt là RUNG THẤT (dùng sau sốc điện để củng cố nhịp và ngăn ngừa cơn rung thất tái phát) nên đây là chỉ định chứ không phải chống chỉ định. Ngược lại, do thuốc gây giảm co bóp cơ tim mạnh (liệt hạch), làm chậm dẫn truyền và ảnh hưởng dẫn truyền thần kinh – cơ nên chống chỉ định trong nhược cơ, blốc AV độ 2–3, QT kéo dài, phù phổi cấp và suy tim nặng.",
+    "distractorExplanations": [
+      "Nhược cơ là chống chỉ định bắt buộc của procainamid vì thuốc có thể làm nặng tình trạng yếu cơ qua ức chế dẫn truyền thần kinh – cơ.",
+      "Procainamid là thuốc nhóm IA có chỉ định rất tốt trong ngoại tâm thu và đặc biệt là RUNG THẤT (dùng sau sốc điện để củng cố nhịp và ngăn ngừa cơn rung thất tái phát) nên đây là chỉ định chứ không phải chống chỉ định. Ngược lại, do thuốc gây giảm co bóp cơ tim mạnh (liệt hạch), làm chậm dẫn truyền và ảnh hưởng dẫn truyền thần kinh – cơ nên chống chỉ định trong nhược cơ, blốc AV độ 2–3, QT kéo dài, phù phổi cấp và suy tim nặng.",
+      "Loạn nhịp tim kèm phù phổi cấp và suy tim nặng là chống chỉ định của procainamid do thuốc làm giảm sức co bóp cơ tim mạnh hơn cả quinidin.",
+      "Blốc nhĩ – thất độ 2–3 (và khoảng QT kéo dài) là chống chỉ định của procainamid vì thuốc chẹn kênh Na+ và K+ sẽ làm nặng thêm tắc nghẽn dẫn truyền."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Procainamid"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Vận dụng cao",
+    "question": "Phát biểu nào sau đây SAI khi nói về lidocain trong điều trị loạn nhịp tim?",
+    "options": [
+      "Tác dụng rất rõ trên vùng cơ tim bị thiếu máu",
+      "Rút ngắn thời gian trơ và thời gian tái cực",
+      "Làm tăng thể tích phân bố ở suy tim sung huyết",
+      "Chống chỉ định ở người trên 70 tuổi và suy gan"
+    ],
+    "correct": 2,
+    "explanation": "Giáo trình nêu rõ sự biến đổi dược động học trái ngược của lidocain ở hai bệnh lý: trong SUY TIM SUNG HUYẾT, cung lượng tim giảm làm giảm tưới máu mô và giảm tưới máu gan/thận nên cả thể tích phân bố (Vd) lẫn độ thanh lọc đều GIẢM (chứ không tăng) → cần giảm cả liều nạp lẫn liều duy trì; ngược lại, trong bệnh gan thì thể tích phân bố TĂNG nhưng độ thanh lọc giảm. Mẹo nhớ: Suy tim Vd giảm, Bệnh gan Vd tăng.",
+    "distractorExplanations": [
+      "Đúng: lidocain gắn ưu thế vào kênh Na+ đang mở/bất hoạt ở vùng cơ tim bị khử cực hoặc thiếu máu cục bộ và ít tác động trên mô bình thường.",
+      "Đúng: đặc trưng điện sinh lý của nhóm IB (lidocain) là rút ngắn thời gian trơ và thời gian tái cực của tế bào cơ tim, tạo điều kiện cho cơ tim hồi phục.",
+      "Giáo trình nêu rõ sự biến đổi dược động học trái ngược của lidocain ở hai bệnh lý: trong SUY TIM SUNG HUYẾT, cung lượng tim giảm làm giảm tưới máu mô và giảm tưới máu gan/thận nên cả thể tích phân bố (Vd) lẫn độ thanh lọc đều GIẢM (chứ không tăng) → cần giảm cả liều nạp lẫn liều duy trì; ngược lại, trong bệnh gan thì thể tích phân bố TĂNG nhưng độ thanh lọc giảm. Mẹo nhớ: Suy tim Vd giảm, Bệnh gan Vd tăng.",
+      "Đúng theo giáo trình: chống chỉ định của lidocain gồm dị ứng thuốc tê cấu trúc amid, rối loạn chức năng gan, suy tim độ 2–3, người trên 70 tuổi và động kinh do lidocain."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Lidocain"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Vận dụng",
+    "question": "Theo giáo trình, chống chỉ định của thuốc chẹn β-adrenergic gồm các tình trạng sau, TRỪ:",
+    "options": [
+      "Hội chứng co mạch Raynaud",
+      "Nhịp tim chậm dưới 60 lần/phút",
+      "Nhiễm acid chuyển hóa, hạ đường huyết",
+      "Nhiễm độc cơ tim do cường tuyến giáp"
+    ],
+    "correct": 3,
+    "explanation": "Cường giáp làm tăng nhạy cảm của thụ thể β-adrenergic với catecholamin, gây nhịp xoang nhanh, đánh trống ngực và nhiễm độc cơ tim do cường giao cảm → thuốc chẹn β-adrenergic (như propranolol) là CHỈ ĐỊNH hàng đầu (không phải chống chỉ định). Ngược lại, thuốc chống chỉ định khi nhịp chậm < 60 lần/phút, huyết áp tối đa < 90 mmHg, blốc AV độ 2–3, hen phế quản, hội chứng Raynaud, hạ đường huyết và nhiễm acid chuyển hóa.",
+    "distractorExplanations": [
+      "Hội chứng Raynaud là chống chỉ định của thuốc chẹn β vì chẹn receptor β2 gây co mạch ngoại biên, làm nặng tình trạng thiếu máu đầu chi.",
+      "Nhịp tim chậm dưới 60 lần/phút (cùng huyết áp tối đa dưới 90 mmHg và blốc nhĩ – thất độ 2, 3) là chống chỉ định kinh điển của nhóm II.",
+      "Hạ glucose máu và nhiễm acid chuyển hóa là chống chỉ định vì thuốc chẹn β ức chế phân giải glycogen và che lấp triệu chứng cảnh báo hạ đường huyết.",
+      "Cường giáp làm tăng nhạy cảm của thụ thể β-adrenergic với catecholamin, gây nhịp xoang nhanh, đánh trống ngực và nhiễm độc cơ tim do cường giao cảm → thuốc chẹn β-adrenergic (như propranolol) là CHỈ ĐỊNH hàng đầu (không phải chống chỉ định). Ngược lại, thuốc chống chỉ định khi nhịp chậm < 60 lần/phút, huyết áp tối đa < 90 mmHg, blốc AV độ 2–3, hen phế quản, hội chứng Raynaud, hạ đường huyết và nhiễm acid chuyển hóa."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Chỉ định và chống chỉ định nhóm II"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Vận dụng cao",
+    "question": "Phát biểu nào sau đây SAI khi nói về amiodaron?",
+    "options": [
+      "Tiêm tĩnh mạch khởi phát tác dụng sau 2–3 ngày",
+      "Chống chỉ định khi nhịp tim dưới 50 lần/phút",
+      "Ống tiêm tĩnh mạch được pha trong glucose 5%",
+      "Không kết hợp với thuốc lợi niệu hạ K+ máu"
+    ],
+    "correct": 0,
+    "explanation": "Cần phân biệt rõ dược động học đường uống và đường tiêm tĩnh mạch của amiodaron trong giáo trình: khi dùng đường UỐNG, thuốc rất ưa lipid và phân bố rộng vào mô nên tác dụng mới xuất hiện chậm sau 2–3 ngày (và còn kéo dài tới 1 tháng sau khi ngừng); ngược lại, khi TIÊM TĨNH MẠCH (pha trong glucose 5%), tác dụng xuất hiện nhanh hơn nhiều, chỉ sau khoảng 30 phút và kéo dài 1–3 giờ nên dùng được trong cấp cứu.",
+    "distractorExplanations": [
+      "Cần phân biệt rõ dược động học đường uống và đường tiêm tĩnh mạch của amiodaron trong giáo trình: khi dùng đường UỐNG, thuốc rất ưa lipid và phân bố rộng vào mô nên tác dụng mới xuất hiện chậm sau 2–3 ngày (và còn kéo dài tới 1 tháng sau khi ngừng); ngược lại, khi TIÊM TĨNH MẠCH (pha trong glucose 5%), tác dụng xuất hiện nhanh hơn nhiều, chỉ sau khoảng 30 phút và kéo dài 1–3 giờ nên dùng được trong cấp cứu.",
+      "Đúng theo giáo trình: amiodaron chống chỉ định khi nhịp tim chậm dưới 50 lần/phút hoặc có blốc nhĩ – thất (mốc này thấp hơn ngưỡng 60 lần/phút của chẹn β).",
+      "Đúng theo giáo trình: ống amiodaron 150 mg khi tiêm tĩnh mạch phải pha trong dung dịch glucose 5% (tránh kết tủa và giảm kích ứng).",
+      "Đúng theo giáo trình: không kết hợp amiodaron với thuốc lợi niệu giảm K+ máu vì hạ K+ phối hợp với kéo dài QT của amiodaron dễ gây loạn nhịp nguy hiểm và xoắn đỉnh."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Amiodaron"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Vận dụng cao",
+    "question": "BN rung nhĩ mạn dùng quinidin chuyển về nhịp xoang, biến chứng mạch máu cần đề phòng nhất:",
+    "options": [
+      "Co thắt động mạch vành cấp",
+      "Thuyên tắc huyết khối hệ thống",
+      "Tăng huyết áp kịch phát nặng",
+      "Viêm tắc tĩnh mạch sâu chi dưới"
+    ],
+    "correct": 1,
+    "explanation": "Trong rung nhĩ mạn, tâm nhĩ không co bóp đồng bộ làm ứ trệ dòng máu và hình thành cục máu đông bám vào thành nhĩ (nhất là tiểu nhĩ trái). Khi dùng quinidin chuyển rung nhĩ về nhịp xoang bình thường, tâm nhĩ co bóp mạnh trở lại dễ làm bong cục máu đông khỏi thành nhĩ đi vào tuần hoàn hệ thống gây thuyên tắc mạch (như đột quỵ não). Giáo trình liệt kê rõ biến chứng huyết khối này trong tác dụng không mong muốn trên tim của quinidin.",
+    "distractorExplanations": [
+      "Quinidin không gây co thắt động mạch vành cấp; ngược lại do kháng α-adrenergic, thuốc còn có xu hướng gây giãn mạch ngoại biên và hạ huyết áp.",
+      "Trong rung nhĩ mạn, tâm nhĩ không co bóp đồng bộ làm ứ trệ dòng máu và hình thành cục máu đông bám vào thành nhĩ (nhất là tiểu nhĩ trái). Khi dùng quinidin chuyển rung nhĩ về nhịp xoang bình thường, tâm nhĩ co bóp mạnh trở lại dễ làm bong cục máu đông khỏi thành nhĩ đi vào tuần hoàn hệ thống gây thuyên tắc mạch (như đột quỵ não). Giáo trình liệt kê rõ biến chứng huyết khối này trong tác dụng không mong muốn trên tim của quinidin.",
+      "Quinidin gây giãn mạch và hạ huyết áp (có thể trụy mạch ở liều cao) do kháng α-adrenergic chứ không gây tăng huyết áp kịch phát.",
+      "Huyết khối biến chứng khi chuyển nhịp rung nhĩ xuất phát từ thành tâm nhĩ trái đi vào tuần hoàn động mạch hệ thống, không phải viêm tắc tĩnh mạch sâu chi dưới."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Tác dụng không mong muốn của Quinidin"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Vận dụng",
+    "question": "BN loạn nhịp thất cấp, có tiền sử dị ứng thuốc tê nhóm amid, CHỐNG CHỈ ĐỊNH:",
+    "options": [
+      "Phenytoin",
+      "Amiodaron",
+      "Lidocain",
+      "Bretylium"
+    ],
+    "correct": 2,
+    "explanation": "Về cấu trúc hóa học, lidocain là thuốc gây tê tại chỗ thuộc nhóm dẫn xuất amid (có liên kết amid giữa nhân thơm và chuỗi amin) đồng thời là thuốc chống loạn nhịp nhóm IB. Người có tiền sử dị ứng với thuốc tê cấu trúc amid có nguy cơ dị ứng chéo và sốc phản vệ nặng khi tiêm lidocain tĩnh mạch → giáo trình xếp dị ứng thuốc tê cấu trúc amid là chống chỉ định đầu tiên của lidocain.",
+    "distractorExplanations": [
+      "Phenytoin là dẫn xuất hydantoin (thuốc chống động kinh), không thuộc nhóm thuốc tê cấu trúc amid nên không có nguy cơ dị ứng chéo trong tình huống này.",
+      "Amiodaron là dẫn xuất iod của benzofuranic (nhóm III), không có liên quan cấu trúc với thuốc tê nhóm amid.",
+      "Về cấu trúc hóa học, lidocain là thuốc gây tê tại chỗ thuộc nhóm dẫn xuất amid (có liên kết amid giữa nhân thơm và chuỗi amin) đồng thời là thuốc chống loạn nhịp nhóm IB. Người có tiền sử dị ứng với thuốc tê cấu trúc amid có nguy cơ dị ứng chéo và sốc phản vệ nặng khi tiêm lidocain tĩnh mạch → giáo trình xếp dị ứng thuốc tê cấu trúc amid là chống chỉ định đầu tiên của lidocain.",
+      "Bretylium là dẫn xuất amoni bậc 4 nhóm III dùng tiêm tĩnh mạch cho rung thất khó chữa, không phải thuốc tê nhóm amid."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Chống chỉ định Lidocain"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Vận dụng",
+    "question": "BN đang dùng propranolol dài ngày cần gây mê bằng fluothan, biến chứng hô hấp dễ gặp:",
+    "options": [
+      "Phù phổi cấp huyết động",
+      "Xơ phổi kẽ tiến triển",
+      "Ngừng thở do ức chế hành não",
+      "Co thắt phế quản cấp tính"
+    ],
+    "correct": 3,
+    "explanation": "Propranolol là thuốc chẹn β không chọn lọc nên làm tăng trương lực cơ trơn phế quản do phong bế receptor β2. Giáo trình lưu ý rõ trong mục tương tác thuốc nhóm II: phối hợp thuốc chẹn β-adrenergic với các thuốc gây mê đường hô hấp như ête hoặc fluothan (halothan) rất dễ kích hoạt cơn co thắt phế quản cấp trong quá trình gây mê, đòi hỏi phải thận trọng và chuẩn bị xử trí đường thở.",
+    "distractorExplanations": [
+      "Phù phổi cấp là biến chứng suy tim trái nặng chứ không phải tương tác hô hấp đặc thù giữa chẹn β và thuốc mê fluothan được giáo trình cảnh báo.",
+      "Viêm phổi kẽ và xơ phổi tiến triển là độc tính ngoài tim nguy hiểm đặc trưng của amiodaron (hoặc tocainid), không phải do tương tác propranolol – fluothan.",
+      "Ngừng thở do ức chế trung tâm hô hấp hành não là độc tính điển hình của nhóm opioid hoặc thuốc mê quá liều, không phải tương tác đặc thù với propranolol.",
+      "Propranolol là thuốc chẹn β không chọn lọc nên làm tăng trương lực cơ trơn phế quản do phong bế receptor β2. Giáo trình lưu ý rõ trong mục tương tác thuốc nhóm II: phối hợp thuốc chẹn β-adrenergic với các thuốc gây mê đường hô hấp như ête hoặc fluothan (halothan) rất dễ kích hoạt cơn co thắt phế quản cấp trong quá trình gây mê, đòi hỏi phải thận trọng và chuẩn bị xử trí đường thở."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Tương tác thuốc nhóm II"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Vận dụng cao",
+    "question": "BN nhịp xoang nhanh đang uống atenolol kèm antacid trị đau dạ dày, hậu quả tương tác là:",
+    "options": [
+      "Giảm hấp thu atenolol qua tiêu hóa",
+      "Tăng nồng độ atenolol huyết tương",
+      "Tăng thải trừ atenolol qua mật",
+      "Tăng nguy cơ xoắn đỉnh kéo dài QT"
+    ],
+    "correct": 0,
+    "explanation": "Theo mục tương tác thuốc nhóm II trong giáo trình, dùng đồng thời thuốc chẹn β-adrenergic (như atenolol, propranolol) với các thuốc kháng acid (antacid chứa muối nhôm, magnesi) làm giảm hấp thu thuốc chẹn β qua đường tiêu hóa (do tạo phức hấp phụ và làm chậm làm rỗng dạ dày) → giảm hiệu quả kiểm soát nhịp tim. Cần uống hai thuốc cách nhau ít nhất 2 giờ.",
+    "distractorExplanations": [
+      "Theo mục tương tác thuốc nhóm II trong giáo trình, dùng đồng thời thuốc chẹn β-adrenergic (như atenolol, propranolol) với các thuốc kháng acid (antacid chứa muối nhôm, magnesi) làm giảm hấp thu thuốc chẹn β qua đường tiêu hóa (do tạo phức hấp phụ và làm chậm làm rỗng dạ dày) → giảm hiệu quả kiểm soát nhịp tim. Cần uống hai thuốc cách nhau ít nhất 2 giờ.",
+      "Tăng nồng độ thuốc chẹn β trong huyết tương là tương tác với cimetidin (ức chế enzym gan và giảm lưu lượng máu gan), không phải với antacid.",
+      "Atenolol là thuốc tan trong nước thải gần hoàn toàn qua thận chứ không qua mật, và antacid tác động ở giai đoạn hấp thu chứ không làm tăng thải trừ qua mật.",
+      "Atenolol và antacid không kéo dài khoảng QT hay gây tương tác khởi phát xoắn đỉnh (nguy cơ này gắn với nhóm IA, nhóm III hoặc hạ K+ máu)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Tương tác thuốc nhóm II"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Vận dụng",
+    "question": "BN cường giáp biểu hiện nhịp xoang nhanh 130 lần/phút, không hen, lựa chọn tốt nhất:",
+    "options": [
+      "Lidocain",
+      "Propranolol",
+      "Quinidin",
+      "Bretylium"
+    ],
+    "correct": 1,
+    "explanation": "Cường giáp gây tình trạng cường giao cảm nặng (tăng biểu hiện và độ nhạy của thụ thể β-adrenergic trên nút xoang) dẫn đến nhịp xoang nhanh và nhiễm độc cơ tim. Propranolol (nhóm II) là chỉ định tốt nhất vì trực tiếp đối kháng thụ thể β ở nút xoang làm giảm độ dốc pha 4 và hạ nhịp tim nhanh chóng (đồng thời còn giảm chuyển T4 thành T3 hoạt động ở ngoại biên), an toàn khi bệnh nhân không có hen phế quản.",
+    "distractorExplanations": [
+      "Lidocain (nhóm IB) hầu như không có tác dụng trên nút xoang và rối loạn nhịp trên thất, chỉ dùng tiêm tĩnh mạch cho rối loạn nhịp thất.",
+      "Cường giáp gây tình trạng cường giao cảm nặng (tăng biểu hiện và độ nhạy của thụ thể β-adrenergic trên nút xoang) dẫn đến nhịp xoang nhanh và nhiễm độc cơ tim. Propranolol (nhóm II) là chỉ định tốt nhất vì trực tiếp đối kháng thụ thể β ở nút xoang làm giảm độ dốc pha 4 và hạ nhịp tim nhanh chóng (đồng thời còn giảm chuyển T4 thành T3 hoạt động ở ngoại biên), an toàn khi bệnh nhân không có hen phế quản.",
+      "Quinidin (nhóm IA) có tác dụng kháng muscarinic nên thậm chí có thể làm tăng nhịp xoang, không phải lựa chọn điều trị nhịp xoang nhanh do cường giáp.",
+      "Bretylium (nhóm III) không tác dụng trên tâm nhĩ, lúc đầu còn giải phóng nor-adrenalin làm tăng kích thích giao cảm, hoàn toàn không dùng cho cường giáp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Chỉ định nhóm II"
+  },
+  {
+    "chapter": "Thuốc chống loạn nhịp",
+    "level": "Vận dụng cao",
+    "question": "BN rung nhĩ đáp ứng thất nhanh kèm suy tâm thất nặng, thuốc kiểm soát tần số thất phù hợp:",
+    "options": [
+      "Verapamil",
+      "Disopyramid",
+      "Digoxin",
+      "Flecainid"
+    ],
+    "correct": 2,
+    "explanation": "Trong rung nhĩ kèm suy tâm thất nặng, các thuốc chống loạn nhịp ức chế co bóp cơ tim mạnh đều nguy hiểm. Digoxin (nhóm V) vừa tăng cường phó giao cảm và ức chế Ca2+ tại nút nhĩ – thất giúp tăng tính trơ, chặn bớt xung động từ nhĩ xuống thất (hạ tần số thất), vừa có tác dụng trợ tim làm tăng sức co bóp cơ tâm thất suy → giáo trình nêu rõ chỉ định của digitalis là tâm thất suy khi bị rung nhĩ, cuồng động nhĩ.",
+    "distractorExplanations": [
+      "Verapamil (nhóm IV) tuy làm chậm dẫn truyền nút nhĩ – thất nhưng ức chế co bóp cơ tim mạnh nên chống chỉ định tuyệt đối trong suy tim nặng.",
+      "Disopyramid (nhóm IA) gây suy giảm chức năng tâm thất và ảnh hưởng huyết động nặng nề nhất trong các thuốc chống loạn nhịp, đồng thời kháng muscarinic làm tăng dẫn truyền nút AV.",
+      "Trong rung nhĩ kèm suy tâm thất nặng, các thuốc chống loạn nhịp ức chế co bóp cơ tim mạnh đều nguy hiểm. Digoxin (nhóm V) vừa tăng cường phó giao cảm và ức chế Ca2+ tại nút nhĩ – thất giúp tăng tính trơ, chặn bớt xung động từ nhĩ xuống thất (hạ tần số thất), vừa có tác dụng trợ tim làm tăng sức co bóp cơ tâm thất suy → giáo trình nêu rõ chỉ định của digitalis là tâm thất suy khi bị rung nhĩ, cuồng động nhĩ.",
+      "Flecainid (nhóm IC) làm tăng nguy cơ loạn nhịp thất ác tính và đột tử ở bệnh nhân suy tim sung huyết hoặc suy thất trái nên phải tránh dùng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị rối loạn nhịp tim, Các glycosid trợ tim loại digitalis"
+  }
+]

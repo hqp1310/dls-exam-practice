@@ -1,0 +1,76 @@
+id="dl2-body-dl2_ch16" style="display: ${dl2OpenAccordions['dl2_ch16'] ? 'block' : 'none'};">
+ 💧 1. CÁC VITAMIN TAN TRONG NƯỚC (NHÓM B & C)
+ Tên Vitamin
+ Dạng Coenzym hoạt tính sinh học
+ Bệnh lý do Thiếu hụt điển hình
+ Tác dụng phụ liều cao / Tương tác dược lý then chốt
+ | B1 (Thiamin)
+ | TPP (Thiamin pyrophosphat) xúc tác khử carboxyl oxy hóa pyruvate thành Acetyl-CoA và alpha-ketoglutarate.
+ | Bệnh Beriberi: Thể ướt (suy tim cung lượng cao, phù), Thể khô (viêm đa dây thần kinh đối xứng). Hội chứng não Wernicke-Korsakoff ở người nghiện rượu (lú lẫn, mất điều hòa, liệt vận nhãn).
+ | Tiêm TM nhanh có thể gây sốc phản vệ; LUÔN TIÊM B1 TRƯỚC KHI TRUYỀN DỊCH GLUCOSE ở bệnh nhân nghiện rượu hôn mê để tránh kích phát cấp não Wernicke.
+ | B2 (Riboflavin)
+ | FMN và FAD vận chuyển điện tử trong chuỗi hô hấp tế bào ty thể.
+ | Viêm môi nứt kẽ mép (cheilosis), viêm lưỡi bóng đỏ (magenta tongue), viêm kết mạc mắt, viêm da tiết bã nhờn.
+ | Rất an toàn; liều cao làm nước tiểu có màu vàng huỳnh quang sáng (vô hại nhưng cần giải thích trước cho người bệnh).
+ | B3 (Niacin / Acid Nicotinic)
+ | NAD+ và NADP+ tham gia hàng trăm phản ứng oxy hóa khử và tổng hợp năng lượng ATP.
+ | Bệnh Pellagra kinh điển với Tam chứng 3D: Dermatitis (viêm da nhạy cảm ánh sáng hình cánh bướm/vòng cổ Casal), Diarrhea (tiêu chảy), Dementia (sa sút trí tuệ); chữ D thứ 4 là Death nếu không trị.
+ | Cơn đỏ bừng mặt (Flushing) kèm ngứa ngáy do giải phóng Prostaglandin D2 (uống Aspirin 300mg trước 30 phút để ngăn ngừa); tăng men gan độc gan; tăng acid uric máu gây khởi phát cơn Gout.
+ | B5 (Acid Pantothenic)
+ | Thành phần cấu tạo của Coenzym A (CoA) và protein vận chuyển acyl (ACP).
+ | Hiếm gặp; hội chứng "Bàn chân bỏng rát" (Burning feet syndrome), mệt mỏi, dị cảm ngón chân.
+ | Rất hiếm độc tính; dùng liều cực cao có thể gây tiêu chảy nhẹ.
+ | B6 (Pyridoxin)
+ | PLP (Pyridoxal phosphat) tham gia chuyển amin, khử carboxyl acid amin và tổng hợp Heme, GABA.
+ | Viêm dây thần kinh ngoại biên, co giật (ở trẻ sơ sinh do thiếu GABA), thiếu máu nguyên bào sắt.
+ | Isoniazid (INH) tạo phức hydrazone bất hoạt B6 -> bắt buộc bổ sung dự phòng B6 khi điều trị lao. Tương tác làm mất tác dụng của Levodopa đơn độc trong bệnh Parkinson (do kích hoạt DOPA-decarboxylase ngoại biên).
+ | B7 / B8 (Biotin)
+ | Coenzym cho các phản ứng carboxyl hóa phụ thuộc ATP (pyruvate carboxylase, acetyl-CoA carboxylase).
+ | Rụng tóc, viêm da tróc vảy quanh hốc tự nhiên, trầm cảm mệt mỏi; thiếu do ăn lòng trắng trứng sống (chứa Avidin gắn chặt Biotin).
+ | Có thể làm sai lệch kết quả xét nghiệm miễn dịch cận lâm sàng (troponin tim, hormon tuyến giáp TSH, FT4).
+ | B9 (Acid Folic)
+ | Tetrahydrofolate (THF) vận chuyển mảnh 1 carbon tổng hợp dTMP (DNA) và purin.
+ | Thiếu máu hồng cầu to (Megaloblastic anemia) không có triệu chứng thần kinh; Dị tật ống thần kinh ở thai nhi (nứt đốt sống spina bifida, vô sọ).
+ | Khuyến cáo bổ sung 400 - 800 mcg/ngày cho phụ nữ trước khi thụ thai và trong thai kỳ. Bổ sung Folate đơn độc ở người thiếu B12 sẽ che giấu thiếu máu nhưng làm nặng thêm thoái hóa thần kinh tủy sống không hồi phục!
+ | B12 (Cobalamin)
+ | Methylcobalamin (chuyển homocysteine thành methionine) và Adenosylcobalamin (đồng phân hóa methylmalonyl-CoA thành succinyl-CoA).
+ | Thiếu máu ác tính (Pernicious anemia) do thiếu Yếu tố nội (Intrinsic Factor); Thoái hóa tủy sống kết hợp bán cấp (mất cảm giác rung âm thoa, mất thăng bằng, dị cảm chi).
+ | Hấp thu cần Acid dạ dày/pepsin tách khỏi protein thức ăn -> gắn Haptocorrin -> xuống tá tràng gắn Yếu tố nội (do tế bào viền tiết) -> hấp thu tại hồi tràng tận cùng. Người cắt dạ dày hoặc cắt đoạn cuối hồi tràng bắt buộc tiêm B12 định kỳ suốt đời.
+ | Vitamin C (Acid Ascorbic)
+ | Chất khử chống oxy hóa mạnh; co-factor cho phản ứng hydroxyl hóa proline và lysine trong tổng hợp sợi collagen; xúc tác khử Fe3+ thành Fe2+ tăng hấp thu sắt.
+ | Bệnh Scorbut: Chảy máu nướu răng, xuất huyết quanh nang lông, vết thương lâu lành, đau khớp, thiếu máu.
+ | Dùng liều cao kéo dài (> 1-2g/ngày) gây Sỏi thận Oxalat (do acid ascorbic chuyển hóa thành acid oxalic) và toan hóa nước tiểu; ngừng đột ngột liều cao có thể gây hội chứng Scorbut dội ngược.
+ 🧈 2. CÁC VITAMIN TAN TRONG DẦU (A, D, E, K)
+ Vitamin
+ Chức năng sinh học cốt lõi
+ Biểu hiện lâm sàng khi Thiếu
+ Độc tính khi Quá liều & Chống chỉ định
+ | Vitamin A (Retinoid)
+ | Retinal gắn opsin tạo Rhodopsin ở tế bào que võng mạc (thị giác trong bóng tối); Acid Retinoic điều hòa biệt hóa biểu mô và miễn dịch qua thụ thể RAR/RXR.
+ | Quáng gà (triệu chứng sớm nhất); khô mắt (xerophthalmia), vệt Bitot bọt trắng kết mạc, nhuyễn giác mạc mù lòa; sừng hóa da và nang lông.
+ | Tăng áp lực nội sọ giả u não (đau đầu dữ dội, phù gai thị); rụng tóc, khô môi bong tróc da, độc gan; QUÁI THAI CỰC MẠNH: dị tật sọ mặt, tim mạch (chống chỉ định tuyệt đối Isotretinoin/Tretinoin cho phụ nữ mang thai hoặc dự định mang thai).
+ | Vitamin D (Calciferol)
+ | Cholecalciferol (D3) -> gan hydroxyl hóa thành 25-OH-D3 (Calcidiol) -> thận hydroxyl hóa thành 1,25-(OH)2-D3 (Calcitriol - dạng hoạt tính) dưới tác dụng của PTH. Tăng hấp thu Ca2+ và Phosphat ở ruột non.
+ | Còi xương ở trẻ em (đầu xương to bè, chuỗi hạt sườn, chân vòng kiềng); Nhuyễn xương / Loãng xương ở người lớn (xương yếu, dễ gãy).
+ | Ngộ độc Vitamin D: Tăng canxi máu nặng, buồn nôn, yếu cơ; vôi hóa di căn mô mềm (thận, phổi, mạch máu), sỏi thận canxi, suy thận.
+ | Vitamin E (Tocopherol)
+ | Chất chống oxy hóa tan trong lipid mạnh nhất, bắt giữ gốc tự do peroxy, bảo vệ màng tế bào khỏi quá trình peroxide hóa lipid.
+ | Hiếm gặp; thiếu máu tan máu ở trẻ sinh non; thoái hóa sợi trục thần kinh cảm giác (dị cảm, thất điều, liệt cơ vận nhãn).
+ | Liều cao kéo dài làm ức chế men phụ thuộc vitamin K, làm tăng nguy cơ xuất huyết chảy máu trầm trọng (đặc biệt khi dùng chung thuốc chống đông Warfarin).
+ | Vitamin K
+ | K1 (Phytomenadion - thực vật), K2 (Menaquinone - vi khuẩn ruột); co-factor cho enzym gamma-glutamyl carboxylase hoạt hóa yếu tố đông máu II, VII, IX, X và protein xương (Osteocalcin).
+ | Hội chứng xuất huyết chảy máu: Xuất huyết não - màng não ở trẻ sơ sinh (do ruột sơ sinh vô khuẩn và sữa mẹ nghèo vitamin K -> bắt buộc tiêm dự phòng K1 ngay sau sinh).
+ | Menadione (K3 tổng hợp tan trong nước) gây tan máu, tăng bilirubin máu và vàng da nhân ở trẻ sơ sinh do thiếu G6PD; tiêm TM nhanh K1 có thể gây phản ứng phản vệ co thắt phế quản tụt HA.
+ ⭐ BẢNG VÀNG ĐIỂM CHÚ Ý ĐẶC BIỆT - BÀI 16: VITAMIN TRONG ĐIỀU TRỊ
+ - Cạm bẫy phối hợp B9 và B12: Bổ sung Folate liều cao ở bệnh nhân thiếu máu ác tính do thiếu B12 sẽ kích hoạt bù trừ dòng tạo máu, làm công thức máu hồng cầu hồi phục bình thường (che giấu bệnh), nhưng KHÔNG ngăn chặn được quá trình hủy myelin thoái hóa tủy sống kết hợp bán cấp, khiến bệnh nhân bị tàn phế thần kinh vĩnh viễn! Do đó trước khi bổ sung Folate liều cao, luôn phải loại trừ thiếu B12!
+ - Cấp cứu người nghiện rượu suy dinh dưỡng hôn mê: BẮT BUỘC tiêm Vitamin B1 (Thiamin) trước rồi mới được truyền dịch tĩnh mạch chứa Glucose! Nếu truyền đường trước, chuyển hóa đường ồ ạt sẽ vét sạch lượng TPP dự trữ ít ỏi còn lại, đẩy bệnh nhân vào cơn phù não Wernicke cấp tính tử vong ngay trên bàn cấp cứu!
+ - Tương tác triệt tiêu giữa B6 và Levodopa: Vitamin B6 là coenzym của DOPA decarboxylase. Dùng B6 chung với Levodopa đơn độc sẽ làm tăng chuyển Levodopa thành Dopamin ngay tại tuần hoàn ngoại biên (không qua được hàng rào máu não), làm mất sạch tác dụng điều trị Parkinson và gây loạn nhịp tim ngoại vi!
+ - Cảnh báo quái thai của Vitamin A & Dẫn chất: Liều vitamin A > 10.000 IU/ngày hoặc các retinoid đường uống (Isotretinoin, Acitretin) có độc tính gây quái thai dị tật sọ mặt cực nặng. Phải thực hiện chương trình cam kết ngừa thai kép (iPLEDGE) trước 1 tháng, trong khi dùng và sau khi ngừng thuốc (Acitretin phải ngừa thai tới 3 năm do tích lũy mỡ)!
+ ${dl2LearnedLessons['dl2_ch16'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 16: Thuốc Vitamin
+ ${dl2LearnedLessons['dl2_ch17'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch17'] ? 'Đã học' : 'Chưa học'}
+ 🔥 2 Tiết • 4 Câu
+ Bài 17: Thuốc Chữa Thiếu Máu (Sắt, B12, Acid Folic, Erythropoietin)
+ ▼
+ <div class="chapter-accordion-body"

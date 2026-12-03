@@ -1,0 +1,422 @@
+[
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Nhận biết",
+    "question": "Thuốc cứu nguy hàng đầu trong phản vệ có co thắt phế quản nặng và phù thanh quản:",
+    "options": [
+      "Adrenalin",
+      "Salbutamol",
+      "Ipratropium",
+      "Theophyllin"
+    ],
+    "correct": 0,
+    "explanation": "Adrenalin (tiêm bắp) là thuốc cứu nguy duy nhất không thể thay thế trong phản vệ nặng nhờ tác động đồng thời trên nhiều thụ thể: kích thích β₂ giúp giãn phế quản cực mạnh và ức chế dưỡng bào tiếp tục phóng thích histamin; kích thích α₁ gây co mạch nâng huyết áp và giảm nhanh phù nề niêm mạc thanh quản – khí quản; đồng thời kích thích β₁ tăng sức co bóp cơ tim.",
+    "distractorExplanations": [
+      "Adrenalin (tiêm bắp) là thuốc cứu nguy duy nhất không thể thay thế trong phản vệ nặng nhờ tác động đồng thời trên nhiều thụ thể: kích thích β₂ giúp giãn phế quản cực mạnh và ức chế dưỡng bào tiếp tục phóng thích histamin; kích thích α₁ gây co mạch nâng huyết áp và giảm nhanh phù nề niêm mạc thanh quản – khí quản; đồng thời kích thích β₁ tăng sức co bóp cơ tim.",
+      "Salbutamol chỉ chọn lọc trên thụ thể β₂ nên chỉ giãn phế quản hỗ trợ, không có tác dụng co mạch α₁ để giảm phù thanh quản và nâng huyết áp.",
+      "Ipratropium giãn phế quản chậm qua đối kháng thụ thể M₃, không xử trí được trụy mạch và phù thanh quản trong phản vệ.",
+      "Theophyllin giãn phế quản yếu hơn, khoảng điều trị hẹp và còn gây giãn mạch tụt huyết áp nên không phải thuốc cứu nguy phản vệ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc cường giao cảm"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Thông hiểu",
+    "question": "Corticoid dạng hít có chuyển hóa lần đầu qua gan gần như hoàn toàn (~99%), ít ADR toàn thân:",
+    "options": [
+      "Beclomethason",
+      "Fluticason",
+      "Triamcinolon",
+      "Flunisolid"
+    ],
+    "correct": 1,
+    "explanation": "Khi dùng bình xịt định liều, tới 80–90% liều thuốc lắng đọng ở hầu họng và bị nuốt vào đường tiêu hóa. Fluticason propionat có tỷ lệ chuyển hóa lần đầu qua gan gần như tuyệt đối (~99%, sinh khả dụng đường uống dưới 1%) nên phần thuốc nuốt xuống hầu như bị bất hoạt hoàn toàn thành chất không hoạt tính, giúp giảm rõ rệt nguy cơ tác dụng phụ toàn thân so với các ICS cũ.",
+    "distractorExplanations": [
+      "Beclomethason dipropionat sau khi thủy phân tạo chất hoạt tính 17-BMP có sinh khả dụng đường uống khoảng 20–26%, cao hơn nhiều so với fluticason.",
+      "Khi dùng bình xịt định liều, tới 80–90% liều thuốc lắng đọng ở hầu họng và bị nuốt vào đường tiêu hóa. Fluticason propionat có tỷ lệ chuyển hóa lần đầu qua gan gần như tuyệt đối (~99%, sinh khả dụng đường uống dưới 1%) nên phần thuốc nuốt xuống hầu như bị bất hoạt hoàn toàn thành chất không hoạt tính, giúp giảm rõ rệt nguy cơ tác dụng phụ toàn thân so với các ICS cũ.",
+      "Triamcinolon acetonid có sinh khả dụng đường uống trên 20%, không đạt mức chuyển hóa lần đầu gần như hoàn toàn (~99%) như fluticason.",
+      "Flunisolid có sinh khả dụng đường uống khoảng 20% do tỷ lệ chuyển hóa lần đầu qua gan thấp hơn đáng kể so với fluticason."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, corticosteroid đường hít"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Nhận biết",
+    "question": "Kháng thể đơn dòng gắn thụ thể IL-4Rα, phong bế đồng thời tín hiệu IL-4 và IL-13 trong hen nặng:",
+    "options": [
+      "Omalizumab",
+      "Mepolizumab",
+      "Dupilumab",
+      "Benralizumab"
+    ],
+    "correct": 2,
+    "explanation": "Dupilumab là kháng thể đơn dòng người gắn đặc hiệu vào tiểu đơn vị alpha của thụ thể interleukin-4 (IL-4Rα). Vì tiểu đơn vị này dùng chung cho phức hợp thụ thể của cả IL-4 và IL-13, dupilumab ức chế đồng thời hai cytokine trụ cột của phản ứng viêm typ 2 (giảm tổng hợp IgE, giảm tăng tiết nhầy và thâm nhiễm bạch cầu ái toan), hiệu quả cao trong hen nặng kháng trị.",
+    "distractorExplanations": [
+      "Omalizumab gắn chọn lọc vào phần Fc của kháng thể IgE tự do trong máu, không tác động trực tiếp lên thụ thể IL-4Rα.",
+      "Mepolizumab gắn trực tiếp vào cytokine IL-5 tự do trong tuần hoàn, không phong bế thụ thể chung của IL-4 và IL-13.",
+      "Dupilumab là kháng thể đơn dòng người gắn đặc hiệu vào tiểu đơn vị alpha của thụ thể interleukin-4 (IL-4Rα). Vì tiểu đơn vị này dùng chung cho phức hợp thụ thể của cả IL-4 và IL-13, dupilumab ức chế đồng thời hai cytokine trụ cột của phản ứng viêm typ 2 (giảm tổng hợp IgE, giảm tăng tiết nhầy và thâm nhiễm bạch cầu ái toan), hiệu quả cao trong hen nặng kháng trị.",
+      "Benralizumab gắn đặc hiệu vào thụ thể IL-5Rα trên bề mặt bạch cầu ái toan để gây ly giải tế bào, không gắn thụ thể IL-4Rα."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, kháng thể đơn dòng trong hen nặng"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Thông hiểu",
+    "question": "Tiền thuốc tiêu chất nhầy chỉ giải phóng nhóm -SH sau chuyển hóa ở gan, ít kích ứng dạ dày hơn NAC:",
+    "options": [
+      "Carbocistein",
+      "Ambroxol",
+      "Bromhexin",
+      "Erdostein"
+    ],
+    "correct": 3,
+    "explanation": "Erdostein là tiền thuốc tiêu chất nhầy có hai nhóm sulfhydryl được bảo vệ kín (trong vòng thiolacton) nên hầu như trơ khi đi qua dạ dày, tránh phá hủy lớp chất nhầy bảo vệ niêm mạc dạ dày như N-acetylcystein (NAC). Sau khi hấp thu và chuyển hóa qua gan, thuốc mới mở vòng giải phóng nhóm -SH tự do để bẻ gãy các cầu nối disulfid (-S-S-) làm loãng đờm.",
+    "distractorExplanations": [
+      "Carbocistein có nhóm -SH bị khóa vĩnh viễn bởi gốc carboxymethyl, không mở vòng giải phóng -SH tự do sau chuyển hóa gan.",
+      "Ambroxol là chất có hoạt tính sẵn làm tăng tổng hợp surfactant và cắt sợi mucopolysaccharid, không hoạt động bằng nhóm -SH tự do.",
+      "Bromhexin là tiền chất chuyển hóa thành ambroxol, không thuộc nhóm tiền thuốc giải phóng nhóm sulfhydryl (-SH) cắt cầu disulfid.",
+      "Erdostein là tiền thuốc tiêu chất nhầy có hai nhóm sulfhydryl được bảo vệ kín (trong vòng thiolacton) nên hầu như trơ khi đi qua dạ dày, tránh phá hủy lớp chất nhầy bảo vệ niêm mạc dạ dày như N-acetylcystein (NAC). Sau khi hấp thu và chuyển hóa qua gan, thuốc mới mở vòng giải phóng nhóm -SH tự do để bẻ gãy các cầu nối disulfid (-S-S-) làm loãng đờm."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc tiêu chất nhầy"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Nhận biết",
+    "question": "Thuốc chủ vận β₂ tác dụng ngắn có dạng tiêm dưới da cắt cơn hen nặng và giảm co bóp tử cung:",
+    "options": [
+      "Terbutalin",
+      "Salmeterol",
+      "Ipratropium",
+      "Theophyllin"
+    ],
+    "correct": 0,
+    "explanation": "Terbutalin là thuốc chủ vận chọn lọc thụ thể β₂ tác dụng ngắn (SABA) có thể dùng đường hít, uống hoặc tiêm dưới da trong cơn co thắt phế quản cấp nặng. Do cơ trơn tử cung cũng giàu thụ thể β₂-adrenergic (khi hoạt hóa sẽ tăng cAMP làm giãn cơ trơn), terbutalin còn được ứng dụng lâm sàng ngoài hô hấp để làm giảm co bóp tử cung trong xử trí dọa đẻ non ngắn hạn.",
+    "distractorExplanations": [
+      "Terbutalin là thuốc chủ vận chọn lọc thụ thể β₂ tác dụng ngắn (SABA) có thể dùng đường hít, uống hoặc tiêm dưới da trong cơn co thắt phế quản cấp nặng. Do cơ trơn tử cung cũng giàu thụ thể β₂-adrenergic (khi hoạt hóa sẽ tăng cAMP làm giãn cơ trơn), terbutalin còn được ứng dụng lâm sàng ngoài hô hấp để làm giảm co bóp tử cung trong xử trí dọa đẻ non ngắn hạn.",
+      "Salmeterol là LABA tác dụng kéo dài khởi phát chậm, chỉ dùng đường hít dự phòng, không có dạng tiêm dưới da và không dùng giảm co tử cung.",
+      "Ipratropium là thuốc kháng muscarinic chỉ dùng đường hít/khí dung, không tác động lên thụ thể β₂ và không dùng giảm co bóp tử cung.",
+      "Theophyllin thuộc nhóm methylxanthin, không phải chủ vận β₂ và không được dùng tiêm dưới da hay điều trị dọa đẻ non."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc giãn phế quản chủ vận β₂"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Thông hiểu",
+    "question": "Thuốc kháng histamin H₁ thế hệ 1 trị ho khan ban đêm nhưng chống chỉ định trẻ dưới 2 tuổi:",
+    "options": [
+      "Dextromethorphan",
+      "Alimemazin",
+      "Benzonatat",
+      "Guaifenesin"
+    ],
+    "correct": 1,
+    "explanation": "Alimemazin (trimeprazin) là dẫn chất phenothiazin kháng histamin H₁ thế hệ 1 qua hàng rào máu não mạnh, giúp giảm ho khan ban đêm (đặc biệt ho do dị ứng) nhờ tác dụng an thần trung ương và kháng cholinergic. Tuy nhiên, thuốc gây buồn ngủ mạnh và có nguy cơ ức chế hô hấp nghiêm trọng, đột tử ở nhũ nhi nên chống chỉ định tuyệt đối cho trẻ dưới 2 tuổi.",
+    "distractorExplanations": [
+      "Dextromethorphan là thuốc giảm ho trung ương không opioid (đối kháng NMDA, chủ vận sigma-1), không phải thuốc kháng histamin H₁ thế hệ 1.",
+      "Alimemazin (trimeprazin) là dẫn chất phenothiazin kháng histamin H₁ thế hệ 1 qua hàng rào máu não mạnh, giúp giảm ho khan ban đêm (đặc biệt ho do dị ứng) nhờ tác dụng an thần trung ương và kháng cholinergic. Tuy nhiên, thuốc gây buồn ngủ mạnh và có nguy cơ ức chế hô hấp nghiêm trọng, đột tử ở nhũ nhi nên chống chỉ định tuyệt đối cho trẻ dưới 2 tuổi.",
+      "Benzonatat là thuốc giảm ho ngoại vi có cấu trúc tương tự thuốc tê ester, không có tác dụng kháng histamin H₁.",
+      "Guaifenesin là thuốc long đờm tăng tiết dịch đường hô hấp, không thuộc nhóm kháng histamin H₁ và không dùng trị ho khan."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc điều trị ho"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Nhận biết",
+    "question": "Thuốc giảm ho trung ương nhóm opioid nhưng hầu như không giảm đau và ít gây nghiện hơn codein:",
+    "options": [
+      "Dextromethorphan",
+      "Benzonatat",
+      "Pholcodin",
+      "Guaifenesin"
+    ],
+    "correct": 2,
+    "explanation": "Pholcodin (morpholinylethylmorphin) là thuốc giảm ho trung ương thuộc nhóm opioid ức chế trực tiếp trung khu ho ở hành tủy tương đương hoặc mạnh hơn codein. Tuy nhiên, khác với codein, pholcodin hầu như không chuyển hóa thành morphin trong cơ thể nên gần như không có tác dụng giảm đau, ít gây táo bón và ít nguy cơ lệ thuộc thuốc hơn codein.",
+    "distractorExplanations": [
+      "Dextromethorphan thuộc nhóm giảm ho trung ương KHÔNG opioid (đối kháng NMDA, chủ vận sigma-1), không phải dẫn chất opioid giảm ho.",
+      "Benzonatat là thuốc giảm ho ngoại vi ức chế thụ thể kéo giãn ở phổi, không thuộc nhóm opioid giảm ho trung ương.",
+      "Pholcodin (morpholinylethylmorphin) là thuốc giảm ho trung ương thuộc nhóm opioid ức chế trực tiếp trung khu ho ở hành tủy tương đương hoặc mạnh hơn codein. Tuy nhiên, khác với codein, pholcodin hầu như không chuyển hóa thành morphin trong cơ thể nên gần như không có tác dụng giảm đau, ít gây táo bón và ít nguy cơ lệ thuộc thuốc hơn codein.",
+      "Guaifenesin là thuốc long đờm làm tăng thể tích dịch tiết phế quản, không có tác dụng ức chế trung tâm ho."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc giảm ho trung ương"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng",
+    "question": "Thuốc đối kháng thụ thể CysLT₁ bị thức ăn làm giảm mạnh sinh khả dụng nên phải uống xa bữa ăn:",
+    "options": [
+      "Montelukast",
+      "Roflumilast",
+      "Theophyllin",
+      "Zafirlukast"
+    ],
+    "correct": 3,
+    "explanation": "Zafirlukast là thuốc đối kháng thụ thể cysteinyl leukotriene typ 1 (CysLT₁), dùng đường uống 2 lần/ngày. Thức ăn (đặc biệt bữa ăn giàu chất béo và đạm) làm giảm sinh khả dụng của zafirlukast tới khoảng 40%, do đó bệnh nhân bắt buộc phải uống thuốc lúc đói (ít nhất 1 giờ trước ăn hoặc 2 giờ sau ăn) để đảm bảo hiệu quả dự phòng hen ổn định.",
+    "distractorExplanations": [
+      "Montelukast là thuốc kháng CysLT₁ có sinh khả dụng không bị ảnh hưởng đáng kể bởi thức ăn, chỉ cần uống 1 lần/ngày vào buổi tối.",
+      "Roflumilast là thuốc ức chế enzym PDE-4 dùng trong COPD nặng, không phải thuốc đối kháng thụ thể CysLT₁ và có thể uống cùng hoặc không cùng thức ăn.",
+      "Theophyllin thuộc nhóm methylxanthin chứ không đối kháng thụ thể CysLT₁; thức ăn chủ yếu làm thay đổi tốc độ hấp thu tùy dạng bào chế phóng thích kéo dài.",
+      "Zafirlukast là thuốc đối kháng thụ thể cysteinyl leukotriene typ 1 (CysLT₁), dùng đường uống 2 lần/ngày. Thức ăn (đặc biệt bữa ăn giàu chất béo và đạm) làm giảm sinh khả dụng của zafirlukast tới khoảng 40%, do đó bệnh nhân bắt buộc phải uống thuốc lúc đói (ít nhất 1 giờ trước ăn hoặc 2 giờ sau ăn) để đảm bảo hiệu quả dự phòng hen ổn định."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc kháng leukotriene"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Thông hiểu",
+    "question": "Các lý do khiến atropin KHÔNG được dùng giãn phế quản trị hen như ipratropium, TRỪ:",
+    "options": [
+      "Dễ qua hàng rào máu não gây kích động",
+      "Ức chế lông chuyển, làm khô quánh đờm",
+      "Hấp thu toàn thân gây nhịp nhanh, bí tiểu",
+      "Không có ái lực gắn lên thụ thể M₃ phổi"
+    ],
+    "correct": 3,
+    "explanation": "Atropin thực chất có ái lực gắn rất mạnh lên thụ thể muscarinic M₃ ở phổi (đối kháng không chọn lọc tất cả phân typ M₁–M₅) nên vẫn làm giãn cơ trơn phế quản. Lý do atropin bị loại bỏ khỏi điều trị hen là cấu trúc amin bậc ba dễ hấp thu toàn thân, qua hàng rào máu não gây kích động/lú lẫn, gây nhịp nhanh, bí tiểu và đặc biệt là ức chế hoạt động lông chuyển làm khô quánh đờm dễ bít tắc phế quản.",
+    "distractorExplanations": [
+      "Đúng là nhược điểm của atropin: do là amin bậc ba không mang điện tích, atropin qua hàng rào máu não dễ dàng gây kích động, mê sảng.",
+      "Đúng là nhược điểm lớn của atropin: thuốc làm giảm thanh thải nhầy – lông chuyển và cô đặc dịch tiết phế quản, rất nguy hiểm trong hen.",
+      "Đúng là nhược điểm của atropin: thuốc hấp thu toàn thân mạnh nên gây hàng loạt ADR kháng cholinergic (nhịp nhanh, khô miệng, bí tiểu, giãn đồng tử).",
+      "Atropin thực chất có ái lực gắn rất mạnh lên thụ thể muscarinic M₃ ở phổi (đối kháng không chọn lọc tất cả phân typ M₁–M₅) nên vẫn làm giãn cơ trơn phế quản. Lý do atropin bị loại bỏ khỏi điều trị hen là cấu trúc amin bậc ba dễ hấp thu toàn thân, qua hàng rào máu não gây kích động/lú lẫn, gây nhịp nhanh, bí tiểu và đặc biệt là ức chế hoạt động lông chuyển làm khô quánh đờm dễ bít tắc phế quản."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc kháng cholinergic"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng",
+    "question": "Nhận định về montelukast trong điều trị hen phế quản đều đúng, TRỪ:",
+    "options": [
+      "Uống 1 lần/ngày vào buổi tối rất tiện lợi",
+      "Hiệu quả tốt ở hen gắng sức, viêm mũi dị ứng",
+      "Chống viêm mạnh hơn ICS nên thay thế được ICS",
+      "Cần theo dõi rối loạn tâm thần kinh, ác mộng"
+    ],
+    "correct": 2,
+    "explanation": "Hiệu lực chống viêm đường thở của montelukast (và cả nhóm LTRA) kém hơn rõ rệt so với corticosteroid đường hít (ICS), bởi LTRA chỉ chặn riêng nhánh leukotriene trong khi ICS ức chế toàn diện nhiều tế bào viêm và cytokine. Vì vậy, montelukast chỉ đóng vai trò thuốc phối hợp bổ sung hoặc thay thế ở hen rất nhẹ, KHÔNG thể thay thế ICS trong hen dai dẳng trung bình đến nặng.",
+    "distractorExplanations": [
+      "Đúng với montelukast: dùng đường uống 1 lần/ngày vào buổi tối (khớp nhịp sinh học co thắt phế quản về đêm) giúp bệnh nhân dễ tuân thủ.",
+      "Đúng với montelukast: thuốc phát huy ưu thế nổi bật trong hen do gắng sức, hen nhạy cảm với aspirin và bệnh nhân kèm viêm mũi dị ứng.",
+      "Hiệu lực chống viêm đường thở của montelukast (và cả nhóm LTRA) kém hơn rõ rệt so với corticosteroid đường hít (ICS), bởi LTRA chỉ chặn riêng nhánh leukotriene trong khi ICS ức chế toàn diện nhiều tế bào viêm và cytokine. Vì vậy, montelukast chỉ đóng vai trò thuốc phối hợp bổ sung hoặc thay thế ở hen rất nhẹ, KHÔNG thể thay thế ICS trong hen dai dẳng trung bình đến nặng.",
+      "Đúng với montelukast: thuốc mang cảnh báo đặc biệt về các biến cố tâm thần kinh (ác mộng, mất ngủ, kích động, trầm cảm, ý nghĩ tự sát)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc kháng leukotriene"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Thông hiểu",
+    "question": "Lợi ích của việc gắn thêm buồng đệm (spacer) khi dùng bình xịt định liều chứa ICS, TRỪ:",
+    "options": [
+      "Giảm lắng đọng thuốc tại vùng hầu họng",
+      "Giảm nguy cơ nấm Candida miệng, khàn tiếng",
+      "Tăng tỷ lệ hạt thuốc mịn đi sâu vào phổi",
+      "Giúp thuốc khởi phát nhanh để cắt cơn cấp"
+    ],
+    "correct": 3,
+    "explanation": "Buồng đệm (spacer) làm giảm vận tốc luồng khí phun từ bình xịt định liều (MDI), giữ lại các hạt kích thước lớn trong thành buồng nên giảm rõ rệt lắng đọng thuốc ở hầu họng (giảm nấm Candida miệng, khàn tiếng) và tăng tỷ lệ hạt mịn đi sâu xuống đường thở dưới. Tuy nhiên, buồng đệm không làm thay đổi cơ chế dược lý chậm của ICS nên ICS vẫn không dùng để cắt cơn hen cấp.",
+    "distractorExplanations": [
+      "Đúng lợi ích của buồng đệm: các hạt thuốc lớn bắn nhanh sẽ đọng trên thành buồng đệm thay vì bám vào niêm mạc miệng – hầu họng.",
+      "Đúng lợi ích của buồng đệm: giảm lượng corticoid đọng ở hầu họng và thanh quản giúp giảm đáng kể tỷ lệ nấm Candida và khàn tiếng.",
+      "Đúng lợi ích của buồng đệm: cho phép thuốc bốc hơi dung môi tạo hạt mịn hơn và dễ hít sâu mà không cần phối hợp bấm – hít quá gấp.",
+      "Buồng đệm (spacer) làm giảm vận tốc luồng khí phun từ bình xịt định liều (MDI), giữ lại các hạt kích thước lớn trong thành buồng nên giảm rõ rệt lắng đọng thuốc ở hầu họng (giảm nấm Candida miệng, khàn tiếng) và tăng tỷ lệ hạt mịn đi sâu xuống đường thở dưới. Tuy nhiên, buồng đệm không làm thay đổi cơ chế dược lý chậm của ICS nên ICS vẫn không dùng để cắt cơn hen cấp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, corticosteroid đường hít"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng",
+    "question": "Các bệnh lý sau cần thận trọng hoặc tránh dùng theophyllin vì làm nặng bệnh, TRỪ:",
+    "options": [
+      "Loét dạ dày – tá tràng tiến triển",
+      "Động kinh khó kiểm soát cơn giật",
+      "Rối loạn nhịp tim nhanh kịch phát",
+      "Viêm mũi dị ứng mạn tính theo mùa"
+    ],
+    "correct": 3,
+    "explanation": "Theophyllin làm tăng tiết dịch vị (HCl và pepsin) nên làm nặng vết loét dạ dày – tá tràng; đối kháng thụ thể adenosin trung ương gây hạ ngưỡng co giật làm nặng bệnh động kinh; và kích thích tim (tăng cAMP, tăng catecholamin) gây nặng thêm các rối loạn nhịp nhanh. Ngược lại, viêm mũi dị ứng mạn tính không phải tình trạng chống chỉ định hay bị nặng lên bởi theophyllin.",
+    "distractorExplanations": [
+      "Theophyllin kích thích trực tiếp tế bào thành tiết acid dịch vị và pepsin, đồng thời gây buồn nôn, làm nặng loét dạ dày – tá tràng tiến triển.",
+      "Theophyllin kích thích mạnh thần kinh trung ương qua đối kháng adenosin, làm hạ ngưỡng co giật và dễ khởi phát cơn động kinh nặng.",
+      "Theophyllin làm tăng nhịp tim và tính kích thích cơ tim nên cần tránh ở bệnh nhân có rối loạn nhịp nhanh kịch phát.",
+      "Theophyllin làm tăng tiết dịch vị (HCl và pepsin) nên làm nặng vết loét dạ dày – tá tràng; đối kháng thụ thể adenosin trung ương gây hạ ngưỡng co giật làm nặng bệnh động kinh; và kích thích tim (tăng cAMP, tăng catecholamin) gây nặng thêm các rối loạn nhịp nhanh. Ngược lại, viêm mũi dị ứng mạn tính không phải tình trạng chống chỉ định hay bị nặng lên bởi theophyllin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, nhóm methylxanthin"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng cao",
+    "question": "Phát biểu SAI khi so sánh phác đồ điều trị duy trì hen phế quản và COPD:",
+    "options": [
+      "ICS là nền tảng bắt buộc trong hen dai dẳng",
+      "LAMA là thuốc giãn phế quản nền tảng của COPD",
+      "Dùng LABA đơn trị liệu được phép trong cả hen",
+      "ICS dùng kéo dài trong COPD tăng nguy cơ viêm phổi"
+    ],
+    "correct": 2,
+    "explanation": "Trong COPD, thuốc giãn phế quản tác dụng kéo dài (LAMA hoặc LABA) là nền tảng số 1 và được phép dùng đơn trị liệu. Trái lại, trong hen phế quản, cảnh báo hộp đen SMART tuyệt đối CẤM dùng LABA đơn trị liệu vì làm giảm nhạy cảm thụ thể β₂, che lấp tình trạng viêm mạn tính đường thở và làm tăng vọt nguy cơ tử vong do cơn hen kịch phát; LABA trong hen luôn phải đi kèm ICS.",
+    "distractorExplanations": [
+      "Đúng nguyên tắc điều trị hen: phản ứng viêm mạn tính đường thở là bản chất của hen nên ICS là thuốc kiểm soát nền tảng bắt buộc.",
+      "Đúng nguyên tắc điều trị COPD: LAMA (tiotropium, umeclidinium) giúp giãn phế quản bền bỉ trên 24 giờ và giảm đợt cấp COPD hiệu quả nhất.",
+      "Trong COPD, thuốc giãn phế quản tác dụng kéo dài (LAMA hoặc LABA) là nền tảng số 1 và được phép dùng đơn trị liệu. Trái lại, trong hen phế quản, cảnh báo hộp đen SMART tuyệt đối CẤM dùng LABA đơn trị liệu vì làm giảm nhạy cảm thụ thể β₂, che lấp tình trạng viêm mạn tính đường thở và làm tăng vọt nguy cơ tử vong do cơn hen kịch phát; LABA trong hen luôn phải đi kèm ICS.",
+      "Đúng lưu ý lâm sàng COPD: ICS không dùng đại trà trong COPD vì làm tăng nguy cơ viêm phổi; chỉ phối hợp khi có nhiều đợt cấp và tăng bạch cầu ái toan."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, nguyên tắc điều trị hen và COPD"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng",
+    "question": "BN hen dị ứng nặng vừa tiêm dưới da omalizumab, cần lưu lại cơ sở y tế theo dõi tai biến:",
+    "options": [
+      "Phản ứng phản vệ nguy hiểm tính mạng",
+      "Hạ đường huyết cấp kèm vã mồ hôi",
+      "Tăng nhãn áp cấp do giãn đồng tử",
+      "Cơn co giật kháng trị do độc TKTW"
+    ],
+    "correct": 0,
+    "explanation": "Omalizumab là kháng thể đơn dòng nhân bản hóa kháng IgE tự do, mang cảnh báo hộp đen về nguy cơ gây phản ứng phản vệ đe dọa tính mạng (co thắt phế quản, tụt huyết áp, phù mạch, mày đay). Phản vệ có thể xảy ra ngay liều đầu tiên hoặc cả sau nhiều tháng điều trị, nên bắt buộc tiêm tại cơ sở y tế có sẵn adrenalin và theo dõi sát bệnh nhân sau tiêm.",
+    "distractorExplanations": [
+      "Omalizumab là kháng thể đơn dòng nhân bản hóa kháng IgE tự do, mang cảnh báo hộp đen về nguy cơ gây phản ứng phản vệ đe dọa tính mạng (co thắt phế quản, tụt huyết áp, phù mạch, mày đay). Phản vệ có thể xảy ra ngay liều đầu tiên hoặc cả sau nhiều tháng điều trị, nên bắt buộc tiêm tại cơ sở y tế có sẵn adrenalin và theo dõi sát bệnh nhân sau tiêm.",
+      "Omalizumab không tác động lên chuyển hóa glucose hay tiết insulin nên không gây hạ đường huyết cấp tính.",
+      "Tăng nhãn áp cấp do giãn đồng tử là nguy cơ khi khí dung thuốc kháng muscarinic (ipratropium) để bay vào mắt bệnh nhân glôcôm góc đóng.",
+      "Cơn co giật kháng trị là biến chứng đặc trưng của ngộ độc nặng methylxanthin (theophyllin >30 µg/mL), không phải ADR của omalizumab."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, kháng thể đơn dòng trong hen nặng"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng",
+    "question": "BN hen phế quản phải xịt salbutamol cắt cơn hằng ngày (hết 2 bình/tháng), xử trí đúng:",
+    "options": [
+      "Bổ sung hoặc tăng liều ICS kiểm soát viêm",
+      "Đổi sang salmeterol đơn trị để kéo dài tác dụng",
+      "Tăng gấp đôi liều salbutamol mỗi lần xịt",
+      "Thêm codein buổi tối để giảm kích thích đường thở"
+    ],
+    "correct": 0,
+    "explanation": "Việc phải lạm dụng SABA hằng ngày (hết trên 1 bình/tháng) là dấu hiệu báo động tình trạng viêm đường thở đang mất kiểm soát nghiêm trọng, làm tăng nguy cơ cơn hen kịch phát tử vong. Xử trí chuẩn là kiểm tra lại kỹ thuật hít, mức độ tuân thủ và bổ sung ngay hoặc tăng bậc corticosteroid đường hít (ICS) để kiểm soát tận gốc phản ứng viêm nền.",
+    "distractorExplanations": [
+      "Việc phải lạm dụng SABA hằng ngày (hết trên 1 bình/tháng) là dấu hiệu báo động tình trạng viêm đường thở đang mất kiểm soát nghiêm trọng, làm tăng nguy cơ cơn hen kịch phát tử vong. Xử trí chuẩn là kiểm tra lại kỹ thuật hít, mức độ tuân thủ và bổ sung ngay hoặc tăng bậc corticosteroid đường hít (ICS) để kiểm soát tận gốc phản ứng viêm nền.",
+      "Tuyệt đối cấm dùng LABA (salmeterol) đơn trị trong hen vì không kiểm soát được viêm mạn và làm tăng nguy cơ tử vong do hen.",
+      "Tăng liều salbutamol chỉ che lấp tạm triệu chứng, gây quen thụ thể β₂, hạ kali máu, loạn nhịp mà không giải quyết được tình trạng viêm nặng lên.",
+      "Codein chống chỉ định trong hen vì ức chế phản xạ ho gây ứ đọng nút nhầy bít tắc phế quản và giải phóng histamin làm co thắt nặng hơn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, kiểm soát hen phế quản"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng cao",
+    "question": "BN đái tháo đường nhập viện cơn hen nặng, khí dung salbutamol liên tục cần theo dõi sát:",
+    "options": [
+      "Tăng kali máu và hạ đường huyết",
+      "Hạ kali máu và tăng đường huyết",
+      "Tăng calci máu và hạ natri máu",
+      "Hạ acid uric và tăng magnesi máu"
+    ],
+    "correct": 1,
+    "explanation": "Chủ vận β₂ liều cao hoặc khí dung liên tục gây hai rối loạn chuyển hóa quan trọng: (1) kích thích bơm Na⁺/K⁺-ATPase đẩy K⁺ vào trong tế bào gây hạ kali máu (tăng nguy cơ loạn nhịp tim), và (2) kích thích thụ thể β₂ tại gan làm tăng phân hủy glycogen gây tăng đường huyết. Ở bệnh nhân đái tháo đường, tăng đường huyết kết hợp stress cơn hen cấp có thể khởi phát nhiễm toan ceton nếu không theo dõi sát.",
+    "distractorExplanations": [
+      "Ngược hoàn toàn với tác dụng sinh hóa của chủ vận β₂: thuốc gây HẠ kali máu (đẩy K⁺ vào nội bào) và TĂNG đường huyết (phân giải glycogen gan).",
+      "Chủ vận β₂ liều cao hoặc khí dung liên tục gây hai rối loạn chuyển hóa quan trọng: (1) kích thích bơm Na⁺/K⁺-ATPase đẩy K⁺ vào trong tế bào gây hạ kali máu (tăng nguy cơ loạn nhịp tim), và (2) kích thích thụ thể β₂ tại gan làm tăng phân hủy glycogen gây tăng đường huyết. Ở bệnh nhân đái tháo đường, tăng đường huyết kết hợp stress cơn hen cấp có thể khởi phát nhiễm toan ceton nếu không theo dõi sát.",
+      "Tăng calci máu và hạ natri máu là rối loạn điện giải thường gặp của thuốc lợi tiểu thiazid, không phải đặc trưng của khí dung salbutamol.",
+      "Salbutamol không gây hạ acid uric hay tăng magnesi máu; trái lại, khí dung liều cao còn có xu hướng làm giảm nhẹ magnesi máu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc giãn phế quản chủ vận β₂"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng cao",
+    "question": "BN ngộ độc nặng theophyllin (45 µg/mL), biện pháp uống giúp tăng thải trừ thuốc hữu hiệu:",
+    "options": [
+      "Than hoạt tính nhắc lại nhiều liều",
+      "N-Acetylcystein đường uống liều cao",
+      "Natri bicarbonat kiềm hóa nước tiểu",
+      "Vitamin K₁ đối kháng chuyển hóa gan"
+    ],
+    "correct": 0,
+    "explanation": "Trong ngộ độc theophyllin (kể cả khi ngộ độc qua đường tiêm tĩnh mạch), dùng than hoạt tính nhắc lại nhiều liều (multiple-dose activated charcoal) là biện pháp kinh điển rất hiệu quả nhờ cơ chế thẩm tách ruột (gastrointestinal dialysis): than hoạt hấp phụ liên tục lượng theophyllin khuếch tán từ mao mạch máu vào lòng ruột, giúp cắt chu trình tái hấp thu và rút ngắn mạnh thời gian bán thải.",
+    "distractorExplanations": [
+      "Trong ngộ độc theophyllin (kể cả khi ngộ độc qua đường tiêm tĩnh mạch), dùng than hoạt tính nhắc lại nhiều liều (multiple-dose activated charcoal) là biện pháp kinh điển rất hiệu quả nhờ cơ chế thẩm tách ruột (gastrointestinal dialysis): than hoạt hấp phụ liên tục lượng theophyllin khuếch tán từ mao mạch máu vào lòng ruột, giúp cắt chu trình tái hấp thu và rút ngắn mạnh thời gian bán thải.",
+      "N-Acetylcystein là thuốc giải độc đặc hiệu cho ngộ độc paracetamol nhờ tái tạo glutathion gan, không giải độc được theophyllin.",
+      "Kiềm hóa nước tiểu bằng natri bicarbonat giúp tăng thải các thuốc acid yếu thải qua thận (salicylat, phenobarbital), không hiệu quả với theophyllin.",
+      "Vitamin K₁ là thuốc giải độc đặc hiệu cho quá liều thuốc chống đông kháng vitamin K (warfarin), không có vai trò trong ngộ độc methylxanthin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, ngộ độc và xử trí methylxanthin"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng cao",
+    "question": "BN có tiền sử lên cơn hen nặng khi uống aspirin cần thuốc hạ sốt, ưu tiên chọn:",
+    "options": [
+      "Ibuprofen",
+      "Paracetamol",
+      "Naproxen",
+      "Diclofenac"
+    ],
+    "correct": 1,
+    "explanation": "Ở bệnh nhân hen nhạy cảm với aspirin, mọi NSAID ức chế mạnh enzym COX-1 đều gây phản ứng chéo gần như chắc chắn: chặn COX-1 làm chuyển dòng acid arachidonic sang con đường 5-lipoxygenase tạo ồ ạt leukotriene gây co thắt phế quản dữ dội. Paracetamol ở liều điều trị thông thường hầu như không ức chế COX-1 ngoại biên nên là lựa chọn hạ sốt – giảm đau an toàn hàng đầu trong nhóm thuốc này.",
+    "distractorExplanations": [
+      "Ibuprofen là NSAID ức chế không chọn lọc COX-1/COX-2, có tỷ lệ phản ứng chéo rất cao làm khởi phát cơn hen kịch phát ở người mẫn cảm aspirin.",
+      "Ở bệnh nhân hen nhạy cảm với aspirin, mọi NSAID ức chế mạnh enzym COX-1 đều gây phản ứng chéo gần như chắc chắn: chặn COX-1 làm chuyển dòng acid arachidonic sang con đường 5-lipoxygenase tạo ồ ạt leukotriene gây co thắt phế quản dữ dội. Paracetamol ở liều điều trị thông thường hầu như không ức chế COX-1 ngoại biên nên là lựa chọn hạ sốt – giảm đau an toàn hàng đầu trong nhóm thuốc này.",
+      "Naproxen ức chế mạnh COX-1 tương tự aspirin, làm tăng tổng hợp leukotriene và chống chỉ định cho bệnh nhân hen nhạy cảm aspirin.",
+      "Diclofenac là NSAID ức chế cả COX-1 và COX-2, dễ gây phản ứng chéo khởi phát cơn co thắt phế quản nguy hiểm ở đối tượng này."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, hen nhạy cảm aspirin"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng",
+    "question": "BN nam cao tuổi phì đại tuyến tiền liệt dùng tiotropium kéo dài cần theo dõi dấu hiệu:",
+    "options": [
+      "Tiêu chảy và vã mồ hôi",
+      "Bí tiểu và khô miệng",
+      "Nhịp tim chậm và hạ HA",
+      "Nấm miệng và khàn tiếng"
+    ],
+    "correct": 1,
+    "explanation": "Tiotropium là thuốc kháng muscarinic tác dụng kéo dài (LAMA); dù cấu trúc amoni bậc bốn hạn chế hấp thu toàn thân nhưng thuốc vẫn gây tác dụng phụ thường gặp nhất là khô miệng (10–16% bệnh nhân). Ở nam giới cao tuổi có sẵn phì đại lành tính tuyến tiền liệt hoặc tắc nghẽn cổ bàng quang, tác dụng đối kháng thụ thể M₃ cơ chóp bàng quang có thể làm nặng tình trạng khó tiểu hoặc gây bí tiểu cấp.",
+    "distractorExplanations": [
+      "Tiêu chảy và vã mồ hôi là biểu hiện cường phó giao cảm (cholinergic), trái ngược hoàn toàn với tác dụng kháng muscarinic của tiotropium.",
+      "Tiotropium là thuốc kháng muscarinic tác dụng kéo dài (LAMA); dù cấu trúc amoni bậc bốn hạn chế hấp thu toàn thân nhưng thuốc vẫn gây tác dụng phụ thường gặp nhất là khô miệng (10–16% bệnh nhân). Ở nam giới cao tuổi có sẵn phì đại lành tính tuyến tiền liệt hoặc tắc nghẽn cổ bàng quang, tác dụng đối kháng thụ thể M₃ cơ chóp bàng quang có thể làm nặng tình trạng khó tiểu hoặc gây bí tiểu cấp.",
+      "Kháng muscarinic có xu hướng làm tăng nhẹ nhịp tim nếu hấp thu toàn thân, không gây nhịp tim chậm hay tụt huyết áp.",
+      "Nấm Candida hầu họng và khàn tiếng là tác dụng không mong muốn tại chỗ đặc trưng của corticoid dạng hít (ICS), không phải của tiotropium."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc kháng cholinergic"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Thông hiểu",
+    "question": "Thuốc kháng muscarinic (ipratropium, tiotropium) làm giãn cơ trơn phế quản nhờ chặn con đường:",
+    "options": [
+      "Thụ thể β₂ – protein Gs – tăng cAMP nội bào",
+      "Thụ thể CysLT₁ – ức chế enzym 5-lipoxygenase",
+      "Thụ thể M₃ – protein Gq – tăng IP₃ và Ca²⁺",
+      "Thụ thể adenosin A₁ – ức chế enzym PDE-4"
+    ],
+    "correct": 2,
+    "explanation": "Bình thường, acetylcholin do dây thần kinh phế vị (dây X) giải phóng sẽ gắn vào thụ thể muscarinic M₃ ghép cặp protein Gq trên cơ trơn khí phế quản → hoạt hóa phospholipase C → tăng IP₃ và huy động Ca²⁺ nội bào gây co thắt cơ trơn và tăng tiết dịch nhầy. Ipratropium và tiotropium đối kháng cạnh tranh tại thụ thể M₃, cắt đứt chuỗi tín hiệu Gq – IP₃ – Ca²⁺ này để làm giãn phế quản.",
+    "distractorExplanations": [
+      "Thụ thể β₂ – protein Gs – tăng cAMP nội bào là con đường được HOẠT HÓA bởi các thuốc chủ vận β₂ (salbutamol, formoterol), không bị kháng muscarinic chặn.",
+      "Thụ thể CysLT₁ là đích đối kháng của montelukast/zafirlukast, còn 5-lipoxygenase là đích ức chế của zileuton; không liên quan kháng cholinergic.",
+      "Bình thường, acetylcholin do dây thần kinh phế vị (dây X) giải phóng sẽ gắn vào thụ thể muscarinic M₃ ghép cặp protein Gq trên cơ trơn khí phế quản → hoạt hóa phospholipase C → tăng IP₃ và huy động Ca²⁺ nội bào gây co thắt cơ trơn và tăng tiết dịch nhầy. Ipratropium và tiotropium đối kháng cạnh tranh tại thụ thể M₃, cắt đứt chuỗi tín hiệu Gq – IP₃ – Ca²⁺ này để làm giãn phế quản.",
+      "Đối kháng thụ thể adenosin là cơ chế của methylxanthin (theophyllin), còn ức chế chọn lọc PDE-4 là cơ chế của roflumilast."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc kháng cholinergic"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Thông hiểu",
+    "question": "Khi dùng bình xịt định liều (MDI) đúng kỹ thuật, tỷ lệ liều thuốc thực sự vào đến phổi khoảng:",
+    "options": [
+      "50–60%",
+      "70–80%",
+      "10–20%",
+      "90–95%"
+    ],
+    "correct": 2,
+    "explanation": "Ngay cả khi bệnh nhân thực hiện đúng kỹ thuật hít với bình xịt định liều (MDI), chỉ khoảng 10–20% tổng liều thuốc thực sự lắng đọng tại đường hô hấp dưới (phổi); phần lớn còn lại (80–90%) đọng tại vùng miệng – hầu họng và bị nuốt vào đường tiêu hóa. Đây là lý do bắt buộc phải súc miệng nhổ bỏ nước sau xịt ICS, ưu tiên dùng buồng đệm và chọn ICS có chuyển hóa lần đầu qua gan cao.",
+    "distractorExplanations": [
+      "Tỷ lệ 50–60% cao hơn rất nhiều so với sinh khả dụng tại phổi thực tế của bình xịt định liều chuẩn (kể cả khi dùng đúng kỹ thuật).",
+      "Không có bình xịt định liều thông thường nào đưa được tới 70–80% liều vào phổi vì phần lớn hạt thuốc đọng tại hầu họng do quán tính luồng phun.",
+      "Ngay cả khi bệnh nhân thực hiện đúng kỹ thuật hít với bình xịt định liều (MDI), chỉ khoảng 10–20% tổng liều thuốc thực sự lắng đọng tại đường hô hấp dưới (phổi); phần lớn còn lại (80–90%) đọng tại vùng miệng – hầu họng và bị nuốt vào đường tiêu hóa. Đây là lý do bắt buộc phải súc miệng nhổ bỏ nước sau xịt ICS, ưu tiên dùng buồng đệm và chọn ICS có chuyển hóa lần đầu qua gan cao.",
+      "Tỷ lệ 80–90% thực chất là phần thuốc bị lắng đọng tại vùng hầu họng rồi nuốt xuống đường tiêu hóa, không phải phần đi vào phổi."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, dược động học đường hít"
+  }
+]

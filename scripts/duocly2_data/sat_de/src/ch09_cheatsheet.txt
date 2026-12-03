@@ -1,0 +1,53 @@
+id="dl2-body-dl2_ch9" style="display: ${dl2OpenAccordions['dl2_ch9'] ? 'block' : 'none'};">
+ 💊 Dược Lý Học Trọng Tâm: Bài 9
+ 1. Hệ Thống Thụ Thể Histamin & Cơ Chế Kháng H1
+ 🧬 4 Phân Lớp Thụ Thể Histamin
+ - Thụ thể H₁: Phân bố ở cơ trơn phế quản, mạch máu, tế bào nội mô và thần kinh trung ương. Hoạt hóa qua protein Gq &rarr; co thắt phế quản, giãn tiểu động mạch (tụt huyết áp), tăng tính thấm thành mạch (phù nề, mề đay) và kích thích ngọn dây thần kinh cảm giác gây ngứa.
+ - Thụ thể H₂: Phân bố chủ yếu ở tế bào viền niêm mạc dạ dày (kích thích tiết acid HCl qua Gs/cAMP) và cơ tim (tăng nhịp tim).
+ - Thụ thể H₃: Thần kinh trung ương (tự thụ thể tiền synap điều hòa ức chế giải phóng histamin và các chất dẫn truyền thần kinh khác).
+ - Thụ thể H₄: Bạch cầu ái toan, tế bào mast, tủy xương (điều hòa hóa ứng động bạch cầu và viêm miễn dịch).
+ - Bản chất phân tử của Thuốc Kháng H₁: Về mặt dược lý học, hầu hết các thuốc kháng H₁ không phải là chất đối kháng cạnh tranh câm, mà là Chất chủ vận nghịch (Inverse Agonist) làm dịch chuyển cân bằng thụ thể H₁ từ trạng thái hoạt động về trạng thái bất hoạt bền vững.
+ 2. Phân Loại Hóa Học & So Sánh 2 Thế Hệ
+ 🔬 6 Nhóm Hóa Học Của Thế Hệ 1 vs Thế Hệ 2 Mới
+ - Thế hệ 1 (Qua hàng rào máu não rất tốt &bull; An thần mạnh &bull; Kháng Cholinergic):
+&bull; Dẫn chất Ethanolamin: Diphenhydramin, Dimenhydrinat (chống say tàu xe, an thần gây ngủ mạnh, kháng muscarinic rõ rệt).
+&bull; Dẫn chất Alkylamin: Clorpheniramin, Dexclorpheniramin (ít an thần hơn ethanolamin, phổ biến trong viên cảm cúm).
+&bull; Dẫn chất Phenothiazin: Promethazin (chẹn mạnh cả thụ thể &alpha;₁ giao cảm gây tụt HA tư thế; an thần và chống nôn rất mạnh).
+&bull; Dẫn chất Piperazin: Hydroxyzin (an thần giải lo âu), Cyclizin (chống say tàu xe).
+&bull; Dẫn chất Piperidin: Cyproheptadin (kháng thụ thể Serotonin 5-HT₂ &rarr; kích thích trung tâm thèm ăn ở vùng dưới đồi, dùng cho trẻ biếng ăn suy dinh dưỡng).
+ - Thế hệ 2 (Ít hoặc không qua hàng rào máu não &bull; Không an thần &bull; T1/2 dài):
+&bull; Cetirizin & Levocetirizin: Dẫn xuất acid carboxyl của Hydroxyzin, phân cực mạnh, tác dụng chống ngứa và mề đay rất mạnh.
+&bull; Loratadin & Desloratadin: Desloratadin là chất chuyển hóa có hoạt tính của Loratadin, không gây an thần, tác dụng kéo dài 24 giờ.
+&bull; Fexofenadin: Chất chuyển hóa có hoạt tính của Terfenadin. Không bị chuyển hóa qua CYP450, không qua hàng rào máu não, không gây độc tim xoắn đỉnh.
+&bull; Bilastin: Thuốc kháng H₁ thế hệ 2 mới nhất. Hầu như 95% đào thải dưới dạng nguyên vẹn qua phân và nước tiểu, hoàn toàn không tương tác với hệ enzym CYP450 ở gan, cực kỳ an toàn cho người suy gan.
+&bull; Rupatadin: Tác dụng kép: vừa kháng chọn lọc thụ thể H₁, vừa đối kháng mạnh thụ thể của yếu tố hoạt hóa tiểu cầu (PAF - Platelet Activating Factor).
+ Tiêu chí so sánh
+ Kháng H₁ Thế Hệ 1
+ Kháng H₁ Thế Hệ 2
+ | Tính thân dầu & Qua hàng rào máu não
+ | Thân dầu rất cao, dễ dàng vượt qua hàng rào máu não
+ | Phân cực cao, là cơ chất của bơm tống P-glycoprotein &rarr; không qua não
+ | Tác dụng ức chế TKTW (An thần)
+ | Rất mạnh (gây buồn ngủ, gà gật, giảm tập trung lái xe)
+ | Hầu như không gây an thần ở liều điều trị
+ | Tác dụng kháng Muscarinic (Kháng Cholinergic)
+ | Rất mạnh: Khô miệng, nhìn mờ, giãn đồng tử, bí tiểu, táo bón
+ | Hầu như không có tác dụng kháng cholinergic
+ | Tác dụng chống say tàu xe & Chống nôn
+ | Rất tốt (ức chế thụ thể H₁ và M tại tiền đình và trung tâm nôn)
+ | Hoàn toàn không có tác dụng chống say tàu xe
+ | Thời gian bán thải & Liều dùng
+ | Ngắn (4 - 6 giờ), phải uống 3 - 4 lần/ngày
+ | Kéo dài (12 - 24 giờ), chỉ cần uống 1 lần duy nhất mỗi ngày
+ 🎯 ĐIỂM CHÚ Ý ĐẶC BIỆT & BẪY THI BÀI 9:
+ - Quy tắc sống còn trong Sốc Phản Vệ (Anaphylaxis): Thuốc kháng Histamin H₁ và Corticosteroid KHÔNG CÓ TÁC DỤNG CẤP CỨU CẮT CƠN SỐC PHẢN VỆ. Thuốc cấp cứu đầu tay bắt buộc tiêm bắp ngay lập tức là ADRENALIN (Epinephrine) (nhờ kích thích &alpha;₁ co mạch nâng HA, &beta;₁ tăng co bóp tim, &beta;₂ giãn phế quản cấp cứu). Kháng H₁ chỉ là thuốc hỗ trợ thứ yếu giảm triệu chứng mẩn ngứa da.
+ - Thảm họa tim mạch Xoắn đỉnh của Terfenadin & Astemizol: Hai thuốc kháng H₁ thế hệ 2 này bị chuyển hóa bởi enzym CYP3A4. Khi dùng chung với chất ức chế CYP3A4 (Ketoconazol, Itraconazol, Erythromycin, Clarithromycin), nồng độ thuốc mẹ tăng vọt ức chế kênh Kali hERG (I_Kr) ở cơ tim &rarr; kéo dài khoảng QT gây cơn nhịp nhanh thất Xoắn đỉnh (Torsades de Pointes) và đột tử, do đó đã bị rút phép lưu hành toàn cầu. Thay thế bằng Fexofenadin an toàn tuyệt đối trên tim.
+ - Chống chỉ định kháng H₁ thế hệ 1: Glaucom góc đóng (do làm giãn đồng tử tăng nhãn áp), u phì đại lành tính tuyến tiền liệt (do bí tiểu cấp), tài xế lái xe và người vận hành máy móc nguy hiểm (do ngủ gật).
+ ${dl2LearnedLessons['dl2_ch9'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 9: Thuốc Kháng Histamin H1
+ ${dl2LearnedLessons['dl2_ch10'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch10'] ? 'Đã học' : 'Chưa học'}
+ 🔥 2 Tiết • 4 Câu
+ Bài 10: Thuốc Hạ Lipid Máu (Statin, Fibrat, Ezetimibe, Resin, PCSK9)
+ ▼
+ <div class="chapter-accordion-body"

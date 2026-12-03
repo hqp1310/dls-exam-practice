@@ -1,0 +1,38 @@
+id="dl2-body-dl2_ch6" style="display: ${dl2OpenAccordions['dl2_ch6'] ? 'block' : 'none'};">
+ 💊 Dược Lý Học Trọng Tâm: Bài 6
+ 1. Sinh Lý Bệnh Tiết Acid & Đích Sinh Học Tế Bào Viền
+ 🔬 Bơm Proton H⁺/K⁺-ATPase & 3 Con Đường Kích Thích
+ - Bơm Proton H⁺/K⁺-ATPase: Là enzym vận chuyển tích cực nằm tại màng vi quản tiết của tế bào viền niêm mạc dạ dày. Đây là chặng cuối cùng và duy nhất bài tiết ion H⁺ vào lòng dạ dày để tạo acid clohydric (HCl) đổi lấy ion K⁺.
+ - 3 thụ thể kích thích tiết acid trên tế bào viền:
+&bull; Thụ thể Histamin H₂: Gắn Histamin do tế bào ECL tiết ra &rarr; hoạt hóa Protein Gs &rarr; kích hoạt Adenylate Cyclase làm tăng cAMP nội bào.
+&bull; Thụ thể Gastrin CCK₂: Gắn Gastrin do tế bào G vùng hang vị tiết ra &rarr; hoạt hóa Protein Gq &rarr; tăng nồng độ Ca²⁺ tự do nội bào.
+&bull; Thụ thể Muscarinic M₃: Kích thích bởi dây thần kinh X phóng thích Acetylcholin &rarr; hoạt hóa Protein Gq &rarr; tăng nồng độ Ca²⁺ nội bào.
+ - Cân bằng tấn công - bảo vệ: Yếu tố tấn công (HCl, Pepsin, H. pylori, NSAIDs, rượu, stress) vượt trội yếu tố bảo vệ (chất nhầy mucin, bicacbonat, tưới máu niêm mạc, prostaglandin E₂/I₂).
+ 2. Thuốc Ức Chế Bơm Proton (PPI) & Kháng H2
+ 💊 Dược Động Học Tinh Vi Của PPI
+ - Cơ chế tiền chất hoạt hóa tại chỗ: PPI (Omeprazol, Esomeprazol, Pantoprazol, Rabeprazol, Lansoprazol) là các base yếu tan trong lipid. Bắt buộc phải bào chế dưới dạng viên bao tan trong ruột để không bị acid dịch vị phá hủy sớm. Thuốc được hấp thu tại ruột non vào tuần hoàn, theo máu đến tế bào viền và khuếch tán vào các vi quản tiết có môi trường cực toan (pH < 2). Tại đây, PPI bị proton hóa thành chất trung gian Acid Sulfenic rồi chuyển thành Sulphenamid có hoạt tính. Sulphenamid tạo liên kết cộng hóa trị disulfid (-S-S-) không hồi phục với nhóm sulfhydryl của Cystein trên bơm H⁺/K⁺-ATPase &rarr; ức chế không hồi phục bơm proton.
+ - Thời điểm uống thuốc vàng: Bơm proton chỉ được huy động ra màng vi quản nhiều nhất sau khi có kích thích từ bữa ăn. Do đó, PPI phải được uống trước bữa ăn sáng từ 30 đến 60 phút khi bụng đói để thuốc đạt nồng độ đỉnh trong máu đúng lúc các bơm proton được huy động tối đa.
+ - Tác dụng phụ dùng PPI kéo dài:
+&bull; Tăng nguy cơ gãy xương: Giảm acid dạ dày kéo dài cản trở quá trình hòa tan và hấp thu calci vô cơ từ thức ăn &rarr; kích thích tuyến cận giáp tăng tiết PTH gây tiêu xương (đặc biệt gãy cổ xương đùi ở người già).
+&bull; Giảm hấp thu Vitamin B12 và Sắt: Acid cần để tách B12 khỏi protein và khử Fe³⁺ thành Fe²⁺.
+&bull; Nhiễm trùng tiêu hóa và hô hấp: Mất hàng rào acid bảo vệ tạo điều kiện cho vi khuẩn phát triển (viêm đại tràng giả mạc do Clostridium difficile, viêm phổi cộng đồng).
+&bull; Hiện tượng tăng tiết acid hồi ứng (Rebound hypersecretion): Ngừng thuốc đột ngột sau thời gian dài bị ợ nóng dữ dội do tăng nồng độ Gastrin máu bù trừ gây phì đại tế bào viền.
+ - Thuốc kháng thụ thể H₂ (Cimetidin, Famotidin, Ranitidin): Ức chế cạnh tranh chọn lọc tại thụ thể H₂ tế bào viền. Hiệu quả ức chế acid kém hơn PPI (chỉ ức chế 60-70% acid 24h, chủ yếu ức chế tiết acid ban đêm). Xảy ra hiện tượng dung nạp nhanh (Tachyphylaxis) sau 7-14 ngày dùng. Cimetidin ức chế mạnh CYP450 và kháng androgen gây vú to ở nam giới.
+ 3. Thuốc Bảo Vệ Niêm Mạc Dạ Dày & Antacid
+ 🛡️ Sucralfat, Bismuth, Misoprostol & Antacid
+ - Sucralfat: Phức hợp của nhôm hydroxyd và sucrose octasulfat. Trong môi trường acid dạ dày (pH < 4), phân tử bị polymer hóa tạo thành một lớp gel dính có điện tích âm, gắn chọn lọc vào các protein mang điện tích dương tại đáy ổ loét, tạo hàng rào cơ học ngăn acid và pepsin tấn công; đồng thời kích thích tiết PG và dịch nhầy. Lưu ý: Cần môi trường acid để hoạt hóa, nên uống cách xa Antacid hoặc PPI ít nhất 2 giờ.
+ - Bismuth subsalicylat / Bismuth subcitrat: Bao phủ ổ loét, kích thích tiết prostaglandin và có tác dụng diệt khuẩn trực tiếp chống lại vi khuẩn Helicobacter pylori. Làm phân và lưỡi có màu đen nhánh vô hại (do tạo muối Bismuth sulfid).
+ - Misoprostol: Chất tương tự Prostaglandin E₁ tổng hợp. Gắn thụ thể EP₃ trên tế bào viền ức chế tiết acid, đồng thời kích thích tế bào biểu mô tiết chất nhầy và bicacbonat. Chỉ định chuyên biệt: Dự phòng và điều trị loét dạ dày do thuốc chống viêm không steroid (NSAIDs). Tác dụng phụ: Tiêu chảy nhiều, đau quặn bụng, co bóp tử cung gây sảy thai.
+ - Antacid (Thuốc kháng acid): Trung hòa acid dịch vị có sẵn, nâng pH dạ dày lên > 3.5. Nhôm hydroxyd gây táo bón và giảm phosphat máu; Magnesi hydroxyd gây tiêu chảy thẩm thấu. Phối hợp cả hai (Maalox) để triệt tiêu tác dụng phụ trên nhu động ruột. Natri bicarbonat hấp thu toàn thân gây kiềm hóa máu chuyển hóa và hội chứng kiềm - sữa.
+ 🎯 ĐIỂM CHÚ Ý ĐẶC BIỆT & BẪY THI BÀI 6:
+ - Tương tác Omeprazol và Clopidogrel: Clopidogrel là tiền chất cần enzym CYP2C19 ở gan hoạt hóa. Omeprazol ức chế mạnh CYP2C19 làm giảm tạo chất chuyển hóa có hoạt tính của Clopidogrel &rarr; tăng nguy cơ huyết khối tắc stent mạch vành và nhồi máu cơ tim tái phát. Khi cần dùng kèm PPI cho bệnh nhân uống Clopidogrel, lựa chọn ưu tiên là Pantoprazol (chuyển hóa qua con đường khác, ít ức chế CYP2C19 nhất).
+ - Chống chỉ định tuyệt đối của Misoprostol: Cấm dùng cho phụ nữ có thai vì thuốc kích thích co bóp tử cung mạnh gây sảy thai hoặc dị tật thai nhi (hội chứng Moebius).
+ - Quy tắc làm Test hơi thở Ure (UBT) chẩn đoán H. pylori: Bệnh nhân bắt buộc phải ngừng PPI tối thiểu 2 tuần và ngừng kháng sinh / Bismuth tối thiểu 4 tuần trước khi làm test hơi thở hoặc xét nghiệm kháng nguyên phân, nếu không sẽ bị âm tính giả do thuốc ức chế tạm thời enzym urease của vi khuẩn.
+ ${dl2LearnedLessons['dl2_ch6'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 6: Thuốc Điều Trị Loét DDTT
+ ${dl2LearnedLessons['dl2_ch7'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch7'] ? 'Đã học' : 'Chưa học'}
+ 🔥 2 Tiết • 4 Câu
+ Bài 7: Thuốc Chống Giun Sán & Amip (Toàn bộ thuốc Trị Giun, Sán & Amip Chuẩn BYT)
+ ▼
+ <div class="chapter-accordion-body"

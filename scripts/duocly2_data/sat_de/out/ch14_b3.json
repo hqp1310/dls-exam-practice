@@ -1,0 +1,522 @@
+[
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Nhận biết",
+    "question": "Hệ vận chuyển nhập glucose vào tế bào thần kinh, thận và nhau thai là:",
+    "options": [
+      "GLUT 1",
+      "GLUT 2",
+      "GLUT 3",
+      "GLUT 5"
+    ],
+    "correct": 2,
+    "explanation": "Theo Bảng 16.3 giáo trình Dược lý 2 Bộ Y tế, cơ thể có 5 hệ vận chuyển glucose chính, trong đó GLUT 3 phân bố chủ yếu ở não, thận, nhau thai và một số mô khác với chức năng nhập glucose vào tế bào thần kinh và các mô này mà không phụ thuộc insulin. Nhờ ái lực cao với glucose, GLUT 3 phối hợp cùng GLUT 1 giúp duy trì cung cấp năng lượng ổn định cho mô thần kinh và thai nhi ngay cả khi đường huyết ở mức thấp.",
+    "distractorExplanations": [
+      "GLUT 1 phân bố ở tất cả các mô nhưng tập trung đặc biệt ở hồng cầu và não, đảm nhiệm vận chuyển glucose qua hàng rào máu não.",
+      "GLUT 2 có nhiều ở tế bào beta đảo tụy, gan, thận và ruột, giữ vai trò điều hòa giải phóng insulin và cân bằng glucose nội môi.",
+      "Theo Bảng 16.3 giáo trình Dược lý 2 Bộ Y tế, cơ thể có 5 hệ vận chuyển glucose chính, trong đó GLUT 3 phân bố chủ yếu ở não, thận, nhau thai và một số mô khác với chức năng nhập glucose vào tế bào thần kinh và các mô này mà không phụ thuộc insulin. Nhờ ái lực cao với glucose, GLUT 3 phối hợp cùng GLUT 1 giúp duy trì cung cấp năng lượng ổn định cho mô thần kinh và thai nhi ngay cả khi đường huyết ở mức thấp.",
+      "GLUT 5 phân bố ở ruột và thận với chức năng đặc hiệu là hấp thu đường fructose chứ không vận chuyển glucose vào tế bào thần kinh."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Insulin, Bảng 16.3 Các hệ vận chuyển glucose"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Nhận biết",
+    "question": "Hai hàm lượng chế phẩm insulin thường lưu hành tại Việt Nam hiện nay là:",
+    "options": [
+      "10 và 40 UI/mL",
+      "40 và 80 UI/mL",
+      "40 và 100 UI/mL",
+      "80 và 100 UI/mL"
+    ],
+    "correct": 2,
+    "explanation": "Theo mục Chế phẩm và liều dùng trong giáo trình Dược lý 2 Bộ Y tế, tuy ống tiêm insulin trên thế giới có nhiều nồng độ (5, 10, 40, 80 hoặc 100 UI/mL), tại Việt Nam thường lưu hành 2 hàm lượng chuẩn là 40 UI/mL (đóng lọ 10 mL dùng cho bơm tiêm chuyên dụng chia vạch 40) và 100 UI/mL (ống 3 mL dùng cho bút tiêm). Việc chọn đúng bơm tiêm tương ứng hàm lượng giúp tránh nhầm lẫn liều gấp 2,5 lần gây hạ đường huyết nguy kịch.",
+    "distractorExplanations": [
+      "10 UI/mL có nhắc trong các loại ống tiêm chung trên thế giới nhưng không phải cặp hàm lượng thường dùng phổ biến tại Việt Nam.",
+      "80 UI/mL là nồng độ cũ ít gặp hiện nay, không phải hai hàm lượng tiêu chuẩn dùng cho lọ bơm tiêm và ống bút tiêm ở Việt Nam.",
+      "Theo mục Chế phẩm và liều dùng trong giáo trình Dược lý 2 Bộ Y tế, tuy ống tiêm insulin trên thế giới có nhiều nồng độ (5, 10, 40, 80 hoặc 100 UI/mL), tại Việt Nam thường lưu hành 2 hàm lượng chuẩn là 40 UI/mL (đóng lọ 10 mL dùng cho bơm tiêm chuyên dụng chia vạch 40) và 100 UI/mL (ống 3 mL dùng cho bút tiêm). Việc chọn đúng bơm tiêm tương ứng hàm lượng giúp tránh nhầm lẫn liều gấp 2,5 lần gây hạ đường huyết nguy kịch.",
+      "80 UI/mL không nằm trong hai quy cách lưu hành thông dụng ở Việt Nam (đúng là lọ 40 UI/mL và ống bút tiêm 100 UI/mL)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Insulin, chế phẩm và liều dùng"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Nhận biết",
+    "question": "Liều insulin khởi đầu thông thường cho người lớn theo giáo trình Bộ Y tế:",
+    "options": [
+      "5–10 UI/24 giờ",
+      "10–15 UI/24 giờ",
+      "20–40 UI/24 giờ",
+      "50–80 UI/24 giờ"
+    ],
+    "correct": 2,
+    "explanation": "Liều insulin phụ thuộc rất lớn vào nhu cầu và mức độ thiếu hụt insulin của từng người bệnh, nhưng giáo trình Dược lý 2 Bộ Y tế nêu liều khởi đầu thông thường ở người lớn là 20–40 UI/24 giờ. Sau khi khởi trị, thầy thuốc theo dõi đường huyết và tăng dần khoảng 2 UI/ngày cho tới khi đạt nồng độ glucose máu mong muốn (WHO khuyến cáo glucose máu tĩnh mạch toàn phần khi đói 3,3–5,6 mmol/L).",
+    "distractorExplanations": [
+      "5–10 UI/24 giờ thấp hơn mức liều khởi đầu chuẩn được giáo trình Bộ Y tế nêu cho người lớn (20–40 UI/24 giờ).",
+      "10–15 UI/24 giờ chưa đạt ngưỡng khoảng liều khởi đầu thông thường cho người lớn theo giáo trình Bộ Y tế.",
+      "Liều insulin phụ thuộc rất lớn vào nhu cầu và mức độ thiếu hụt insulin của từng người bệnh, nhưng giáo trình Dược lý 2 Bộ Y tế nêu liều khởi đầu thông thường ở người lớn là 20–40 UI/24 giờ. Sau khi khởi trị, thầy thuốc theo dõi đường huyết và tăng dần khoảng 2 UI/ngày cho tới khi đạt nồng độ glucose máu mong muốn (WHO khuyến cáo glucose máu tĩnh mạch toàn phần khi đói 3,3–5,6 mmol/L).",
+      "50–80 UI/24 giờ là mức liều khởi đầu quá cao, dễ đẩy bệnh nhân vào cơn hạ glucose huyết nguy hiểm ngay những ngày đầu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Insulin, chế phẩm và liều dùng"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Nhận biết",
+    "question": "Nhóm thuốc hạ glucose máu gồm các hoạt chất gliclazid, glipizid và glyburid là:",
+    "options": [
+      "Sulfonylure thế hệ I",
+      "Sulfonylure thế hệ II",
+      "Dẫn xuất biguanid",
+      "Dẫn xuất meglitinid"
+    ],
+    "correct": 1,
+    "explanation": "Theo phân loại trong giáo trình Dược lý 2 Bộ Y tế, nhóm dẫn xuất sulfonylure được chia thành hai thế hệ: thế hệ I gồm tolbutamid, chlorpropamid, tolazamid, acetohexamid (dùng liều hàng trăm mg đến vài gam/ngày); thế hệ II gồm glyburid (glibenclamid), glipizid và gliclazid có ái lực cao và tác dụng hạ đường huyết mạnh hơn hẳn thế hệ I nên chỉ cần liều hàng miligam.",
+    "distractorExplanations": [
+      "Sulfonylure thế hệ I gồm tolbutamid, chlorpropamid, tolazamid và acetohexamid, tác dụng yếu hơn và liều dùng tính bằng hàng trăm mg.",
+      "Theo phân loại trong giáo trình Dược lý 2 Bộ Y tế, nhóm dẫn xuất sulfonylure được chia thành hai thế hệ: thế hệ I gồm tolbutamid, chlorpropamid, tolazamid, acetohexamid (dùng liều hàng trăm mg đến vài gam/ngày); thế hệ II gồm glyburid (glibenclamid), glipizid và gliclazid có ái lực cao và tác dụng hạ đường huyết mạnh hơn hẳn thế hệ I nên chỉ cần liều hàng miligam.",
+      "Dẫn xuất biguanid gồm metformin (Glucophage) và buformin (Insoral), không chứa các hoạt chất có tiếp đầu ngữ gli- của sulfonylure.",
+      "Dẫn xuất meglitinid gồm repaglinid và nateglinid, là nhóm kích thích tiết insulin tác dụng cực nhanh – ngắn khác cấu trúc sulfonylure."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm sulfonylure"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Nhận biết",
+    "question": "Thuốc hạ đường huyết nhóm ức chế kênh SGLT2 có biệt dược Jardiance là:",
+    "options": [
+      "Dapagliflozin",
+      "Empagliflozin",
+      "Pioglitazon",
+      "Semaglutid"
+    ],
+    "correct": 1,
+    "explanation": "Empagliflozin (biệt dược Jardiance) thuộc nhóm thuốc ức chế kênh đồng vận chuyển Na+–glucose 2 (SGLT2) tại ống lượn gần. Thuốc ngăn tái hấp thu glucose và natri giúp đào thải ~70–80 g glucose/ngày qua nước tiểu, đồng thời nổi bật với khả năng bảo vệ tim mạch (giảm tử vong tim mạch, giảm nhập viện do suy tim phân suất tống máu giảm và bảo tồn) và làm chậm tiến triển bệnh thận mạn.",
+    "distractorExplanations": [
+      "Dapagliflozin cũng thuộc nhóm ức chế kênh SGLT2 nhưng có biệt dược là Forxiga, không phải Jardiance.",
+      "Empagliflozin (biệt dược Jardiance) thuộc nhóm thuốc ức chế kênh đồng vận chuyển Na+–glucose 2 (SGLT2) tại ống lượn gần. Thuốc ngăn tái hấp thu glucose và natri giúp đào thải ~70–80 g glucose/ngày qua nước tiểu, đồng thời nổi bật với khả năng bảo vệ tim mạch (giảm tử vong tim mạch, giảm nhập viện do suy tim phân suất tống máu giảm và bảo tồn) và làm chậm tiến triển bệnh thận mạn.",
+      "Pioglitazon thuộc nhóm thiazolidindion (đồng vận PPAR-gamma) với biệt dược Actos, hoàn toàn khác nhóm ức chế SGLT2.",
+      "Semaglutid là thuốc đồng vận thụ thể GLP-1 có biệt dược Ozempic, không phải hoạt chất của biệt dược Jardiance."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm ức chế SGLT2 & Tóm tắt trọng tâm"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Thông hiểu",
+    "question": "Chế phẩm insulin tác dụng kéo dài tới 42 giờ và không có đỉnh nhọn là:",
+    "options": [
+      "Insulin degludec",
+      "Insulin isophan",
+      "Insulin aspart",
+      "Insulin hòa tan"
+    ],
+    "correct": 0,
+    "explanation": "Insulin degludec (cùng glargine, detemir thuộc nhóm insulin nền tác dụng kéo dài) tạo phức đa hexamer phóng thích chậm và ổn định từ mô dưới da, giúp duy trì đường cong nồng độ phẳng, không có đỉnh nhọn và thời gian tác dụng kéo dài tới 42 giờ. Nhờ ít dao động nồng độ giữa các ngày và không tạo đỉnh, degludec kiểm soát tốt đường huyết nền và giảm đáng kể nguy cơ hạ đường huyết ban đêm.",
+    "distractorExplanations": [
+      "Insulin degludec (cùng glargine, detemir thuộc nhóm insulin nền tác dụng kéo dài) tạo phức đa hexamer phóng thích chậm và ổn định từ mô dưới da, giúp duy trì đường cong nồng độ phẳng, không có đỉnh nhọn và thời gian tác dụng kéo dài tới 42 giờ. Nhờ ít dao động nồng độ giữa các ngày và không tạo đỉnh, degludec kiểm soát tốt đường huyết nền và giảm đáng kể nguy cơ hạ đường huyết ban đêm.",
+      "Insulin isophan (NPH) là hỗn dịch đục tác dụng bán chậm (trung bình), có đỉnh tác dụng rõ sau 4–8 giờ và chỉ kéo dài 12–28 giờ.",
+      "Insulin aspart thuộc nhóm tác dụng cực nhanh, khởi phát sau 10–20 phút, có đỉnh nhọn lúc 1–2 giờ và hết tác dụng sau 3–5 giờ.",
+      "Insulin hòa tan (Regular) thuộc nhóm tác dụng ngắn, đạt đỉnh 1–4 giờ và kéo dài 5–8 giờ, chuyên tiêm trước ăn 30 phút hoặc truyền tĩnh mạch."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Insulin & Tóm tắt trọng tâm"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Thông hiểu",
+    "question": "Sau khi đóng kênh K+-ATP trên tế bào beta tụy, sulfonylure gây tiết insulin trực tiếp nhờ:",
+    "options": [
+      "Hoạt hóa men AMPK nội bào",
+      "Khử cực màng, mở kênh Ca2+",
+      "Tăng giải phóng hormon GLP-1",
+      "Gắn thụ thể nhân PPAR-gamma"
+    ],
+    "correct": 1,
+    "explanation": "Khi sulfonylure (hay meglitinid) gắn thụ thể SUR1 làm đóng kênh kali nhạy cảm ATP (K+-ATP), dòng ion K+ bị ứ lại bên trong khiến điện thế màng tế bào beta tụy bị khử cực. Sự khử cực màng làm mở các kênh Ca2+ nhạy cảm điện thế, đưa dòng Ca2+ từ ngoài ồ ạt vào bào tương để kích hoạt quá trình xuất bào các hạt dự trữ insulin. Do cơ chế không phụ thuộc nồng độ glucose máu nên thuốc dễ gây hạ đường huyết.",
+    "distractorExplanations": [
+      "Hoạt hóa enzym AMPK tại gan nhằm ức chế tân tạo glucose là cơ chế phân tử của metformin (biguanid), không phải chuỗi tín hiệu tiết insulin của sulfonylure.",
+      "Khi sulfonylure (hay meglitinid) gắn thụ thể SUR1 làm đóng kênh kali nhạy cảm ATP (K+-ATP), dòng ion K+ bị ứ lại bên trong khiến điện thế màng tế bào beta tụy bị khử cực. Sự khử cực màng làm mở các kênh Ca2+ nhạy cảm điện thế, đưa dòng Ca2+ từ ngoài ồ ạt vào bào tương để kích hoạt quá trình xuất bào các hạt dự trữ insulin. Do cơ chế không phụ thuộc nồng độ glucose máu nên thuốc dễ gây hạ đường huyết.",
+      "Làm tăng nồng độ GLP-1 nội sinh tại tuần hoàn là cơ chế của thuốc ức chế DPP-4 (gliptin), giúp tiết insulin theo kiểu phụ thuộc glucose.",
+      "Gắn vào thụ thể nhân PPAR-gamma làm tăng phiên mã gen nhạy cảm insulin ở mô mỡ và cơ là cơ chế của nhóm thiazolidindion."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm sulfonylure & Tóm tắt trọng tâm"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Thông hiểu",
+    "question": "Các chỉ định sau đều đúng với insulin theo giáo trình Bộ Y tế, TRỪ:",
+    "options": [
+      "Đái tháo đường typ I",
+      "Gây cơn sốc trị tâm thần",
+      "Trẻ suy dinh dưỡng nôn nhiều",
+      "Chẩn đoán chứng tăng glycogen"
+    ],
+    "correct": 3,
+    "explanation": "Giáo trình Dược lý 2 Bộ Y tế liệt kê 4 chỉ định của insulin: ĐTĐ typ I, ĐTĐ typ II khi các thuốc uống không còn hiệu quả, trẻ em gầy yếu suy dinh dưỡng nôn nhiều rối loạn chuyển hóa đường (truyền glucose kết hợp insulin) và gây cơn sốc insulin điều trị bệnh tâm thần. Trong khi đó, nghiệm pháp chẩn đoán chứng tăng glycogen (dựa vào khả năng hoạt hóa phosphorylase phân giải glycogen gan) là chỉ định của GLUCAGON.",
+    "distractorExplanations": [
+      "Đái tháo đường typ I (phụ thuộc insulin) là chỉ định bắt buộc hàng đầu của insulin do tụy không còn khả năng bài tiết hormon này.",
+      "Gây cơn sốc insulin (tạo cơn hạ glucose huyết đột ngột và mạnh) để điều trị một số bệnh tâm thần là chỉ định được ghi rõ trong giáo trình.",
+      "Trẻ em gầy yếu, kém ăn, suy dinh dưỡng, nôn nhiều và rối loạn chuyển hóa đường là chỉ định kinh điển truyền glucose kết hợp insulin theo giáo trình.",
+      "Giáo trình Dược lý 2 Bộ Y tế liệt kê 4 chỉ định của insulin: ĐTĐ typ I, ĐTĐ typ II khi các thuốc uống không còn hiệu quả, trẻ em gầy yếu suy dinh dưỡng nôn nhiều rối loạn chuyển hóa đường (truyền glucose kết hợp insulin) và gây cơn sốc insulin điều trị bệnh tâm thần. Trong khi đó, nghiệm pháp chẩn đoán chứng tăng glycogen (dựa vào khả năng hoạt hóa phosphorylase phân giải glycogen gan) là chỉ định của GLUCAGON."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Insulin & Glucagon, chỉ định"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Thông hiểu",
+    "question": "Nhóm thuốc điều trị ĐTĐ typ 2 giúp tăng nhạy cảm insulin nhưng dễ gây thiếu máu nhẹ và tổn thương gan:",
+    "options": [
+      "Thiazolidindion",
+      "Ức chế DPP-4",
+      "Ức chế SGLT2",
+      "Dẫn xuất biguanid"
+    ],
+    "correct": 0,
+    "explanation": "Theo mục 4.2.4 giáo trình Bộ Y tế, các thiazolidindion (pioglitazon, rosiglitazon, troglitazon) làm giảm kháng insulin tại mô cơ, mỡ, chuyển hóa qua hệ CYP450 gan và có tác dụng không mong muốn đặc trưng là gây thiếu máu nhẹ (một phần do pha loãng máu vì giữ nước) cùng tổn thương gan (từ tăng men gan tới suy gan không hồi phục ở troglitazon). Do đó cần theo dõi chức năng gan trước và trong quá trình điều trị.",
+    "distractorExplanations": [
+      "Theo mục 4.2.4 giáo trình Bộ Y tế, các thiazolidindion (pioglitazon, rosiglitazon, troglitazon) làm giảm kháng insulin tại mô cơ, mỡ, chuyển hóa qua hệ CYP450 gan và có tác dụng không mong muốn đặc trưng là gây thiếu máu nhẹ (một phần do pha loãng máu vì giữ nước) cùng tổn thương gan (từ tăng men gan tới suy gan không hồi phục ở troglitazon). Do đó cần theo dõi chức năng gan trước và trong quá trình điều trị.",
+      "Nhóm ức chế DPP-4 không làm tăng nhạy cảm insulin trực tiếp qua PPAR-gamma; ADR đáng chú ý là viêm tụy cấp, đau khớp nặng và suy tim (saxagliptin).",
+      "Nhóm ức chế SGLT2 tác dụng tại ống lượn gần gây lợi niệu thẩm thấu (có xu hướng cô đặc máu nhẹ chứ không gây thiếu máu) và nhiễm nấm sinh dục.",
+      "Dẫn xuất biguanid (metformin, buformin) chủ yếu gây rối loạn tiêu hóa, vị kim loại ở miệng và nguy cơ nhiễm toan acid lactic khi dùng sai chống chỉ định."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các thiazolidindion"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Thông hiểu",
+    "question": "Các đặc điểm sau đều đúng với nhóm đồng vận thụ thể GLP-1, TRỪ:",
+    "options": [
+      "Giảm tiết glucagon phụ thuộc glucose",
+      "Tăng cảm giác no ở trung ương",
+      "Làm chậm tốc độ vơi dạ dày",
+      "Gây tăng cân mạnh khi đơn trị"
+    ],
+    "correct": 3,
+    "explanation": "Các thuốc đồng vận thụ thể GLP-1 (liraglutid, dulaglutid, semaglutid) kích hoạt trực tiếp thụ thể GLP-1 gây tăng tiết insulin và giảm tiết glucagon phụ thuộc glucose, làm chậm rỗng dạ dày và tác động lên thần kinh trung ương tạo cảm giác no. Nhờ hai tác động làm chậm vơi dạ dày và chán ăn trung ương, nhóm này giúp GIẢM CÂN mạnh mẽ chứ không gây tăng cân (khác hẳn sulfonylure hay insulin).",
+    "distractorExplanations": [
+      "Đồng vận thụ thể GLP-1 vừa kích thích tiết insulin vừa ức chế bài tiết glucagon theo cơ chế phụ thuộc nồng độ glucose máu.",
+      "Thuốc tác động lên các trung tâm kiểm soát ăn uống ở thần kinh trung ương để tạo cảm giác no sớm và giảm lượng thức ăn nạp vào.",
+      "Làm chậm làm rỗng (vơi) dạ dày giúp giảm đỉnh tăng đường huyết sau bữa ăn và góp phần tạo cảm giác đầy bụng giảm cân (dù dễ gây buồn nôn).",
+      "Các thuốc đồng vận thụ thể GLP-1 (liraglutid, dulaglutid, semaglutid) kích hoạt trực tiếp thụ thể GLP-1 gây tăng tiết insulin và giảm tiết glucagon phụ thuộc glucose, làm chậm rỗng dạ dày và tác động lên thần kinh trung ương tạo cảm giác no. Nhờ hai tác động làm chậm vơi dạ dày và chán ăn trung ương, nhóm này giúp GIẢM CÂN mạnh mẽ chứ không gây tăng cân (khác hẳn sulfonylure hay insulin)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đồng vận thụ thể GLP-1"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Thông hiểu",
+    "question": "Các cơ chế hạ glucose máu sau đều thuộc về nhóm biguanid, TRỪ:",
+    "options": [
+      "Ức chế hấp thu glucose ở ruột",
+      "Kích thích phân hủy glucose tế bào",
+      "Ức chế tái tạo glucose tại gan",
+      "Kích thích tế bào beta tiết insulin"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình Bộ Y tế, dẫn xuất biguanid (metformin, buformin) hạ glucose máu thông qua ức chế hấp thu glucose tại ruột, tăng nhập glucose vào tế bào ngoại vi, kích thích phân hủy glucose và hoạt hóa AMPK ức chế tái tạo glucose ở gan. Biguanid hoàn toàn KHÔNG kích thích tế bào beta đảo tụy bài tiết insulin nên dùng đơn độc không gây hạ đường huyết và không gây kiệt quệ tế bào beta.",
+    "distractorExplanations": [
+      "Giảm hấp thu glucose qua niêm mạc ruột non là một trong các cơ chế góp phần hạ đường huyết của dẫn xuất biguanid theo giáo trình.",
+      "Biguanid kích thích phân hủy (đường phân) và tăng nhập glucose vào tế bào cơ, mỡ để tăng tiêu thụ glucose ngoại vi.",
+      "Ức chế tân tạo (tái tạo) glucose tại gan thông qua kích hoạt enzym AMPK là cơ chế phân tử chủ chốt của metformin.",
+      "Theo giáo trình Bộ Y tế, dẫn xuất biguanid (metformin, buformin) hạ glucose máu thông qua ức chế hấp thu glucose tại ruột, tăng nhập glucose vào tế bào ngoại vi, kích thích phân hủy glucose và hoạt hóa AMPK ức chế tái tạo glucose ở gan. Biguanid hoàn toàn KHÔNG kích thích tế bào beta đảo tụy bài tiết insulin nên dùng đơn độc không gây hạ đường huyết và không gây kiệt quệ tế bào beta."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Dẫn xuất biguanid, tác dụng và cơ chế"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Thông hiểu",
+    "question": "Tác dụng không mong muốn đặc trưng của nhóm thuốc ức chế enzym DPP-4 bên cạnh viêm tụy cấp là:",
+    "options": [
+      "Đau khớp nặng",
+      "Vị kim loại ở miệng",
+      "Hoại tử đáy chậu",
+      "Teo mô mỡ chỗ tiêm"
+    ],
+    "correct": 0,
+    "explanation": "Bên cạnh nguy cơ viêm tụy cấp (cần ngừng thuốc ngay nếu đau bụng dữ dội lan ra sau lưng) và cảnh báo tăng nhập viện suy tim riêng với saxagliptin, nhóm thuốc ức chế enzym DPP-4 (sitagliptin, vildagliptin, saxagliptin, linagliptin) còn có tác dụng không mong muốn đặc trưng là đau khớp nặng, đôi khi gây tàn phế nhưng thường hồi phục sau khi ngừng thuốc.",
+    "distractorExplanations": [
+      "Bên cạnh nguy cơ viêm tụy cấp (cần ngừng thuốc ngay nếu đau bụng dữ dội lan ra sau lưng) và cảnh báo tăng nhập viện suy tim riêng với saxagliptin, nhóm thuốc ức chế enzym DPP-4 (sitagliptin, vildagliptin, saxagliptin, linagliptin) còn có tác dụng không mong muốn đặc trưng là đau khớp nặng, đôi khi gây tàn phế nhưng thường hồi phục sau khi ngừng thuốc.",
+      "Miệng có vị kim loại, đắng miệng và chán ăn là tác dụng không mong muốn tiêu hóa kinh điển của dẫn xuất biguanid (metformin).",
+      "Viêm mô hoại tử vùng đáy chậu (Fournier gangrene) là biến chứng hiếm nhưng rất nặng của nhóm thuốc ức chế SGLT2 do tăng đường niệu.",
+      "Teo mô mỡ hoặc phì đại mô mỡ tại vị trí tiêm là biến chứng tại chỗ do tiêm dưới da insulin lặp đi lặp lại tại một vùng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc ức chế DPP-4 & Tóm tắt trọng tâm"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Thông hiểu",
+    "question": "Các nhận định sau về acarbose đều đúng theo giáo trình, TRỪ:",
+    "options": [
+      "Ít hấp thu qua đường tiêu hóa",
+      "Duy trì 50–100 mg × 3 lần/ngày",
+      "Giúp tăng hấp thu sắt tại ruột non",
+      "Chống chỉ định khi đang nhiễm toan"
+    ],
+    "correct": 2,
+    "explanation": "Theo mục 4.2.3 giáo trình Dược lý 2 Bộ Y tế, acarbose (Glucobay) là tetrasaccharid ít hấp thu tại đường tiêu hóa, dùng duy trì 50–100 mg × 3 lần/24h ngay đầu bữa ăn và chống chỉ định trong các tình trạng viêm loét ruột, suy gan, mang thai, cho con bú, hạ đường máu và nhiễm toan. Điểm tương tác đáng chú ý là acarbose LÀM CẢN TRỞ (chứ không làm tăng) hấp thu sắt qua đường tiêu hóa.",
+    "distractorExplanations": [
+      "Acarbose có cấu trúc tetrasaccharid phân cực nên rất ít hấp thu vào máu, chủ yếu phát huy tác dụng tại chỗ trên diềm bàn chải ruột non.",
+      "Sau giai đoạn khởi đầu 25 mg/24h và tăng liều dần mỗi 4–8 tuần, liều duy trì chuẩn của acarbose là 50–100 mg × 3 lần/ngày.",
+      "Theo mục 4.2.3 giáo trình Dược lý 2 Bộ Y tế, acarbose (Glucobay) là tetrasaccharid ít hấp thu tại đường tiêu hóa, dùng duy trì 50–100 mg × 3 lần/24h ngay đầu bữa ăn và chống chỉ định trong các tình trạng viêm loét ruột, suy gan, mang thai, cho con bú, hạ đường máu và nhiễm toan. Điểm tương tác đáng chú ý là acarbose LÀM CẢN TRỞ (chứ không làm tăng) hấp thu sắt qua đường tiêu hóa.",
+      "Nhiễm toan và hạ đường máu đều nằm trong danh mục chống chỉ định của acarbose theo giáo trình Dược lý 2 Bộ Y tế."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc ức chế alpha-glucosidase (Acarbose)"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Vận dụng",
+    "question": "Thuốc ức chế DPP-4 thải trừ 95% qua mật – phân, dùng liều 5 mg không cần chỉnh ở mọi mức độ suy thận:",
+    "options": [
+      "Sitagliptin",
+      "Vildagliptin",
+      "Saxagliptin",
+      "Linagliptin"
+    ],
+    "correct": 3,
+    "explanation": "Trong nhóm ức chế enzym DPP-4, hầu hết các hoạt chất đều thải trừ chủ yếu qua thận nên bắt buộc giảm liều khi eGFR suy giảm. Duy nhất linagliptin thải trừ tới 95% qua hệ gan – mật và phân (chỉ ~5% qua thận), nhờ đó giữ được nồng độ ổn định và cho phép dùng một mức liều cố định 5 mg/ngày mà không cần hiệu chỉnh liều theo eGFR ở bất kỳ giai đoạn bệnh thận mạn nào.",
+    "distractorExplanations": [
+      "Sitagliptin thải trừ phần lớn ở dạng nguyên vẹn qua thận (~80%), bắt buộc phải giảm liều từ 100 mg xuống 50 mg hoặc 25 mg/ngày khi suy thận.",
+      "Vildagliptin thải trừ đáng kể qua thận nên phải giảm liều khi suy thận trung bình – nặng và chống chỉ định nếu tăng men gan.",
+      "Saxagliptin chuyển hóa ở gan và thải trừ qua thận nên cần giảm liều khi eGFR giảm, đồng thời thận trọng vì làm tăng nhập viện do suy tim.",
+      "Trong nhóm ức chế enzym DPP-4, hầu hết các hoạt chất đều thải trừ chủ yếu qua thận nên bắt buộc giảm liều khi eGFR suy giảm. Duy nhất linagliptin thải trừ tới 95% qua hệ gan – mật và phân (chỉ ~5% qua thận), nhờ đó giữ được nồng độ ổn định và cho phép dùng một mức liều cố định 5 mg/ngày mà không cần hiệu chỉnh liều theo eGFR ở bất kỳ giai đoạn bệnh thận mạn nào."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc ức chế DPP-4 & Bảng vàng lâm sàng"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Vận dụng",
+    "question": "BN ĐTĐ typ 2 mới được kê acarbose nhưng ăn nhiều bánh kẹo đường mía vẫn bị đau bụng, tiêu chảy do:",
+    "options": [
+      "Tăng tiết acid dịch vị làm loét ruột",
+      "Carbohydrat chưa hấp thu lên men ở đại tràng",
+      "Kích thích receptor M3 tăng co bóp ruột",
+      "Ức chế tái hấp thu muối mật tại hồi tràng"
+    ],
+    "correct": 1,
+    "explanation": "Acarbose ức chế cạnh tranh enzym alpha-glucosidase tại diềm bàn chải ruột non, ngăn phân giải đường mía (sucrose – disaccharid) và tinh bột thành đường đơn. Khi người bệnh ăn nhiều thực phẩm chứa đường mía, lượng carbohydrat không được hấp thu trôi xuống đại tràng bị vi khuẩn đường ruột lên men sinh nhiều hơi và acid hữu cơ thẩm thấu, gây đầy chướng, đau bụng và tiêu chảy. Vì vậy bệnh nhân dùng acarbose cần hạn chế đường mía.",
+    "distractorExplanations": [
+      "Acarbose không kích thích tăng tiết acid dịch vị dạ dày gây loét ruột; cơ chế gây đau bụng tiêu chảy là tác dụng thẩm thấu và lên men đường tại đại tràng.",
+      "Acarbose ức chế cạnh tranh enzym alpha-glucosidase tại diềm bàn chải ruột non, ngăn phân giải đường mía (sucrose – disaccharid) và tinh bột thành đường đơn. Khi người bệnh ăn nhiều thực phẩm chứa đường mía, lượng carbohydrat không được hấp thu trôi xuống đại tràng bị vi khuẩn đường ruột lên men sinh nhiều hơi và acid hữu cơ thẩm thấu, gây đầy chướng, đau bụng và tiêu chảy. Vì vậy bệnh nhân dùng acarbose cần hạn chế đường mía.",
+      "Acarbose là tetrasaccharid không hấp thu, không có tác dụng cường phó giao cảm kích thích receptor muscarinic M3.",
+      "Acarbose không ức chế tái hấp thu muối mật tại hồi tràng; tiêu chảy do muối mật là cơ chế khác hoàn toàn với lên men carbohydrat."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc ức chế alpha-glucosidase, tác dụng không mong muốn"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Vận dụng",
+    "question": "BN ĐTĐ typ 2 béo phì có tiền sử gia đình ung thư tuyến giáp thể tủy (MTC); thuốc nào CHỐNG CHỈ ĐỊNH tuyệt đối?",
+    "options": [
+      "Semaglutid",
+      "Empagliflozin",
+      "Sitagliptin",
+      "Metformin"
+    ],
+    "correct": 0,
+    "explanation": "Nhóm đồng vận thụ thể GLP-1 (liraglutid, dulaglutid, semaglutid) dù giúp giảm cân mạnh và giảm biến cố tim mạch ở người béo phì nhưng đều mang cảnh báo hộp đen (Black Box Warning) chống chỉ định tuyệt đối ở bệnh nhân có tiền sử bản thân hoặc gia đình mắc ung thư biểu mô tuyến giáp thể tủy (MTC) hoặc hội chứng đa u tuyến nội tiết typ 2 (MEN 2), do làm tăng nguy cơ u tế bào C tuyến giáp trên thực nghiệm.",
+    "distractorExplanations": [
+      "Nhóm đồng vận thụ thể GLP-1 (liraglutid, dulaglutid, semaglutid) dù giúp giảm cân mạnh và giảm biến cố tim mạch ở người béo phì nhưng đều mang cảnh báo hộp đen (Black Box Warning) chống chỉ định tuyệt đối ở bệnh nhân có tiền sử bản thân hoặc gia đình mắc ung thư biểu mô tuyến giáp thể tủy (MTC) hoặc hội chứng đa u tuyến nội tiết typ 2 (MEN 2), do làm tăng nguy cơ u tế bào C tuyến giáp trên thực nghiệm.",
+      "Empagliflozin (ức chế SGLT2) giúp giảm cân và bảo vệ tim – thận, không chống chỉ định ở người có tiền sử ung thư tuyến giáp thể tủy.",
+      "Sitagliptin (ức chế DPP-4) không mang cảnh báo hộp đen chống chỉ định tuyệt đối với ung thư tuyến giáp thể tủy hoặc hội chứng MEN 2 như đồng vận GLP-1.",
+      "Metformin là thuốc đầu tay an toàn ở BN ĐTĐ typ 2 béo phì và không chống chỉ định ở người có tiền sử gia đình ung thư giáp thể tủy."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đồng vận thụ thể GLP-1 & Tóm tắt trọng tâm"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Vận dụng",
+    "question": "BN ĐTĐ typ 2 ăn uống thất thường, hay bỏ bữa trưa; thuốc uống kích thích tiết insulin phù hợp nhờ uống ngay trước ăn:",
+    "options": [
+      "Nateglinid",
+      "Chlorpropamid",
+      "Glibenclamid",
+      "Pioglitazon"
+    ],
+    "correct": 0,
+    "explanation": "Nateglinid (cùng repaglinid thuộc nhóm meglitinid/glinid) đóng kênh K+-ATP với khởi phát cực nhanh và thời gian bán thải rất ngắn nên dùng ngay trước bữa ăn 15 phút để kiểm soát đường huyết sau ăn. Điểm ưu việt trên bệnh nhân ăn uống thất thường là nguyên tắc \"có bữa mới uống, bỏ bữa thì bỏ thuốc\", giúp tránh nguy cơ hạ đường huyết kéo dài giữa các bữa như sulfonylure tác dụng dài.",
+    "distractorExplanations": [
+      "Nateglinid (cùng repaglinid thuộc nhóm meglitinid/glinid) đóng kênh K+-ATP với khởi phát cực nhanh và thời gian bán thải rất ngắn nên dùng ngay trước bữa ăn 15 phút để kiểm soát đường huyết sau ăn. Điểm ưu việt trên bệnh nhân ăn uống thất thường là nguyên tắc \"có bữa mới uống, bỏ bữa thì bỏ thuốc\", giúp tránh nguy cơ hạ đường huyết kéo dài giữa các bữa như sulfonylure tác dụng dài.",
+      "Chlorpropamid là sulfonylure thế hệ I có t1/2 tới 36 giờ và tác dụng kéo dài 60 giờ, cực kỳ nguy hiểm gây hạ đường huyết nặng nếu người bệnh bỏ bữa.",
+      "Glibenclamid là sulfonylure thế hệ II tác dụng kéo dài 24 giờ và có chất chuyển hóa còn hoạt tính, rất dễ gây hạ đường huyết nếu ăn uống không đều.",
+      "Pioglitazon thuộc nhóm thiazolidindion làm tăng nhạy cảm insulin ở mô đích (không kích thích tiết insulin) và có tác dụng kéo dài nhiều tuần, không uống theo từng bữa ăn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm meglitinid & Tóm tắt trọng tâm"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Vận dụng",
+    "question": "BN ĐTĐ typ 2 đang dùng metformin cần ngừng hoặc tránh thuốc trong các tình huống sau, TRỪ:",
+    "options": [
+      "Trước tiêm thuốc cản quang iod",
+      "Nhiễm trùng nặng gây sốc giảm oxy",
+      "Suy thận có eGFR dưới 30 mL/phút",
+      "Rối loạn lipid máu mức độ nhẹ"
+    ],
+    "correct": 3,
+    "explanation": "Metformin ức chế tân tạo glucose từ lactat nên mọi yếu tố gây tích tụ lactat hoặc giảm thải trừ thuốc đều buộc phải ngừng thuốc: trước thủ thuật tiêm cản quang iod tĩnh mạch (và dùng lại sau 48 giờ khi chức năng thận ổn), suy thận nặng (eGFR < 30 mL/phút/1,73 m2), sốc giảm oxy mô, suy gan, suy tim, suy hô hấp, nghiện rượu. Ngược lại, biguanid còn giúp giảm lipid máu nên rối loạn lipid máu nhẹ không phải chống chỉ định.",
+    "distractorExplanations": [
+      "Thuốc cản quang iod có thể gây tổn thương thận cấp làm tích lũy metformin dẫn đến nhiễm toan acid lactic, nên bắt buộc tạm ngừng trước thủ thuật.",
+      "Nhiễm trùng nặng kèm sốc giảm oxy mô thúc đẩy chuyển hóa yếm khí sinh lượng lớn acid lactic, là chống chỉ định tuyệt đối của metformin.",
+      "Khi eGFR giảm dưới 30 mL/phút/1,73 m2, metformin không thải trừ được qua thận sẽ tích lũy gây nhiễm toan acid lactic tỷ lệ tử vong cao.",
+      "Metformin ức chế tân tạo glucose từ lactat nên mọi yếu tố gây tích tụ lactat hoặc giảm thải trừ thuốc đều buộc phải ngừng thuốc: trước thủ thuật tiêm cản quang iod tĩnh mạch (và dùng lại sau 48 giờ khi chức năng thận ổn), suy thận nặng (eGFR < 30 mL/phút/1,73 m2), sốc giảm oxy mô, suy gan, suy tim, suy hô hấp, nghiện rượu. Ngược lại, biguanid còn giúp giảm lipid máu nên rối loạn lipid máu nhẹ không phải chống chỉ định."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Dẫn xuất biguanid & Tóm tắt trọng tâm"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Vận dụng",
+    "question": "Phụ nữ sau mãn kinh bị ĐTĐ typ 2 kèm loãng xương nặng; nên tránh nhóm thuốc nào do tăng nguy cơ gãy xương?",
+    "options": [
+      "Ức chế DPP-4",
+      "Thiazolidindion",
+      "Dẫn xuất biguanid",
+      "Ức chế alpha-glucosidase"
+    ],
+    "correct": 1,
+    "explanation": "Các thuốc nhóm thiazolidindion (pioglitazon, rosiglitazon) hoạt hóa thụ thể nhân PPAR-gamma ở tủy xương làm biệt hóa tế bào gốc trung mô theo hướng tạo tế bào mỡ thay vì tạo cốt bào, đồng thời tăng hủy xương. Hệ quả lâm sàng rõ rệt là làm giảm mật độ khoáng xương và tăng nguy cơ gãy xương ngoại vi ở phụ nữ (đặc biệt phụ nữ sau mãn kinh), vì vậy cần tránh dùng ở bệnh nhân loãng xương nặng.",
+    "distractorExplanations": [
+      "Nhóm ức chế enzym DPP-4 có tính an toàn trung tính trên chuyển hóa xương, không làm tăng nguy cơ gãy xương ở phụ nữ mãn kinh.",
+      "Các thuốc nhóm thiazolidindion (pioglitazon, rosiglitazon) hoạt hóa thụ thể nhân PPAR-gamma ở tủy xương làm biệt hóa tế bào gốc trung mô theo hướng tạo tế bào mỡ thay vì tạo cốt bào, đồng thời tăng hủy xương. Hệ quả lâm sàng rõ rệt là làm giảm mật độ khoáng xương và tăng nguy cơ gãy xương ngoại vi ở phụ nữ (đặc biệt phụ nữ sau mãn kinh), vì vậy cần tránh dùng ở bệnh nhân loãng xương nặng.",
+      "Dẫn xuất biguanid (metformin) không gây mất xương hay tăng gãy xương ở phụ nữ mãn kinh; các chống chỉ định chính liên quan nguy cơ toan lactic.",
+      "Nhóm ức chế alpha-glucosidase (acarbose) chỉ tác dụng tại lòng ruột non và không ảnh hưởng xấu đến mật độ khoáng xương."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các thiazolidindion & Tóm tắt trọng tâm"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Vận dụng",
+    "question": "Thuốc hạ đường huyết đồng vận PPAR-gamma, biệt dược Avandia, liều dùng 2–8 mg/24 giờ là:",
+    "options": [
+      "Pioglitazon",
+      "Rosiglitazon",
+      "Troglitazon",
+      "Ciglitazon"
+    ],
+    "correct": 1,
+    "explanation": "Theo Bảng 16.5 giáo trình Dược lý 2 Bộ Y tế, rosiglitazon có biệt dược là Avandia với khoảng liều dùng hàng ngày 2–8 mg/24 giờ. Cùng với pioglitazon (Actos, 15–45 mg/24h), rosiglitazon ít gây độc cho gan hơn hẳn troglitazon (Rezulin, 200–600 mg/24h) và có thể thay thế sulfonylure hoặc insulin ở bệnh nhân ĐTĐ typ 2, nhưng vẫn phải cảnh giác giữ muối nước gây phù và suy tim.",
+    "distractorExplanations": [
+      "Pioglitazon có biệt dược là Actos và khoảng liều thường dùng theo Bảng 16.5 là 15–45 mg/24 giờ.",
+      "Theo Bảng 16.5 giáo trình Dược lý 2 Bộ Y tế, rosiglitazon có biệt dược là Avandia với khoảng liều dùng hàng ngày 2–8 mg/24 giờ. Cùng với pioglitazon (Actos, 15–45 mg/24h), rosiglitazon ít gây độc cho gan hơn hẳn troglitazon (Rezulin, 200–600 mg/24h) và có thể thay thế sulfonylure hoặc insulin ở bệnh nhân ĐTĐ typ 2, nhưng vẫn phải cảnh giác giữ muối nước gây phù và suy tim.",
+      "Troglitazon có biệt dược là Rezulin với liều 200–600 mg/24 giờ và nổi tiếng gây suy gan không hồi phục.",
+      "Ciglitazon chỉ là hoạt chất nguyên mẫu được liệt kê trong nhóm thiazolidindion, không có biệt dược Avandia hay liều 2–8 mg trong Bảng 16.5."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các thiazolidindion, Bảng 16.5"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Vận dụng",
+    "question": "Các tác dụng không mong muốn sau đều thuộc nhóm ức chế SGLT2, TRỪ:",
+    "options": [
+      "Nhiễm nấm đường sinh dục",
+      "Mất nước và tụt huyết áp",
+      "Hoại tử cân đáy chậu Fournier",
+      "Tăng cân rõ và phù ngoại vi"
+    ],
+    "correct": 3,
+    "explanation": "Nhóm ức chế SGLT2 (dapagliflozin, empagliflozin) tăng đào thải glucose và natri qua nước tiểu nên gây lợi niệu thẩm thấu: hệ quả là GIẢM CÂN và giảm huyết áp (thậm chí mất nước, tụt huyết áp nếu giảm thể tích), đồng thời đường niệu cao dễ gây nhiễm nấm sinh dục – tiết niệu và hiếm gặp hoại tử cân đáy chậu (Fournier gangrene). Ngược lại, tăng cân rõ và giữ nước gây phù ngoại vi là ADR kinh điển của thiazolidindion.",
+    "distractorExplanations": [
+      "Đào thải 70–80 g glucose mỗi ngày qua nước tiểu tạo môi trường thuận lợi cho nấm Candida phát triển, gây nhiễm nấm đường sinh dục rất phổ biến.",
+      "Ức chế tái hấp thu cả Na+ và glucose tại ống lượn gần gây lợi niệu thẩm thấu, dễ dẫn đến mất nước và tụt huyết áp ở người cao tuổi.",
+      "Viêm mô hoại tử vùng đáy chậu (Fournier gangrene) là biến chứng nhiễm khuẩn tối nguy hiểm nhưng hiếm gặp được cảnh báo với nhóm ức chế SGLT2.",
+      "Nhóm ức chế SGLT2 (dapagliflozin, empagliflozin) tăng đào thải glucose và natri qua nước tiểu nên gây lợi niệu thẩm thấu: hệ quả là GIẢM CÂN và giảm huyết áp (thậm chí mất nước, tụt huyết áp nếu giảm thể tích), đồng thời đường niệu cao dễ gây nhiễm nấm sinh dục – tiết niệu và hiếm gặp hoại tử cân đáy chậu (Fournier gangrene). Ngược lại, tăng cân rõ và giữ nước gây phù ngoại vi là ADR kinh điển của thiazolidindion."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm ức chế SGLT2 & Tóm tắt trọng tâm"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Vận dụng cao",
+    "question": "BN ĐTĐ typ 2 dùng empagliflozin nhập viện vì nôn, thở nhanh sâu, toan ceton dương tính nhưng glucose máu 195 mg/dL; đánh giá đúng:",
+    "options": [
+      "Loại trừ nhiễm toan ceton vì glucose dưới 250 mg/dL",
+      "Nhiễm toan ceton đường huyết bình thường do thuốc",
+      "Nhiễm toan acid lactic điển hình của gliflozin",
+      "Hạ đường huyết nặng kích hoạt giải phóng thể ceton"
+    ],
+    "correct": 1,
+    "explanation": "Đây là bệnh cảnh điển hình của nhiễm toan ceton với đường huyết bình thường hoặc tăng nhẹ (euglycemic DKA) do nhóm ức chế SGLT2 (empagliflozin, dapagliflozin). Thuốc tiếp tục thải glucose qua thận làm đường huyết không tăng cao (< 250 mg/dL, ở đây 195 mg/dL) trong khi thiếu hụt insulin tương đối và tăng glucagon vẫn kích hoạt sinh thể ceton mạnh. Nếu chỉ nhìn mức glucose mao mạch mà loại trừ DKA sẽ bỏ sót biến chứng chết người này.",
+    "distractorExplanations": [
+      "Sai lầm lâm sàng nguy hiểm nhất khi dùng ức chế SGLT2 là loại trừ toan ceton chỉ vì glucose máu dưới 250 mg/dL, bỏ qua euglycemic DKA.",
+      "Đây là bệnh cảnh điển hình của nhiễm toan ceton với đường huyết bình thường hoặc tăng nhẹ (euglycemic DKA) do nhóm ức chế SGLT2 (empagliflozin, dapagliflozin). Thuốc tiếp tục thải glucose qua thận làm đường huyết không tăng cao (< 250 mg/dL, ở đây 195 mg/dL) trong khi thiếu hụt insulin tương đối và tăng glucagon vẫn kích hoạt sinh thể ceton mạnh. Nếu chỉ nhìn mức glucose mao mạch mà loại trừ DKA sẽ bỏ sót biến chứng chết người này.",
+      "Bệnh nhân có xét nghiệm toan ceton dương tính (tăng thể ceton máu/niệu), đặc thù của SGLT2i là euDKA chứ không phải toan acid lactic của biguanid.",
+      "Mức glucose máu 195 mg/dL vẫn cao hơn bình thường, không phải tình trạng hạ đường huyết nặng (< 70 mg/dL)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm ức chế SGLT2 & Bảng vàng lâm sàng"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Vận dụng cao",
+    "question": "BN ĐTĐ typ 2 đang uống glibenclamid, giáo trình khuyên KHÔNG phối hợp thêm thuốc ức chế beta-adrenergic vì dễ gây:",
+    "options": [
+      "Nhịp tim nhanh, tăng huyết động và hạ đường huyết",
+      "Nhịp tim chậm, tụt huyết áp và tăng đường huyết",
+      "Chậm hấp thu glibenclamid và nhiễm toan lactic",
+      "Cảm ứng enzym gan làm mất hiệu lực glibenclamid"
+    ],
+    "correct": 0,
+    "explanation": "Theo mục tương tác thuốc nhóm sulfonylure trong giáo trình Dược lý 2 Bộ Y tế, đặc biệt KHÔNG phối hợp sulfonylure với các thuốc ức chế beta-adrenergic vì dễ gây nhịp tim nhanh, tăng huyết động và tăng tác dụng hạ glucose máu. Cơ chế do chẹn beta2 ức chế tân tạo/phân giải glycogen gan bù trừ làm hạ đường huyết sâu hơn, kích hoạt phản ứng giao cảm phóng thích catecholamin gây rối loạn huyết động và loạn nhịp tim.",
+    "distractorExplanations": [
+      "Theo mục tương tác thuốc nhóm sulfonylure trong giáo trình Dược lý 2 Bộ Y tế, đặc biệt KHÔNG phối hợp sulfonylure với các thuốc ức chế beta-adrenergic vì dễ gây nhịp tim nhanh, tăng huyết động và tăng tác dụng hạ glucose máu. Cơ chế do chẹn beta2 ức chế tân tạo/phân giải glycogen gan bù trừ làm hạ đường huyết sâu hơn, kích hoạt phản ứng giao cảm phóng thích catecholamin gây rối loạn huyết động và loạn nhịp tim.",
+      "Giáo trình nhấn mạnh phối hợp sulfonylure với chẹn beta-adrenergic gây tăng tác dụng hạ glucose máu chứ không gây tăng đường huyết, đồng thời cảnh báo nhịp tim nhanh và tăng huyết động.",
+      "Thuốc chẹn beta không cản trở hấp thu glibenclamid tại ruột và không gây nhiễm toan acid lactic (độc tính riêng của nhóm biguanid).",
+      "Thuốc chẹn beta-adrenergic không phải chất cảm ứng enzym CYP450 làm giảm tác dụng của glibenclamid (như rifampicin)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm sulfonylure, tương tác thuốc"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Vận dụng cao",
+    "question": "Ngưỡng mức lọc cầu thận (eGFR) bắt buộc chống chỉ định khởi đầu hoặc phải ngừng metformin do nguy cơ toan lactic:",
+    "options": [
+      "Dưới 60 mL/phút/1,73 m2",
+      "Dưới 45 mL/phút/1,73 m2",
+      "Dưới 30 mL/phút/1,73 m2",
+      "Dưới 15 mL/phút/1,73 m2"
+    ],
+    "correct": 2,
+    "explanation": "Metformin không chuyển hóa ở gan mà được bài xuất gần như hoàn toàn ở dạng nguyên vẹn qua thận. Khi mức lọc cầu thận giảm xuống dưới ngưỡng eGFR < 30 mL/phút/1,73 m2, độ thanh thải metformin sụt giảm nghiêm trọng làm thuốc tích lũy mạnh trong huyết tương, ức chế chuyển hóa lactat và gây nhiễm toan acid lactic với tỷ lệ tử vong rất cao (tới 50%), do đó chống chỉ định tuyệt đối khởi đầu hoặc bắt buộc ngừng thuốc.",
+    "distractorExplanations": [
+      "Ở mức eGFR 45–59 mL/phút/1,73 m2 (suy thận nhẹ – trung bình), metformin vẫn có thể tiếp tục sử dụng nếu theo dõi sát chức năng thận.",
+      "Ở mức eGFR 30–44 mL/phút/1,73 m2, cần thận trọng và giảm một nửa liều tối đa nhưng chưa đến ngưỡng chống chỉ định tuyệt đối hoàn toàn.",
+      "Metformin không chuyển hóa ở gan mà được bài xuất gần như hoàn toàn ở dạng nguyên vẹn qua thận. Khi mức lọc cầu thận giảm xuống dưới ngưỡng eGFR < 30 mL/phút/1,73 m2, độ thanh thải metformin sụt giảm nghiêm trọng làm thuốc tích lũy mạnh trong huyết tương, ức chế chuyển hóa lactat và gây nhiễm toan acid lactic với tỷ lệ tử vong rất cao (tới 50%), do đó chống chỉ định tuyệt đối khởi đầu hoặc bắt buộc ngừng thuốc.",
+      "Nếu đợi đến eGFR dưới 15 mL/phút/1,73 m2 mới ngừng metformin thì quá muộn vì nguy cơ tích lũy gây toan lactic đã tăng vọt ngay từ ngưỡng dưới 30."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Dẫn xuất biguanid & Tóm tắt trọng tâm"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Vận dụng cao",
+    "question": "BN động kinh đang ổn định với phenytoin, nay thêm glipizid trị ĐTĐ typ 2; tương tác nào cần theo dõi sát theo giáo trình?",
+    "options": [
+      "Tăng nồng độ phenytoin tự do gây độc tính",
+      "Giảm hấp thu glipizid do tạo phức tại ruột",
+      "Cảm ứng CYP450 làm mất tác dụng glipizid",
+      "Ức chế bài tiết ống thận gây toan lactic"
+    ],
+    "correct": 0,
+    "explanation": "Các dẫn xuất sulfonylure (như glipizid, tolbutamid) liên kết với protein huyết tương cực mạnh từ 90–99%. Theo mục tương tác thuốc trong giáo trình Bộ Y tế, sulfonylure cạnh tranh trực tiếp vị trí gắn protein huyết tương làm tăng nồng độ tự do và tác dụng của phenytoin (cũng như dicoumarol, salicylat, phenylbutazon, sulfamid). Vì phenytoin có khoảng điều trị hẹp, tăng dạng tự do dễ gây độc tính thần kinh (rung giật nhãn cầu, thất điều).",
+    "distractorExplanations": [
+      "Các dẫn xuất sulfonylure (như glipizid, tolbutamid) liên kết với protein huyết tương cực mạnh từ 90–99%. Theo mục tương tác thuốc trong giáo trình Bộ Y tế, sulfonylure cạnh tranh trực tiếp vị trí gắn protein huyết tương làm tăng nồng độ tự do và tác dụng của phenytoin (cũng như dicoumarol, salicylat, phenylbutazon, sulfamid). Vì phenytoin có khoảng điều trị hẹp, tăng dạng tự do dễ gây độc tính thần kinh (rung giật nhãn cầu, thất điều).",
+      "Glipizid hấp thu tốt qua đường tiêu hóa và tương tác với phenytoin xảy ra ở khâu gắn protein huyết tương chứ không tạo phức kém hấp thu tại ruột.",
+      "Glipizid không phải chất cảm ứng enzym gan CYP450 làm mất tác dụng của chính nó; ngược lại rifampicin mới gây cảm ứng làm giảm tác dụng sulfonylure.",
+      "Tương tác giữa glipizid và phenytoin không xảy ra qua cơ chế ức chế thải trừ ống thận hay gây nhiễm toan acid lactic."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm sulfonylure, tương tác thuốc"
+  },
+  {
+    "chapter": "Thuốc hạ glucose máu",
+    "level": "Vận dụng cao",
+    "question": "Các cặp thuốc – đặc điểm dược lý sau đều đúng, TRỪ:",
+    "options": [
+      "Dapagliflozin – thải 70–80 g glucose/ngày",
+      "Insulin hòa tan – tiêm tĩnh mạch cấp cứu",
+      "Glargine – kết tủa vi tinh thể ở pH 7,4",
+      "Vildagliptin – không chỉnh liều suy thận"
+    ],
+    "correct": 3,
+    "explanation": "Dapagliflozin ức chế SGLT2 giúp thải ~70–80 g glucose/ngày qua nước tiểu; insulin hòa tan (Regular) là dạng duy nhất tiêm/truyền tĩnh mạch cấp cứu toan ceton; glargine tạo vi tinh thể phóng thích chậm ở pH mô dưới da 7,4 nên duy trì đường cong phẳng 24 giờ. Riêng vildagliptin vẫn thải qua thận nên BẮT BUỘC chỉnh liều khi suy thận; trong nhóm ức chế DPP-4, duy nhất LINAGLIPTIN thải 95% qua mật – phân không cần chỉnh liều suy thận.",
+    "distractorExplanations": [
+      "Ức chế kênh SGLT2 ở ống lượn gần giúp dapagliflozin đào thải khoảng 70–80 g glucose cùng natri qua nước tiểu mỗi ngày.",
+      "Insulin hòa tan (insulin thường/Regular) ở dạng dung dịch trong không chứa kẽm hay protamin nên là loại duy nhất tiêm tĩnh mạch được khi cấp cứu.",
+      "Insulin glargine hòa tan ở pH acid nhẹ trong lọ, khi tiêm vào mô dưới da có pH sinh lý 7,4 sẽ kết tủa thành vi tinh thể giải phóng chậm suốt 24 giờ.",
+      "Dapagliflozin ức chế SGLT2 giúp thải ~70–80 g glucose/ngày qua nước tiểu; insulin hòa tan (Regular) là dạng duy nhất tiêm/truyền tĩnh mạch cấp cứu toan ceton; glargine tạo vi tinh thể phóng thích chậm ở pH mô dưới da 7,4 nên duy trì đường cong phẳng 24 giờ. Riêng vildagliptin vẫn thải qua thận nên BẮT BUỘC chỉnh liều khi suy thận; trong nhóm ức chế DPP-4, duy nhất LINAGLIPTIN thải 95% qua mật – phân không cần chỉnh liều suy thận."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ glucose máu & Tóm tắt trọng tâm"
+  }
+]

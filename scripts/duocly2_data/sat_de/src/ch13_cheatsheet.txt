@@ -1,0 +1,104 @@
+id="dl2-body-dl2_ch13" style="display: ${dl2OpenAccordions['dl2_ch13'] ? 'block' : 'none'};">
+ 🔬 1. TRỤC DƯỚI ĐỒI - TUYẾN YÊN - VỎ THƯỢNG THẬN & GLUCOCORTICOID
+ Dược chất
+ Hoạt lực Kháng viêm
+ Hoạt lực Giữ Na+/Nước
+ Thời gian bán thải sinh học
+ Liều tương đương (mg)
+ Đặc điểm lâm sàng then chốt
+ | Hydrocortison (Cortisol)
+ | 1
+ | 1 (chuẩn)
+ | Ngắn (8 - 12h)
+ | 20 mg
+ | Hormon tự nhiên vỏ thượng thận; dùng thay thế trong suy thượng thận cấp/mạn (Addison).
+ | Prednison / Prednisolon
+ | 4
+ | 0.8
+ | Trung bình (12 - 36h)
+ | 5 mg
+ | Prednison là tiền dược cần CYP2C19 gan chuyển thành Prednisolon hoạt tính; trị viêm toàn thân.
+ | Methylprednisolon
+ | 5
+ | 0.5
+ | Trung bình (12 - 36h)
+ | 4 mg
+ | Dạng muối natri succinat tiêm TM nhanh trong sốc phản vệ, cơn hen phế quản ác tính, phù não.
+ | Triamcinolon
+ | 5
+ | 0 (không giữ muối)
+ | Trung bình (12 - 36h)
+ | 4 mg
+ | Dạng acetonid tiêm nội khớp, thoa ngoài da điều trị sẹo lồi; không gây giữ muối nước.
+ | Dexamethason
+ | 30
+ | 0 (không giữ muối)
+ | Dài (36 - 72h)
+ | 0.75 mg
+ | Kháng viêm cực mạnh; ức chế trục HPA kéo dài; chống phù não, chống nôn do hóa trị ung thư.
+ | Betamethason
+ | 25 - 30
+ | 0
+ | Dài (36 - 72h)
+ | 0.60 - 0.75 mg
+ | Kích thích tế bào phế nang type II sản xuất surfactant làm trưởng thành phổi thai nhi dọa sinh non.
+ ⚠️ NGUYÊN TẮC VÀNG VỀ TRỤC HPA & RÚT THUỐC CORTICOID: Dùng liều dược lý toàn thân kéo dài > 2-3 tuần gây ức chế feedback âm tính lên CRH và ACTH, dẫn đến teo vỏ thượng thận. BẮT BUỘC giảm liều từng bước (tapering off) trước khi ngừng hẳn, tuyệt đối không ngừng đột ngột vì sẽ gây Suy thượng thận cấp tính đe dọa tính mạng (tụt huyết áp nặng, trụy mạch, hạ Na+, tăng K+ máu).
+ 🦋 2. THUỐC ĐIỀU TRỊ BỆNH LÝ TUYẾN GIÁP
+ Nhóm / Hoạt chất
+ Cơ chế tác dụng phân tử
+ Chỉ định & Ưu tiên lâm sàng
+ Tác dụng không mong muốn (ADR) & Cảnh báo
+ | Propylthiouracil (PTU)
+ | Ức chế enzym TPO (Thyroid Peroxidase) ngăn gắn Iod vào Tyrosin; ỨC CHẾ THÊM enzym 5'-deiodinase ngoại vi ngăn chuyển T4 thành T3.
+ | Cấp cứu Bão giáp (do chặn cả sản xuất và chuyển hóa ngoại vi); Lựa chọn số 1 trong 3 tháng đầu thai kỳ (T1).
+ | Suy gan bạo phát (Black box warning), mất bạch cầu hạt (agranulocytosis - sốt, viêm họng phải đi khám ngay), viêm mạch ANCA.
+ | Thiamazol (Methimazol)
+ | Ức chế chọn lọc enzym TPO trong tuyến giáp; tác dụng mạnh gấp 10 lần PTU, thời gian bán thải dài (uống 1 lần/ngày).
+ | Bệnh Basedow thông thường; Ưu tiên trong 3 tháng giữa và cuối thai kỳ (T2, T3) và thời kỳ cho con bú.
+ | Dị tật bẩm sinh nếu dùng ở T1: Bất sản da đầu (Aplasia cutis), teo thực quản; mất bạch cầu hạt, viêm gan ứ mật.
+ | Dung dịch Lugol (5% I2 + 10% KI)
+ | Liều cao Iod vô cơ gây Hiệu ứng Wolff-Chaikoff: ức chế tức thì sự giải phóng T3, T4 vào máu và giảm lưu lượng máu đến tuyến giáp.
+ | Chuẩn bị trước phẫu thuật bướu giáp Basedow (dùng 10-14 ngày trước mổ làm tuyến giáp săn chắc, giảm chảy máu); phối hợp cấp cứu cơn bão giáp.
+ | Hiện tượng thoát ức chế (Jod-Basedow) sau 2-3 tuần; viêm tuyến nước bọt, vị kim loại, kích ứng niêm mạc miệng.
+ | Iod phóng xạ (I-131)
+ | Phát tia phóng xạ beta (tầm xuyên ngắn ~2mm) phá hủy chọn lọc các tế bào nang tuyến giáp mà không ảnh hưởng cơ quan lân cận.
+ | Basedow tái phát sau dùng thuốc kháng giáp, bướu nhân độc tuyến giáp, ung thư biểu mô tuyến giáp thể nhú/nang.
+ | Chống chỉ định tuyệt đối phụ nữ có thai và cho con bú; biến chứng suy giáp vĩnh viễn cần bù Levothyroxin suốt đời.
+ | Levothyroxin (L-T4)
+ | Đồng phân tả tuyền của T4 tổng hợp; chuyển hóa từ từ ở ngoại vi thành T3 có hoạt tính sinh học.
+ | Suy giáp tiên phát (viêm giáp Hashimoto), sau cắt tuyến giáp, ức chế TSH trong ung thư giáp.
+ | Uống lúc đói vào buổi sáng (trước ăn 30-60 phút); tránh dùng chung Sắt, Canxi, Antacid vì làm giảm hấp thu. Nguy cơ cơn đau thắt ngực ở người già.
+ 🧬 3. THUỐC TÁC DỤNG LÊN TRỤC SINH DỤC & KHÁNG HORMON
+ Hoạt chất
+ Phân loại & Cơ chế
+ Chỉ định then chốt
+ Điểm lưu ý dược lý lâm sàng đặc thù
+ | Tamoxifen
+ | SERM (Điều hòa thụ thể estrogen chọn lọc): Kháng estrogen tại mô vú nhưng Đồng vận estrogen tại tử cung và xương.
+ | Điều trị và dự phòng ung thư vú có thụ thể estrogen dương tính (ER+).
+ | Tác dụng đồng vận tại tử cung làm tăng nguy cơ Ung thư nội mạc tử cung và Thuyên tắc huyết khối tĩnh mạch (DVT/PE); bốc hỏa.
+ | Raloxifene
+ | SERM: Kháng estrogen tại vú và tử cung; Đồng vận estrogen chọn lọc trên mô xương.
+ | Dự phòng và điều trị loãng xương ở phụ nữ hậu mãn kinh.
+ | Không làm tăng nguy cơ ung thư nội mạc tử cung (ưu điểm vượt trội so với Tamoxifen); vẫn có nguy cơ huyết khối tĩnh mạch.
+ | Clomiphene
+ | Chất kháng thụ thể estrogen tại vùng dưới đồi; ngăn feedback âm tính -> tăng tiết GnRH, FSH, LH từ tuyến yên.
+ | Kích thích rụng trứng trong điều trị vô sinh do không phóng noãn (hội chứng buồng trứng đa nang - PCOS).
+ | Nguy cơ đa thai (sinh đôi, sinh ba) và hội chứng quá kích buồng trứng (OHSS - dịch ổ bụng, đau quặn chậu).
+ | Finasteride / Dutasteride
+ | Ức chế chọn lọc enzym 5-alpha-reductase, ngăn cản chuyển Testosteron thành Dihydrotestosteron (DHT) nội bào.
+ | Phì đại lành tính tuyến tiền liệt (BPH), rụng tóc theo kiểu hình nam giới (Androgenetic alopecia).
+ | Làm giảm 50% nồng độ PSA huyết thanh (cần nhân đôi PSA khi tầm soát ung thư TLT); quái thai dị tật cơ quan sinh dục ngoài thai nam (cấm phụ nữ mang thai tiếp xúc viên vỡ).
+ ⭐ BẢNG VÀNG ĐIỂM CHÚ Ý ĐẶC BIỆT - BÀI 13: HORMON & KHÁNG HORMON
+ - Quy tắc tam cá nguyệt trong thai kỳ cường giáp: PTU ưu tiên dùng trong 3 tháng đầu (T1) vì Thiamazol gây quái thai bất sản da đầu (Aplasia cutis). Từ tháng thứ 4 trở đi (T2, T3) BẮT BUỘC đổi sang Thiamazol vì PTU có cảnh báo hộp đen gây hoại tử suy gan bạo phát!
+ - Hiệu ứng Wolff-Chaikoff của Iod: Dung dịch Lugol ức chế tuyến giáp chỉ có tác dụng tối đa trong 10-14 ngày. Sau 2-3 tuần sẽ xảy ra hiện tượng "thoát ức chế" (escape phenomenon), tuyến giáp hoạt động trở lại dữ dội, do đó chỉ dùng Lugol chuẩn bị mổ hoặc cấp cứu bão giáp!
+ - Đặc tính 2 mặt của Tamoxifen: Kháng thụ thể estrogen ở tế bào biểu mô tuyến vú (chữa ung thư vú) nhưng lại ĐỒNG VẬN ở nội mạc tử cung (gây quá sản và ung thư nội mạc tử cung) và ở tế bào gan (tăng yếu tố đông máu gây thuyên tắc phổi).
+ - Quy tắc uống L-Thyroxin: Hấp thu tối ưu ở dạ dày trống acid; phải uống cách xa bữa ăn sáng ít nhất 30-60 phút và cách xa viên sắt/canxi tối thiểu 4 giờ vì tạo chelat tủa làm mất hoàn toàn hoạt tính.
+ ${dl2LearnedLessons['dl2_ch13'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 13: Thuốc Hormon
+ ${dl2LearnedLessons['dl2_ch14'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch14'] ? 'Đã học' : 'Chưa học'}
+ 🔥 2 Tiết • 4 Câu
+ Bài 14: Thuốc Hạ Glucose Máu (Insulin & Các Nhóm Thuốc Uống)
+ ▼
+ <div class="chapter-accordion-body"

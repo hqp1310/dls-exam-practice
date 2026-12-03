@@ -1,0 +1,442 @@
+[
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Nhận biết",
+    "question": "Thuốc long đờm làm tăng thể tích dịch tiết phế quản, giảm độ dính đờm thay vì cắt cầu disulfid:",
+    "options": [
+      "Guaifenesin",
+      "Acetylcystein",
+      "Dornase alfa",
+      "Ambroxol"
+    ],
+    "correct": 0,
+    "explanation": "Guaifenesin (glyceryl guaiacolat) là thuốc long đờm (expectorant) kinh điển, tác động bằng cách kích thích niêm mạc dạ dày gây phản xạ phó giao cảm (dây X) và kích thích trực tiếp tuyến tiết phế quản. Kết quả làm tăng thể tích dịch lỏng trong đường thở, giúp pha loãng và giảm độ bám dính của đờm để dễ khạc ra ngoài mà không phá vỡ cấu trúc hóa học của mucin.",
+    "distractorExplanations": [
+      "Guaifenesin (glyceryl guaiacolat) là thuốc long đờm (expectorant) kinh điển, tác động bằng cách kích thích niêm mạc dạ dày gây phản xạ phó giao cảm (dây X) và kích thích trực tiếp tuyến tiết phế quản. Kết quả làm tăng thể tích dịch lỏng trong đường thở, giúp pha loãng và giảm độ bám dính của đờm để dễ khạc ra ngoài mà không phá vỡ cấu trúc hóa học của mucin.",
+      "Acetylcystein là thuốc tiêu chất nhầy tác động trực tiếp nhờ nhóm -SH tự do cắt đứt các cầu nối disulfid (-S-S-) của mucoprotein.",
+      "Dornase alfa là enzym DNase tái tổ hợp thủy phân trực tiếp chuỗi DNA ngoại bào trong đờm mủ của bệnh nhân xơ nang tụy phế quản.",
+      "Ambroxol là thuốc tiêu chất nhầy phân giải các sợi mucopolysaccharid và kích thích tế bào phế nang tăng tổng hợp surfactant."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc long đờm"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Thông hiểu",
+    "question": "Thuốc chủ vận β₂ tác dụng kéo dài trên 12 giờ nhưng khởi phát chậm, KHÔNG dùng cắt cơn:",
+    "options": [
+      "Formoterol",
+      "Salmeterol",
+      "Salbutamol",
+      "Terbutalin"
+    ],
+    "correct": 1,
+    "explanation": "Salmeterol có chuỗi bên rất thân dầu nên khuếch tán chậm qua pha nước vào lớp lipid màng tế bào, dẫn đến thời gian khởi phát tác dụng chậm (15–20 phút) dù duy trì giãn phế quản kéo dài trên 12 giờ. Do khởi phát chậm, salmeterol tuyệt đối không dùng để cắt cơn hen cấp tính mà chỉ dùng dự phòng (và trong hen bắt buộc phối hợp với corticoid hít).",
+    "distractorExplanations": [
+      "Formoterol cũng kéo dài trên 12 giờ nhưng có tính thân dầu trung gian nên khởi phát nhanh trong 3–5 phút, dùng cắt cơn được khi phối hợp ICS.",
+      "Salmeterol có chuỗi bên rất thân dầu nên khuếch tán chậm qua pha nước vào lớp lipid màng tế bào, dẫn đến thời gian khởi phát tác dụng chậm (15–20 phút) dù duy trì giãn phế quản kéo dài trên 12 giờ. Do khởi phát chậm, salmeterol tuyệt đối không dùng để cắt cơn hen cấp tính mà chỉ dùng dự phòng (và trong hen bắt buộc phối hợp với corticoid hít).",
+      "Salbutamol là SABA khởi phát rất nhanh (3–5 phút), tác dụng ngắn 4–6 giờ, là lựa chọn hàng đầu để cắt cơn hen cấp.",
+      "Terbutalin thuộc nhóm SABA tác dụng ngắn (4–6 giờ), khởi phát nhanh nên dùng cắt cơn co thắt phế quản cấp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc giãn phế quản chủ vận β₂"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Nhận biết",
+    "question": "Kháng thể đơn dòng gắn trực tiếp cytokine IL-5 tự do để điều trị hen tăng bạch cầu ái toan:",
+    "options": [
+      "Omalizumab",
+      "Benralizumab",
+      "Mepolizumab",
+      "Dupilumab"
+    ],
+    "correct": 2,
+    "explanation": "Mepolizumab (cùng reslizumab) là kháng thể đơn dòng gắn đặc hiệu vào phân tử cytokine IL-5 tự do trong tuần hoàn, ngăn IL-5 gắn lên thụ thể của nó trên bạch cầu ái toan. Do IL-5 là tín hiệu thiết yếu cho sự trưởng thành, hoạt hóa và sống sót của bạch cầu ái toan, thuốc làm giảm mạnh lượng bạch cầu ái toan và tần suất đợt kịch phát ở bệnh nhân hen nặng.",
+    "distractorExplanations": [
+      "Omalizumab gắn chọn lọc vào phần Fc của kháng thể IgE tự do trong máu, dùng cho hen dị ứng nặng có nồng độ IgE cao.",
+      "Benralizumab gắn vào thụ thể IL-5Rα trên bề mặt bạch cầu ái toan để gây ly giải tế bào (ADCC), không gắn vào cytokine IL-5 tự do.",
+      "Mepolizumab (cùng reslizumab) là kháng thể đơn dòng gắn đặc hiệu vào phân tử cytokine IL-5 tự do trong tuần hoàn, ngăn IL-5 gắn lên thụ thể của nó trên bạch cầu ái toan. Do IL-5 là tín hiệu thiết yếu cho sự trưởng thành, hoạt hóa và sống sót của bạch cầu ái toan, thuốc làm giảm mạnh lượng bạch cầu ái toan và tần suất đợt kịch phát ở bệnh nhân hen nặng.",
+      "Dupilumab gắn vào tiểu đơn vị alpha của thụ thể IL-4 (IL-4Rα), phong bế đồng thời tín hiệu của IL-4 và IL-13 chứ không kháng IL-5."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, kháng thể đơn dòng trong hen nặng"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Thông hiểu",
+    "question": "Thuốc cường giao cảm kích thích cả β₁ và β₂ nên gây loạn nhịp tim mạnh, nay ít dùng trị hen:",
+    "options": [
+      "Salbutamol",
+      "Terbutalin",
+      "Vilanterol",
+      "Isoprenalin"
+    ],
+    "correct": 3,
+    "explanation": "Isoprenalin (isoproterenol) là chất chủ vận thụ thể β-adrenergic không chọn lọc, kích thích mạnh cả β₂ ở cơ trơn phế quản lẫn β₁ ở cơ tim. Dù giãn phế quản nhanh và mạnh, thuốc gây nhịp tim nhanh dữ dội, tăng nhu cầu oxy cơ tim và dễ kích phát loạn nhịp thất nguy hiểm. Vì vậy, isoprenalin đã bị thay thế bởi các thuốc chủ vận chọn lọc β₂.",
+    "distractorExplanations": [
+      "Salbutamol là thuốc chủ vận chọn lọc trên thụ thể β₂ tác dụng ngắn (SABA), ít kích thích β₁ tim ở liều điều trị và vẫn là lựa chọn đầu tay cắt cơn hen.",
+      "Terbutalin là thuốc chủ vận chọn lọc β₂ tác dụng ngắn (SABA), không phải chất cường giao cảm β không chọn lọc.",
+      "Vilanterol là thuốc chủ vận chọn lọc β₂ tác dụng siêu kéo dài (Ultra-LABA 24 giờ), dùng duy trì hằng ngày trong COPD và hen phối hợp ICS.",
+      "Isoprenalin (isoproterenol) là chất chủ vận thụ thể β-adrenergic không chọn lọc, kích thích mạnh cả β₂ ở cơ trơn phế quản lẫn β₁ ở cơ tim. Dù giãn phế quản nhanh và mạnh, thuốc gây nhịp tim nhanh dữ dội, tăng nhu cầu oxy cơ tim và dễ kích phát loạn nhịp thất nguy hiểm. Vì vậy, isoprenalin đã bị thay thế bởi các thuốc chủ vận chọn lọc β₂."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc giãn phế quản cường giao cảm"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Thông hiểu",
+    "question": "Dẫn chất cystein có nhóm -SH bị khóa, điều hòa tỷ lệ mucin nhưng không giải độc paracetamol:",
+    "options": [
+      "Carbocistein",
+      "Acetylcystein",
+      "Ambroxol",
+      "Bromhexin"
+    ],
+    "correct": 0,
+    "explanation": "Carbocistein (S-carboxymethylcystein) là dẫn chất của cystein có nhóm sulfhydryl (-SH) đã bị khóa bằng gốc carboxymethyl. Vì không có nhóm -SH tự do, thuốc không cắt trực tiếp cầu disulfid và không tái tạo glutathion để giải độc paracetamol; thay vào đó, carbocistein điều hòa tế bào tiết nhầy tăng tạo sialomucin và giảm fucomucin, giúp bình thường hóa tính đàn hồi của đờm.",
+    "distractorExplanations": [
+      "Carbocistein (S-carboxymethylcystein) là dẫn chất của cystein có nhóm sulfhydryl (-SH) đã bị khóa bằng gốc carboxymethyl. Vì không có nhóm -SH tự do, thuốc không cắt trực tiếp cầu disulfid và không tái tạo glutathion để giải độc paracetamol; thay vào đó, carbocistein điều hòa tế bào tiết nhầy tăng tạo sialomucin và giảm fucomucin, giúp bình thường hóa tính đàn hồi của đờm.",
+      "Acetylcystein có nhóm -SH tự do nên trực tiếp bẻ gãy cầu nối disulfid của đờm và là thuốc giải độc đặc hiệu khi quá liều paracetamol.",
+      "Ambroxol là chất chuyển hóa có hoạt tính của bromhexin (dẫn chất từ vasicin), không phải dẫn chất của acid amin cystein.",
+      "Bromhexin là tiền chất dẫn xuất từ vasicin chuyển hóa thành ambroxol, không thuộc nhóm dẫn chất cystein."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc tiêu chất nhầy"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Nhận biết",
+    "question": "Thuốc kháng muscarinic tác dụng kéo dài (LAMA) cùng nhóm tiotropium dùng duy trì COPD:",
+    "options": [
+      "Ipratropium",
+      "Umeclidinium",
+      "Olodaterol",
+      "Indacaterol"
+    ],
+    "correct": 1,
+    "explanation": "Umeclidinium bromid (cùng tiotropium, aclidinium) thuộc nhóm kháng muscarinic tác dụng kéo dài (LAMA), mang cấu trúc amoni bậc bốn ít hấp thu toàn thân. Thuốc đối kháng kéo dài trên thụ thể muscarinic M₃ ở cơ trơn khí phế quản suốt 24 giờ, cho phép dùng hít 1 lần/ngày (đơn độc hoặc phối hợp Ultra-LABA) để duy trì giãn phế quản và giảm đợt cấp COPD.",
+    "distractorExplanations": [
+      "Ipratropium bromid là thuốc kháng muscarinic tác dụng ngắn (SAMA), chỉ kéo dài khoảng 4–6 giờ chứ không thuộc nhóm LAMA.",
+      "Umeclidinium bromid (cùng tiotropium, aclidinium) thuộc nhóm kháng muscarinic tác dụng kéo dài (LAMA), mang cấu trúc amoni bậc bốn ít hấp thu toàn thân. Thuốc đối kháng kéo dài trên thụ thể muscarinic M₃ ở cơ trơn khí phế quản suốt 24 giờ, cho phép dùng hít 1 lần/ngày (đơn độc hoặc phối hợp Ultra-LABA) để duy trì giãn phế quản và giảm đợt cấp COPD.",
+      "Olodaterol là thuốc chủ vận β₂ tác dụng siêu kéo dài (Ultra-LABA 24 giờ), không phải thuốc kháng muscarinic.",
+      "Indacaterol thuộc nhóm Ultra-LABA kích thích thụ thể β₂ kéo dài 24 giờ, không tác động theo cơ chế kháng cholinergic."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc kháng cholinergic"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Thông hiểu",
+    "question": "Thuốc giãn phế quản cường giao cảm gián tiếp, dễ gây quen thuốc nhanh và mất ngủ:",
+    "options": [
+      "Salbutamol",
+      "Tiotropium",
+      "Ephedrin",
+      "Theophyllin"
+    ],
+    "correct": 2,
+    "explanation": "Ephedrin tác dụng hỗn hợp: vừa kích thích trực tiếp thụ thể α, β-adrenergic vừa thúc đẩy giải phóng noradrenalin nội sinh từ tận cùng sợi giao cảm. Khi dùng lặp lại trong thời gian ngắn, kho dự trữ noradrenalin bị cạn kiệt nhanh chóng gây hiện tượng quen thuốc nhanh (tachyphylaxis). Ngoài ra, ephedrin dễ qua hàng rào máu não gây mất ngủ, bồn chồn và tăng huyết áp nên ít còn dùng trị hen.",
+    "distractorExplanations": [
+      "Salbutamol là thuốc chủ vận chọn lọc trực tiếp thụ thể β₂, hầu như không qua hàng rào máu não và không gây cạn kiệt noradrenalin.",
+      "Tiotropium là thuốc kháng muscarinic cấu trúc amoni bậc bốn không qua hàng rào máu não, không gây kích thích mất ngủ hay quen thuốc nhanh.",
+      "Ephedrin tác dụng hỗn hợp: vừa kích thích trực tiếp thụ thể α, β-adrenergic vừa thúc đẩy giải phóng noradrenalin nội sinh từ tận cùng sợi giao cảm. Khi dùng lặp lại trong thời gian ngắn, kho dự trữ noradrenalin bị cạn kiệt nhanh chóng gây hiện tượng quen thuốc nhanh (tachyphylaxis). Ngoài ra, ephedrin dễ qua hàng rào máu não gây mất ngủ, bồn chồn và tăng huyết áp nên ít còn dùng trị hen.",
+      "Theophyllin thuộc nhóm methylxanthin tác động qua ức chế PDE và đối kháng adenosin, không phải thuốc cường giao cảm giải phóng noradrenalin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc giãn phế quản cường giao cảm"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng",
+    "question": "Corticoid dạng hít có dữ liệu an toàn đầy đủ nhất, ưu tiên kiểm soát hen ở thai phụ:",
+    "options": [
+      "Fluticason",
+      "Ciclesonid",
+      "Mometason",
+      "Budesonid"
+    ],
+    "correct": 3,
+    "explanation": "Kiểm soát tốt viêm đường thở bằng ICS ở thai phụ rất quan trọng để tránh cơn hen cấp gây thiếu oxy cho thai nhi. Trong các corticoid đường hít, budesonid là hoạt chất có nhiều dữ liệu nghiên cứu lâm sàng lớn chứng minh không làm tăng nguy cơ dị tật bẩm sinh (được xếp mức an toàn hàng đầu cho thai kỳ), nên luôn được ưu tiên lựa chọn khi khởi trị ICS cho phụ nữ mang thai.",
+    "distractorExplanations": [
+      "Fluticason có thể tiếp tục dùng nếu thai phụ đã kiểm soát tốt từ trước, nhưng không phải ICS có dữ liệu thai kỳ đầy đủ ưu tiên hàng đầu như budesonid.",
+      "Ciclesonid là tiền thuốc ICS thế hệ mới, dữ liệu an toàn trên phụ nữ mang thai còn hạn chế hơn nhiều so với budesonid.",
+      "Mometason ít dữ liệu theo dõi trên thai kỳ hơn budesonid nên không phải lựa chọn khởi trị ưu tiên số một cho thai phụ.",
+      "Kiểm soát tốt viêm đường thở bằng ICS ở thai phụ rất quan trọng để tránh cơn hen cấp gây thiếu oxy cho thai nhi. Trong các corticoid đường hít, budesonid là hoạt chất có nhiều dữ liệu nghiên cứu lâm sàng lớn chứng minh không làm tăng nguy cơ dị tật bẩm sinh (được xếp mức an toàn hàng đầu cho thai kỳ), nên luôn được ưu tiên lựa chọn khi khởi trị ICS cho phụ nữ mang thai."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, corticosteroid đường hít"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng",
+    "question": "Thuốc long đờm kích thích tiết dịch nhưng chống chỉ định cho thai phụ vì gây bướu giáp thai:",
+    "options": [
+      "Kali iodid",
+      "Guaifenesin",
+      "Bromhexin",
+      "Ambroxol"
+    ],
+    "correct": 0,
+    "explanation": "Kali iodid làm tăng tiết dịch loãng phế quản qua kích thích phản xạ và bài tiết trực tiếp ion iodid tại tuyến phế quản. Tuy nhiên, ion iodid dễ dàng đi qua hàng rào nhau thai và ức chế tổng hợp hormon tuyến giáp của thai nhi, dẫn đến tăng TSH phản ứng và gây bướu giáp bẩm sinh (có thể chèn ép khí quản trẻ sơ sinh). Do đó, kali iodid chống chỉ định tuyệt đối ở phụ nữ có thai.",
+    "distractorExplanations": [
+      "Kali iodid làm tăng tiết dịch loãng phế quản qua kích thích phản xạ và bài tiết trực tiếp ion iodid tại tuyến phế quản. Tuy nhiên, ion iodid dễ dàng đi qua hàng rào nhau thai và ức chế tổng hợp hormon tuyến giáp của thai nhi, dẫn đến tăng TSH phản ứng và gây bướu giáp bẩm sinh (có thể chèn ép khí quản trẻ sơ sinh). Do đó, kali iodid chống chỉ định tuyệt đối ở phụ nữ có thai.",
+      "Guaifenesin là thuốc long đờm tăng tiết dịch không chứa iod nên không gây ức chế tuyến giáp hay bướu giáp thai nhi.",
+      "Bromhexin là thuốc tiêu chất nhầy tiền chất của ambroxol, không tác động lên chức năng tuyến giáp của thai nhi.",
+      "Ambroxol là thuốc tiêu nhầy tăng tổng hợp surfactant, không chứa iod và không gây bướu giáp bẩm sinh."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc long đờm"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Thông hiểu",
+    "question": "Đặc điểm dược lý của theophyllin đều đúng, TRỪ:",
+    "options": [
+      "Ức chế không chọn lọc enzym phosphodiesterase",
+      "Đối kháng cạnh tranh thụ thể adenosin A₁, A₂",
+      "Khoảng nồng độ điều trị rộng, rất ít độc tính",
+      "Ngộ độc nặng gây loạn nhịp thất và co giật"
+    ],
+    "correct": 2,
+    "explanation": "Theophyllin có khoảng điều trị RẤT HẸP (nồng độ huyết tương tối ưu chỉ từ 10–20 µg/mL), không hề rộng. Ngay khi nồng độ vượt trên 20 µg/mL đã xuất hiện ngộ độc rõ rệt (buồn nôn, nôn, đau đầu, nhịp nhanh xoang) và ở mức cao hơn có thể gây loạn nhịp thất đe dọa tính mạng, co giật kháng trị. Chính nhược điểm này khiến theophyllin chỉ còn là thuốc hàng thứ hai.",
+    "distractorExplanations": [
+      "Đúng với theophyllin: ức chế không chọn lọc phosphodiesterase (PDE) làm ngăn giáng hóa cAMP, giúp tăng cAMP nội bào và giãn phế quản.",
+      "Đúng với theophyllin: đối kháng cạnh tranh thụ thể adenosin A₁, A₂ vừa ngăn co thắt phế quản do adenosin vừa liên quan tác dụng phụ thần kinh và tim.",
+      "Theophyllin có khoảng điều trị RẤT HẸP (nồng độ huyết tương tối ưu chỉ từ 10–20 µg/mL), không hề rộng. Ngay khi nồng độ vượt trên 20 µg/mL đã xuất hiện ngộ độc rõ rệt (buồn nôn, nôn, đau đầu, nhịp nhanh xoang) và ở mức cao hơn có thể gây loạn nhịp thất đe dọa tính mạng, co giật kháng trị. Chính nhược điểm này khiến theophyllin chỉ còn là thuốc hàng thứ hai.",
+      "Đúng với theophyllin: nồng độ quá cao gây loạn nhịp thất nặng và cơn co giật kháng trị rất khó kiểm soát."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, nhóm methylxanthin"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng",
+    "question": "Các tình trạng sau làm giảm thanh thải, tăng nguy cơ ngộ độc theophyllin, TRỪ:",
+    "options": [
+      "Suy tim sung huyết",
+      "Xơ gan mất bù",
+      "Sốt cao kéo dài",
+      "Hút thuốc lá nhiều"
+    ],
+    "correct": 3,
+    "explanation": "Khói thuốc lá chứa các hydrocarbon thơm đa vòng cảm ứng mạnh enzym CYP1A2 tại gan, làm TĂNG tốc độ chuyển hóa và thanh thải theophyllin, dẫn đến giảm nồng độ thuốc trong máu (chứ không làm tích lũy gây ngộ độc). Trái lại, suy tim sung huyết, xơ gan và sốt cao kéo dài đều làm suy giảm chuyển hóa gan, kéo dài thời gian bán thải và dễ gây ngộ độc theophyllin.",
+    "distractorExplanations": [
+      "Suy tim sung huyết làm giảm lưu lượng máu tới gan và ứ huyết gan, làm giảm rõ rệt độ thanh thải theophyllin và tăng nguy cơ ngộ độc.",
+      "Xơ gan mất bù làm suy giảm chức năng chuyển hóa thuốc tại gan, khiến thời gian bán thải theophyllin kéo dài gấp nhiều lần.",
+      "Sốt cao kéo dài (đặc biệt do nhiễm virus) làm tăng sản xuất interferon ức chế enzym CYP1A2, từ đó làm tăng nồng độ theophyllin máu.",
+      "Khói thuốc lá chứa các hydrocarbon thơm đa vòng cảm ứng mạnh enzym CYP1A2 tại gan, làm TĂNG tốc độ chuyển hóa và thanh thải theophyllin, dẫn đến giảm nồng độ thuốc trong máu (chứ không làm tích lũy gây ngộ độc). Trái lại, suy tim sung huyết, xơ gan và sốt cao kéo dài đều làm suy giảm chuyển hóa gan, kéo dài thời gian bán thải và dễ gây ngộ độc theophyllin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, nhóm methylxanthin"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Thông hiểu",
+    "question": "Phát biểu SAI về roflumilast trong điều trị bệnh phổi tắc nghẽn mạn tính (COPD):",
+    "options": [
+      "Ức chế chọn lọc enzym PDE-4 làm tăng cAMP",
+      "Dùng đường uống điều trị duy trì COPD nặng",
+      "Dùng cắt cơn khó thở cấp thay thế salbutamol",
+      "Có thể gây tiêu chảy, sụt cân, rối loạn tâm thần"
+    ],
+    "correct": 2,
+    "explanation": "Roflumilast là thuốc ức chế chọn lọc enzym phosphodiesterase-4 (PDE-4) tập trung chủ yếu ở các tế bào viêm đường hô hấp, có tác dụng chống viêm mạn tính giúp giảm tần suất đợt cấp ở bệnh nhân COPD nặng kèm viêm phế quản mạn. Thuốc KHÔNG có tác dụng giãn cơ trơn phế quản trực tiếp nên tuyệt đối không được dùng để cắt cơn khó thở cấp tính.",
+    "distractorExplanations": [
+      "Đúng với roflumilast: thuốc ức chế chọn lọc PDE-4 làm tăng cAMP nội bào trong các tế bào viêm, giảm phóng thích chất trung gian gây viêm.",
+      "Đúng với roflumilast: thuốc dùng đường uống 1 lần/ngày như liệu pháp bổ sung duy trì cho COPD nặng có tiền sử đợt cấp.",
+      "Roflumilast là thuốc ức chế chọn lọc enzym phosphodiesterase-4 (PDE-4) tập trung chủ yếu ở các tế bào viêm đường hô hấp, có tác dụng chống viêm mạn tính giúp giảm tần suất đợt cấp ở bệnh nhân COPD nặng kèm viêm phế quản mạn. Thuốc KHÔNG có tác dụng giãn cơ trơn phế quản trực tiếp nên tuyệt đối không được dùng để cắt cơn khó thở cấp tính.",
+      "Đúng với roflumilast: ADR điển hình gồm tiêu chảy, buồn nôn, sụt cân và cần cảnh giác các rối loạn tâm thần như trầm cảm, mất ngủ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc ức chế PDE-4"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Thông hiểu",
+    "question": "Các nhận định sau về corticosteroid đường hít (ICS) đều đúng, TRỪ:",
+    "options": [
+      "Là thuốc kiểm soát viêm nền số 1 trong hen",
+      "Dùng đơn độc để cắt nhanh cơn hen phế quản cấp",
+      "Giảm thâm nhiễm bạch cầu ái toan đường thở",
+      "Ức chế phiên mã các cytokine IL-4, IL-5, IL-13"
+    ],
+    "correct": 1,
+    "explanation": "Corticosteroid đường hít (ICS) không có tác dụng giãn cơ trơn phế quản trực tiếp và cần thời gian nhiều giờ đến nhiều ngày để phát huy tác dụng chống viêm thông qua điều hòa phiên mã gen. Do đó, ICS dùng đơn độc hoàn toàn KHÔNG cắt được cơn co thắt phế quản cấp tính (bệnh nhân vẫn cần thuốc giãn phế quản khởi phát nhanh như SABA hoặc formoterol).",
+    "distractorExplanations": [
+      "Đúng với ICS: đây là thuốc kiểm soát viêm mạn tính nền tảng số 1 bắt buộc cho hầu hết bệnh nhân hen phế quản dai dẳng.",
+      "Corticosteroid đường hít (ICS) không có tác dụng giãn cơ trơn phế quản trực tiếp và cần thời gian nhiều giờ đến nhiều ngày để phát huy tác dụng chống viêm thông qua điều hòa phiên mã gen. Do đó, ICS dùng đơn độc hoàn toàn KHÔNG cắt được cơn co thắt phế quản cấp tính (bệnh nhân vẫn cần thuốc giãn phế quản khởi phát nhanh như SABA hoặc formoterol).",
+      "Đúng với ICS: thuốc thúc đẩy chết theo chương trình và giảm huy động bạch cầu ái toan tại niêm mạc đường thở.",
+      "Đúng với ICS: phức hợp corticoid – thụ thể đi vào nhân ức chế phiên mã các cytokine tiền viêm chủ chốt như IL-4, IL-5, IL-13."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, corticosteroid đường hít"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng cao",
+    "question": "Nhận định SAI về thuốc giảm ho trung ương codein:",
+    "options": [
+      "Ức chế trực tiếp trung tâm ho tại hành tủy",
+      "Gây buồn ngủ, táo bón và nguy cơ lệ thuộc",
+      "Kích thích dưỡng bào phóng thích histamin",
+      "An toàn cho trẻ dưới 12 tuổi sau cắt amidan"
+    ],
+    "correct": 3,
+    "explanation": "Codein CHỐNG CHỈ ĐỊNH tuyệt đối cho trẻ dưới 12 tuổi và trẻ dưới 18 tuổi sau phẫu thuật cắt amidan hoặc nạo VA. Nguyên nhân là một phần codein được chuyển hóa qua CYP2D6 thành morphin; ở trẻ mang kiểu gen siêu chuyển hóa, nồng độ morphin tăng vọt đột ngột gây suy hô hấp nặng và tử vong, đặc biệt nguy hiểm khi đường thở trên đang phù nề sau cắt amidan.",
+    "distractorExplanations": [
+      "Đúng với codein: thuốc nâng ngưỡng phản xạ ho bằng cách ức chế trực tiếp trung khu ho ở hành tủy não.",
+      "Đúng với codein: do mang đặc tính opioid, thuốc gây an thần buồn ngủ, giảm nhu động ruột gây táo bón và có nguy cơ lệ thuộc thuốc.",
+      "Đúng với codein: thuốc kích thích giải phóng histamin từ dưỡng bào, có thể gây co thắt phế quản nặng hơn ở bệnh nhân hen.",
+      "Codein CHỐNG CHỈ ĐỊNH tuyệt đối cho trẻ dưới 12 tuổi và trẻ dưới 18 tuổi sau phẫu thuật cắt amidan hoặc nạo VA. Nguyên nhân là một phần codein được chuyển hóa qua CYP2D6 thành morphin; ở trẻ mang kiểu gen siêu chuyển hóa, nồng độ morphin tăng vọt đột ngột gây suy hô hấp nặng và tử vong, đặc biệt nguy hiểm khi đường thở trên đang phù nề sau cắt amidan."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc giảm ho trung ương"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng cao",
+    "question": "BN hen co thắt phế quản do propranolol, đáp ứng kém với salbutamol; ưu tiên thêm:",
+    "options": [
+      "Ipratropium",
+      "Salmeterol",
+      "Montelukast",
+      "Cromolyn"
+    ],
+    "correct": 0,
+    "explanation": "Propranolol phong bế cạnh tranh thụ thể β₂ trên cơ trơn phế quản khiến các thuốc chủ vận β₂ (như salbutamol) bị giảm hiệu lực mạnh. Ipratropium bromid giãn phế quản qua con đường hoàn toàn độc lập là đối kháng thụ thể muscarinic M₃ của hệ phó giao cảm, không bị ảnh hưởng bởi thuốc chẹn beta, nên là lựa chọn ưu tiên để giải quyết nhanh co thắt phế quản do propranolol.",
+    "distractorExplanations": [
+      "Propranolol phong bế cạnh tranh thụ thể β₂ trên cơ trơn phế quản khiến các thuốc chủ vận β₂ (như salbutamol) bị giảm hiệu lực mạnh. Ipratropium bromid giãn phế quản qua con đường hoàn toàn độc lập là đối kháng thụ thể muscarinic M₃ của hệ phó giao cảm, không bị ảnh hưởng bởi thuốc chẹn beta, nên là lựa chọn ưu tiên để giải quyết nhanh co thắt phế quản do propranolol.",
+      "Salmeterol vừa khởi phát tác dụng chậm vừa tác động lên chính thụ thể β₂ đang bị propranolol phong bế nên không giải quyết được cơn cấp.",
+      "Montelukast dùng đường uống để dự phòng hen dài hạn qua chẹn thụ thể CysLT₁, không có tác dụng giãn phế quản cắt cơn cấp tính.",
+      "Cromolyn chỉ ổn định màng dưỡng bào để dự phòng, hoàn toàn không giãn cơ trơn phế quản trong cơn co thắt cấp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc kháng cholinergic"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng cao",
+    "question": "BN đang uống warfarin ổn định được kê thêm zafirlukast, nguy cơ cần đề phòng nhất:",
+    "options": [
+      "Giảm INR gây huyết khối tắc mạch",
+      "Tăng INR gây xuất huyết nguy hiểm",
+      "Giảm hấp thu warfarin tại dạ dày",
+      "Tăng thải trừ warfarin qua cầu thận"
+    ],
+    "correct": 1,
+    "explanation": "Zafirlukast (khác với montelukast) là chất ức chế mạnh isoenzym CYP2C9 ở gan — enzym chủ yếu chịu trách nhiệm chuyển hóa dạng đồng phân có hoạt tính mạnh S-warfarin. Khi phối hợp hai thuốc, nồng độ warfarin huyết tương tăng cao, làm kéo dài thời gian prothrombin và tăng vọt chỉ số INR, dẫn đến nguy cơ xuất huyết nghiêm trọng nếu không theo dõi sát và giảm liều warfarin.",
+    "distractorExplanations": [
+      "Giảm INR xảy ra khi dùng kèm chất cảm ứng CYP2C9 (như rifampicin, carbamazepin), trái ngược hoàn toàn với tác dụng ức chế CYP2C9 của zafirlukast.",
+      "Zafirlukast (khác với montelukast) là chất ức chế mạnh isoenzym CYP2C9 ở gan — enzym chủ yếu chịu trách nhiệm chuyển hóa dạng đồng phân có hoạt tính mạnh S-warfarin. Khi phối hợp hai thuốc, nồng độ warfarin huyết tương tăng cao, làm kéo dài thời gian prothrombin và tăng vọt chỉ số INR, dẫn đến nguy cơ xuất huyết nghiêm trọng nếu không theo dõi sát và giảm liều warfarin.",
+      "Thức ăn làm giảm hấp thu zafirlukast (nên uống xa bữa ăn), nhưng zafirlukast không cản trở sự hấp thu warfarin tại đường tiêu hóa.",
+      "Warfarin gắn protein huyết tương rất cao (~99%) và thải trừ nhờ chuyển hóa gan, tương tác với zafirlukast xảy ra tại CYP2C9 chứ không ở cầu thận."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc kháng leukotriene"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng",
+    "question": "Bình xịt phối hợp ICS – LABA dùng được cho cả duy trì hằng ngày lẫn cắt cơn hen:",
+    "options": [
+      "Fluticason + Salmeterol",
+      "Budesonid + Formoterol",
+      "Fluticason + Vilanterol",
+      "Mometason + Indacaterol"
+    ],
+    "correct": 1,
+    "explanation": "Trong chế phẩm phối hợp budesonid + formoterol (Symbicort), formoterol vừa kéo dài trên 12 giờ vừa khởi phát giãn phế quản cực nhanh trong 3–5 phút tương đương SABA. Nhờ vậy, bệnh nhân có thể dùng cùng một bình xịt cho cả liệu pháp duy trì hằng ngày lẫn xịt cắt cơn khi khó thở (phác đồ MART/SMART), đồng thời bổ sung ngay liều ICS chống viêm mỗi khi triệu chứng bùng phát.",
+    "distractorExplanations": [
+      "Fluticason + salmeterol (Seretide) chỉ dùng duy trì vì salmeterol khởi phát tác dụng chậm (15–20 phút), không phù hợp để cắt cơn cấp.",
+      "Trong chế phẩm phối hợp budesonid + formoterol (Symbicort), formoterol vừa kéo dài trên 12 giờ vừa khởi phát giãn phế quản cực nhanh trong 3–5 phút tương đương SABA. Nhờ vậy, bệnh nhân có thể dùng cùng một bình xịt cho cả liệu pháp duy trì hằng ngày lẫn xịt cắt cơn khi khó thở (phác đồ MART/SMART), đồng thời bổ sung ngay liều ICS chống viêm mỗi khi triệu chứng bùng phát.",
+      "Fluticason + vilanterol chứa Ultra-LABA tác dụng 24 giờ chỉ dùng cố định 1 lần/ngày để duy trì, không dùng xịt lặp lại để cắt cơn.",
+      "Mometason + indacaterol là phối hợp chứa Ultra-LABA 24 giờ dùng duy trì 1 lần/ngày, không chỉ định làm thuốc cắt cơn hen cấp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, phối hợp ICS – LABA"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng",
+    "question": "Khí dung N-acetylcystein ở BN đang lên cơn hen phế quản cấp có thể gây tai biến:",
+    "options": [
+      "Co thắt phế quản nặng thêm",
+      "Ức chế trung tâm ho hành tủy",
+      "Hoại tử tế bào gan cấp tính",
+      "Hội chứng viêm mạch Churg-Strauss"
+    ],
+    "correct": 0,
+    "explanation": "Dung dịch khí dung N-acetylcystein có tính acid và nhóm sulfhydryl dễ gây kích ứng trực tiếp lên niêm mạc đường thở vốn đang tăng phản ứng dữ dội ở bệnh nhân hen phế quản. Hậu quả là thuốc có thể kích phát phản xạ co thắt phế quản cấp tính nặng hơn, nên cần tránh khí dung NAC trong cơn hen cấp (hoặc phải phối hợp thuốc giãn phế quản và theo dõi sát khi bắt buộc dùng).",
+    "distractorExplanations": [
+      "Dung dịch khí dung N-acetylcystein có tính acid và nhóm sulfhydryl dễ gây kích ứng trực tiếp lên niêm mạc đường thở vốn đang tăng phản ứng dữ dội ở bệnh nhân hen phế quản. Hậu quả là thuốc có thể kích phát phản xạ co thắt phế quản cấp tính nặng hơn, nên cần tránh khí dung NAC trong cơn hen cấp (hoặc phải phối hợp thuốc giãn phế quản và theo dõi sát khi bắt buộc dùng).",
+      "Ức chế trung tâm ho ở hành tủy là đặc tính của thuốc giảm ho trung ương (codein, dextromethorphan), không phải của N-acetylcystein.",
+      "Ngược lại, N-acetylcystein là thuốc bảo vệ tế bào gan và giải độc đặc hiệu chống hoại tử gan cấp do ngộ độc paracetamol.",
+      "Hội chứng Churg-Strauss là biến cố hiếm gặp liên quan đến nhóm kháng thụ thể leukotriene (montelukast, zafirlukast) khi giảm liều corticoid."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc tiêu chất nhầy"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng",
+    "question": "Tiêm tĩnh mạch quá nhanh aminophyllin trong cơn hen cấp dễ dẫn đến tai biến nguy kịch:",
+    "options": [
+      "Tăng huyết áp kịch phát, xuất huyết",
+      "Co thắt đồng tử, tăng tiết đờm dãi",
+      "Tụt huyết áp, loạn nhịp, ngừng tim",
+      "Hạ đường huyết nặng và hôn mê sâu"
+    ],
+    "correct": 2,
+    "explanation": "Tiêm tĩnh mạch aminophyllin quá nhanh khiến nồng độ đỉnh theophyllin trong huyết tương tăng vọt tức thời. Thuốc gây giãn mạch ngoại vi đột ngột dẫn đến tụt huyết áp nặng, đồng thời kích thích mạnh cơ tim và đối kháng thụ thể adenosin gây loạn nhịp thất, co giật và có thể ngừng tim đột ngột. Vì vậy, aminophyllin bắt buộc phải tiêm tĩnh mạch rất chậm (tối thiểu 20 phút) hoặc pha truyền tĩnh mạch.",
+    "distractorExplanations": [
+      "Aminophyllin giãn cơ trơn mạch máu nên tiêm nhanh gây tụt huyết áp đột ngột chứ không gây cơn tăng huyết áp kịch phát.",
+      "Co thắt đồng tử và tăng tiết đờm dãi là biểu hiện ngộ độc cường phó giao cảm (cholinergic), không phải độc tính của methylxanthin.",
+      "Tiêm tĩnh mạch aminophyllin quá nhanh khiến nồng độ đỉnh theophyllin trong huyết tương tăng vọt tức thời. Thuốc gây giãn mạch ngoại vi đột ngột dẫn đến tụt huyết áp nặng, đồng thời kích thích mạnh cơ tim và đối kháng thụ thể adenosin gây loạn nhịp thất, co giật và có thể ngừng tim đột ngột. Vì vậy, aminophyllin bắt buộc phải tiêm tĩnh mạch rất chậm (tối thiểu 20 phút) hoặc pha truyền tĩnh mạch.",
+      "Theophyllin liều độc có xu hướng gây tăng nhẹ đường huyết và hạ kali máu do tăng catecholamin, không gây hôn mê hạ đường huyết."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, nhóm methylxanthin"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng",
+    "question": "BN viêm phế quản nhiễm khuẩn có đờm đặc dùng amoxicillin kèm ambroxol mang lại lợi ích:",
+    "options": [
+      "Tăng hấp thu kháng sinh nhờ giảm pH vị",
+      "Ức chế enzym chuyển hóa kháng sinh gan",
+      "Giảm bài tiết kháng sinh qua ống thận",
+      "Tăng nồng độ kháng sinh tại phế quản"
+    ],
+    "correct": 3,
+    "explanation": "Ngoài tác dụng phân giải mucopolysaccharid và kích thích tổng hợp surfactant làm loãng đờm, ambroxol (và tiền chất bromhexin) còn có đặc tính dược động học đáng chú ý là làm tăng độ thấm và nồng độ của một số kháng sinh (amoxicillin, cefuroxim, erythromycin, doxycyclin) trong nhu mô phổi và dịch tiết phế quản, giúp nâng cao hiệu quả diệt khuẩn tại ổ nhiễm trùng hô hấp.",
+    "distractorExplanations": [
+      "Ambroxol không có tác dụng làm giảm pH dịch vị để tăng hấp thu amoxicillin qua niêm mạc dạ dày – ruột.",
+      "Amoxicillin thải trừ chủ yếu nguyên vẹn qua thận, không chịu chuyển hóa đáng kể ở gan và ambroxol không ức chế enzym gan.",
+      "Giảm bài tiết amoxicillin qua ống thận là cơ chế tương tác của probenecid, không phải cơ chế của ambroxol.",
+      "Ngoài tác dụng phân giải mucopolysaccharid và kích thích tổng hợp surfactant làm loãng đờm, ambroxol (và tiền chất bromhexin) còn có đặc tính dược động học đáng chú ý là làm tăng độ thấm và nồng độ của một số kháng sinh (amoxicillin, cefuroxim, erythromycin, doxycyclin) trong nhu mô phổi và dịch tiết phế quản, giúp nâng cao hiệu quả diệt khuẩn tại ổ nhiễm trùng hô hấp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc tiêu chất nhầy"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Nhận biết",
+    "question": "Thời gian khởi phát và kéo dài tác dụng của salbutamol đường hít lần lượt là:",
+    "options": [
+      "15–20 phút và 12 giờ",
+      "3–5 phút và 4–6 giờ",
+      "30–60 phút và 24 giờ",
+      "1–2 giờ và 8–10 giờ"
+    ],
+    "correct": 1,
+    "explanation": "Khi hít qua bình xịt định liều (MDI) hoặc khí dung, salbutamol tiếp xúc trực tiếp với thụ thể β₂ trên cơ trơn khí phế quản nên khởi phát giãn phế quản cực nhanh chỉ sau 3–5 phút, đạt đỉnh sau 30–60 phút và duy trì tác dụng ngắn khoảng 4–6 giờ. Đặc điểm dược động học này giúp salbutamol trở thành lựa chọn hàng đầu để cắt cơn hen phế quản cấp tính.",
+    "distractorExplanations": [
+      "15–20 phút và 12 giờ là đặc trưng của salmeterol (nhóm LABA khởi phát chậm, tác dụng kéo dài), không phải salbutamol.",
+      "Khi hít qua bình xịt định liều (MDI) hoặc khí dung, salbutamol tiếp xúc trực tiếp với thụ thể β₂ trên cơ trơn khí phế quản nên khởi phát giãn phế quản cực nhanh chỉ sau 3–5 phút, đạt đỉnh sau 30–60 phút và duy trì tác dụng ngắn khoảng 4–6 giờ. Đặc điểm dược động học này giúp salbutamol trở thành lựa chọn hàng đầu để cắt cơn hen phế quản cấp tính.",
+      "Tác dụng kéo dài 24 giờ là đặc điểm của nhóm LAMA (tiotropium) hoặc Ultra-LABA (indacaterol, vilanterol), không phải SABA.",
+      "Khởi phát chậm 1–2 giờ không đủ nhanh để cắt cơn khó thở cấp và không đúng với dược động học đường hít của salbutamol."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, thuốc giãn phế quản chủ vận β₂"
+  },
+  {
+    "chapter": "Thuốc ĐC RLHH",
+    "level": "Vận dụng cao",
+    "question": "Corticoid ức chế đồng thời tổng hợp cả prostaglandin lẫn leukotriene nhờ tác động lên:",
+    "options": [
+      "Enzym cyclooxygenase-1 trực tiếp",
+      "Enzym 5-lipoxygenase trực tiếp",
+      "Phospholipase A₂ qua lipocortin-1",
+      "Thụ thể cysteinyl leukotriene CysLT₁"
+    ],
+    "correct": 2,
+    "explanation": "Sau khi gắn thụ thể glucocorticoid nội bào và đi vào nhân, corticoid kích thích phiên mã tổng hợp protein lipocortin-1 (annexin A1). Lipocortin-1 ức chế enzym phospholipase A₂, chặn ngay từ đầu quá trình giải phóng acid arachidonic từ phospholipid màng tế bào. Nhờ cắt nguồn cơ chất chung này, corticoid ức chế đồng thời cả nhánh COX (prostaglandin) và nhánh 5-LOX (leukotriene), mang lại hiệu lực chống viêm mạnh nhất trong hen.",
+    "distractorExplanations": [
+      "Ức chế trực tiếp COX-1 là cơ chế của aspirin và NSAID cổ điển, thậm chí còn đẩy acid arachidonic sang nhánh 5-LOX làm tăng leukotriene gây cơn hen.",
+      "Ức chế trực tiếp enzym 5-lipoxygenase (5-LOX) là cơ chế của zileuton, chỉ chặn nhánh leukotriene chứ không chặn nhánh prostaglandin.",
+      "Sau khi gắn thụ thể glucocorticoid nội bào và đi vào nhân, corticoid kích thích phiên mã tổng hợp protein lipocortin-1 (annexin A1). Lipocortin-1 ức chế enzym phospholipase A₂, chặn ngay từ đầu quá trình giải phóng acid arachidonic từ phospholipid màng tế bào. Nhờ cắt nguồn cơ chất chung này, corticoid ức chế đồng thời cả nhánh COX (prostaglandin) và nhánh 5-LOX (leukotriene), mang lại hiệu lực chống viêm mạnh nhất trong hen.",
+      "Phong bế thụ thể CysLT₁ là cơ chế của montelukast và zafirlukast, chỉ ngăn tác dụng của leukotriene đã tạo thành chứ không chặn tổng hợp prostaglandin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều chỉnh rối loạn hô hấp, corticosteroid đường hít"
+  }
+]

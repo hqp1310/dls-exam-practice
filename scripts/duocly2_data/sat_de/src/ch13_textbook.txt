@@ -1,0 +1,1135 @@
+
+===== [PDF trang 279 ≈ sách trang 281] =====
+C h ư ơ n g 16
+HORMON VÀ THUỐC ĐIỀU CHỈNH Rốl LOẠN NỘI TIẾT
+1 . ĐẠI CƯƠNG
+1 .1 . K hái n iệ m
+Hormon (còn gọi là nội tiết tố) là những sản phẩm hóa học được tiết ra từ
+tuyến nội tiết. Ngày nay nhờ khoa học phát triển người ta nhận thấy ngoài
+tuyến nội tiết còn nhiều tổ chức tế bào khác, thậm chí cả tê bào thần kinh
+cũng tiết ra nội tiết tố. Chính vì th ế định nghĩa cổ điển về hormon không còn
+phù hợp.
+Hiện nay người ta định nghĩa hormon là những chất truyền tin hoá học
+được các tế bào đặc biệt sản xuất ra vối một lượng rấ t nhỏ. Hormon được bài
+tiết vào máu và được vận chuyển tới các tế bào đáp ứng để điều hoà chuyển
+hoá và hoạt động của các tế bào.
+Khác với hormon, các chất dẫn truyền thần kinh được tế bào thần kinh
+bài tiết vào khe synap và tác dụng lên các receptor tại các tê bào thần kinh
+hoặc tế bào nhận liền kề. Tuy nhiên, hormon và chất dẫn truyền thần kinh rấ t
+giống nhau về cơ chế và có mối quan hệ mật thiết vối nhau nên hệ thần kinh
+và hệ nội tiết thưòng được gọi chung là hệ thống thần kinh - nội tiết.
+This is triai version
+
+
+===== [PDF trang 280 ≈ sách trang 282] =====
+Trong phạm vi chương này, chúng tôi đề cập tối các hormon là sản phẩm
+của tuyến nội tiết và các thuốc điều chỉnh rối loạn nội tiết.
+1.2. Đ ặc đ iể m c h u n g
+- Mỗi hormon đều có tác dụng đặc hiệu trên một loại tế bào đích của cơ
+quan hoặc tổ chức n h ất định của cđ thể.
+- Hormon tác dụng và chịu tác dụng theo cơ chế điều hoà xuôi và điều hoà
+ngược (feedback) qua trục vùng dưới đồi - tuyến yên - tuyến đích. Vì vậy
+một tuyến nào đó bị rối loạn sẽ ảnh hưởng tối sự bài tiết của hormon
+tuyến khác và sẽ gây rối loạn tuyến khác. Xem Sơ đồ 16.1.
+- Hormon bài tiết theo nhịp sinh học. Tuỳ loại hormon mà sự bài tiết có
+thể theo chu kỳ ngày đêm (glucocorticoid), theo tháng (hormon sinh dục
+nữ), theo m ùa (hormon tuyến giáp).
+- Hoạt tính của hormon được tính bằng đơn vị sinh học (ví dụ: đơn vị ếch,
+đơn vị thỏ, đơn vị mèo...), đơn vị quốc tế (IU) hoặc bằng đơn vị khối lượng
+(mg, fig...).
+Sơ đồ 16.1. Sơ đ ồ đ iề u h o à bà i tiế t h o rm o n (+ ) K ích th íc h , ( - ) ứ c c h ế
+1.3. Áp d ụ n g c h u n g
+Hormon thưòng được dùng trong các trường hợp sau:
+- Dùng thay th ế hoặc bổ sung khi cơ th ể thiếu hormon: ví dụ dùng hormon
+sinh dục nữ cho phụ nữ cắt buồng trứng hoặc dùng các corticoid cho
+người thiểu năng tuyến vỏ thượng thận...
+- Dùng đối kháng khi thừa hormon. Ví dụ: bệnh nhân bị ung thư tuyến
+tiền liệt phụ thuộc hormon, có thể dùng estrogen để đối kháng.
+This is triaỉ version
+
+
+===== [PDF trang 281 ≈ sách trang 283] =====
+- Dùng chẩn đoán bệnh của tuyến nội tiết. Ví dụ: dùng dexam ethason chẩn
+đoán hội chứng Cushing.
+- Ngoài ra còn có các áp dụng khác tuỳ thuộc vào từng hormon cụ thể. Ví
+dụ: hormon glucocorticoid dùng làm thuốc chống viêm, chống dị ứng và
+ức chế miễn dịch, hormon androgen dùng làm thuốc tăng đồng hoá
+protid...
+1.4. P h â n loại
+• Dựa vào cơ quan bài tiết có các nhóm sau:
+Hormon vùng dưới đồi.
+Hormon tuyến yên.
+Hormon vỏ thượng thận.
+Hormon tuyến tụy.
+Hormon tuyến giáp.
+Hormon tuyến cận giáp.
+Hormon sinh dục.
+• Dựa vào cấu trúc hoá học: chia 2 nhóm
+- Hormon có cấu trúc protein và acid amin: hormon vùng dưối đồi, tuyến
+yên, tuyến tụy, tuyến giáp và tuyến cận giáp.
+- Hormon tuyến tuỷ thượng thận (adrenalin) cấu trúc acid am in nhưng
+không trình bày ỏ chương này. Nhóm thuốc này được trìn h bày kỹ ở phần
+thuốc tác dụng trên hệ thần kinh thực vật.
+- Hormon có cấu trúc steroid: hormon vỏ thượng thận, hormon sinh dục.
+1.5. Cơ c h ế tá c d ụ n g c ủ a h o rm o n
+Cơ chế tác dụng của hormon chính là quá trình truyền thông tin từ ngoài
+vào trong tế bào đích. Tế bào đích mang th ụ thể đặc hiệu cho mỗi hormon. Khi
+hormon được gắn vổi thụ thể thì phức hợp hormon - th ụ thể, sẽ tạo ra một loạt
+các phản ứng nhằm truyền thông tin trên bề m ặt vào trong tế bào đích. Tuỳ
+vào bản chất hoá học của mỗi hormon mà vị trí gắn của hormon với receptor có
+thể xảy ra trên màng, trong bào tương hay trong nhân tế bào.
+Cti chế tác dụng chia 2 loại chính.
+1.5.1. H o rm o n có cấ u trú c p r o te in hoặc a c id a m in
+Các hormon có cấu trúc protein hoặc acid amin là các hormon ta n trong
+nước. Phần lốn chúng có trọng lượng phân tử lớn (> 10.000 dalton), không qua
+được màng tế bào mà gắn với những receptor đặc hiệu ở màng tế bào và tạo ra
+một loạt các phản ứng enzym (kiểu dòng thác) theo cách sau:
+
+
+===== [PDF trang 282 ≈ sách trang 284] =====
+Phức hợp thụ th ể và hormon sẽ hoạt hoá adenylcyclase trên màng tế bào.
+Sau đó dưối tác dụng của adenylcyclase đã hoạt hoá, AMP vòng (AMPc)
+được tạo thànìi từ ATP sẽ gắn với protein điều hoà làm tăng tổng hợp
+proteinkinase, do đó làm thay đổi chức năng tế bào. Như vậy, bằng cách
+này hormon chỉ tác độnglên receptor trên màng để hoạt hoá enzym trên
+màng tế bào chứ không tác động trực tiếp vào những thay đổi ở bên trong
+tế bào. Chính AMPc gây ra tấ t cả các tác dụng còn lại của hormon ở
+trong tế bào. Bởi vậy gọi hormon là chất truyền tin thứ n h ất (chất truyền
+tin ngoài tế bào) còn AMPc là chất truyền tin thứ 2 (chất truyền tin nội
+bào). Đây là con đường truyền thông tin chính từ ngoài tế bào vào trong
+tế bào của hầu hết các hormon có cấu trúc protein hoặc acid am in (Xem
+Sơ đồ 16.2).
+Sơ đồ 16.2. Cơ chế tác dụng của hormon có cấu trúc protein và acid amin
+Một sô'cách khác
+Một số hormon sau khi kết hợp vối receptor th ì phức hợp hormon -
+receptor có tác dụng thuỷ phân phospholipid ở màng tế bào tạo ra những
+thông tin nội bào là inositol triphosphat (IPcị) và diacyl glycerol (DG). IP 3
+có tác dụng mở kênh Ca++ còn DG hoạt hoá protein kinase. Những
+hormon tác động theo con đường này chủ yếu là hormon tại chỗ, đặc biệt
+là các chất được giải phóng do phản ứng miễn dịch, dị ứng. Như vậy,
+ngoài AMPc còn có một số chất truyền tin thứ 2 khác là: IP 3, DG, Ca++...
+Riêng insulin sau kết hợp vối receptor trên màng sẽ làm thay đổi cấu trúc
+phân tử receptor và làm cho phần receptor bên trong tế bào trở thành
+proteinkinase hoạt hoá. Tiếp đó protein kinase này sẽ phosphoryl hóa nhiều
+chất khác nhau ỏ trong tế bào đích (xem thêm bài hormon tuyến tụy).
+Hormon
+Mạch màu
+Màng tế bào đích
+5’ AMP
+Thay đổi chức năng tế bào
+(hoạt boà enzym, tăng tính
+thấm m àng...)
+Adenyl
+cyclase
+Phosphodiesterase
+BÀO TƯƠNG
+This is triai version
+
+
+===== [PDF trang 283 ≈ sách trang 285] =====
+Các hormon loại này tác dụng theo cơ chế hoàn toàn khác so vối hormon
+có cấu trúc protein. Những hormon này có trọng lượng phân tử nhỏ (< 300
+dalton) nên dễ dàng xâm nhập vào trong tế bào. Tỏi tế bào đích, hormon tách
+khỏi protein vận chuyển, qua màng tế bào bằng cách khuyếch tán th ụ động,
+rồi kết hợp với receptor trong nhân (hoặc receptor ở bào tương và được vận
+chuyển thang vào nhân tê bào). Ở nhân, hormon được gắn vào những vị trí đặc
+hiệu của ADN. Những phức hợp hormon - receptor là những tác nhân kích
+thích sự sao chép thông tin (Xem Sơ đồ 16.3).
+1.4.2. H o rm o n có c ấ u tr ú c ste r o id
+NHÂN BÀO TƯƠNG
+Sơ đồ 16.3. Cơ chế tác dụng của hormon steroid và hormon tuyến giáp
+1. Hormon xuyên qua màng tế bào 4. Hormon gắn vào vị trí đặc hiệu trên AND
+2. Hormon tạo phức hợp với receptor trong bào tương 5. Hoạt hoá gen và kích thích tổng hợp
+3. Hormon được vận chuyển vào nhân tê' bào protein mới
+Trong phần tiếp theo chúng tôi chỉ trìn h bày một số hormon được dùng
+rộng rãi trong điều trị.
+2. HORM ON TUYẾN YÊN
+2.1. H o rm o n k íc h th íc h vỏ th ư ợ n g th ậ n
+ACTH (Adrenocorticotropic hormon)
+ACTH kích thích vỏ thượng th ậ n bài tiết ra corticosteroid, chủ yếu là
+glucocorticoid. Chính vì vậy tác dụng của glucocorticoid và ACTH tương tự
+như nhau. Điểm khác nhau là ACTH không ảnh hưỏng tói chức năng thượng
+th ận như khi dùng glucocorticoid.
+This is triai version
+
+
+===== [PDF trang 284 ≈ sách trang 286] =====
+V / I i e p i i c i m l a i n U I U U C c u c t n v ^ m u u ụ u C 111C V t u H J . U J a a u I / U J 'G I I . y o u t u a
+động vật. Thuốc dễ bị phân huỷ ở đường tiêu hoá nên chỉ dùng tiêm bắp và
+tĩnh mạch. Thời gian duy trì tác dụng 6 giò. Để tăng thời gian tác dụng người
+ta phối hợp với kẽm phosphat (tác dụng kéo dài được 24 giờ).
+Chỉ đ in h
+Điều trị viêm khớp, viêm đa khớp không do nhiễm khuẩn.
+Hen phế quản, tổn thương da, bệnh bạch cầu cấp, dị ứng.
+Phòng suy thượng thận sau khi dùng glucocorticoid lâu dài.
+Tác d ụ n g k h ô n g m ong m u ố n
+Phù, tăng huyết áp, tăng dị hóa, chậm lớn, mất ngủ...
+C hống c h ỉ đ ịn h
+Tăng huyết áp nặng, đái đường, loét dạ dày, viêm nội tâm mạc cấp, thiểu
+năng tim nặng.
+C h ế p h ẩ m và liều d ù n g
+- Chế phẩm: có 2 dạng
+ACTH thường: 20 ƯI/mL, 40 UI/mL và 80 ƯI/mL.
+ACTH chậm (phối hợp với kẽm phosphat) ống lmg.
+lm g ACTH = 1 UI.
+- Liều thường dùng: 40mg/24h chia 4 lần, tiêm bắp hoặc 5 - 10mg/24h
+truyền tĩnh mạch.
+2.2. O xytocin
+Đ ặc điểm
+Trong cơ thể oxytocin được tổng hợp ở vùng dưối đồi, tích trữ ở thuỳ sau
+tuyến yên, từ đó phóng thích vào tuần hoàn khi có kích thích.
+Hiện nay người ta đã tổng hợp được oxytocin để làm thuốc.
+Oxytocin bị phá huỷ bởi enzym tiêu hoá nên không dùng được đường
+uống, mà chỉ dùng đường tiêm. Trong cơ the oxytocin cũng dễ bị phá huỷ bởi
+enzym peptidase nên thời gian tác dụng ngắn. Thuốc thải trừ qua nưốc tiểu.
+Tác d ụ n g
+Oxytocin có tác dụng kích thích, gây tăng co bóp tử cung, tăng trương
+lực cơ. Liều điều trị gây tăng co bóp nhịp nhàng còn liều cao gây co cứng. Tử
+cung ỏ giai đoạn cuối thòi kỳ mang thai (nhất là những ngày cuối của thời kỳ
+mang thai và vài ngày sau khi sinh) rấ t nhạy cảm với oxytocin.
+Ngoài ra oxytocin còn có tác dụng co các tế bào biểu mô cơ (là những tế
+bào nằm thành hàng rào bao quanh tuyến sữa). Khi các tế bào này co sẽ ép
+vào nang tuyến và đẩy sữa ra ống tuyến giúp bài xuất sữa trên tuyến sữa
+đang bài tiết.
+n n n
+This is triai version
+
+
+===== [PDF trang 285 ≈ sách trang 287] =====
+C hỉ đ ịn h
+Làm thuốc kích đẻ và gây đẻ non.
+Co hồi và cầm m áu tử cung sau đẻ.
+Kích thích tiết sữa sau đẻ.
+C h ế p h ẩ m và liề u d ù n g
+Ống tiêm lm L chứa 2, 5 và 10UI.
+Liều khởi đầu thường dùng 5UI tiêm tĩnh mạch hoặc pha trong dịch truyền
+để truyền tĩnh mạch sau đó tuỳ tình trạng cụ thể có thể dùng thêm từ 5 - 2 0 UI.
+2.3. H o rm o n c h ố n g b à i n iệ u
+Hormon này có 2 tác dụng:
+- Chống bài niệu (Anti Diuretic Hormon), gọi tắ t là ADH.
+- Co mạch (Vasopressin).
+Do đó có 2 tên: ADH và vasopressin. Tên thường gọi là ADH.
+ADH được thuỳ sau tuyến yên bài tiết ra. Trong cơ thể cũng bị phá huỷ
+bởi peptidase nên thòi gian tác dụng ngắn (30 ph ú t - 2 giò).
+Tác d ụ n g
+Điều hoà tái hấp thu nưốc ở ống lượn xa và co cơ trơn mạch máu, trong đó
+tác dụng trên chuyển hoá nước là tác dụng chính. Cơ chế tác dụng chủ yếu là do
+giải phóng enzym hyaluzonidase làm tăng tái hấp thu nước và chống bài niệu.
+Tác dụng trên cơ trơn chỉ thể hiện rõ khi dùng liều rấ t cao (hàng trăm
+lần so với liều chống bài niệu): gây co cơ trơn mao mạch và động mạch, cơ trơn
+dạ dày, ruột và tử cung. Tử cung không có thai hoặc có thai ở giai đoạn đầu
+nhạy cảm với vasopressin hơn oxytocin. N hữ ng th á n g CUỐI th ì ngược lại.
+C hỉ d in h
+Điều trị bệnh đái tháo nhạt.
+C h ế p h ẩ m và liề u d ù n g
+Ong tiêm 4|ig/mL hoặc 20 UI/mL. Dung dịch nhỏ mũi (vì thuốíc hấp thu
+qua niêm mạc mũi gây tác dụng toàn thân) 0 ,l|ag/mL hoặc 20 UI/mL, 50
+UI/mL, lọ 2,5; 5 và 12mL. (1UI tương đương 2 - 3|ig).
+Tiêm bắp 2 - 5 IU (ống tiêm lm L chứa 5 IU).
+3. HORM ON V ỏ THƯỢNG THẬN
+Hormon vỏ thượng th ậ n gồm 3 loại:
+Mineralocorticoid do lớp cầu (lốp ngoài cùng) tiết ra.
+Glucocorticoid do lớp bó (lớp giữa) tiết ra.
+Androgen do lớp lưói (lớp trong) tiết ra.
+This is triaỉ version
+
+
+===== [PDF trang 286 ≈ sách trang 288] =====
+3.1. G lucocorticoid
+3.1.1. N g u ồ n gốc
+Glucorticoid tự nhiên do vùng bó vỏ thượng th ậ n sản xuất ra gồm có 2
+chất là hydrocortison (cortisol) và cortison.
+Glucocorticoid tổng hợp gồm rấ t nhiều chất khác nhau.
+3.1.2. Dược đ ộ n g học
+Các glucocorticoid tự nhiên và dẫn xuất của nó được dùng qua nhiều
+đường: uống, tiêm bắp, tiêm dưới da, tiêm tĩnh mạch, phun mù và bôi trên da.
+Nhìn chung các glucocorticoid hấp thu tốt qua đưòng tiêu hoá. P hân bô" vào tấ t
+cả các mô trong cơ thể, qua được nhau thai và sữa mẹ một lượng nhỏ. Thuốc
+liên kết với protein huyết tương trên 90%, chủ yếu là globulin. Chuyển hoá ở
+gan và thải trừ chủ yếu qua thận.
+3.1.3. Tác d ụ n g
+Ớ nồng độ sinh lý các ch ất này cần cho cân b ằng nội môi, tă n g sức chống
+đỡ của cơ thể vối stress và duy trì các chức năng khác của cơ thể.
+• Trên chuyển hoá
+Glucocorticoid có tác dụng trên chuyển hoá glucid, protid, lipid và chuyển
+hoá muối nước.
+- Chuyển hoá glucid: glucocorticoid làm tăng tạo glycogen ở gan, kích thích
+enzym gan tăng tạo glucose từ protein và acid amin. Ngoài ra, nó còn
+làm tăng tổng hợp glucagon, giảm tổng hợp insulin và đối kháng với tác
+dụng của insulin vì vậy làm tăng đường huyết. Khi dùng lâu dài có thê
+gây tháo đưòng và làm nặng thêm bệnh đái tháo đưòng.
+- Chuyển hoá protid: glucocorticoid ức chế tổng hợp protid, thúc đẩy quá
+trìn h dị hoá protid để chuyển acid am in từ cơ, xương vào gan nhằm tân
+tạo glucose. Do đó khi dùng glucocorticoid lâu ngày sẽ gây teo cơ, xổp
+xương, tổ chức liên kết kém bền vững.
+- Chuyển hoá lipid: làm thay đổi sự phân bô" lipid trong cơ thể: tăng tổng
+hợp mỡ ở thân, giảm tổng hợp mỡ ở chi. Khi dùng corticoid lâu dài, mỡ sẽ
+tập trung nhiều ở mặt, nửa th ân trên gây hội chứng m ặt trăn g tròn hay
+gù trâu - “Cushing syndrom”.
+Glucocorticoid cũng kích thích dị hoá lipid trong các mô mỡ và làm tăng
+tác dụng của các chất gây tiêu mỡ khác (chủ yếu ỏ phần chi). Hậu quả là làm
+tăng acid béo tự do trong huyết tương và tăng tạo các chất cetonic trong cơ thể.
+- Chuyến hoá muối nưóc:
+Glucocorticoid tăng thải kali qua nước tiểu gây giảm K + máu.
+This is triaỉ version
+
+
+===== [PDF trang 287 ≈ sách trang 289] =====
+Tăng thải calci qua thận, giảm tái hấp th u calci ở ruột (đối kháng với tác
+dụng của vitam in D) làm nồng độ Ca++ máu giảm. Khi nồng độ Ca++ máu giảm,
+cơ thể sẽ điều hoà nồng độ Ca++ máu bằng cách gây cưòng tuyến cận giáp, kích
+thích các hủy cốt bào, làm tiêu xương để rú t Ca++ ra. H ậu quả là làm xương
+thưa, xốp, dễ gãy, còi xương, chậm lốn.
+Tăng tái hấp th u n atri và nước do đó gây phù và tăng huyết áp.
+• Tác dụng trên các cơ quan và tuyến
+- Trên th ầ n kinh trung ương: thuốc gây kích thích như bồn chồn, m ất ngủ,
+ảo giác hoặc các rối loạn về tâm th ần khác.
+- Tiêu hoá: tăng tiết dịch vị (acid và pepsin), giảm sản x u ất chất nhày
+(chất bảo vệ) do đó dễ gây loét dạ dày tá tràng.
+- Trên máu: làm giảm bạch cầu ưa acid, giảm sô" lượng tế bào lympho, tế
+bào mono và tế bào ưa base. Nhưng tăng tạo hồng cầu, tiểu cầu, bạch cầu
+trung tính và tăng quá trìn h đông máu.
+- Tổ chức hạt: ức chế tái tạo tổ chức h ạ t và nguyên bào sợi làm chậm lên
+sẹo và chậm lành vết thương.
+• Tác dụng chống viêm, chống dị ứng và ức chế miễn dịch
+- Tác dụng chống viêm
+Glucocorticoid ức chế phospholipase A2 thông qua kích thích tổng hợp
+lipocortin, làm giảm tổng hợp cả leucotrien và prostaglandin (Xem Sơ đồ 16.4).
+Ngoài ra nó còn có tác dụng ức chế dòng bạch cầu đơn nhân, đa nhân,
+lympho bào đi vào mô để gây khởi phát phản ứng viêm.
+Vì vậy thuốc có tác dụng chống viêm do mọi nguyên nhân (cơ học, hoá
+học, miễn dịch và nhiễm khuẩn).
+- Tác dụng chống dị ứng
+Khi dị nguyên xâm nhập vào cơ thể, nó sẽ kết hợp đặc hiệu với kháng thể
+IgE. Phức hợp này sẽ gắn vào bề m ặt của dưỡng bào (tế bào mast) và bạch cầu
+làm h o ạt hoá phospholipase c . P hospholipase c xúc tác cho quá trìn h chuyển
+phosphatidyl inositoldiphosphat th àn h diacylglycerol và inositol triphosphat
+làm thay đổi tính thấm của dưỡng bào và làm võ bạch cầu, giải phóng ra các
+chất trung gian của phản ứng dị ứng như histam in, serotonin, bradykinin...
+Glucocorticoid ức chế phospholipase c do đó làm giảm giải phóng
+histam in và các chất trung gian hoá học gây dị ứng. Vì vậy thuốc có tác dụng
+chống dị ứng (Xem Sơ đồ 16.5).
+This is triai version
+
+
+===== [PDF trang 288 ≈ sách trang 290] =====
+Sơ đồ 16.4. Cơ chê' chống viêm của glucocorticoid
+Sơ đồ 16.5. Tác dụng chống dị ứng của corticoid
+- ức chê' miễn dịch
+Glucocorticoid ức chế miễn dịch do làm giảm số lượng tế bào lympho (vì
+thuốc làm teo các cơ quan lympho), ức chế chức năng thực bào, ứcchế sản xuất
+kháng thể, ức chế giải phóng và tác dụng của các enzym tiểu thể, ức chế hoá
+hướng động bạch cầu, ức chế sự di chuyển của bạch cầu.
+3.1.4. T ác d ụ n g k h ô n g m o n g m u ố n
+Phù, tăng huyết áp do giữ n atri và nưóc.
+Loét dạ dày, tá tràng.
+Vết thương chậm lên sẹo. Dễ nhiễm trùng.
+Tăng đưòng huyết hoặc làm nặng thêm bệnh đái tháo đường.
+Nhược cơ, teo cơ, mỏi cơ.
+Loãng xương, xô'p xương.
+Rối loạn phân bô" mỡ.
+Suy thượng th ận cấp khi ngừng thuốc đột ngột.
+This is triaả version
+
+
+===== [PDF trang 289 ≈ sách trang 291] =====
+Ngoài ra có thể gặp các tác dụng không mong muốn khác như: đục thuỷ
+tinh thể, m ất ngủ, rối loạn tâm thần. Khi dùng tạ i chỗ có th ể gây viêm da, teo
+da, rạn da...
+3.1.5. C hỉ đ ịn h
+- Điều trị thay th ế khi vỏ thượng th ận không tiết đủ hormon (thiểu năng
+vỏ thượng thận cấp và mạn hoặc thiểu năng thượng th ận thứ phát do rối
+ìoạn vùng dưới dồi, rối loạn tuyến yên).
+- Điều trị các bệnh tự miễn (bệnh collagen) như: lupus ban đỏ hệ thống,
+viêm khớp dạng thấp, thấp tim và dùng trong các phẫu th u ậ t cấy ghép
+cơ quan để chống phản ứng loại m ảnh ghép của cơ thể.
+- Điều trị dị ứng, sốc phản vệ và các bệnh liên quan đến phản ứng dị ứng
+như hen phê quản, viêm mũi dị ứng, mày đay, viêm da tiếp xúc...
+- Điều trị viêm cơ, khớp, viêm da...
+- Chẩn đoán hội chứng Cushing.
+3.1.6. C hổng c h ỉ đ ịn h
+- Chống chỉ định: loét dạ dày, tá tràng; m ẫn cảm vối thuốc; nhiễm nấm,
+virus; đang dùng vaccin sống.
+- Thận trọng: đái tháo đường; phù, cao huyết áp; loãng xương. Do đó phải
+theo dõi huyết áp và glucose/máu.
+3.1.7. Các th u ố c tro n g n h ô m
+Các thuốc trong nhóm dù có nguồn gốc tự nhiên hay tổng hợp đều có các
+đặc điểm tác dụng như nhau chỉ khác nhau về mức độ chống viêm, giữ muối
+nưốc và thời gian tác dụng. Dựa vào thời gian tác dụng chia 3 nhóm.
+• Tác dụng ngắn: 8 - 1 2 giờ
+Hydrocortison (Cortisol), cortison.
+Cortison và hydrocortison là sản phẩm tự nhiên, tác dụng chông viêm
+yếu hơn các dẫn xuất tổng hợp, hai thuốc này có mức độ tác dụng tương tự như
+nhau. Chúng thường được dùng điều trị các bệnh do thiểu năng tuyến thượng
+thận và dùng thay th ế khi cơ thể thiếu hormon tuyến thượng thận.
+• Tác dụng trung bình: 12 - 36 giờ
+Prednison, prednisolon, methylprednisolon và triamcinolon.
+Các thuốc này có tác dụng chống viêm m ạnh hơn hydrocortison 4 - 5 lần,
+đồng thòi ít giữ n a tri và nước nên ít gây phù và tăng huyết áp hơn, nhưng ức
+chế ACTH mạnh.
+Prednison, prednisolon và m ethylprednisolon chủ yếu dùng làm thuốc
+chống viêm, thuốc ức chế miễn dịch (điều trị các bệnh tự miễn).
+Triamcinolon chủ yếu dùng chông viêm. Thuốc này ít ảnh hưởng tối
+chuyển hoá muối nưởc nhưng gây nhiều tác dụng không mong muốn với cơ,
+This is triai version
+
+
+===== [PDF trang 290 ≈ sách trang 292] =====
+xương, khớp n h ất là triamcinolon chậm (Kenacort). Triamcinolon khồng dùng
+cho người dưới 16 tuổi.
+• Tác dụng dài: 36 - 72 giờ
+Dexamethason và betam ethason là dẫn xuất có chứa fiuor của
+prednisolon, ít ảnh hưởng tới chuyển hoá muối nước, có tác dụng chống viêm
+m ạnh hơn hydrocortison khoảng 30 lần, thời gian tác dụng kéo dài. Vì vậy
+chúng thưòng dùng điều trị các trường hợp viêm cấp, chông sốc phản vệ hay
+phù não cấp.
+Thuốc ức chế m ạnh sự tăng trưởng, làm tăng tỉ lệ m ất xương và ức chế
+trục vùng dưới đồi - tuyến vên - tuyến thượng th ậ n nên 2 thuốc này không
+phải là thuốc lựa chọn hàng đầu cho điều trị viêm mạn.
+• Các glucocorticoid dùng ngoài
+Các glucocorticoid dùng ngoài cũng có nhiều dạng: bôi tại chỗ, nhỏ mắt,
+nhỏ tai, phun mù... chủ yếu điều trị viêm da và niêm mạc.
+Các chế phẩm chứa clo, flo của các corticoid: fluocinolon, fluometason,
+clobetason ít hấp th u qua da hay được dùng điều trị viêm da dị ứng. Tuy nhiên
+khi bôi các chế phẩm này trên da, chúng cũng có khả năng hấp th u một lượng
+n h ất định. Đặc biệt, khi da bị tổn thương khả năng hấp th u thuốc qua da sẽ
+tăng, vì vậy dùng th ận trọng với các vết thương hở.
+Các chế phẩm dạng khí dung betam etason, beclometason (Becotide),
+budesonid (Rhinocort), flunisonid...thường được dùng điều trị hen phế quản,
+viêm mũi dị ứng.
+Tác dụng không mong muôn thường gặp: khô miệng, khàn giọng, nhiễm
+nấm ỏ miệng và cổ họng. Để giảm các tác dụng không mong muôn này thì phải
+súc miệng vối nưốc sau khi dùng thuốc.
+3.2. M in e ra lo c o rtic o id
+Minerạlocorticoid tự nhiên có 2 chất cơ bản là aldosteron và
+desoxycorticosteron (DOC), trong đó aldosteron có tác dụng m ạnh hơn DOC
+khoảng 30 lần. Tuy nhiên trong lâm sàng hay dùng DOC hơn vì aldosteron tác
+dụng quá mạnh.
+Mineralocorticoid tổng hợp là fludrocortison.
+3.2.1. M in e ra lo c o rtỉc o id tự n h iê n
+Tác d u n g
+Các mineralocorticoid có vai trò điều hoà áp su ất thẩm th ấu của dịch
+ngoại bào và thể tích máu trong cơ thể bằng cách: tăng cường tái hấp th u Na+
+và nưốc, tăng th ải K+ và H+. Vì vậy khi dùng liều cao hoặc kéo dài sẽ gây phù, j
+tăng huyết áp, giảm K+ huyết và nhiễm kiềm.
+Các mineralocorticoid nói chung ít ảnh hưởng tới chuyển hoá đường,
+không có tác dụng chống viêm và chống dị ứng. \
+This is triai version
+
+
+===== [PDF trang 291 ≈ sách trang 293] =====
+B ả n g 16.1. M ột số ch ế phẩm và liều dùng th ô n g dụng của các glucocorticoid
+Tên th u ố c
+(Biệt dược) Liều thư ờng d ù n g c h o người lớn C h ế phẩm
+Hydrocortison
+(Hydrocortison
+acetat, succinat)
+Tấn công: 60 - 100mg/24h,
+Duy trì: 20 - 80mg/24h, uống, tiêm bắp
+Viên nén 10mg, hỗn dịch
+125mg/5 mL, thuốc mỡ tra mắt
+Prednisolon Uống: 5 - 60m g/ngày Viên nén, nang 5mg
+Thuốc mỡ, kem 0,5% và 1%
+Triam cilolon
+(Kenacort, Triam)
+Uống: 20 - 40mg/24h
+Tiêm: 40 - 80mg/24h
+Viên nén 1, 2 và 4mg; ống tiêm
+40m g/m L, 80m g/2m L hoặc
+50m g/2m L (tác dụng chậm )
+M ethylprednisolon
+(Depo -Medrol)
+Uống: tấn công: 5 - 8 viên/24h; duy trì:
+1 - 5 viên/24h
+Tiêm tĩnh: mạch 20 - 60mg/24h
+Tiêm bắp: 40 - 120m g/lần/10 ngày
+Viên nén 4mg, hỗn dịch
+40m g/m L, 80m g/2m L, lọ thuốc
+bột 20 và 40mg
+Dexamethason
+(Pred F)
+Uống: 3 - 6m g/ngày
+Tiêm: 4 - 20m g/ngày, tiêm bắp, tiêm
+tĩnh mạch.
+Viên nén 0,5 và 1mg
+Ống tiêm 5m g/m L và 15mg/3mL
+(dạng muối acetat)
+Betamethason
+(Celeston)
+Tấn công: 3 - 4mg /24h
+Duy trì: 0,5 - 2mg/24h, tiêm bắp, tiêm
+tĩnh mạch
+Viên nén 0,25 và 0,5mg
+ống tiêm 4m g/mL
+thuốc mỡ, nnỏ mắt, tai
+* Liều dùng còn tuỳ thuộc vào chỉ định, tình trạng bệnh.
+C hỉ đ ịn h
+Thiểu năng tuyến thượng th ậ n m ạn (bệnh Addison).
+Sốc nhiễm khuẩn và ngộ độc cấp.
+Ngoài ra DOC còn được dùng trong nhược cơ vì nó có tác dụng tăng
+trương lực cơ.
+Tác d u n g k h ô n g m o n g m u ố n
+Phù, tăng huyết áp, trường hợp nặng gây phù phổi.
+C h ế p h ẩ m và liề u d ù n g
+Desoxycorticosteron (Percorten, Syncortyỉ). Viên cấy dưói da dạng tác
+dụng kéo dài, dung dịch tiêm 5mg/mL.
+Tấn công 1 0 - 15mg/24h.
+Duy trì 5mg X 2 lần/tuần.
+
+
+===== [PDF trang 292 ≈ sách trang 294] =====
+3.2.2. M in e ra lo c o rtic o id tổ n g hợp
+F lu d ro c o rtis o n (Florinef)
+Hấp thu tốt qua đưòng uống, liên kết nhiều với protein huyết tương. Nửa đời
+sinh học trong huyết tương là 3 -5 giờ. Thòi gian tác dụng kéo dài 1 ,5 - 3 ngày.
+Chuyển hoá chủ yếu ở gan, một phần ở thận, thải trừ chủ yếu qua nước tiểu.
+Fludrocortison là dẫn x u ất tổng hợp của hydrocortison
+(9 a - Fluorohydrocortison) có tác dụng rấ t m ạnh trên chuyên hoá muối nước
+(gấp 100 lần so với hydrocortison). Ngoài ra còn có tác dụng liên quan đến
+chuvển hoá glucid (tác dụng chống viêm) m ạnh gấp 10 lần hydrocortison. Do
+tác dụng m ạnh trên điện giải nên chất này chỉ dùng đường uống để điều trị
+suy vỏ thượng th ận và tăng sản vỏ thượng thận bẩm sinh.
+Tác dụng không mong muốn thường gặp liên quan đến chuyển hoá muối
+nước là giảm K+ huyết, giữ Na+, gây phù, tăng huyết áp và một số tác dụng
+không mong muốn liên quan đến chuyển hoá glucid (xem phần glucocorticoid)
+Liều dùng: Người lớn: 0,05 - 0,2mg/24h. Trẻ em: 0,05 - 0,lmg/24h.
+4. HORM ON TUYẾN TỤY VÀ THUỐC HẠ ĐƯỜNG HUYẾT
+4.1. H o rm o n tu y ế n tụ y
+Tuyến tụy vừa là tuyến nội tiết, vừa là tuyến ngoại tiết. Các hormon
+tuyến tụy được bài tiết ở đảo tụy (đảo Langerhans), bao gồm:
+- Glucagon do tế bào alpha tiết ra, có vai trò làm tăng đường huyết.
+- Insulin do tế bào beta tiết ra có vai trò làm giảm đưòng huyết.
+- Som atostatin do tế bào alpha tiết ra có vai trò ức chế hormon GH của
+tuyến yên.
+Nói chung các hormon này đều có vai trò trong chuyển hoá của cơ thể, đặc
+biệt duy trì nồng độ glucose máu ổn định, trong đó quan trọng nhất là insulin.
+4.1.1. I n s u lin
+N g u ồ n gốc - cấ u trú c
+Insulin do tế bào p đảo Langerhans tiết ra.
+Để làm thuốc: insulin có thể chiết từ tuyến tụy của bò hay lợn, bán tổng
+hợp hoặc dùng phương pháp tái tổ hợp gen.
+Cấu trúc: insulin là hormon protein có bản chất acid, trọng lượng phân tử
+5600 dalton, được cấu tạo từ 51 acid amin gồm 2 chuỗi: chuỗi A có 2 1 acid amin, ỉ
+chuỗi B có 30 acid amin. Hai chuỗi được nối với nhau bằng 2 cầu disulfid và có \
+cầu disulfid thứ 3 nằm trong chuỗi A. Phần đặc hiệu (đặc biệt của loài) chỉ tập I
+trung vào một số acid amin (8 , 9, 10 và 11, 12, 14 của chuỗi A và đặc biệt 30 của I
+chuỗi B). Khi phá vỡ cầu disulfid thì tác dụng của insulin sẽ bị mất. !
+This is triai version
+
+
+===== [PDF trang 302 ≈ sách trang 304] =====
+- Trên quá trình tăng trưởng
+Hormon tuyến giáp cần cho sự phát triển của não n h ất là trong giai đoạn
+hình thành, giúp p h át triển xương, răng, dinh dưỡng da, lông, tóc, móng (kết
+hợp với GH). Vĩ vậy, nếu cơ thể thiếu hormon này trong giai đoạn p h át triển sẽ
+gây chậm phát triển trí tuệ, trẻ đần độn, phù niêm dịch, chậm lổn, người lùn,
+chi ngắn, bắp th ịt mềm nhũn...
+- Trên cơ quan
++ Trên tim: làm tăng sức co bóp tim, tăng nhịp tim và tăng nhạy cảm với
+catecholamin.Vì vậy, khi cưòng tuyến giáp tim dễ bị kích thích.
++ Trên th ần kinh: kích thích th ần kinh tru n g ương gây bồn chồn, bứt
+rứt, nóng nảy, hay lo lắng và m ất ngủ. Ngoài ra còn gây tăng phản xạ,
+ru n chân tay.
+Ưu năng tuyến giáp gây bệnh Basedow: biểu hiện là bệnh nhân dễ xúc
+động, lo lắng, nóng nảy, tăng chuyển hoá cơ bản, tăng nhịp tim, da nóng, giảm
+cân, lồi m ắt và phì đại tuyến giáp. Điều trị bằng các thuốc kháng giáp.
+C hỉ đ ịn h
+Điều trị thay th ế khi cơ thể không tiết đủ hormon tuyến giáp: thiểu năng
+tuyến, sau khi cắt tuyến giáp, viêm tuyến giáp.
+Điểu trị bướu cổ đơn thuần.
+Ngoài ra còn dùng trong chẩn đoán bệnh tuyến giáp, điều trị phối hợp với
+các thuốc hủy mô tuyến giáp (để tránh suy giảm chức năng tuyến giáp quá mức).
+C hống c h ỉ đ ịn h
+Cương tuyến giáp, suy tim m ất bù.
+Các th u ố c đ iề u trị
+L e v o th y ro x in (Tị, Levoxin, Synthroid, Levothroid)
+Levothyroxin là chế phẩm tổng hợp có nhiều ưu điểm hơn chế phẩm tự
+nhiên như có hoạt lực mạnh, thời gian bán thải kéo dài nên ngày chỉ cần dùng
+1 lần, thuốc ít gây dị ứng và có thể dùng điều trị lâu dài.
+Chế phẩm: viên nén 25|ig, ống tiêm lOOịxg/mL dùng tiêm tĩn h mạch.
+Liều dùng: khởi đầu 75^g/24h sau đó duy trì 100jig/24h.
+L io th y ro n in (T& Cyiomel)
+Liothyronin là muối của L - triiodothyronin, có thòi gian bán th ả i ngắn
+nhưng hoạt tính lại m ạnh hơn levothyroxin khoảng 4 lần, độc tính với tim
+cũng cao hơn. Thuốc này thường dùng trong trường hợp cần tác dụng nhanh
+hoặc dùng chuẩn bị cho chiếu xạ ở bệnh nhân u tuyến giáp.
+Chế phẩm: viên nén 25|0,g.
+Liều dùng: 25 - 100|xg/24h.
+
+
+===== [PDF trang 303 ≈ sách trang 305] =====
+L io trix (Euthroid, Thyrolar)
+Liotrix là hỗn hợp của levothyroxin (T4) và liothyronin (T3) theo tỉ lệ 4:1.
+Sự phối hợp theo cách này làm cho tác dụng của thuốc giống vối hormon tuyến
+giáp tự nhiên trong cơ thể hơn, do đó có lợi cho điểu trị hơn. Các chỉ định, tác
+dụng không mong muôn và chông chỉ định giống như levothyroxin.
+Chế phẩm: viên nén 25jxg liothyronin và lOOfig thyroxin.
+Liều dùng: khởi đầu 1/2 viên/24h, sau tăng dần, liều duy trì 1 - 1,5 viên/24h.
+T h y ro g lo b in v à th y ro id
+Là các chất có nguồn gốc tự nhiên được chiết xuất từ tuyến giáp của các
+loài động vật có tỉ lệ T4và Tg khoảng 2,5:1, hiện nay ít dùng vì hay gây dị ứng
+và tỉ lệ T4 và T3 không ổn định giữa các loài.
+Liều dùng:
+Thyroid: khởi đầu 15|ig/24h sau tăng dần - duy trì 60|ig/24h.
+Thyroglobin: khởi đầu 30mg/24h sau tăng dần, duy trì 60 - 180p.g/24h.
+5.1.2. C a lc ito n in
+Tác d ụ n g
+Có vai trò chủ yếu là điều hoà nồng độ calci m áu (kết hợp vối PTH và
+vitam in D).
+Calcitonin có tác dụng làm giảm nồng độ calci m áu (tác dụng ngùỢc vối
+PTH) theo các cách sau:
+Làm giảm hấp th u calci từ đường tiêu hoá.
+Tăng thải trừ calci, natri, magnesi và phosphat.
+Ưc chế huy động calci từ xương (ức chế tiêu xương).
+Calcitonin được dùng tiêm bắp hoặc tiêm dưối da. Thuốc ít liên kết với
+protein huyết tương, chuyển hoá nhanh ở gan và thận. Thời gian bán thải
+khoảng 2 0 phút.
+C hỉ đ ịn h
+Điều trị tảng calci máu do các nguyên nhân:
+- Cường tuyến cận giáp.
+- Nhiễm độc vitam in D.
+- Ung thư tiêu xương.
+- Bệnh Paget (viêm xương biến dạng).
+Tác d ụ n g k h ô n g m o n g m u ố n
+Thường gặp là các phản ứng dị ứng: buồn nôn, nôn, ban da, mày đay, co
+th ắ t ông tiêu hoá...
+C h ế p h ẩ m và liề u d ù n g
+- Chế phẩm:
+
+
+===== [PDF trang 304 ≈ sách trang 306] =====
+Calcitonin (Calcitar) có các dạng chế phẩm tự nhiên chiết từ động vật và
+dạng tổng hợp. Nói chung dạng tổng hợp có tác dụng m ạnh hơn và thòi gian
+tác dụng kéo dài hơn.
+Dạng tiêm: Calcitonin cá hồi, 200UI/mL, ông 2mL.
+Calcitonin người, ông tiêm 0,5mg.
+Dạng xịt mũi: lọ 2mL chia liều 2 0 0 UI/lần xịt.
+- Liều dùng: tuỳ theo chỉ định nhưng thưòng dùng.
+Calcitonin cá hồi: 50 -100UI X 1 - 3 lần/24h.
+Calcitonin người: 0,5mg X 1 - 2 lần/24h.
+5.2. T h u ố c k h á n g g iá p tổ n g h ợ p
+Thuốc kháng giáp đều có nguồn gốc tổng hợp hóa học. Tác dụng của
+nhóm thuốc này là ức chê tổng hợp và giải phóng hormon tuyến giáp, vì vậy
+được dùng điều trị ưu năng tuyến giáp (bệnh Basedow).
+Các thuốc trong nhóm bao gồm:
+5.2.1. Các c h ấ t ức c h ế g iả i p h ó n g h o rm o n h ư ở n g g iá p c ủ a tu y ế n y ê n
+D u n g d ịc h L ugol m ạ n h (5%)
+- Thành phần: 5g iod + lOg kaliiodid/lOOmL nước.
+Iod trong dung dịch iodid sau khi được hấp th u vào m áu sẽ tập tru n g vào
+tuyến giáp, rồi thải trừ chậm qua nưởc tiểu.
+- Tác dụng: ở nồng độ cao hơn nồng độ sinh lý, iod sẽ ức chế hormon hướng
+giáp, làm giảm tổng hợp hormon tuyến giáp, vì vậy, làm giảm thể tích
+tuyến giáp và co nhỏ mạch máu của tuyến giáp. Thường dùng trưốc khi
+phẫu th u ậ t tuyến giáp.
+- Liều dùng: 2 - 6 giọt/lần X 3 lần/24h, trưốc bữa ăn, dùng liên tục 10 ngày
+trước khi phẫu thuật.
+C ác th u ố c k h ác: kaỉiiodid, natriiodid.
+5.2.2. Các c h ấ t ức c h ế tổ n g hợp h o rm o n tu y ế n g iá p
+5.2.2.1. Propylthiouracil (PTU)
+Dươc đ ộ n g học
+Propylthiouracil hấp thu được qua đường tiêu hoá. Nồng độ tối đa trong
+huyết tương sau khi uống 1 - 2 giờ. Thuốc tập tru n g nhiều ở tuyến giáp. Thời
+gian bán thải khoảng 1 giờ. Chuyển hoá nhanh và th ải trừ qua nước tiểu.
+Thuốc qua được nhau th ai và sữa mẹ.
+
+
+===== [PDF trang 305 ≈ sách trang 307] =====
+Propylthiouracil có tác dụng ức chế tổng hợp hormon tuyến giáp bằng
+cách ức chế quá trìn h oxy hóa iodid th à n h iod tự do và ức chế sự gắn phân tử
+iod vào tiền chất của tuyến giáp. Ngoài ra nó còn có tác dụng ức chế quá trình
+chuyển T4 thành T3 ở ngoại vi...
+C hí đ in h
+Điều trị ưu nàng tuyến giáp.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Suy tuyến giáp (có thể tạo bướu), giảm bạch cầu, m ất bạch cầu hạt, chảy
+máu, sung huyết. Ngoài ra gây rối loạn tiêu hoá, độc với gan, tăng tiết dịch ở
+đương hô hấp.
+L iê u d ù n g
+Khởi đầu: 300 - 400mg/24h, chia 3 lần. Duy trì: 1 0 0 - 150mg/24h.
+5.2.2.2. M ethimazol
+Methimazol có tác dụng và cơ chế tương tự như PTƯ nhưng có tác dụng
+m ạnh gấp khoảng 1 0 lần PTU và thời gian tác dụng kéo dài hơn. Thời gian
+bán thải khoảng 5 giờ.
+Liều dùng:
+Khởi đầu, 15 - 60mg/24h chia 3 lần.
+Liều duy trì 5 - 15mg/24h.
+5.2.2.3. Các thuốc khác
+M ethylthiouracil (MTU), thiam azol (tìasolan), carbimazol (.Neomecazol):
+tác dụng tương tự propylthipuracil (PTU).
+5.2.3. Các c h ấ t ức c h ế n h ậ p iod vào tu y ế n g iá p
+Kaliclorat: có tác dụng làm giảm hấp thu iod của tuyến giáp. Thuốc chủ
+yếu dùng điều trị ưu năng tuyến giáp nhẹ hoặc trung bình. Tác dụng không
+mong muốn thưòng gặp là gây mất bạch cầu hạt.
+5.2.4. Các c h ấ t p h á h u ỷ m ô tu y ế n g iá p
+- Iod phóng xạ (I131): có thời gian bán thải dài (8 ngày). Liều nhỏ thường được
+dùng điều trị ưu năng tuyến giáp, liều cao dùng điều trị ung thư tuyến giáp.
+Ngoài ra, nó còn được dùng trong chẩn đoán chức năng tuyến giáp.
+- Chiếu tia gama, tia beta để phá huỷ tế bào tuyến giáp. Tuy nhiên
+phương pháp này ít thực hiện vì bệnh n h ân lại dễ bị phù niêm dịch,
+n h ấ t là ở người trẻ tuổi. Vì vậy chỉ áp dụng phương pháp này cho bệnh
+nhân trên 45 tuổi.
+Tác d u n g
+
+
+===== [PDF trang 306 ≈ sách trang 308] =====
+6. HORMON TUYẾN CẬN G IÁ P
+P a r a th y r o id h o rm o n (PTH)
+Tác d ụ n g
+PTH là hormon của tuyến cận giáp, có cấu trúc polypeptid. PTH cùng với
+calcitonin của tuyến giáp và vitam in D có vai trò điều hoà nồng độ Ca++ máu.
+PTH có tác dụng làm tăng nồng độ Ca++ máu theo 3 cách:
+- Tác dụng trực tiếp trên th ận làm tăng tái hấp th u calci và giảm tái hấp
+thu phosphat.
+- Tác dụng trực tiếp trên xương làm tăng huy động calci từ xương vào máu.
+- Tác dụng gián tiếp tăng hấp th u calci thông qua kích thích chuyển hoá
+vitam in D thành 1, 25 dihydroxy cholecalciferol là dạng vitam in D có hoạt
+tính (xem thêm phần vitamin).
+Ở nồng độ sinh lý, PTH có tác dụng duy trì nồng độ Ca++ máu. Ở nồng độ
+cao, PTH làm tảng Ca++ máu và tăng tiêu xương.
+Nhược năng tuyến cận giáp gây giảm calci máu, gây các triệu chứng khác
+như chân tay co quắp, dị cảm, co th ắ t cơ trơn, nhịp tim nhanh...
+Ưu năng tuyến cận giáp gây tăng calci máu, tăng calci niệu và các triệu
+chứng khác như rụng tóc, dễ gãy móng tay, hỏng men răng, dễ xúc động, lo lắng...
+C hỉ đ ịn h
+Điều trị các bệnh do giảm calci máu.
+Hiện nay thường dùng trực tiếp calci, có thể phôi hợp với vitamin D đế điều trị.
+7. HORM ON SIN H DỤC VÀ THUOC TRÁNH THAI
+7.1. H o rm o n s in h d ụ c n a m
+7.1.1. T esto stero n
+N g u ồ n gốc
+Trong cơ thể testosteron được tế bào kẽ tinh hoàn tiết ra. Ngoài ra vỏ
+thượng thận, buồng trứng và nhau thai cũng tiết ra một lượng nhỏ.
+Dược d ộ n g học
+Testosteron hấp th u được cả qua đường uống và đưòng tiêm nhưng đường
+uống tác dụng kém vì bị chuyển hoá nhanh ô gan. Ngoài ra có thể dùng qua
+đường cấy dưới da, dán trên da, đặt trực tràng, dạng kem. Testosteron sau khi
+hấp th u được vận chuyển tới tế bào đích. Tại đây dưối tác dụng của enzym 5a -
+reductase, nó chuyển th àn h dihydrotestosteron là dạng có hoạt tín h (vì vậy
+khi cơ thể thiếu enzym 5a - reductase th ì testosteron cũng không phát huy
+được tác dụng). Thuốc th ải trừ chủ yếu qua nưóc tiểu.
+Tác d ụ n g
+- Tác dụng hormon (tác dụng androgen)
+This is triai version
+
+
+===== [PDF trang 307 ≈ sách trang 309] =====
+Testosteron làm phát triển giới tính và cơ quan sinh dục nam như tuyến
+tiền liệt, túi tinh, dương vật...
+Kiểm soát và duy trì chức năng sinh tinh trùng
+Tạo ra các đặc tính thứ phát của phái nam như giọng nói trầm , vai rộng,
+cơ lớn...
+Tác dụng đối lập với estrogen.
+- Tác dụng tăng dưỡng
+Testosteron có tác dụng làm tăng đồng hoá protid, giữ nitơ và các muôi
+calci, phospho do đó làm tăng khôi lượng bắp cơ và tăng khối lượng xương.
+Ngoài ra làm tăng tạo hồng cầu thông qua kích thích sản xuất
+erythropoetin ở thận và kích thích trực tiếp tuỷ xương. Tăng lipid máu nên khi
+dùng lâu dài có thể gây xơ vữa động mạch.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Đối với nữ: gây bệnh nam hoá như phụ nữ mọc râu, nhiều trứ ng cá, giảm
+kinh hoặc vô kinh, ngực teo, thay đổi giọng nói. Phụ nữ m ang th ai mà dùng
+testosteron, đứa trẻ sinh ra có thể bị lưỡng tính giả, thậm chí tử vong.
+Vối nam giới: nếu dùng lâu dài có thể gây giảm chức năng sinh dục, ức
+chế tuyến yên và tinh hoàn làm giảm sản xuất testosteron, giảm sản xuất tinh
+trùng và không tạo tinh trùng. Đặc biệt kích thích sự ph át triển của các khối u
+tuyến tiền liệt. Vì vậy không dùng cho người già hoặc người bị ung thư tuyến
+tiền liệt.
+ở cả hai giới: giữ muối nưốc gây phù (chủ yếu gặp ỏ bệnh nhân bị bệnh
+tim mạch và òệnh th ậ n hoặc khi dùng liều cao điều trị khôi u), vàng da, viêm
+gan ứ mật, xơ vữa động mạch.
+C hỉ đ ịn h
+Thiểu năng sinh dục nam, chậm phát triển cơ quan sinh dục nam.
+Rối loạn kinh nguyệt, báng kinh, u xơ tử cung, ung thư vú, ung thư tử cung.
+ỵhược cơ, loãng xương, gầy yếu (nên dùng nhóm hormon tăng dưỡng sẽ ít
+gây tác dụng không mong muốn hơn).
+C hổng c h ỉ đ ịn h
+Trẻ em dưới 15 tuổi,
+Người mang thai, thời kỳ cho con bú.
+Ưng thư tuyến tiền liệt.
+Ung thư vú ở nam giới.
+Bệnh gan nặng.
+C h ế p h ẩ m và liề u d ù n g
+- Testosteron propionat (hoặc acetat)
+This is triad version
+
+
+===== [PDF trang 308 ≈ sách trang 310] =====
+Chế phẩm: ống tiêm lm L có chứa 1 0 , 2 0 và 50mg.
+Liều dùng tiêm bắp 1 0 - 15mg/24h.
+- Testosteron en an th at (tác dụng kéo dài)
+Chê phẩm: ống lm L dung dịch dầu 5%và 20%.
+Liều dùng: Tiêm lm L dung dịch 5%/lần X 1 - 2 lần/tuần hoặc lm L dung
+dịch 20% /lần, 3 -■ 4 tuần tiêm 1 lần.
+- M etyltestosteron {Android):
+Chê phẩm; viên đặt dưới lưỡi 5 và lOmg.
+Liều dùng: 5 - 50mg/24h tuỳ chỉ định.
+7.1.2. H o rm o n tă n g đ ồ n g hoá
+Tác d ụ n g và cơ c h ế
+Các thuốc trong nhóm đều là các dẫn xuất của testosteron nhưng tác
+dụng hormon rấ t ít, chủ yếu có tác dụng tăng đồng hoá protid, giữ nitơ và các
+muối calci, phosphat và hoạt hoá enzym ARN polym erase do đó tăng khối
+lượng cơ và xương làm tăng khối lượng cơ thể. Kích thích p h át triển xương dài.
+Ngoài ra, đối kháng với các tác dụng dị hoá protid của các glucocorticoid.
+Cớ chế: là các androgen cạnh tran h vị trí gắn của glucocorticoid trên
+receptor cytoplasmic ỏ cơ xương.
+Á p d ụ n g
+Điều trị bệnh nhược cơ, gày mòn, xốp xương, gãy xương lâu lành, trẻ em
+chậm lốn, suy dinh dưỡng, dùng corticoid dài ngày.
+Các bệnh bỏng, giảm protein huyết ỏ người mắc bệnh đường tiêu hóa,
+gan và thận.
+Ung thư vú ở phụ nữ.
+Tuy nhiên để thuốc ph át huy tác dụng tốt thì chế độ ăn cần giầu chất
+dinh dưỡng. Hiện nay có một số chế phẩm kết hợp giữa các thuốc nhóm này
+vối các vitam in Bt, B6, B12.
+Tác d ụ n g k h ô n g m o n g m u ố n
+v ẫ n gặp tác dụng của hormon nam nhưng mức độ nhẹ hơn.
+C hống c h ỉ đ ịn h
+Ưng thư tuyến tiền liệt, bệnh gan nặng và phụ nữ có thai
+Các th u ố c
+Chủ yếu thuộc dẫn xuất tổng hợp 19 - nortestosteron.
+Một s ố ch ế phẩm thường dùng:
+- Nandrolone phenpropionat (D urabolin)
+This is triaả version
+
+
+===== [PDF trang 309 ≈ sách trang 311] =====
+Chế phẩm: 25mg/mL - ống lmL.
+Liều dùng: người lớn 25 - 50mg/lần /tuần.
+- Nandrolon decanoat (Deca- Durabolin)
+Chế phẩm: ống 50mg/mL - ống lmL.
+Liều dùng: người lốn 25 - 50mg/lần/3 tuần, trẻ em lmg/kg/24h/tháng.
+- M athandrostenolon (Dianabol)
+Chế phẩm: viên nén lm g và 5mg
+Liều dùng: người lớn khởi đầu 10 - 20mg/24h chia 2 lần sau đó 5
+- 10mg/24h, trẻ em 0,05 - 0,lmg/kg/24h dùng 1 đợt 4 tuần.
+- Stanozolol (Winstrol)
+Chế phẩm: viên nén 2 mg, ống tiêm lmL/50mg.
+Liều dùng: người lớn 1 viên/lần X 3 lần/24h trước bữa ăn hoặc 50mg/lần/10 -
+15 ngày, tiêm bắp.
+- Oxandrolon (Anavar): viên nén 2,5mg, uống 1 - 2 viên/24h.
+Ngoài ra còn các thuốc: oxymesteron (Theranabol), oxymethanlon
+(Anadrol, Androyl)...
+7.2. H o rm o n s in h d ụ c n ữ
+7.2.1. Các estro g en
+N g u ồ n gốc
+Tự nhiên: trong cơ thể có các chất estradiol, estron và estriol là các
+estrogen được nhau thai và buồng trứng tiết ra, trong đó estradiol có hoạt tính
+mạnh n h ất và là sản phẩm bài tiết chính của buồng trứng. Ngoài ra tuyến
+thượng thận, gan, não, mô mỡ và tinh hoàn tiết ra một lượng nhỏ. Estron và
+estriol có thề được tổng hợp từ estradiol và testosteron. Estrogen còn có trong
+thực vật.
+Tổng hợp: theo cấu trúc, các estrogen tổng hợp có thể chia thành 2 loại:
+- Cấu trúc steroid: ethinylestradiol, mestranol, quinestrol.
+- Cấu trúc không steroid: diethylbestrol, chlorotrianisene, m ethallenestril.
+Dươc đ ô n g hoc
+Các estrogen tự nhiên không dùng đường uống vì khi vào cơ thể chuyển
+hoá nhanh ỏ gan tạo chất chuyển hoá không có hoạt tính, chủ yếu dùng đường
+tiêm. Ngoài ra, có thể dùng qua da để gây tác dụng toàn thân. Các estrogen
+tổng hợp bền vững hơn, dùng được đường uống. Vào máu, estrogen liên kết vối
+protein huyết tương trên (90%) chủ yếu là globulin. Thuốc qua được sữa mẹ và
+có chu kỳ gan ruột. Thải trừ chủ yếu qua thận.
+This is triad version
+
+
+===== [PDF trang 310 ≈ sách trang 312] =====
+Tác d ụ n g
+- Trên chức năng sinh dục
+Các estrogen cùng với progesteron nó có vai trò quan trọng trong chu kỳ
+kinh nguyệt.
+- Ớ nồng độ sinh lý:
+Estrogen có tác dụng làm phát triển giới tính và cơ quan sinh dục nữ như
+âm đạo, vòi trứng, nội mạc tử cung...
+Tạo nên các đặc tính thứ phát của giới nữ như giọng nói thanh, vai nhỏ,
+ngực nở và điều hoà phân bô" mỡ tạo hình dáng phụ nữ.
+Làm phát triển xương, tóc...
+- Liều cao:
+ứ c chế FSH làm ngừng sản xuất estrogen, trứng không phát triển và
+không bám vào niêm mạc tử cung được, do đó ngăn cản sự th ụ thai (phối hợp
+với progesteron), đồng thời làm ngừng bài tiết sữa.
+Với nam giới khi dùng liều cao có thể gây teo tinh hoàn, ngừng sản xuất
+tinh trùng và teo các cơ quan sinh dục ngoài.
+- Tác dụng khác:
+Tăng đồng hoá protid nhưng yếu hơn androgen.
+Ngăn ngừa tiêu xương do ức chế tác dụng của hormon cận giáp và kích
+thích giải phóng calcitonin.
+Làm giảm LDL và tăng HDL - cholesterol nên có tác dụng ngăn ngừa xơ
+vữa động mạch ỏ giai đoạn tiền và hậu mãn kinh.
+Liều cao gây tăng đông máu và tàng kết dính tiểu cầu.
+Các estrogen tổng hợp có hoạt tính m ạnh hơn các chất tự nhiên.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Hội chứng giông nghén: căng ngực, buồn nôn, nhức đầu, vàng da, ứ mật,
+tăng Ca++ máu, tăng cân.
+Chứng vú to và giảm tình dục ở nam giới.
+Có thể gây ung thư nội mạc tử cung, ung thư vú.
+C hỉ đ ịn h
+Điều trị thay th ế khi cơ thể không tiết đủ estrogen (suy buồng trứng, sau
+khi cắt buồng trứng, dậy thì muộn, rối loạn tiền m ãn kinh và m ãn kinh).
+Làm thuốc trán h thai.
+Điều trị rối loạn kinh nguyệt.
+
+
+===== [PDF trang 311 ≈ sách trang 313] =====
+Điều trị bệnh nam hoá (phụ nữ mọc râu, trứ ng cá).
+Điều trị ung thư tuyến tiền liệt.
+C hống c h ỉ đ ịn h
+Không dùng cho người bệnh gan.
+Cao huyết áp và huyết khối tắc mạch.
+Người mang thai, thời kỳ cho con bú.
+Phụ nữ ung thư tử cung, ung thư vú.
+C h ế p h ẩ m và liề u d ù n g
+Estron (Foliculin)
+Chế phẩm: ống tiêm lm L dung dịch dầu 0,05% và 0,1% (tương ứng vối
+5000 và 10.000 UI).
+Liều dùng: tiêm bắp 1 ống 5000 hoặc 1 0 . 0 0 0 UI/24h.
+Estradiol benzoat
+Chế phẩm: dung dịch dầu 0 ,1 % và 5%
+Liều dùng: tiêm bắp 1 -5mg/ngày tuỳ theo chỉ định.
+Estradiol dipropionat
+Chế phẩm: ống tiêm lm L dung dịch 0 , 1 %.
+Liều dùng: tiêm bắp hoặc dưối da lm g/24h, cứ 2 - 4 ngày dùng llần .
+E thinyl estradiol (Microfolin)
+Chế phẩm: viên 0,025mg.
+Liều dùng: 1 - 2 viên/24h.
+Diethyỉstilbestroỉ
+Chế phẩm: viên nén lm g và 25mg. ố n g tiêm lm L dung dịch 0,1%, 3%.
+Liều dùng: 2 - 5mg/24h, duy trì lmg/24h.
+Ngoài ra còn nhiều dạng chế phẩm phối hợp với progesteron.
+7.2.2. Các p r o g e s tin
+N g u ồ n gấc
+Progestin tự nhiên: progesteron chủ yếu do vật thể vàng tiết ra ỏ nửa sau
+của chu kỳ kinh nguyệt. Ngoài ra nhau thai, tinh hoàn và tuyến thượng th ậ n
+tiết ra một phần.
+Progestin tổng hợp: theo cấu trúc hóa học được chia làm 3 loại:
+- Tương tự progesteron: hydroxyprogesteron, medroxyprogesteron...
+
+
+===== [PDF trang 312 ≈ sách trang 314] =====
+- 19 nor testosteron: norgestrel, normegestrol, levonorgestrel...
+Dược đ ộ n g học
+Khi uống, progesteron tự nhiên bị m ất hoạt tính ở gan nên chủ yếu dùng
+đưòng tiêm (các chế phẩm tổng hợp có thể dùng đường uống). Tất cả các
+progesteron được chuyển hoá ở gan và thải trừ qua nưỏc tiểu.
+Tác d ụ n g s in h lý
+Progesteron tác dụng lên giai đoạn II của chu kỳ kinh nguyệt.
+Tác dụng làm dày niêm mạc, tăng sinh và nở to tử cung,
+Tăng nội mạc, tuyến tiết, th ể đệm.
+Tăng tiết niêm dịch chuẩn bị cho sự đính của trứng đã th ụ thai.
+Làm giảm co bóp tử cung, giảm đáp ứng của tử cung với oxytocin.
+P h át triể n tuyến sữa để chuẩn bị cho sự bài tiế t sữa dưới ảnh hưởng
+của prolactin.
+Liều cao gây ức chế LH của tuyến yên làm ức chế phóng noãn nên cũng
+có tác dụng chông thụ thai.
+Liều cao thuốc còn ức chế cạnh tra n h vối aldosteron tạ i receptor
+mineralocorticoid ở ống thận làm tăng thải N a+.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Các tác dụng không mong muốn có thể gặp là kinh nguyệt không đều,
+tích luỹ mõ, tăng nguy cơ vữa xơ động mạch.
+Các chế phẩm tổng hợp có thể gây viêm tắc tĩnh mạch do làm tăng đông máu.
+C hỉ đ ịn h
+Sảy thai nhiều lần, dọa sảy thai.
+Băng huyết, băng kinh, rối loạn kinh nguyệt.
+Các rôl loạn ở thòi kỳ tiền m ãn kinh và m ãn kinh.
+Chống th ụ thai.
+Điểu trị một số ung thư nội mạc tử cung, ung thư vú.
+C hống c h ỉ đ ịn h
+Phụ nữ có thai, rối loạn đông máu, tăng lipid máu và suy gan nặng.
+C h ế p h ẩ m và liề u d ù n g
+- Chế phẩm tự nhiêri
+Progesteron ống 5mg/mL, dung dịch dầu.
+Progesteron tác dụng chậm ống 250mg/mL.
+
+
+===== [PDF trang 313 ≈ sách trang 315] =====
+Dạng uống viên nang 200mg (Urogestral).
+- Chế phẩm tổng hợp
+Nói chung các chế phẩm tổng hợp thường bền vững hơn, tác dụng mạnh
+và kéo dài hơn.
++ Dẫn xuất tương tự progesteron
+Hydroxyprogesteron (oxyprogesteron):
+Chế phẩm: viên nén 5mg, ông tiêm dung dịch dầu lm L và 2 mL chứa 125
+và 250mg.
+Liều dùng: Điều trị rối loạn kinh nguyệt 1 viên X 2 - 3 lần/24 h, trong 6
+ngày (từ ngày 18 - 2 0 ).
+Điều trị dọa sảy th ai 125 - 250mg/24h.
+Điều trị rối loạn tiền m ãn kinh 125 - 250mg/tuần.
+Medroxyprogesteron acetat:
+Viên nén 50 và lOOmg hỗn dịch tiêm bắp 500mg/2,5mL.
+Liều dùng 100 - 500mg/ngày /tuần.
+Medrogeston: viên 5mg, 5 - lOmg/ngày.
+Megestroỉ: viên nén 40mg, 4 - 8 viên/ngày.
+Retroprogesteron (Duphaston) viên 5mg.
++ Dẫn xuất 19 nor testosteron
+Norgestrel tác dụng m ạnh khoảng gấp 9 lần progesteron tự nhiên
+Viên nén 0,25mg. Liều dùng: 1 - 3 viên.
+Normegestroỉ acetat (Lutenyl) viên nén 5mg, trị rối loạn kinh nguỵêt: 1
+viên/ngày, dùng từ ngày 1 6 - 2 5 của chu kỳ.
+Leuonorgestrel: chủ yếu dùng làm thuốc trá n h thai.
+Ngoài ra còn nhiều dạng phối hợp với estrogen.
+7.3. T h u ố c c h ố n g th ụ th a i
+7.3.1. T h u ố c ch ố n g th ụ th a i p h ố i hơp
+Là dạng thuốc mà trong thành phần gồm có progesteron và estrogen (chủ
+yếu là các chế phẩm tổng hợp). Hiện nay có 3 loại viên trá n h thai phối hợp:
+- Loại lpha: tỉ lệ progesteron và estrogen trong mỗi viên không thay đổi
+trong cả vỉ thuốc.
+- Loại 2 pha: tỉ lệ progesteron và estrogen trong mỗi viên thay đổi 2 lần.
+- Loại 3 pha: tỉ lệ progesteron và estrogen trong mỗi viên thay đổi 3 lần.
+
+
+===== [PDF trang 314 ≈ sách trang 316] =====
+Nói chung loại 2 và 3 pha có hàm lượng progesteron tăng dần còn
+estrogen thì hầu như không thay đổi hoặc tăng nhẹ vào giữa chư kỳ. Mục đích
+thay đổi tỉ lệ progesteron và estrogen trong các dạng viên 2 và 3 pha là giảm
+lượng thuốc cần dùng, giảm tác dụng không mong muôn mà vẫn giữ được hiệu
+qủa trán h thai cao (Xem sơ đồ 16.8).
+• Cơ ch ế chống thụ thai
+- Cơ chế trung ương (điều hoà ngược): khi dùng thuốc, nồng độ hormon
+trong máu cao hơn nồng độ sinh lý, gây ức chế vùng dưới đồi và tuyến
+yên dẫn đến giảm tiết FSH và LH ở tuyến yên. Mức FSH và LH thấp nên
+không đạt nồng độ và tỉ lệ thích hợp để phóng noãn, các nang trứ ng kém
+phát triển.
+- Cơ chế ngoại vi: thuốc làm thay đổi dịch nhày ở cổ tử cung làm cho tinh
+trù n g không di chuyển được đồng thời làm nội mạc tử cung kém phát
+triển, trứng không làm tổ được.
+Vì thuốc ức chê cả 2 khâu của quá trình thụ thai nên hiệu quả tránh thai cao.
+Sơ đồ 16.8. Chu kỳ kinh nguyệt
+Tác d u n g k h ô n g m o n g m u ố n
+Dấu hiệu giống nghén (mệt mỏi, buồn nôn, đau ngực).
+Rối loạn kinh nguyệt, tăng cân, vàng da ứ mật.
+Viêm tắc tĩnh mạch, huyết khối.
+C hỉ đ ịn h
+Chống th ụ thai cho phụ nữ.
+C hống c h ỉ đ ịn h
+
+
+===== [PDF trang 315 ≈ sách trang 317] =====
+Bệnh nhân tăng huyết áp, tiểu đương, rối loạn về máu và viêm gan.
+Ưng thư vú, tử cung.
+Phụ nữ trên 40 tuổi.
+7.3.2. T h u ố c tr á n h th a i c h ỉ có p r o g e s tin
+Cơ c h ế tá c d ụ n g
+Thuốc làm sánh đặc dịch nhày ỏ cổ tử cung gây trở ngại cho sự di
+chuyển của tinh trù n g và làm nội mạc tử cung kém p h át triển do đó ngăn
+cản sự th ụ thai.
+Hiệu lực trá n h thai thấp hơn thuốc trá n h th ai phối hợp, chỉ có tác dụng
+sau khi đã dùng thuốc 15 ngày liên tục và đều đặn.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Do chỉ có progesteron nên thuốc ít tác dụng không mong muốn, n h ất là ít
+gây các tai biến về tim mạch.
+C hỉ đ ịn h
+Thuốc trán h th ai cho phụ nữ đang nuôi con bú và người không dùng được
+thuốc trá n h thai phối hợp.
+T ư ơng tá c th u ố c
+Các thuốc làm giảm tác dụng của thuốc trán h thai: thuốc gây cảm ứng
+enzym chuyển hoá estrogen và progesteron ỏ microsom gan: rifampicin,
+phenytoin, phenobarbital...
+Các thuốc làm tăng thải trừ estrogen và progesteron: penicillin,
+ampicillin, tetracyclin, neomycin, cloramphenieol, nitrofurantoin...
+Các thuốc làm tăng độc tính với gan khi dùng cùng thuốc trá n h thai là:
+thuốc chống trầm cảm.
+C h ế p h ẩ m
+- Dạng viên nén: đóng vỉ 21 viên và 28 viên ( 2 1 viên có dược chất còn 7
+viên placebo hoặc có chứa sắt).
+- Các dạng chế phẩm khác: vi nang cấy vào cơ thể, miếng dán vào da và
+niêm mạc tác dụng chậm, các loại kem, viên đặt âm đạo, vòng đặt tử
+cung để giải phóng dần hoạt chất...
+L iê u d ù n g và c á c h d ù n g
+Bắt đầu uống viên thuốc thứ n h ất vào khoảng từ ngày thứ n h ất đến ngày
+thứ 5 của chu kỳ kinh nguyệt. Mỗi ngày uống 1 viên vào 1 giò n h ất định để
+khỏi quên, uống liên tục cho đến hết vỉ thuốc (nếu vỉ 21 viên thì nghỉ 7 ngày
+sau đó uống tiếp vỉ khác, nếu vỉ 28 viên thì khi uống hết vỉ này lại tiếp tục vỉ
+khác mà không nghỉ).
+
+
+===== [PDF trang 316 ≈ sách trang 318] =====
+Nếu hôm trưóc quên thì hôm sau uống bù 1 viên và vẫn tiếp tục uống 1
+viên nữa như bình thưòng. Nếu quên quá 36 giờ thì nên áp dụng biện pháp
+trán h thai khác. Riêng viên trán h thai đơn th u ần nếu quên quá 1 2 giò nên áp
+dụng biện pháp trán h th ai khác đồng thời vẫn tiếp tục uống thuốc như bình
+thường.
+T rá n h th a i k h ẩ n cấp
+T ránh thai khẩn cấp là cách trá n h thai được dùng khi giao hợp không
+được bảo vệ hoặc giao hợp ngoài ý muốn. Có 2 cách:
+- Dùng viên trán h thai cấp (viên chỉ có progesteron nhưng hàm lượng cao).
+Các thuốc này được dùng 1 liều ngay sau khi giao hợp. Nếu trong vòng 8
+giò mà lại có giao hợp thì dùng thêm 1 viên nữa. Tuy nhiên do hàm lượng
+progesteron cao nên không dùng quá 4 viên trong 1 tháng.
+- Dùng viên trá n h thai phổi hợp loại 1 pha: trong vòng 72 giờ giao hợp
+dùng 4 viên, sau đó 12 giờ dùng tiếp 4 viên nữa.
+Bảng 16.5. Thành phần và hàm lượng của một số viên tránh thai 1 pha
+Tên biệt dược
+Thành phần/Hàm lượng
+Estrogen Progesteron
+Loại viên phối hợp
+Loestrin Ethinyl estradiol (20^g) Norethindron acetat (1mg)
+Lo - Ovral Ethinyl estradiol (30ng) Norgestrel (300ng)
+Nordette Ethinyl estradiol (30ng) Levonorgestrel (150ng)
+Brevicon
+Modicon Ethinyl estradiol (35p.g) N orethindrone (0,5mg)
+Ovral Ethinyl estradiol (50ng) Norgestren (0,5mg)
+Dem ulen Ethinyl estradiol (50|ag) Ethynodiol diacetat (1mg)
+Ortho - Novum
+Norethin M estanol (50ng) Norethindron (1mg)
+Loại viên đơn thuẩn
+Ovrette
+P ostinor Không Norgestrel (0,75m g)
+M icronor Không Norethindron (0,35m g)
+
+
+===== [PDF trang 317 ≈ sách trang 319] =====
+Bảng 16.6. Thành phần và hàm lượng của một số viên tránh thai 2 và 3 pha
+Tên biệt dược Pha
+Thành phần /Hàm lượng Ngày
+Estrogen Progesteron
+Ortho -novum
+10/11
+Pha I Ethinyl estradiol
+(35ng)
+Norethindron
+(0,5mg) 1 - 1 0
+P h a ll Ethinyl estradiol
+(35^g)
+Norethindron
+(1mg) 11 - 21
+Trí - Regol
+Trì -Levulen
+Triphasil
+Pha I Ethinyl estradiol
+(30ng)
+Levonorgestrel
+(50ng) 1 - 6
+P h a ll Ethinyl estradiol
+(40 ng)
+Levonorgestre!
+(75fxg) 7 - 1 1
+Pha III Ethinyl estradiol
+(30|^g)
+Levonorgestrel
+(125M9) 1 2 -2 1
+Ortho -Novum
+7Ỉ7Ỉ7
+Pha I Ethinyl estradiol
+(35ng)
+Norethindron
+(0,5mg) 1 -7
+Pha II Ethinyl estradiol
+(35ng)
+Norethindron
+(0,75mg) 8 - 1 4
+Pha III Ethinyl estradiol
+(35MQ)
+Norethindron
+(1mg) 1 5 -2 1
+Trinorinyl
+Pha I Ethinyl estradiol
+(35|ag)
+Norethindron
+(0,5mg) 1 - 7
+Pha II Ethinyl estradiol
+(35ng)
+Norethindron
+(1mg) 8 - 1 6
+Pha III Ethinyl estradiol
+(35ng)
+Norethindron
+(0,5mg) 1 7 - 2 1
+

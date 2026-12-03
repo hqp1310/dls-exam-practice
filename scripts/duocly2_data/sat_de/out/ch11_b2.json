@@ -1,0 +1,562 @@
+[
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Nhận biết",
+    "question": "Loài Plasmodium chiếm 80–85% số ca ở Việt Nam và thường gây sốt rét ác tính:",
+    "options": [
+      "Plasmodium falciparum",
+      "Plasmodium vivax",
+      "Plasmodium malariae",
+      "Plasmodium ovale"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình Bộ Y tế, tại Việt Nam khoảng 80–85% trường hợp mắc sốt rét do Plasmodium falciparum, 15–20% do P. vivax và 1–2% do P. malariae. P. falciparum xâm nhập mọi lứa tuổi hồng cầu với mật độ ký sinh trùng rất cao, dễ gây tắc nghẽn vi mạch (đặc biệt ở não, thận) nên là tác nhân chính gây sốt rét ác tính đe dọa tử vong. Mẹo nhớ: falciparum chiếm đa số và ác tính nhất.",
+    "distractorExplanations": [
+      "Theo giáo trình Bộ Y tế, tại Việt Nam khoảng 80–85% trường hợp mắc sốt rét do Plasmodium falciparum, 15–20% do P. vivax và 1–2% do P. malariae. P. falciparum xâm nhập mọi lứa tuổi hồng cầu với mật độ ký sinh trùng rất cao, dễ gây tắc nghẽn vi mạch (đặc biệt ở não, thận) nên là tác nhân chính gây sốt rét ác tính đe dọa tử vong. Mẹo nhớ: falciparum chiếm đa số và ác tính nhất.",
+      "Plasmodium vivax chỉ chiếm khoảng 15–20% số ca bệnh tại Việt Nam và thường gây sốt rét thể lành tính có tái phát xa do thể ẩn ở gan.",
+      "Plasmodium malariae chỉ chiếm tỷ lệ rất nhỏ (1–2%) tại Việt Nam và có chu kỳ hồng cầu kéo dài 72 giờ.",
+      "Plasmodium ovale rất hiếm gặp tại Việt Nam so với P. falciparum và P. vivax, không phải tác nhân chiếm 80–85% và gây sốt rét ác tính chủ yếu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Đại cương"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Nhận biết",
+    "question": "Giai đoạn ký sinh trùng sốt rét do muỗi Anophen truyền trực tiếp vào người khi đốt:",
+    "options": [
+      "Thể nhẫn",
+      "Thoa trùng",
+      "Giao bào",
+      "Thể phân liệt"
+    ],
+    "correct": 1,
+    "explanation": "Trong chu kỳ phát triển của Plasmodium, giao tử phát triển trong cơ thể muỗi Anophen thành thoa trùng (sporozoite) tập trung tại tuyến nước bọt của muỗi. Khi muỗi đốt người, thoa trùng theo nước bọt vào máu rồi nhanh chóng xâm nhập tế bào gan để mở đầu chu kỳ tiền hồng cầu. Vì vậy, muốn dự phòng căn nguyên cần tác động sớm hoặc tiêu diệt các thể phát triển ngay sau giai đoạn này.",
+    "distractorExplanations": [
+      "Thể nhẫn là giai đoạn ký sinh trùng non mới xâm nhập vào bên trong hồng cầu trong chu kỳ hồng cầu ở người, không phải dạng muỗi truyền.",
+      "Trong chu kỳ phát triển của Plasmodium, giao tử phát triển trong cơ thể muỗi Anophen thành thoa trùng (sporozoite) tập trung tại tuyến nước bọt của muỗi. Khi muỗi đốt người, thoa trùng theo nước bọt vào máu rồi nhanh chóng xâm nhập tế bào gan để mở đầu chu kỳ tiền hồng cầu. Vì vậy, muốn dự phòng căn nguyên cần tác động sớm hoặc tiêu diệt các thể phát triển ngay sau giai đoạn này.",
+      "Giao bào (thể giao tử) là thể hữu tính hình thành trong máu người bệnh để truyền ngược lại cho muỗi khi muỗi hút máu.",
+      "Thể phân liệt là giai đoạn ký sinh trùng phân chia thành tiểu thể hoa cúc ở tế bào gan hoặc trong hồng cầu trước khi phá vỡ tế bào."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Chu kỳ phát triển"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Nhận biết",
+    "question": "Hoạt chất chiết từ cây Thanh hao hoa vàng, ít tan, dùng đường uống và đặt trực tràng:",
+    "options": [
+      "Artesunat",
+      "Artemether",
+      "Artemisinin",
+      "Dihydroartemisinin"
+    ],
+    "correct": 2,
+    "explanation": "Artemisinin (qinghaosu) là hoạt chất thiên nhiên chiết xuất từ cây Thanh hao hoa vàng (Artemisia annua), có cấu trúc cầu nối nội peroxyd giúp cắt cơn sốt rét nhanh và ít tác dụng phụ. Do rất ít tan trong cả nước lẫn dầu, artemisinin chủ yếu dùng đường uống và đặt trực tràng; vì thải trừ quá nhanh nên tỷ lệ tái phát cao, hiện thường thay bằng các dẫn xuất bán tổng hợp.",
+    "distractorExplanations": [
+      "Artesunat là dẫn xuất bán tổng hợp tan trong nước (sau khi hòa với natri bicarbonat), nên ngoài uống và đặt trực tràng còn tiêm bắp và tiêm tĩnh mạch.",
+      "Artemether là dẫn xuất bán tổng hợp tan trong dầu, bào chế dạng uống và dung dịch dầu tiêm bắp chứ không phải chất gốc ít tan dùng đặt trực tràng.",
+      "Artemisinin (qinghaosu) là hoạt chất thiên nhiên chiết xuất từ cây Thanh hao hoa vàng (Artemisia annua), có cấu trúc cầu nối nội peroxyd giúp cắt cơn sốt rét nhanh và ít tác dụng phụ. Do rất ít tan trong cả nước lẫn dầu, artemisinin chủ yếu dùng đường uống và đặt trực tràng; vì thải trừ quá nhanh nên tỷ lệ tái phát cao, hiện thường thay bằng các dẫn xuất bán tổng hợp.",
+      "Dihydroartemisinin là chất chuyển hóa có hoạt tính mạnh gấp 5 lần artemisinin trong cơ thể, thường dùng đường uống trong viên phối hợp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Artemisinin và dẫn xuất"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Nhận biết",
+    "question": "Chất chuyển hóa chính được tạo thành tại gan từ khoảng 60% liều chloroquin:",
+    "options": [
+      "Dihydroartemisinin",
+      "5-hydroxyprimaquin",
+      "5-hydroxy-6-demethylprimaquin",
+      "Desethylchloroquin"
+    ],
+    "correct": 3,
+    "explanation": "Chloroquin phân bố rộng vào các mô (Vd = 100 L/kg) và tập trung rất cao ở gan (gấp hơn 200 lần huyết tương). Tại gan, khoảng 60% lượng thuốc được chuyển hóa, tạo thành chất chuyển hóa chính là desethylchloroquin trước khi thải trừ chậm qua nước tiểu với thời gian bán thải 5–7 ngày. Mẹo nhớ: tách nhóm ethyl khỏi chloroquin thu được desethylchloroquin.",
+    "distractorExplanations": [
+      "Dihydroartemisinin là chất chuyển hóa có hoạt tính mạnh gấp 5 lần của artemisinin và các dẫn xuất artesunat, artemether.",
+      "5-hydroxyprimaquin là chất chuyển hóa tại gan của primaquin, có tính oxy hóa mạnh gây độc cho hồng cầu và tạo methemoglobin.",
+      "5-hydroxy-6-demethylprimaquin cũng là một chất chuyển hóa gây độc máu của primaquin, không liên quan đến chuyển hóa chloroquin.",
+      "Chloroquin phân bố rộng vào các mô (Vd = 100 L/kg) và tập trung rất cao ở gan (gấp hơn 200 lần huyết tương). Tại gan, khoảng 60% lượng thuốc được chuyển hóa, tạo thành chất chuyển hóa chính là desethylchloroquin trước khi thải trừ chậm qua nước tiểu với thời gian bán thải 5–7 ngày. Mẹo nhớ: tách nhóm ethyl khỏi chloroquin thu được desethylchloroquin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Chloroquin"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Nhận biết",
+    "question": "Chế phẩm phối hợp gồm dihydroartemisinin, piperaquin, trimethoprim và primaquin:",
+    "options": [
+      "CV-8",
+      "Fansidar",
+      "Fansimef",
+      "Maloprim"
+    ],
+    "correct": 0,
+    "explanation": "Viên sốt rét CV-8 là chế phẩm phối hợp 4 thành phần gồm 32 mg dihydroartemisinin (diệt KST cực nhanh), 320 mg piperaquin phosphat (bán thải dài chống tái phát), 90 mg trimethoprim (ức chế folat) và 5 mg primaquin phosphat (diệt giao bào chống lây truyền). Phác đồ uống trong 3 ngày cho bệnh nhân từ 3 tuổi trở lên mắc sốt rét do P. falciparum.",
+    "distractorExplanations": [
+      "Viên sốt rét CV-8 là chế phẩm phối hợp 4 thành phần gồm 32 mg dihydroartemisinin (diệt KST cực nhanh), 320 mg piperaquin phosphat (bán thải dài chống tái phát), 90 mg trimethoprim (ức chế folat) và 5 mg primaquin phosphat (diệt giao bào chống lây truyền). Phác đồ uống trong 3 ngày cho bệnh nhân từ 3 tuổi trở lên mắc sốt rét do P. falciparum.",
+      "Fansidar (Fansipar, Madomin) chỉ gồm hai hoạt chất là 500 mg sulfadoxin và 25 mg pyrimethamin.",
+      "Fansimef là chế phẩm phối hợp ba hoạt chất gồm 250 mg mefloquin, 25 mg pyrimethamin và 500 mg sulfadoxin.",
+      "Maloprim là viên nén phối hợp hai hoạt chất gồm 12,5 mg pyrimethamin và 100 mg dapson."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Bảng 9.8"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Nhận biết",
+    "question": "Bệnh sốt rét có thể lây truyền qua các con đường sau, TRỪ:",
+    "options": [
+      "Qua vết đốt muỗi Anophen",
+      "Qua đường tiêu hóa",
+      "Qua truyền máu có ký sinh trùng",
+      "Từ mẹ truyền sang con lúc mang thai"
+    ],
+    "correct": 1,
+    "explanation": "Bệnh sốt rét là bệnh truyền nhiễm lây truyền qua đường máu với ba con đường chính nêu trong giáo trình: qua côn trùng trung gian là muỗi Anophen truyền thoa trùng, qua truyền máu chứa ký sinh trùng và từ mẹ truyền sang con trong lúc mang thai. Ký sinh trùng Plasmodium không tồn tại và không xâm nhập qua niêm mạc ống tiêu hóa nên không lây qua ăn uống.",
+    "distractorExplanations": [
+      "Muỗi Anophen là vector truyền bệnh chủ yếu trong tự nhiên bằng cách đưa thoa trùng từ tuyến nước bọt vào máu người khi đốt.",
+      "Bệnh sốt rét là bệnh truyền nhiễm lây truyền qua đường máu với ba con đường chính nêu trong giáo trình: qua côn trùng trung gian là muỗi Anophen truyền thoa trùng, qua truyền máu chứa ký sinh trùng và từ mẹ truyền sang con trong lúc mang thai. Ký sinh trùng Plasmodium không tồn tại và không xâm nhập qua niêm mạc ống tiêu hóa nên không lây qua ăn uống.",
+      "Truyền máu có chứa ký sinh trùng thể hồng cầu từ người cho sang người nhận là đường lây truyền trực tiếp qua máu.",
+      "Ký sinh trùng sốt rét có thể truyền từ mẹ sang con qua bánh rau trong thời kỳ mang thai (sốt rét bẩm sinh)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Đại cương"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Thông hiểu",
+    "question": "Lượng primaquin dạng base tương ứng trong mỗi viên primaquin phosphat 13,2 mg:",
+    "options": [
+      "15 mg",
+      "30 mg",
+      "7,5 mg",
+      "26,3 mg"
+    ],
+    "correct": 2,
+    "explanation": "Primaquin được bào chế dưới dạng muối phosphat có khối lượng phân tử lớn hơn nhiều so với phân tử base tự do. Theo giáo trình và Bảng 9.5, viên primaquin phosphat 13,2 mg chỉ chứa 7,5 mg primaquin dạng base, còn viên 26,3 mg chứa 15 mg base. Khi tính liều theo cân nặng (0,25 hoặc 0,5 mg/kg), luôn phải tính theo hàm lượng primaquin base để tránh quá liều gây tan máu.",
+    "distractorExplanations": [
+      "15 mg primaquin dạng base tương ứng với hàm lượng của viên primaquin phosphat 26,3 mg (gấp đôi viên 13,2 mg).",
+      "30 mg primaquin base tương đương với 2 viên 26,3 mg (hoặc 4 viên 13,2 mg), không phải hàm lượng của một viên 13,2 mg.",
+      "Primaquin được bào chế dưới dạng muối phosphat có khối lượng phân tử lớn hơn nhiều so với phân tử base tự do. Theo giáo trình và Bảng 9.5, viên primaquin phosphat 13,2 mg chỉ chứa 7,5 mg primaquin dạng base, còn viên 26,3 mg chứa 15 mg base. Khi tính liều theo cân nặng (0,25 hoặc 0,5 mg/kg), luôn phải tính theo hàm lượng primaquin base để tránh quá liều gây tan máu.",
+      "26,3 mg là khối lượng dạng muối primaquin phosphat của loại viên hàm lượng cao (chứa 15 mg base), không phải lượng base."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Primaquin và Bảng 9.5"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Thông hiểu",
+    "question": "Kháng sinh trị P. falciparum kháng thuốc, an toàn hơn tetracyclin, liều 100 mg × 2 lần/24 giờ × 7 ngày:",
+    "options": [
+      "Chloramphenicol",
+      "Sulfadoxin",
+      "Trimethoprim",
+      "Doxycyclin"
+    ],
+    "correct": 3,
+    "explanation": "Trong mục các kháng sinh trị sốt rét, doxycyclin có phổ tác dụng tương tự tetracyclin đối với các chủng P. falciparum đa kháng thuốc nhưng được đánh giá an toàn hơn (ít rối loạn tiêu hóa nặng, sinh khả dụng cao và ít gắn calci hơn, dùng thuận tiện 2 lần/ngày). Liều điều trị sốt rét chuẩn của doxycyclin là 100 mg × 2 lần/24 giờ trong 7 ngày.",
+    "distractorExplanations": [
+      "Chloramphenicol không nằm trong phác đồ kháng sinh điều trị sốt rét của giáo trình và có độc tính nặng gây suy tủy.",
+      "Sulfadoxin là sulfamid tác dụng chậm thường phối hợp với pyrimethamin trong Fansidar, không phải kháng sinh có liều 100 mg × 2 lần/ngày × 7 ngày.",
+      "Trimethoprim là thuốc kháng folat có mặt trong viên phối hợp 3 ngày CV-8 (90 mg), không dùng đơn độc 7 ngày thay thế tetracyclin.",
+      "Trong mục các kháng sinh trị sốt rét, doxycyclin có phổ tác dụng tương tự tetracyclin đối với các chủng P. falciparum đa kháng thuốc nhưng được đánh giá an toàn hơn (ít rối loạn tiêu hóa nặng, sinh khả dụng cao và ít gắn calci hơn, dùng thuận tiện 2 lần/ngày). Liều điều trị sốt rét chuẩn của doxycyclin là 100 mg × 2 lần/24 giờ trong 7 ngày."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Các kháng sinh trị sốt rét"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Thông hiểu",
+    "question": "Base yếu vào không bào acid của ký sinh trùng, tạo phức với FP IX gây tiêu hủy màng tế bào:",
+    "options": [
+      "Chloroquin",
+      "Artemisinin",
+      "Primaquin",
+      "Pyrimethamin"
+    ],
+    "correct": 0,
+    "explanation": "Chloroquin mang bản chất base yếu nên khuếch tán vào không bào tiêu hóa có pH acid của ký sinh trùng, bị ion hóa và tích tụ tại đây tạo hệ đệm làm mất khả năng tiêu hóa hemoglobin. Đồng thời, thuốc ức chế polyme hóa hem thành sắc tố hemozoin và gắn trực tiếp với feriprotoporphyrin IX (FP IX) tạo phức hợp chloroquin – FP IX gây tiêu hủy màng tế bào ký sinh trùng.",
+    "distractorExplanations": [
+      "Chloroquin mang bản chất base yếu nên khuếch tán vào không bào tiêu hóa có pH acid của ký sinh trùng, bị ion hóa và tích tụ tại đây tạo hệ đệm làm mất khả năng tiêu hóa hemoglobin. Đồng thời, thuốc ức chế polyme hóa hem thành sắc tố hemozoin và gắn trực tiếp với feriprotoporphyrin IX (FP IX) tạo phức hợp chloroquin – FP IX gây tiêu hủy màng tế bào ký sinh trùng.",
+      "Artemisinin diệt ký sinh trùng qua cơ chế bẻ gãy cầu nối nội peroxyd nhờ sắt (Fe2+) sinh gốc tự do phá hủy cấu trúc ký sinh trùng.",
+      "Primaquin tác động chủ yếu trên thể ngoại hồng cầu ở gan và thể giao bào thông qua ức chế ty thể và chất chuyển hóa oxy hóa, không qua phức FP IX.",
+      "Pyrimethamin tiêu diệt ký sinh trùng bằng cơ chế ức chế chọn lọc enzym dihydrofolat reductase làm ngừng tổng hợp acid tetrahydrofolic."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Chloroquin"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Thông hiểu",
+    "question": "Thuốc chống sốt rét chuyển hóa nhanh tại gan tạo dẫn chất gây methemoglobin, t1/2 khoảng 6 giờ:",
+    "options": [
+      "Chloroquin",
+      "Primaquin",
+      "Mefloquin",
+      "Pyrimethamin"
+    ],
+    "correct": 1,
+    "explanation": "Primaquin hấp thu nhanh và gần như hoàn toàn qua đường tiêu hóa, chuyển hóa rất nhanh ở gan nên thời gian bán thải chỉ khoảng 6 giờ và thải chủ yếu qua nước tiểu. Hai chất chuyển hóa tại gan là 5-hydroxyprimaquin và 5-hydroxy-6-demethylprimaquin có tính oxy hóa mạnh gây biến đổi hemoglobin thành methemoglobin và phá vỡ màng hồng cầu ở người thiếu men G6PD.",
+    "distractorExplanations": [
+      "Chloroquin chuyển hóa ở gan thành desethylchloroquin, thải trừ rất chậm với t1/2 theo giáo trình 5–7 ngày, không tạo dẫn chất gây methemoglobin điển hình.",
+      "Primaquin hấp thu nhanh và gần như hoàn toàn qua đường tiêu hóa, chuyển hóa rất nhanh ở gan nên thời gian bán thải chỉ khoảng 6 giờ và thải chủ yếu qua nước tiểu. Hai chất chuyển hóa tại gan là 5-hydroxyprimaquin và 5-hydroxy-6-demethylprimaquin có tính oxy hóa mạnh gây biến đổi hemoglobin thành methemoglobin và phá vỡ màng hồng cầu ở người thiếu men G6PD.",
+      "Mefloquin thải trừ cực chậm chủ yếu qua phân với thời gian bán thải khoảng 20 ngày, độc tính nổi bật là thần kinh – tâm thần và ức chế tim.",
+      "Pyrimethamin có thời gian bán thải rất dài (80–110 giờ) và gây thiếu máu hồng cầu to do kháng folat nếu dùng kéo dài, không phải t1/2 6 giờ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Primaquin"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Thông hiểu",
+    "question": "Dạng muối quinin ống 500 mg chỉ định truyền tĩnh mạch liều tải 20 mg/kg ngày đầu:",
+    "options": [
+      "Quinin sulfat",
+      "Quinin formiat",
+      "Quinin diclohydrat",
+      "Quinin clohydrat"
+    ],
+    "correct": 2,
+    "explanation": "Theo Bảng 9.11 trong phác đồ điều trị sốt rét ác tính, quinin diclohydrat (hay quinin dihydroclorid) ống 500 mg được chỉ định truyền tĩnh mạch với liều tải ngày đầu 20 mg/kg, sau đó 8 giờ truyền tiếp 10 mg/kg; các ngày sau duy trì 30 mg/kg/24 giờ chia 3 lần cho đến khi bệnh nhân tỉnh thì chuyển tiêm bắp hoặc uống đủ 7 ngày.",
+    "distractorExplanations": [
+      "Quinin sulfat chỉ dùng ở dạng viên nén uống (ví dụ viên 250 mg trong Bảng 9.4), không phải dạng ống truyền tĩnh mạch cấp cứu.",
+      "Quinin formiat (biệt dược Quinoform) được bào chế ở dạng viên nén, viên bao đường uống, không dùng truyền tĩnh mạch liều tải 20 mg/kg.",
+      "Theo Bảng 9.11 trong phác đồ điều trị sốt rét ác tính, quinin diclohydrat (hay quinin dihydroclorid) ống 500 mg được chỉ định truyền tĩnh mạch với liều tải ngày đầu 20 mg/kg, sau đó 8 giờ truyền tiếp 10 mg/kg; các ngày sau duy trì 30 mg/kg/24 giờ chia 3 lần cho đến khi bệnh nhân tỉnh thì chuyển tiêm bắp hoặc uống đủ 7 ngày.",
+      "Quinin clohydrat ống 500 mg theo Bảng 9.10 được chỉ định cho đường tiêm bắp với liều 30 mg/kg/24 giờ × 7 ngày."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Bảng 9.10 và Bảng 9.11"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Thông hiểu",
+    "question": "Phát biểu SAI về thuốc phối hợp Fansidar:",
+    "options": [
+      "Ức chế liên tiếp hai khâu tổng hợp acid folic",
+      "Thải chậm qua nước tiểu, dùng dự phòng hàng tuần",
+      "Chống chỉ định suy gan nặng và thai tháng cuối",
+      "Diệt thể ẩn ngoại hồng cầu của P. vivax"
+    ],
+    "correct": 3,
+    "explanation": "Fansidar là phối hợp giữa sulfadoxin (ức chế dihydrofolat synthetase) và pyrimethamin (ức chế dihydrofolat reductase) có t1/2 rất dài nên điều trị liều duy nhất hoặc dự phòng 1 viên/tuần. Tuy nhiên, Fansidar hoàn toàn không có tác dụng lên thể ẩn (ngoại hồng cầu) của P. vivax nên không chống được tái phát xa; vai trò tiệt căn thể ngoại hồng cầu thuộc về primaquin.",
+    "distractorExplanations": [
+      "Phát biểu này đúng: sulfadoxin ức chế dihydrofolat synthetase còn pyrimethamin ức chế dihydrofolat reductase, tạo hiệp đồng tăng cường khóa chuỗi tổng hợp acid tetrahydrofolic.",
+      "Phát biểu này đúng: sulfadoxin (t1/2 ~170 giờ) và pyrimethamin (t1/2 80–110 giờ) thải chậm qua nước tiểu nên duy trì tác dụng đủ dùng 1 viên/tuần để dự phòng.",
+      "Phát biểu này đúng: giáo trình chống chỉ định Fansidar cho người suy gan nặng, phụ nữ mang thai những tháng cuối và đang cho con bú.",
+      "Fansidar là phối hợp giữa sulfadoxin (ức chế dihydrofolat synthetase) và pyrimethamin (ức chế dihydrofolat reductase) có t1/2 rất dài nên điều trị liều duy nhất hoặc dự phòng 1 viên/tuần. Tuy nhiên, Fansidar hoàn toàn không có tác dụng lên thể ẩn (ngoại hồng cầu) của P. vivax nên không chống được tái phát xa; vai trò tiệt căn thể ngoại hồng cầu thuộc về primaquin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Fansidar"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Thông hiểu",
+    "question": "Phát biểu KHÔNG đúng về dược động học và cơ chế của chloroquin:",
+    "options": [
+      "Liên kết protein huyết tương khoảng 98%",
+      "Hấp thu tốt khi uống, tiêm bắp, tiêm dưới da",
+      "Vào được dịch não tủy, nhau thai và sữa mẹ",
+      "Ức chế polyme hóa hem gây tích lũy hem độc"
+    ],
+    "correct": 0,
+    "explanation": "Trong huyết tương, chloroquin chỉ liên kết với protein ở mức trung bình khoảng 55%, chứ không gắn 98% (tỷ lệ gắn 98% là đặc điểm của mefloquin). Chloroquin gắn mạnh vào các mô tế bào (đặc biệt gan gấp hơn 200 lần huyết tương, Vd = 100 L/kg), qua được hàng rào máu – não, nhau thai và sữa mẹ. Mẹo nhớ: chloroquin gắn protein 55%, mefloquin gắn 98%.",
+    "distractorExplanations": [
+      "Trong huyết tương, chloroquin chỉ liên kết với protein ở mức trung bình khoảng 55%, chứ không gắn 98% (tỷ lệ gắn 98% là đặc điểm của mefloquin). Chloroquin gắn mạnh vào các mô tế bào (đặc biệt gan gấp hơn 200 lần huyết tương, Vd = 100 L/kg), qua được hàng rào máu – não, nhau thai và sữa mẹ. Mẹo nhớ: chloroquin gắn protein 55%, mefloquin gắn 98%.",
+      "Phát biểu này đúng: theo mục dược động học chloroquin, thuốc hấp thu tốt qua đường uống, tiêm bắp và tiêm dưới da.",
+      "Phát biểu này đúng: chloroquin phân bố rộng vào các mô và qua được dịch não tủy, hàng rào nhau thai cũng như bài tiết vào sữa mẹ.",
+      "Phát biểu này đúng: chloroquin ngăn ký sinh trùng polyme hóa hem thành hemozoin trơ, làm tích lũy hem tự do gây độc chết ký sinh trùng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Chloroquin"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Thông hiểu",
+    "question": "Liều artesunat đường tiêm theo cân nặng ở ngày đầu và các ngày 2–7 trong sốt rét ác tính:",
+    "options": [
+      "4 mg/kg rồi 2 mg/kg/ngày",
+      "2,4 mg/kg rồi 1,2 mg/kg/ngày",
+      "10 mg/kg rồi 5 mg/kg/ngày",
+      "20 mg/kg rồi 10 mg/kg/ngày"
+    ],
+    "correct": 1,
+    "explanation": "Theo Bảng 9.9 hướng dẫn sử dụng lọ tiêm artesunat 60 mg (pha với natri bicarbonat và NaCl 0,9% thành 10 mg/mL để tiêm tĩnh mạch hoặc tiêm bắp), liều tấn công ngày đầu là 2,4 mg/kg/ngày, từ ngày 2 đến ngày 7 giảm còn 1,2 mg/kg/ngày. Khi bệnh nhân tỉnh táo trở lại, chuyển sang dạng uống cho đủ liệu trình 7 ngày.",
+    "distractorExplanations": [
+      "4 mg/kg ngày đầu và 2 mg/kg/ngày trong các ngày 2–7 là liều artesunat viên 50 mg dùng theo đường uống (Bảng 9.3), dễ nhầm với đường tiêm.",
+      "Theo Bảng 9.9 hướng dẫn sử dụng lọ tiêm artesunat 60 mg (pha với natri bicarbonat và NaCl 0,9% thành 10 mg/mL để tiêm tĩnh mạch hoặc tiêm bắp), liều tấn công ngày đầu là 2,4 mg/kg/ngày, từ ngày 2 đến ngày 7 giảm còn 1,2 mg/kg/ngày. Khi bệnh nhân tỉnh táo trở lại, chuyển sang dạng uống cho đủ liệu trình 7 ngày.",
+      "10 mg/kg ngày 1–2 rồi 5 mg/kg ngày 3 là phác đồ uống tổng liều 25 mg/kg của chloroquin base trong 3 ngày (Bảng 9.2).",
+      "20 mg/kg giờ đầu rồi 10 mg/kg sau 8 giờ là liều truyền tĩnh mạch ngày đầu của quinin diclohydrat trong sốt rét ác tính (Bảng 9.11)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Bảng 9.9"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Vận dụng",
+    "question": "Alcaloid cắt cơn sốt rét nhanh, diệt được P. falciparum kháng chloroquin nhưng tác dụng kém hơn chloroquin ở vùng chưa kháng:",
+    "options": [
+      "Mefloquin",
+      "Halofantrin",
+      "Quinin",
+      "Artesunat"
+    ],
+    "correct": 2,
+    "explanation": "Quinin là alcaloid vỏ cây canhkina có hiệu lực diệt thể phân liệt trong máu của mọi loài Plasmodium, cắt cơn nhanh và ít bị kháng nên giữ vai trò chủ chốt với chủng P. falciparum đã kháng chloroquin. Tuy nhiên, ở những vùng ký sinh trùng còn nhạy cảm, tác dụng diệt ký sinh trùng của quinin vẫn kém hơn chloroquin (và bán thải ngắn hơn nhiều, chỉ ~11 giờ).",
+    "distractorExplanations": [
+      "Mefloquin là thuốc tổng hợp dẫn xuất quinolin-methanol (không phải alcaloid vỏ cây) và khởi phát tác dụng chậm hơn quinin nên không dùng cấp cứu sốt rét nặng.",
+      "Halofantrin là thuốc tổng hợp thuộc nhóm phenanthren methanol, không phải alcaloid thiên nhiên.",
+      "Quinin là alcaloid vỏ cây canhkina có hiệu lực diệt thể phân liệt trong máu của mọi loài Plasmodium, cắt cơn nhanh và ít bị kháng nên giữ vai trò chủ chốt với chủng P. falciparum đã kháng chloroquin. Tuy nhiên, ở những vùng ký sinh trùng còn nhạy cảm, tác dụng diệt ký sinh trùng của quinin vẫn kém hơn chloroquin (và bán thải ngắn hơn nhiều, chỉ ~11 giờ).",
+      "Artesunat là dẫn xuất bán tổng hợp từ sesquiterpen lacton artemisinin (không phải alcaloid) và cắt cơn nhanh mạnh hơn hẳn cả chloroquin lẫn quinin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Quinin"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Vận dụng",
+    "question": "Các thuốc sau đều được xếp vào nhóm thuốc dự phòng sốt rét theo giáo trình, TRỪ:",
+    "options": [
+      "Chloroquin",
+      "Mefloquin",
+      "Fansidar",
+      "Primaquin"
+    ],
+    "correct": 3,
+    "explanation": "Trong mục phân loại (1.3), giáo trình xếp vào nhóm thuốc dự phòng gồm chloroquin, proguanil (cloguanid), pyrimethamin, Fansidar và mefloquin vì chúng diệt được thể vô tính tiền hồng cầu hoặc duy trì nồng độ diệt thể hồng cầu dài ngày. Primaquin có t1/2 quá ngắn (~6 giờ) và độc tính tạo methemoglobin, tan máu nên chỉ dùng ngắn ngày để chống tái phát và chống lây truyền, không dùng dự phòng.",
+    "distractorExplanations": [
+      "Chloroquin vừa cắt cơn vừa được xếp vào nhóm thuốc dự phòng uống hàng tuần ở các vùng ký sinh trùng còn nhạy cảm và cho phụ nữ mang thai.",
+      "Mefloquin có t1/2 ~20 ngày, được xếp vào nhóm thuốc dự phòng hàng tuần tại vùng P. falciparum kháng chloroquin.",
+      "Fansidar có t1/2 rất dài của cả sulfadoxin và pyrimethamin, được dùng dự phòng 1 viên/tuần (3 viên/tháng) cho người đi vào vùng sốt rét lưu hành.",
+      "Trong mục phân loại (1.3), giáo trình xếp vào nhóm thuốc dự phòng gồm chloroquin, proguanil (cloguanid), pyrimethamin, Fansidar và mefloquin vì chúng diệt được thể vô tính tiền hồng cầu hoặc duy trì nồng độ diệt thể hồng cầu dài ngày. Primaquin có t1/2 quá ngắn (~6 giờ) và độc tính tạo methemoglobin, tan máu nên chỉ dùng ngắn ngày để chống tái phát và chống lây truyền, không dùng dự phòng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Phân loại thuốc"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Vận dụng",
+    "question": "Phát biểu KHÔNG đúng khi sử dụng tetracyclin điều trị sốt rét:",
+    "options": [
+      "Thường dùng dự phòng dài ngày vùng dịch",
+      "Hiệu quả với P. falciparum đa kháng thuốc",
+      "Đợt điều trị kéo dài từ 7 đến 10 ngày",
+      "Chống chỉ định phụ nữ có thai và trẻ dưới 8 tuổi"
+    ],
+    "correct": 0,
+    "explanation": "Tetracyclin có hiệu lực tốt với cơn sốt rét cấp do P. falciparum đa kháng thuốc khi dùng liều 250–500 mg × 3–4 lần/24 giờ trong 7–10 ngày. Tuy nhiên, giáo trình nêu rõ KHÔNG dùng tetracyclin để dự phòng trong thời gian dài do độc tính tích lũy trên gan – thận, rối loạn tiêu hóa và loạn khuẩn ruột; ngoài ra thuốc chống chỉ định cho thai phụ và trẻ dưới 8 tuổi.",
+    "distractorExplanations": [
+      "Tetracyclin có hiệu lực tốt với cơn sốt rét cấp do P. falciparum đa kháng thuốc khi dùng liều 250–500 mg × 3–4 lần/24 giờ trong 7–10 ngày. Tuy nhiên, giáo trình nêu rõ KHÔNG dùng tetracyclin để dự phòng trong thời gian dài do độc tính tích lũy trên gan – thận, rối loạn tiêu hóa và loạn khuẩn ruột; ngoài ra thuốc chống chỉ định cho thai phụ và trẻ dưới 8 tuổi.",
+      "Phát biểu này đúng: tetracyclin được chỉ định trong điều trị các cơn sốt rét cấp do P. falciparum đã kháng nhiều thuốc khác.",
+      "Phát biểu này đúng: liệu trình điều trị sốt rét bằng tetracyclin kéo dài 7–10 ngày (khác với doxycyclin 7 ngày).",
+      "Phát biểu này đúng: tetracyclin tạo phức chelat gắn vào calci ở xương và răng đang phát triển nên chống chỉ định cho thai phụ và trẻ dưới 8 tuổi."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Các kháng sinh trị sốt rét"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Vận dụng",
+    "question": "Thai phụ mang thai tuần thứ 8 mắc sốt rét thường do P. falciparum, thuốc Bộ Y tế lựa chọn:",
+    "options": [
+      "Artesunat",
+      "Quinin",
+      "CV-8",
+      "Mefloquin"
+    ],
+    "correct": 1,
+    "explanation": "Theo Bảng 9.1 phác đồ điều trị sốt rét của Bộ Y tế, phụ nữ mang thai dưới 3 tháng mắc sốt rét thường do P. falciparum hoặc nhiễm phối hợp phải dùng quinin (vì artesunat không dùng trong 3 tháng đầu thai kỳ trừ trường hợp sốt rét nặng hoặc ác tính). Sang quý 2 và quý 3 (từ 3 tháng trở lên), artesunat mới trở thành lựa chọn ưu tiên thay cho quinin.",
+    "distractorExplanations": [
+      "Artesunat hạn chế dùng ở thai phụ 3 tháng đầu (chỉ dùng khi sốt rét nặng hoặc sốt rét ác tính), chỉ định thường quy cho P. falciparum là từ tháng thứ 3 trở lên.",
+      "Theo Bảng 9.1 phác đồ điều trị sốt rét của Bộ Y tế, phụ nữ mang thai dưới 3 tháng mắc sốt rét thường do P. falciparum hoặc nhiễm phối hợp phải dùng quinin (vì artesunat không dùng trong 3 tháng đầu thai kỳ trừ trường hợp sốt rét nặng hoặc ác tính). Sang quý 2 và quý 3 (từ 3 tháng trở lên), artesunat mới trở thành lựa chọn ưu tiên thay cho quinin.",
+      "Viên sốt rét CV-8 chống chỉ định cho phụ nữ mang thai ở mọi giai đoạn thai kỳ do chứa primaquin và các hoạt chất không an toàn cho thai nhi.",
+      "Mefloquin chống chỉ định cho phụ nữ mang thai trong 3 tháng đầu thai kỳ nên không được chọn ở tuần thứ 8."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Bảng 9.1 và Bảng 9.9"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Vận dụng",
+    "question": "Bệnh nhân đang mắc bệnh võng mạc cần CHỐNG CHỈ ĐỊNH thuốc chống sốt rét nào:",
+    "options": [
+      "Artesunat",
+      "Doxycyclin",
+      "Chloroquin",
+      "Pyrimethamin"
+    ],
+    "correct": 2,
+    "explanation": "Chloroquin có ái lực rất cao với sắc tố melanin ở lớp biểu mô sắc tố võng mạc, tích lũy kéo dài gây tổn thương thoái hóa võng mạc (hình mắt bò) dẫn đến giảm hoặc mất thị lực không hồi phục. Vì vậy giáo trình quy định bệnh võng mạc là chống chỉ định rõ ràng của chloroquin (cùng với tiền sử mẫn cảm thuốc).",
+    "distractorExplanations": [
+      "Artesunat có độc tính thấp và thời gian thải trừ rất ngắn, không tích lũy vào melanin võng mạc nên không chống chỉ định ở người bệnh võng mạc.",
+      "Doxycyclin chống chỉ định cho phụ nữ có thai và trẻ dưới 8 tuổi, không có chống chỉ định đặc hiệu với bệnh lý võng mạc.",
+      "Chloroquin có ái lực rất cao với sắc tố melanin ở lớp biểu mô sắc tố võng mạc, tích lũy kéo dài gây tổn thương thoái hóa võng mạc (hình mắt bò) dẫn đến giảm hoặc mất thị lực không hồi phục. Vì vậy giáo trình quy định bệnh võng mạc là chống chỉ định rõ ràng của chloroquin (cùng với tiền sử mẫn cảm thuốc).",
+      "Pyrimethamin ức chế tổng hợp folat gây thiếu máu khi dùng lâu dài, không gắn melanin gây độc võng mạc như chloroquin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Chloroquin"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Vận dụng",
+    "question": "Công nhân làm việc trên cao đi vùng sốt rét, thuốc dự phòng cần hết sức THẬN TRỌNG:",
+    "options": [
+      "Chloroquin",
+      "Proguanil",
+      "Doxycyclin",
+      "Mefloquin"
+    ],
+    "correct": 3,
+    "explanation": "Mefloquin dễ gây các tác dụng không mong muốn trên thần kinh trung ương như chóng mặt, rối loạn thị giác, ù tai, mất thăng bằng, rối loạn tâm thần và thậm chí co giật (khi nồng độ cao). Do bán thải kéo dài tới 20 ngày, tác dụng phụ thần kinh có thể dai dẳng nên giáo trình cảnh báo đặc biệt thận trọng cho người lái xe, vận hành máy móc, làm việc trên cao hoặc bên bờ vực.",
+    "distractorExplanations": [
+      "Chloroquin liều dự phòng hàng tuần ít gây rối loạn thăng bằng hay tâm thần cấp tính, không có cảnh báo đặc thù khi làm việc trên cao như mefloquin.",
+      "Proguanil dung nạp tốt ở liều dự phòng, độc tính chủ yếu là thiếu máu thiếu folat khi dùng kéo dài chứ không gây chóng mặt, rối loạn tâm thần.",
+      "Doxycyclin ít gây rối loạn tiền đình – tâm thần nên không mang cảnh báo đặc biệt với người lái xe hay làm việc trên cao.",
+      "Mefloquin dễ gây các tác dụng không mong muốn trên thần kinh trung ương như chóng mặt, rối loạn thị giác, ù tai, mất thăng bằng, rối loạn tâm thần và thậm chí co giật (khi nồng độ cao). Do bán thải kéo dài tới 20 ngày, tác dụng phụ thần kinh có thể dai dẳng nên giáo trình cảnh báo đặc biệt thận trọng cho người lái xe, vận hành máy móc, làm việc trên cao hoặc bên bờ vực."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Mefloquin"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Vận dụng",
+    "question": "BN có hội chứng QT kéo dài mắc sốt rét kháng chloroquin, thuốc cần TRÁNH:",
+    "options": [
+      "Halofantrin",
+      "Artesunat",
+      "Doxycyclin",
+      "Pyrimethamin"
+    ],
+    "correct": 0,
+    "explanation": "Halofantrin là dẫn xuất phenanthren methanol có độc tính tim mạch nguy hiểm: ở nồng độ cao thuốc ức chế dòng kali tái cực cơ tim làm kéo dài khoảng QT và dễ khởi phát xoắn đỉnh, loạn nhịp thất tử vong. Ở bệnh nhân sẵn có hội chứng QT kéo dài, nguy cơ loạn nhịp thất càng tăng vọt (đặc biệt nếu hấp thu tăng do ăn dầu mỡ) nên bắt buộc phải tránh halofantrin.",
+    "distractorExplanations": [
+      "Halofantrin là dẫn xuất phenanthren methanol có độc tính tim mạch nguy hiểm: ở nồng độ cao thuốc ức chế dòng kali tái cực cơ tim làm kéo dài khoảng QT và dễ khởi phát xoắn đỉnh, loạn nhịp thất tử vong. Ở bệnh nhân sẵn có hội chứng QT kéo dài, nguy cơ loạn nhịp thất càng tăng vọt (đặc biệt nếu hấp thu tăng do ăn dầu mỡ) nên bắt buộc phải tránh halofantrin.",
+      "Artesunat dung nạp tim mạch tốt (hiếm khi chỉ gây chậm nhịp tim nhẹ thoáng qua), không gây kéo dài khoảng QT và xoắn đỉnh như halofantrin.",
+      "Doxycyclin là kháng sinh thuộc nhóm tetracyclin, không ảnh hưởng đến tái cực thất và không kéo dài khoảng QT.",
+      "Pyrimethamin tác động trên enzym tổng hợp acid folic của ký sinh trùng, không gây kéo dài khoảng QT hay loạn nhịp thất."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Halofantrin"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Vận dụng",
+    "question": "Trong phác đồ phối hợp artesunat 3 ngày, mefloquin 15 mg/kg được uống vào lúc nào:",
+    "options": [
+      "Uống ngày thứ nhất cùng artesunat",
+      "Uống vào ngày thứ 3 của đợt điều trị",
+      "Uống sau khi kết thúc 7 ngày điều trị",
+      "Chia đều uống trong suốt 3 ngày"
+    ],
+    "correct": 1,
+    "explanation": "Theo Bảng 9.7 phác đồ phối hợp artesunat + mefloquin, bệnh nhân uống artesunat trong 3 ngày (ngày đầu 4 mg/kg, ngày 2 và 3 mỗi ngày 2 mg/kg) còn mefloquin liều 15 mg/kg uống một lần vào ngày thứ 3. Việc đưa mefloquin ở ngày thứ 3 khi cơn sốt và nôn đã thuyên giảm giúp thuốc hấp thu trọn vẹn hơn và tận dụng t1/2 ~20 ngày để quét sạch ký sinh trùng sót lại.",
+    "distractorExplanations": [
+      "Uống mefloquin ngay ngày đầu khi bệnh nhân còn sốt cao dễ gây nôn ói làm mất thuốc và tăng kích ứng tiêu hóa cùng lúc.",
+      "Theo Bảng 9.7 phác đồ phối hợp artesunat + mefloquin, bệnh nhân uống artesunat trong 3 ngày (ngày đầu 4 mg/kg, ngày 2 và 3 mỗi ngày 2 mg/kg) còn mefloquin liều 15 mg/kg uống một lần vào ngày thứ 3. Việc đưa mefloquin ở ngày thứ 3 khi cơn sốt và nôn đã thuyên giảm giúp thuốc hấp thu trọn vẹn hơn và tận dụng t1/2 ~20 ngày để quét sạch ký sinh trùng sót lại.",
+      "Phác đồ phối hợp artesunat + mefloquin chỉ kéo dài 3 ngày (không phải 7 ngày) nhờ tác dụng tồn lưu kéo dài của mefloquin.",
+      "Theo Bảng 9.7, mefloquin 15 mg/kg được uống trọn liều vào ngày thứ 3 chứ không chia đều ra cả 3 ngày."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Bảng 9.7"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Vận dụng cao",
+    "question": "Lưu ý KHÔNG đúng khi sử dụng các chế phẩm artesunat theo giáo trình:",
+    "options": [
+      "Khi bệnh nhân tỉnh nên chuyển sang uống đủ 7 ngày",
+      "Tránh dùng ở thai phụ 3 tháng đầu nếu sốt rét nhẹ",
+      "Viên đặt trực tràng dùng tốt khi đang tiêu chảy",
+      "Lọ 60 mg dùng được cả tiêm tĩnh mạch và tiêm bắp"
+    ],
+    "correct": 2,
+    "explanation": "Theo chú ý của Bảng 9.6 về viên đặt hậu môn artesunat (50, 100, 200, 300 mg), tuyệt đối KHÔNG dùng dạng đặt trực tràng cho người đang tiêu chảy vì nhu động ruột tăng mạnh sẽ đẩy viên thuốc ra ngoài trước khi tan và hấp thu, gây thiếu liều và thất bại điều trị nhanh chóng ở ca sốt rét nặng. Các trường hợp tiêu chảy cần dùng đường tiêm tĩnh mạch hoặc tiêm bắp.",
+    "distractorExplanations": [
+      "Lưu ý này đúng: cả Bảng 9.6 (viên đặt) và Bảng 9.9 (thuốc tiêm) đều hướng dẫn khi bệnh nhân tỉnh thì chuyển sang đường uống cho đủ 7 ngày.",
+      "Lưu ý này đúng: Bảng 9.9 quy định không dùng artesunat cho người mang thai 3 tháng đầu trừ trường hợp sốt rét nặng và sốt rét ác tính.",
+      "Theo chú ý của Bảng 9.6 về viên đặt hậu môn artesunat (50, 100, 200, 300 mg), tuyệt đối KHÔNG dùng dạng đặt trực tràng cho người đang tiêu chảy vì nhu động ruột tăng mạnh sẽ đẩy viên thuốc ra ngoài trước khi tan và hấp thu, gây thiếu liều và thất bại điều trị nhanh chóng ở ca sốt rét nặng. Các trường hợp tiêu chảy cần dùng đường tiêm tĩnh mạch hoặc tiêm bắp.",
+      "Lưu ý này đúng: lọ artesunat 60 mg sau khi pha với natri bicarbonat và NaCl 0,9% thành dung dịch 10 mg/mL có thể tiêm tĩnh mạch hoặc tiêm bắp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Bảng 9.6 và Bảng 9.9"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Vận dụng cao",
+    "question": "Phát biểu SAI về dược động học và cách dùng thuốc chống sốt rét:",
+    "options": [
+      "Mefloquin hấp thu tốt khi có mặt thức ăn",
+      "Halofantrin uống lúc đói, kiêng dầu mỡ 24 giờ",
+      "Quinin có thời gian bán thải kéo dài khi suy thận",
+      "Chloroquin thải chủ yếu qua phân nên ít tích lũy"
+    ],
+    "correct": 3,
+    "explanation": "Chloroquin thải trừ chậm và chủ yếu qua NƯỚC TIỂU (không phải qua phân), đồng thời gắn rất mạnh vào các mô nên tích lũy lớn (Vd = 100 L/kg, t1/2 nhiều ngày). Ngược lại, mefloquin mới là thuốc thải trừ chủ yếu qua mật – phân; tuy nhiên mefloquin cũng tích lũy mạnh và thải rất chậm (t1/2 ~20 ngày) chứ không phải ít tích lũy.",
+    "distractorExplanations": [
+      "Phát biểu này đúng: sinh khả dụng đường uống của mefloquin khoảng 80% và hấp thu tốt hơn khi có mặt thức ăn.",
+      "Phát biểu này đúng: thức ăn nhiều dầu mỡ làm tăng hấp thu và độc tính tim (kéo dài QT) của halofantrin nên phải uống lúc đói và tránh dầu mỡ 24 giờ.",
+      "Phát biểu này đúng: quinin thải trừ chủ yếu qua nước tiểu dạng chuyển hóa với t1/2 bình thường ~11 giờ và kéo dài rõ khi bệnh nhân suy thận.",
+      "Chloroquin thải trừ chậm và chủ yếu qua NƯỚC TIỂU (không phải qua phân), đồng thời gắn rất mạnh vào các mô nên tích lũy lớn (Vd = 100 L/kg, t1/2 nhiều ngày). Ngược lại, mefloquin mới là thuốc thải trừ chủ yếu qua mật – phân; tuy nhiên mefloquin cũng tích lũy mạnh và thải rất chậm (t1/2 ~20 ngày) chứ không phải ít tích lũy."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Dược động học các thuốc"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Vận dụng cao",
+    "question": "BN nhiễm P. falciparum được phối hợp artesunat với một liều duy nhất primaquin, vai trò của primaquin là:",
+    "options": [
+      "Diệt thể giao bào, chống lây lan",
+      "Diệt thể ngủ ở gan, chống tái phát xa",
+      "Tăng tốc độ cắt cơn sốt rét cấp",
+      "Dự phòng tái nhiễm trong nhiều tuần"
+    ],
+    "correct": 0,
+    "explanation": "Khác với P. vivax hay P. ovale, P. falciparum KHÔNG tạo thể ngủ (thể ẩn ngoại hồng cầu) trong gan nên không gây sốt rét tái phát xa. Tuy nhiên, artesunat lại không diệt được giao bào; vì vậy theo Bảng 9.1 và 9.5, thêm 1 liều primaquin 0,5 mg base/kg trong 1 ngày nhằm diệt triệt để giao bào trong máu, cắt đứt nguồn lây truyền từ người sang muỗi trong cộng đồng.",
+    "distractorExplanations": [
+      "Khác với P. vivax hay P. ovale, P. falciparum KHÔNG tạo thể ngủ (thể ẩn ngoại hồng cầu) trong gan nên không gây sốt rét tái phát xa. Tuy nhiên, artesunat lại không diệt được giao bào; vì vậy theo Bảng 9.1 và 9.5, thêm 1 liều primaquin 0,5 mg base/kg trong 1 ngày nhằm diệt triệt để giao bào trong máu, cắt đứt nguồn lây truyền từ người sang muỗi trong cộng đồng.",
+      "P. falciparum không có giai đoạn ngoại hồng cầu (thể ngủ trong gan), nên dùng primaquin ở bệnh nhân này không phải để chống tái phát xa (chỉ P. vivax mới cần phác đồ nhiều ngày diệt thể ẩn).",
+      "Primaquin hầu như không có hiệu lực diệt thể phân liệt trong hồng cầu nên không đóng góp vào tốc độ cắt cơn sốt rét cấp.",
+      "Primaquin có thời gian bán thải rất ngắn (~6 giờ), thải trừ nhanh nên hoàn toàn không có tác dụng dự phòng tái nhiễm kéo dài."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Bảng 9.1 và Bảng 9.5"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Vận dụng cao",
+    "question": "BN suy gan nặng mắc sốt rét thường do P. falciparum, phác đồ phù hợp nhất theo giáo trình:",
+    "options": [
+      "Viên phối hợp CV-8",
+      "Artesunat",
+      "Mefloquin",
+      "Fansidar"
+    ],
+    "correct": 1,
+    "explanation": "Đối với bệnh nhân có tổn thương suy gan nặng, cả ba thuốc còn lại đều bị giáo trình chống chỉ định rõ ràng: viên CV-8 chống chỉ định cho người bệnh gan (Bảng 9.8), mefloquin chống chỉ định khi suy gan – thận nặng (mục 2.3) và Fansidar chống chỉ định ở người suy gan nặng (mục 2.5). Do đó artesunat là lựa chọn an toàn và phù hợp nhất để cắt cơn P. falciparum.",
+    "distractorExplanations": [
+      "Chú ý của Bảng 9.8 quy định rõ không dùng viên CV-8 cho trẻ dưới 3 tuổi, người mang thai, người thiếu G6PD và người có bệnh lý gan.",
+      "Đối với bệnh nhân có tổn thương suy gan nặng, cả ba thuốc còn lại đều bị giáo trình chống chỉ định rõ ràng: viên CV-8 chống chỉ định cho người bệnh gan (Bảng 9.8), mefloquin chống chỉ định khi suy gan – thận nặng (mục 2.3) và Fansidar chống chỉ định ở người suy gan nặng (mục 2.5). Do đó artesunat là lựa chọn an toàn và phù hợp nhất để cắt cơn P. falciparum.",
+      "Mefloquin thải trừ chủ yếu qua mật – phân với t1/2 rất dài (~20 ngày) và nằm trong mục chống chỉ định cho bệnh nhân suy gan, suy thận nặng.",
+      "Fansidar chứa sulfadoxin – pyrimethamin chuyển hóa và gây độc tính tăng cao trên gan nên chống chỉ định trực tiếp cho người suy gan nặng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Mefloquin, Fansidar và Bảng 9.8"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Vận dụng cao",
+    "question": "BN thiếu enzym G6PD mắc sốt rét do P. falciparum, phác đồ KHÔNG được sử dụng:",
+    "options": [
+      "Artesunat đường uống",
+      "Mefloquin đường uống",
+      "Viên phối hợp CV-8",
+      "Artesunat phối hợp mefloquin"
+    ],
+    "correct": 2,
+    "explanation": "Viên phối hợp CV-8 ngoài dihydroartemisinin, piperaquin và trimethoprim còn chứa 5 mg primaquin phosphat. Do primaquin tạo chất chuyển hóa oxy hóa mạnh làm cạn kiệt glutathion khử ở hồng cầu thiếu men G6PD, sử dụng CV-8 sẽ khởi phát tan máu nội mạch cấp và đái huyết cầu tố nguy hiểm; vì vậy Bảng 9.8 chống chỉ định tuyệt đối CV-8 cho người thiếu enzym G6PD.",
+    "distractorExplanations": [
+      "Artesunat đường uống cắt cơn nhanh và không chứa primaquin hay tác nhân oxy hóa hồng cầu mạnh như nhóm 8-aminoquinolin.",
+      "Mefloquin không nằm trong nhóm chống chỉ định đối với người thiếu hụt enzym G6PD theo giáo trình.",
+      "Viên phối hợp CV-8 ngoài dihydroartemisinin, piperaquin và trimethoprim còn chứa 5 mg primaquin phosphat. Do primaquin tạo chất chuyển hóa oxy hóa mạnh làm cạn kiệt glutathion khử ở hồng cầu thiếu men G6PD, sử dụng CV-8 sẽ khởi phát tan máu nội mạch cấp và đái huyết cầu tố nguy hiểm; vì vậy Bảng 9.8 chống chỉ định tuyệt đối CV-8 cho người thiếu enzym G6PD.",
+      "Phác đồ phối hợp artesunat 3 ngày kèm mefloquin uống ngày thứ 3 không chứa primaquin nên dùng an toàn hơn cho bệnh nhân thiếu G6PD."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Primaquin và Bảng 9.8"
+  },
+  {
+    "chapter": "Thuốc chống sốt rét",
+    "level": "Vận dụng cao",
+    "question": "Thai phụ mang thai tuần thứ 7 bị sốt rét ác tính thể não, thuốc ưu tiên cứu mẹ:",
+    "options": [
+      "Fansidar truyền tĩnh mạch",
+      "Doxycyclin đường uống",
+      "Primaquin phối hợp uống",
+      "Artesunat tiêm tĩnh mạch"
+    ],
+    "correct": 3,
+    "explanation": "Dù Bảng 9.1 dùng quinin cho thai phụ dưới 3 tháng mắc sốt rét thường và Bảng 9.9 khuyến cáo tránh artesunat ở 3 tháng đầu, giáo trình ghi rõ ngoại lệ sống còn: KHÔNG dùng artesunat cho người mang thai 3 tháng đầu TRỪ sốt rét nặng và sốt rét ác tính. Trong sốt rét ác tính thể não đe dọa tử vong, artesunat tiêm tĩnh mạch cắt ký sinh trùng cực nhanh là lựa chọn ưu tiên hàng đầu cứu mẹ.",
+    "distractorExplanations": [
+      "Fansidar tác dụng cắt cơn chậm hơn nhóm artemisinin, không phải thuốc ưu tiên hàng đầu cấp cứu sốt rét ác tính thể não và có nguy cơ độc cho thai kỳ.",
+      "Doxycyclin thuộc nhóm tetracyclin chống chỉ định tuyệt đối cho phụ nữ có thai và không đủ nhanh để cứu sống bệnh nhân sốt rét thể não.",
+      "Primaquin chống chỉ định tuyệt đối cho phụ nữ có thai (nguy cơ tan máu ở thai nhi) và không có tác dụng cắt cơn sốt rét ác tính.",
+      "Dù Bảng 9.1 dùng quinin cho thai phụ dưới 3 tháng mắc sốt rét thường và Bảng 9.9 khuyến cáo tránh artesunat ở 3 tháng đầu, giáo trình ghi rõ ngoại lệ sống còn: KHÔNG dùng artesunat cho người mang thai 3 tháng đầu TRỪ sốt rét nặng và sốt rét ác tính. Trong sốt rét ác tính thể não đe dọa tử vong, artesunat tiêm tĩnh mạch cắt ký sinh trùng cực nhanh là lựa chọn ưu tiên hàng đầu cứu mẹ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị sốt rét, Điều trị sốt rét ác tính và Bảng 9.9"
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Nhận biết",
+    "question": "Theo phân loại WHO (1999), huyết áp 165/102 mmHg thuộc mức nào?",
+    "options": [
+      "THA độ 1",
+      "THA độ 2",
+      "THA độ 3",
+      "HA bình thường cao"
+    ],
+    "correct": 1,
+    "explanation": "Theo phân loại huyết áp của WHO (1999) cho người từ 18 tuổi trở lên, THA độ 2 được xác định khi HA tâm thu 160–179 mmHg và/hoặc HA tâm trương 100–109 mmHg. Mức 165/102 mmHg nằm trọn trong khung này ở cả hai chỉ số. Mẹo nhớ: mỗi độ THA tăng thêm 20 mmHg tâm thu và 10 mmHg tâm trương bắt đầu từ mốc 140/90 mmHg.",
+    "distractorExplanations": [
+      "THA độ 1 theo WHO (1999) có HA tâm thu 140–159 mmHg và/hoặc HA tâm trương 90–99 mmHg, thấp hơn mức 165/102 mmHg.",
+      "Theo phân loại huyết áp của WHO (1999) cho người từ 18 tuổi trở lên, THA độ 2 được xác định khi HA tâm thu 160–179 mmHg và/hoặc HA tâm trương 100–109 mmHg. Mức 165/102 mmHg nằm trọn trong khung này ở cả hai chỉ số. Mẹo nhớ: mỗi độ THA tăng thêm 20 mmHg tâm thu và 10 mmHg tâm trương bắt đầu từ mốc 140/90 mmHg.",
+      "THA độ 3 theo WHO (1999) được xác định khi HA tâm thu ≥ 180 mmHg và/hoặc HA tâm trương ≥ 110 mmHg.",
+      "HA bình thường cao theo WHO (1999) là 130–139 mmHg tâm thu hoặc 85–89 mmHg tâm trương, chưa đạt ngưỡng THA."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 1.3 (Bảng 1.9)"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "Thuốc lợi niệu hạ huyết áp mạnh trên các đối tượng sau, TRỪ:",
+    "options": [
+      "Người cao tuổi",
+      "Người da đen",
+      "Người béo phì",
+      "Người có renin cao"
+    ],
+    "correct": 3,
+    "explanation": "Thuốc lợi niệu hạ áp bằng cách tăng thải Na+ và nước, giảm thể tích huyết tương nên tác dụng mạnh ở nhóm THA phụ thuộc thể tích và có hoạt tính renin thấp (người cao tuổi, người da đen, béo phì). Ở người có hoạt tính renin cao (như người trẻ, da trắng), mất Na+ càng kích hoạt mạnh hệ RAA bù trừ làm hiệu lực của lợi niệu bị hạn chế; nhóm này đáp ứng tốt hơn với chẹn β hoặc ACEI.",
+    "distractorExplanations": [
+      "Người cao tuổi (đặc biệt trên 65 tuổi) thường có hoạt tính renin thấp nên đáp ứng rất tốt với thiazid liều thấp.",
+      "Người da đen thường có kiểu THA nhạy cảm muối, hoạt tính renin huyết tương thấp nên đáp ứng mạnh với thuốc lợi niệu.",
+      "Người béo phì thường có tăng thể tích huyết tương và giữ muối nước nên thuốc lợi niệu mang lại hiệu quả hạ áp rõ.",
+      "Thuốc lợi niệu hạ áp bằng cách tăng thải Na+ và nước, giảm thể tích huyết tương nên tác dụng mạnh ở nhóm THA phụ thuộc thể tích và có hoạt tính renin thấp (người cao tuổi, người da đen, béo phì). Ở người có hoạt tính renin cao (như người trẻ, da trắng), mất Na+ càng kích hoạt mạnh hệ RAA bù trừ làm hiệu lực của lợi niệu bị hạn chế; nhóm này đáp ứng tốt hơn với chẹn β hoặc ACEI."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Nhận biết",
+    "question": "Thuốc lợi niệu cấu trúc sulfamid, tác dụng tương tự thiazid dùng hạ áp:",
+    "options": [
+      "Indapamid",
+      "Amilorid",
+      "Triamteren",
+      "Spironolacton"
+    ],
+    "correct": 0,
+    "explanation": "Indapamid (Fludex) là một dẫn chất sulfamid có tác dụng lợi niệu tương tự nhóm thiazid tại ống lượn xa kết hợp tác dụng giãn mạch ngoại biên nên hạ huyết áp ổn định. Vì là thuốc lợi niệu giảm K+ máu giống thiazid, khi dùng kéo dài vẫn cần theo dõi điện giải. Mẹo nhớ: indapamid thuộc nhóm giống thiazid, chứa gốc sulfamid.",
+    "distractorExplanations": [
+      "Indapamid (Fludex) là một dẫn chất sulfamid có tác dụng lợi niệu tương tự nhóm thiazid tại ống lượn xa kết hợp tác dụng giãn mạch ngoại biên nên hạ huyết áp ổn định. Vì là thuốc lợi niệu giảm K+ máu giống thiazid, khi dùng kéo dài vẫn cần theo dõi điện giải. Mẹo nhớ: indapamid thuộc nhóm giống thiazid, chứa gốc sulfamid.",
+      "Amilorid là thuốc lợi niệu giữ K+ máu ức chế trực tiếp kênh Na+ ở ống lượn xa, không có cấu trúc sulfamid và không giống thiazid.",
+      "Triamteren thuộc nhóm lợi niệu giữ K+ không phụ thuộc aldosteron, thường phối hợp để hạn chế mất K+, không phải dẫn chất sulfamid.",
+      "Spironolacton có cấu trúc steroid đối kháng cạnh tranh thụ thể aldosteron để giữ K+, khác hẳn cơ chế và cấu trúc với thiazid."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "Dẫn chất imidazolin gây tăng huyết áp ngắn rồi mới hạ áp kéo dài:",
+    "options": [
+      "Methyldopa",
+      "Prazosin",
+      "Clonidin",
+      "Labetalol"
+    ],
+    "correct": 2,
+    "explanation": "Clonidin là dẫn chất imidazolin có tác dụng hai pha đặc trưng: ban đầu kích thích thụ thể α-adrenergic ngoại biên gây co mạch, tăng huyết áp ngắn; sau đó vào thần kinh trung ương kích thích α2-adrenergic tại hành não làm giảm giải phóng noradrenalin, giảm trương lực giao cảm và hạ huyết áp kéo dài. Lưu ý: ngừng đột ngột clonidin dễ gây cơn THA dội ngược nguy hiểm.",
+    "distractorExplanations": [
+      "Methyldopa là tiền thuốc chuyển thành α-methyl noradrenalin, không phải dẫn chất imidazolin và không gây pha tăng áp ngắn ban đầu.",
+      "Prazosin là dẫn chất quinazolin chẹn chọn lọc α1 ngoại biên, gây hạ huyết áp ngay (thậm chí tụt áp liều đầu) chứ không tăng áp ban đầu.",
+      "Clonidin là dẫn chất imidazolin có tác dụng hai pha đặc trưng: ban đầu kích thích thụ thể α-adrenergic ngoại biên gây co mạch, tăng huyết áp ngắn; sau đó vào thần kinh trung ương kích thích α2-adrenergic tại hành não làm giảm giải phóng noradrenalin, giảm trương lực giao cảm và hạ huyết áp kéo dài. Lưu ý: ngừng đột ngột clonidin dễ gây cơn THA dội ngược nguy hiểm.",
+      "Labetalol là thuốc chẹn đồng thời thụ thể α và β-adrenergic, làm giảm sức cản ngoại biên trực tiếp mà không gây cơn tăng áp khởi đầu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.2.1.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "BN nam dùng thuốc hạ áp lâu ngày bị vú to, thiếu máu tan máu và dấu giả Parkinson. Thuốc nghi ngờ:",
+    "options": [
+      "Amlodipin",
+      "Methyldopa",
+      "Clonidin",
+      "Captopril"
+    ],
+    "correct": 1,
+    "explanation": "Methyldopa làm giảm tổng hợp dopamin ở thần kinh trung ương (cạnh tranh enzym dopa-decarboxylase) nên gây hội chứng giả Parkinson và làm mất tác dụng ức chế của dopamin lên tuyến yên → tăng prolactin huyết gây vú to ở nam, tiết sữa ở nữ. Ngoài ra, thuốc còn gây bất thường miễn dịch dẫn đến thiếu máu tan máu và hội chứng giống lupus ban đỏ, chống chỉ định khi viêm gan hoặc thiếu máu tan máu.",
+    "distractorExplanations": [
+      "Amlodipin là thuốc chẹn kênh Ca2+ nhóm DHP, tác dụng phụ chủ yếu là phù mắt cá chân, đỏ bừng mặt, không gây tăng prolactin hay tan máu.",
+      "Methyldopa làm giảm tổng hợp dopamin ở thần kinh trung ương (cạnh tranh enzym dopa-decarboxylase) nên gây hội chứng giả Parkinson và làm mất tác dụng ức chế của dopamin lên tuyến yên → tăng prolactin huyết gây vú to ở nam, tiết sữa ở nữ. Ngoài ra, thuốc còn gây bất thường miễn dịch dẫn đến thiếu máu tan máu và hội chứng giống lupus ban đỏ, chống chỉ định khi viêm gan hoặc thiếu máu tan máu.",
+      "Clonidin kích thích trực tiếp α2 trung ương, chủ yếu gây ngủ gà, khô miệng, táo bón, tăng đường huyết; không gây tan máu hay giả Parkinson.",
+      "Captopril là thuốc ức chế men chuyển, ADR đặc trưng gồm ho khan, tăng K+ máu, mất vị giác, phát ban, giảm bạch cầu chứ không gây vú to."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.2.1.2"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Nhận biết",
+    "question": "Thuốc đối kháng acetylcholin tại hạch, dùng hạ áp điều khiển trong phẫu thuật:",
+    "options": [
+      "Guanethidin",
+      "Diazoxid",
+      "Hydralazin",
+      "Trimethaphan"
+    ],
+    "correct": 3,
+    "explanation": "Trimethaphan (Arfonad) là thuốc liệt hạch, đối kháng cạnh tranh với acetylcholin tại hạch thần kinh thực vật nên làm liệt đồng thời cả giao cảm và phó giao cảm → giãn mạch, hạ huyết áp nhanh. Do tác dụng ngắn khi tiêm tĩnh mạch và dễ kiểm soát mức huyết áp, thuốc được chỉ định trong cơn THA nặng và hạ huyết áp điều khiển khi phẫu thuật, kèm ADR liệt ruột, bí tiểu, hạ áp tư thế.",
+    "distractorExplanations": [
+      "Guanethidin tác động lên tận cùng hậu hạch giao cảm làm cạn noradrenalin, khởi phát chậm sau 2–3 ngày nên không dùng trong phẫu thuật.",
+      "Diazoxid là thuốc giãn mạch trực tiếp bằng mở kênh K+, không đối kháng acetylcholin tại hạch thực vật.",
+      "Hydralazin giãn cơ trơn mạch máu trực tiếp, khởi phát chậm và khó dự đoán tác dụng nên ít dùng trong THA cấp hay phẫu thuật.",
+      "Trimethaphan (Arfonad) là thuốc liệt hạch, đối kháng cạnh tranh với acetylcholin tại hạch thần kinh thực vật nên làm liệt đồng thời cả giao cảm và phó giao cảm → giãn mạch, hạ huyết áp nhanh. Do tác dụng ngắn khi tiêm tĩnh mạch và dễ kiểm soát mức huyết áp, thuốc được chỉ định trong cơn THA nặng và hạ huyết áp điều khiển khi phẫu thuật, kèm ADR liệt ruột, bí tiểu, hạ áp tư thế."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.2.2"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng",
+    "question": "BN THA có tiền sử loét dạ dày và trầm cảm, CHỐNG CHỈ ĐỊNH dùng:",
+    "options": [
+      "Reserpin",
+      "Amlodipin",
+      "Prazosin",
+      "Losartan"
+    ],
+    "correct": 0,
+    "explanation": "Reserpin ức chế thu hồi và tăng giải phóng catecholamin để MAO phá hủy, làm cạn kiệt cả catecholamin, serotonin và dopamin ở thần kinh trung ương và ngoại biên. Thiếu hụt serotonin và catecholamin trung ương gây trầm cảm nặng; cường phó giao cảm tương đối làm tăng tiết acid dạ dày, gastrin và dịch ruột gây nặng thêm loét dạ dày – tá tràng. Vì vậy thuốc chống chỉ định tuyệt đối ở cả hai bệnh này.",
+    "distractorExplanations": [
+      "Reserpin ức chế thu hồi và tăng giải phóng catecholamin để MAO phá hủy, làm cạn kiệt cả catecholamin, serotonin và dopamin ở thần kinh trung ương và ngoại biên. Thiếu hụt serotonin và catecholamin trung ương gây trầm cảm nặng; cường phó giao cảm tương đối làm tăng tiết acid dạ dày, gastrin và dịch ruột gây nặng thêm loét dạ dày – tá tràng. Vì vậy thuốc chống chỉ định tuyệt đối ở cả hai bệnh này.",
+      "Amlodipin chẹn kênh Ca2+ ở mạch máu ngoại biên, không làm cạn chất dẫn truyền thần kinh trung ương và không kích thích tiết acid dạ dày.",
+      "Prazosin chẹn chọn lọc thụ thể α1 ngoại biên, không gây tăng tiết acid dạ dày và không chống chỉ định ở bệnh nhân trầm cảm.",
+      "Losartan chẹn thụ thể AT1, không qua hàng rào máu – não nên không gây trầm cảm và không chống chỉ định trong loét dạ dày."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.2.3.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng cao",
+    "question": "Thuốc làm cạn noradrenalin hậu hạch, ít gây trầm cảm, t1/2 khoảng 5 ngày:",
+    "options": [
+      "Reserpin",
+      "Guanethidin",
+      "Methyldopa",
+      "Clonidin"
+    ],
+    "correct": 1,
+    "explanation": "Guanethidin (Ismelin) đi vào tận cùng hậu hạch giao cảm, chiếm chỗ noradrenalin trong các hạt dự trữ và ức chế thu hồi trở lại nên làm cạn dần noradrenalin ngoại biên. Khác với reserpin, thuốc khó qua hàng rào máu – não nên ít gây buồn ngủ và trầm cảm hơn. Do t1/2 rất dài (~5 ngày, tác dụng kéo dài 6–10 ngày), không nên tăng liều trước 2 tuần điều trị để tránh tích lũy gây hạ áp tư thế nặng.",
+    "distractorExplanations": [
+      "Reserpin cũng làm cạn catecholamin hậu hạch nhưng qua hàng rào máu – não mạnh, làm cạn serotonin/dopamin nên ADR nặng nhất là trầm cảm.",
+      "Guanethidin (Ismelin) đi vào tận cùng hậu hạch giao cảm, chiếm chỗ noradrenalin trong các hạt dự trữ và ức chế thu hồi trở lại nên làm cạn dần noradrenalin ngoại biên. Khác với reserpin, thuốc khó qua hàng rào máu – não nên ít gây buồn ngủ và trầm cảm hơn. Do t1/2 rất dài (~5 ngày, tác dụng kéo dài 6–10 ngày), không nên tăng liều trước 2 tuần điều trị để tránh tích lũy gây hạ áp tư thế nặng.",
+      "Methyldopa kích thích α2 trung ương với t1/2 ngắn khoảng 2 giờ, không làm cạn noradrenalin theo cơ chế chiếm chỗ hậu hạch và có thể gây trầm cảm.",
+      "Clonidin là chất chủ vận α2 trung ương (t1/2 8–12 giờ), gây an thần ngủ gà và chống chỉ định ở người có tiền sử trầm cảm."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.2.3.2"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Nhận biết",
+    "question": "Thuốc hủy cả receptor α1 và α2-adrenergic trong điều trị tăng huyết áp:",
+    "options": [
+      "Prazosin",
+      "Terazosin",
+      "Bufeniod",
+      "Clonidin"
+    ],
+    "correct": 2,
+    "explanation": "Trong nhóm thuốc hủy α-adrenergic dùng điều trị tăng huyết áp theo giáo trình, prazosin và terazosin chỉ ức chế chọn lọc trên thụ thể α1-adrenergic sau synap, còn bufeniod (Proclival) tác dụng không chọn lọc trên cả thụ thể α1 và α2-adrenergic để làm giãn mạch, giảm sức cản ngoại biên và hạ huyết áp. Mẹo nhớ: đuôi -zosin chọn lọc α1, còn bufeniod chẹn cả α1 và α2.",
+    "distractorExplanations": [
+      "Prazosin là thuốc ức chế chọn lọc thụ thể α1-adrenergic, không chẹn α2 nên hạn chế được tình trạng tăng giải phóng noradrenalin phản xạ.",
+      "Terazosin cùng phân nhóm với prazosin, ức chế chọn lọc thụ thể α1-adrenergic nhưng chuyển hóa qua gan lần đầu ít hơn và t1/2 dài hơn (~12 giờ).",
+      "Trong nhóm thuốc hủy α-adrenergic dùng điều trị tăng huyết áp theo giáo trình, prazosin và terazosin chỉ ức chế chọn lọc trên thụ thể α1-adrenergic sau synap, còn bufeniod (Proclival) tác dụng không chọn lọc trên cả thụ thể α1 và α2-adrenergic để làm giãn mạch, giảm sức cản ngoại biên và hạ huyết áp. Mẹo nhớ: đuôi -zosin chọn lọc α1, còn bufeniod chẹn cả α1 và α2.",
+      "Clonidin là thuốc kích thích (chủ vận) thụ thể α2-adrenergic trung ương, không phải thuốc hủy thụ thể α-adrenergic."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.2.4"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng",
+    "question": "BN THA kèm tăng triglycerid, tăng LDL và đái tháo đường, thuốc CÓ LỢI nhất:",
+    "options": [
+      "Hydroclorothiazid",
+      "Propranolol",
+      "Diazoxid",
+      "Prazosin"
+    ],
+    "correct": 3,
+    "explanation": "Prazosin (chẹn chọn lọc α1-adrenergic) ngoài tác dụng giãn mạch hạ áp còn giúp giảm triglycerid và giảm LDL-cholesterol, không làm xấu đường huyết nên được ưu tiên cho bệnh nhân THA kèm rối loạn lipid máu và đái tháo đường (mức ++ theo Bảng 1.14). Khi khởi trị cần bắt đầu liều thấp 0,5–1 mg và nằm nghỉ ngay sau uống để tránh tụt huyết áp liều đầu.",
+    "distractorExplanations": [
+      "Hydroclorothiazid làm tăng đường huyết và rối loạn lipid máu (tăng LDL, triglycerid), không nên dùng ưu tiên ở BN ĐTĐ và rối loạn lipid.",
+      "Propranolol làm tăng LDL, giảm HDL thúc đẩy vữa xơ động mạch và dễ che giấu hoặc kéo dài cơn hạ đường huyết ở bệnh nhân ĐTĐ.",
+      "Diazoxid ức chế tiết insulin gây tăng glucose máu mạnh (có thể khởi phát ĐTĐ), đồng thời chỉ dùng tiêm trong THA nặng.",
+      "Prazosin (chẹn chọn lọc α1-adrenergic) ngoài tác dụng giãn mạch hạ áp còn giúp giảm triglycerid và giảm LDL-cholesterol, không làm xấu đường huyết nên được ưu tiên cho bệnh nhân THA kèm rối loạn lipid máu và đái tháo đường (mức ++ theo Bảng 1.14). Khi khởi trị cần bắt đầu liều thấp 0,5–1 mg và nằm nghỉ ngay sau uống để tránh tụt huyết áp liều đầu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.2.4 và Bảng 1.14"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "Thuốc chẹn β có hoạt tính cường giao cảm nội tại, ít làm chậm nhịp tim:",
+    "options": [
+      "Pindolol",
+      "Propranolol",
+      "Atenolol",
+      "Nadolol"
+    ],
+    "correct": 0,
+    "explanation": "Pindolol (cùng acebutolol, oxprenolol, alprenolol, practolol) là thuốc chẹn β có hoạt tính cường giao cảm nội tại (ISA), vừa phong bế catecholamin nội sinh vừa kích thích nhẹ thụ thể β cơ tim khi nghỉ. Nhờ đó thuốc ngăn bớt sự giảm nhịp tim quá mức, có lợi cho bệnh nhân có rối loạn chức năng nút xoang hoặc rối loạn dẫn truyền nhĩ thất mức độ nhẹ.",
+    "distractorExplanations": [
+      "Pindolol (cùng acebutolol, oxprenolol, alprenolol, practolol) là thuốc chẹn β có hoạt tính cường giao cảm nội tại (ISA), vừa phong bế catecholamin nội sinh vừa kích thích nhẹ thụ thể β cơ tim khi nghỉ. Nhờ đó thuốc ngăn bớt sự giảm nhịp tim quá mức, có lợi cho bệnh nhân có rối loạn chức năng nút xoang hoặc rối loạn dẫn truyền nhĩ thất mức độ nhẹ.",
+      "Propranolol là thuốc chẹn β không chọn lọc không có hoạt tính cường giao cảm nội tại, làm chậm nhịp tim rõ và dễ gây co thắt phế quản.",
+      "Atenolol chẹn chọn lọc β1 nhưng không có hoạt tính cường giao cảm nội tại, liều cao vẫn làm chậm nhịp tim rõ rệt.",
+      "Nadolol là thuốc chẹn β không chọn lọc tác dụng kéo dài, không có hoạt tính cường giao cảm nội tại nên làm giảm tần số tim mạnh."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.2.5"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "Đặc điểm KHÔNG đúng về tác dụng của thuốc chẹn β-adrenergic trong THA:",
+    "options": [
+      "Giảm tiết renin huyết tương",
+      "Tăng HDL và giảm LDL máu",
+      "Giảm cung lượng tim",
+      "Giảm trương lực giao cảm TKTW"
+    ],
+    "correct": 1,
+    "explanation": "Thuốc chẹn β-adrenergic hạ áp qua ba cơ chế chính: giảm lưu lượng tim, giảm tiết renin (do chẹn β1 tại thận, rất hiệu quả ở người có hoạt tính renin cao) và giảm trương lực giao cảm trung ương. Tuy nhiên, trên chuyển hóa lipid thuốc lại gây bất lợi: làm tăng LDL và giảm HDL máu, tạo điều kiện phát sinh hoặc làm nặng thêm vữa xơ mạch máu, trái ngược hoàn toàn với phát biểu ở đáp án này.",
+    "distractorExplanations": [
+      "Đúng bản chất: chẹn thụ thể β1 tại tế bào cận cầu thận làm giảm tiết renin, từ đó giảm angiotensin II và aldosteron.",
+      "Thuốc chẹn β-adrenergic hạ áp qua ba cơ chế chính: giảm lưu lượng tim, giảm tiết renin (do chẹn β1 tại thận, rất hiệu quả ở người có hoạt tính renin cao) và giảm trương lực giao cảm trung ương. Tuy nhiên, trên chuyển hóa lipid thuốc lại gây bất lợi: làm tăng LDL và giảm HDL máu, tạo điều kiện phát sinh hoặc làm nặng thêm vữa xơ mạch máu, trái ngược hoàn toàn với phát biểu ở đáp án này.",
+      "Đúng bản chất: chẹn β1 trên cơ tim và nút xoang làm giảm tần số tim và sức co bóp, từ đó giảm cung lượng tim.",
+      "Đúng bản chất: đối kháng với thụ thể β-adrenergic ở thần kinh trung ương góp phần làm giảm trương lực giao cảm ngoại biên."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.2.5"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng",
+    "question": "Thuốc giãn mạch trực tiếp đường tiêm gây tăng glucose máu do ức chế tiết insulin:",
+    "options": [
+      "Nitroprussiat",
+      "Hydralazin",
+      "Diazoxid",
+      "Minoxidil"
+    ],
+    "correct": 2,
+    "explanation": "Diazoxid (Hyperstat) là thuốc giãn mạch trực tiếp dùng đường tiêm tĩnh mạch, tác dụng nhanh sau vài phút và kéo dài 4–12 giờ (t1/2 ~24 giờ). Cơ chế mở kênh K+ không chỉ làm giãn cơ trơn mạch máu mà còn gây tăng phân cực màng tế bào β tụy → ức chế tiết insulin mạnh dẫn đến tăng glucose máu (có thể gây đái tháo đường), nên cần hết sức thận trọng ở bệnh nhân tiểu đường.",
+    "distractorExplanations": [
+      "Nitroprussiat giãn mạch theo cơ chế tăng GMP vòng như nitrat, độc tính đáng ngại là suy tuyến giáp, Met-Hb và ngộ độc thiocyanat, không ức chế tiết insulin.",
+      "Hydralazin chủ yếu dùng đường uống trong THA mạn, tác dụng phụ nổi bật là đỏ bừng mặt, nhức đầu, nhịp nhanh phản xạ, không gây tăng đường huyết do ức chế insulin.",
+      "Diazoxid (Hyperstat) là thuốc giãn mạch trực tiếp dùng đường tiêm tĩnh mạch, tác dụng nhanh sau vài phút và kéo dài 4–12 giờ (t1/2 ~24 giờ). Cơ chế mở kênh K+ không chỉ làm giãn cơ trơn mạch máu mà còn gây tăng phân cực màng tế bào β tụy → ức chế tiết insulin mạnh dẫn đến tăng glucose máu (có thể gây đái tháo đường), nên cần hết sức thận trọng ở bệnh nhân tiểu đường.",
+      "Minoxidil dùng đường uống cho THA nặng kháng trị hoặc suy thận, tác dụng phụ đặc trưng nhất là giữ muối nước, tăng cân và rậm lông sau 4 tuần."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.3.3"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng cao",
+    "question": "Phát biểu SAI khi sử dụng natri nitroprussiat trong cơn tăng huyết áp cấp cứu:",
+    "options": [
+      "Giãn cả động mạch và tĩnh mạch",
+      "Thời gian bán thải rất ngắn 2–3 phút",
+      "Cơ chế tăng GMP vòng như nitrat",
+      "Truyền liên tục an toàn quá 72 giờ"
+    ],
+    "correct": 3,
+    "explanation": "Natri nitroprussiat làm tăng GMP vòng gây giãn cả động mạch và tĩnh mạch (giảm cả tiền gánh và hậu gánh), t1/2 cực ngắn 2–3 phút nên chỉ truyền tĩnh mạch và dễ điều chỉnh liều từng phút. Tuy nhiên, thuốc chuyển hóa qua gan thành thiocyanat thải qua thận; nếu truyền liên tục quá 72 giờ sẽ tích lũy gây ù tai, rối loạn thị giác, suy tuyến giáp và dùng lâu có thể gây Met-Hb, nên cấm dùng quá 72 giờ.",
+    "distractorExplanations": [
+      "Đúng bản chất: nitroprussiat giãn đồng thời cả tĩnh mạch và động mạch nên giảm cả tiền gánh và hậu gánh, dùng được trong phù phổi cấp.",
+      "Đúng bản chất: t1/2 của nitroprussiat chỉ khoảng 2–3 phút, tác dụng xuất hiện sau 1–2 phút và hết nhanh sau 5–10 phút ngừng truyền.",
+      "Đúng bản chất: thuốc làm tăng GMP vòng trong tế bào cơ trơn thành mạch gây giãn mạch, tương tự cơ chế của các nitrat hữu cơ.",
+      "Natri nitroprussiat làm tăng GMP vòng gây giãn cả động mạch và tĩnh mạch (giảm cả tiền gánh và hậu gánh), t1/2 cực ngắn 2–3 phút nên chỉ truyền tĩnh mạch và dễ điều chỉnh liều từng phút. Tuy nhiên, thuốc chuyển hóa qua gan thành thiocyanat thải qua thận; nếu truyền liên tục quá 72 giờ sẽ tích lũy gây ù tai, rối loạn thị giác, suy tuyến giáp và dùng lâu có thể gây Met-Hb, nên cấm dùng quá 72 giờ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.3.4"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng",
+    "question": "BN THA kèm đau thắt ngực ổn định, KHÔNG NÊN dùng đơn độc thuốc nào sau đây?",
+    "options": [
+      "Hydralazin",
+      "Atenolol",
+      "Diltiazem",
+      "Verapamil"
+    ],
+    "correct": 0,
+    "explanation": "Hydralazin giãn tiểu động mạch trực tiếp làm hạ áp nhưng không ức chế tim nên kích hoạt mạnh phản xạ giao cảm bù trừ: tăng nhịp tim, tăng lực co bóp và tăng tiêu thụ oxy cơ tim. Trên người bị bệnh mạch vành, phản xạ này dễ khởi phát cơn đau thắt ngực hoặc nhồi máu cơ tim; do đó không dùng đơn độc mà phải phối hợp thuốc chẹn β-adrenergic hoặc hủy giao cảm trung ương.",
+    "distractorExplanations": [
+      "Hydralazin giãn tiểu động mạch trực tiếp làm hạ áp nhưng không ức chế tim nên kích hoạt mạnh phản xạ giao cảm bù trừ: tăng nhịp tim, tăng lực co bóp và tăng tiêu thụ oxy cơ tim. Trên người bị bệnh mạch vành, phản xạ này dễ khởi phát cơn đau thắt ngực hoặc nhồi máu cơ tim; do đó không dùng đơn độc mà phải phối hợp thuốc chẹn β-adrenergic hoặc hủy giao cảm trung ương.",
+      "Atenolol chẹn chọn lọc β1 làm giảm nhịp tim và giảm tiêu thụ oxy cơ tim, là thuốc ưu tiên hàng đầu cho THA kèm suy vành.",
+      "Diltiazem giãn mạch vành, giảm nhịp tim và tăng tuần hoàn bàng hệ, được chỉ định tốt cho cả THA và cơn đau thắt ngực.",
+      "Verapamil giảm nhu cầu oxy cơ tim, giãn mạch vành và ức chế ngưng kết tiểu cầu, được chỉ định cho mọi thể cơn đau thắt ngực."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.3.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Nhận biết",
+    "question": "Thuốc ức chế men chuyển CHỐNG CHỈ ĐỊNH trong các trường hợp sau, TRỪ:",
+    "options": [
+      "Hẹp động mạch chủ mức độ nặng",
+      "Đái tháo đường có protein niệu",
+      "Hẹp động mạch thận hai bên",
+      "Phụ nữ mang thai và cho con bú"
+    ],
+    "correct": 1,
+    "explanation": "Nhóm ức chế men chuyển (ACEI) không chống chỉ định mà trái lại là lựa chọn hàng đầu cho bệnh nhân THA kèm đái tháo đường có tổn thương thận, nhờ tăng nhạy cảm insulin và bảo vệ cầu thận. Ngược lại, thuốc chống chỉ định trong hẹp động mạch thận (gây suy thận cấp), hẹp động mạch chủ nặng (nguy cơ tụt áp, giảm tưới máu vành/não nặng) và phụ nữ mang thai hoặc đang nuôi con bú.",
+    "distractorExplanations": [
+      "Hẹp động mạch chủ nặng là chống chỉ định của ACEI vì giãn mạch ngoại biên mạnh trong khi cung lượng tim bị cố định dễ gây tụt huyết áp nặng.",
+      "Nhóm ức chế men chuyển (ACEI) không chống chỉ định mà trái lại là lựa chọn hàng đầu cho bệnh nhân THA kèm đái tháo đường có tổn thương thận, nhờ tăng nhạy cảm insulin và bảo vệ cầu thận. Ngược lại, thuốc chống chỉ định trong hẹp động mạch thận (gây suy thận cấp), hẹp động mạch chủ nặng (nguy cơ tụt áp, giảm tưới máu vành/não nặng) và phụ nữ mang thai hoặc đang nuôi con bú.",
+      "Hẹp động mạch thận là chống chỉ định tuyệt đối vì mất angiotensin II làm giãn tiểu động mạch đi, tụt áp lực lọc cầu thận gây suy thận cấp.",
+      "ACEI qua được rau thai và sữa mẹ, gây độc tính nặng cho thai nhi (suy thận, thiểu ối, quái thai) nên chống chỉ định ở phụ nữ có thai và cho con bú."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.5.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng cao",
+    "question": "Điểm khác biệt chính của diltiazem so với verapamil trên hệ tim mạch là:",
+    "options": [
+      "Ức chế dẫn truyền nhĩ thất mạnh hơn",
+      "Giảm catecholamin máu rõ rệt hơn",
+      "Ức chế nút xoang mạnh hơn rõ rệt",
+      "Ức chế ngưng kết tiểu cầu mạnh hơn"
+    ],
+    "correct": 2,
+    "explanation": "Tuy cùng thuộc nhóm chẹn kênh Ca2+ tác dụng lên tim (Non-DHP), diltiazem (benzothiazepin) và verapamil (phenylalkylamin) có sắc thái khác biệt: diltiazem ức chế nút xoang tốt hơn verapamil, hiệu lực trên tim tương đương giãn động mạch và giúp phát triển tuần hoàn bàng hệ cơ tim. Ngược lại, verapamil ưu thế hơn ở ức chế dẫn truyền nhĩ thất, giảm co bóp cơ tim, giảm catecholamin máu và ức chế ngưng kết tiểu cầu.",
+    "distractorExplanations": [
+      "Đây là ưu thế của verapamil: verapamil ức chế dẫn truyền nhĩ thất mạnh hơn diltiazem (mức 5+ so với 4+ theo Bảng 1.11).",
+      "Giảm nồng độ catecholamin trong huyết tương là đặc điểm riêng được nhấn mạnh của verapamil, không phải của diltiazem.",
+      "Tuy cùng thuộc nhóm chẹn kênh Ca2+ tác dụng lên tim (Non-DHP), diltiazem (benzothiazepin) và verapamil (phenylalkylamin) có sắc thái khác biệt: diltiazem ức chế nút xoang tốt hơn verapamil, hiệu lực trên tim tương đương giãn động mạch và giúp phát triển tuần hoàn bàng hệ cơ tim. Ngược lại, verapamil ưu thế hơn ở ức chế dẫn truyền nhĩ thất, giảm co bóp cơ tim, giảm catecholamin máu và ức chế ngưng kết tiểu cầu.",
+      "Khả năng ức chế ngưng kết tiểu cầu và phòng huyết khối là tác dụng riêng của verapamil theo giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.4.3.2 và 2.4.3.3"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "Thuốc chẹn kênh Ca2+ ngoài giãn mạch còn giãn cơ trơn phế quản, tiêu hóa, tử cung:",
+    "options": [
+      "Verapamil",
+      "Diltiazem",
+      "Mibefradil",
+      "Nifedipin"
+    ],
+    "correct": 3,
+    "explanation": "Nifedipin là thuốc mạnh nhất nhóm DHP theo giáo trình; bên cạnh tác dụng giãn tiểu động mạch ngoại vi mạnh và không tác động lên nút nhĩ thất, điểm khác biệt của nifedipin so với các thuốc chẹn kênh Ca2+ khác là còn làm giãn nhiều cơ trơn ngoài mạch máu gồm cơ trơn khí phế quản, cơ trơn tiêu hóa và cơ trơn tử cung (ứng dụng giảm co bóp tử cung dọa sinh non).",
+    "distractorExplanations": [
+      "Verapamil tác dụng ưu thế trên tim (ức chế co bóp, tự động và dẫn truyền), ít chọn lọc giãn cơ trơn phế quản hay tử cung như nifedipin.",
+      "Diltiazem tác dụng cân bằng giữa cơ tim và động mạch, nổi bật về giãn mạch vành và phát triển tuần hoàn bàng hệ.",
+      "Mibefradil là thuốc chẹn kênh Ca2+ mới làm giãn mạch và thường chậm nhịp tim nhẹ, không có đặc điểm giãn cơ trơn tử cung – phế quản nổi bật.",
+      "Nifedipin là thuốc mạnh nhất nhóm DHP theo giáo trình; bên cạnh tác dụng giãn tiểu động mạch ngoại vi mạnh và không tác động lên nút nhĩ thất, điểm khác biệt của nifedipin so với các thuốc chẹn kênh Ca2+ khác là còn làm giãn nhiều cơ trơn ngoài mạch máu gồm cơ trơn khí phế quản, cơ trơn tiêu hóa và cơ trơn tử cung (ứng dụng giảm co bóp tử cung dọa sinh non)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.4.3.1"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng",
+    "question": "BN THA kèm tai biến mạch máu não, thuốc chẹn Ca2+ ái lực cao với mạch não:",
+    "options": [
+      "Nimodipin",
+      "Nifedipin",
+      "Verapamil",
+      "Diltiazem"
+    ],
+    "correct": 0,
+    "explanation": "Nimodipin là thuốc chẹn kênh Ca2+ nhóm DHP thế hệ 2 rất tan trong lipid nên qua được hàng rào máu – não dễ dàng và có ái lực đặc biệt cao với động mạch não. Thuốc làm giãn mạch não, chống co thắt mạch sau xuất huyết và giảm nhu cầu oxy của tế bào thần kinh nên được ưu tiên cho bệnh nhân tai biến mạch máu não. Mẹo nhớ: Nimo-dipin ưu tiên mạch não.",
+    "distractorExplanations": [
+      "Nimodipin là thuốc chẹn kênh Ca2+ nhóm DHP thế hệ 2 rất tan trong lipid nên qua được hàng rào máu – não dễ dàng và có ái lực đặc biệt cao với động mạch não. Thuốc làm giãn mạch não, chống co thắt mạch sau xuất huyết và giảm nhu cầu oxy của tế bào thần kinh nên được ưu tiên cho bệnh nhân tai biến mạch máu não. Mẹo nhớ: Nimo-dipin ưu tiên mạch não.",
+      "Nifedipin là DHP thế hệ 1 giãn mạch ngoại vi mạnh nhưng dễ gây nhịp nhanh phản xạ và không có ái lực chọn lọc cao trên mạch não như nimodipin.",
+      "Verapamil thuộc nhóm phenylalkylamin tác dụng mạnh trên tim hơn mạch máu, không phải lựa chọn chọn lọc cho mạch não.",
+      "Diltiazem tác dụng cân bằng trên tim và mạch vành, không chuyên biệt cho tuần hoàn não như nimodipin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.4.3.7"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng cao",
+    "question": "Thuốc chẹn kênh Ca2+ làm chậm nhịp tim thay vì gây nhịp nhanh, không giảm co bóp:",
+    "options": [
+      "Nifedipin",
+      "Mibefradil",
+      "Verapamil",
+      "Nicardipin"
+    ],
+    "correct": 1,
+    "explanation": "Mibefradil là thuốc chẹn kênh Ca2+ mới có sinh khả dụng cao (~90%) và t1/2 dài (17–25 giờ). Điểm rất khác biệt của thuốc là giãn mạch hạ áp nhưng không gây phản xạ giao cảm làm tăng nhịp tim như các DHP mà thường làm chậm nhịp tim nhẹ, đồng thời lại không ảnh hưởng xấu tới sức co bóp cơ tim như verapamil, giúp kéo dài thời gian gắng sức và chậm tái phát đau thắt ngực.",
+    "distractorExplanations": [
+      "Nifedipin giãn mạch ngoại vi mạnh nhưng kích hoạt phản xạ giao cảm gây nhịp tim nhanh chứ không làm chậm nhịp tim.",
+      "Mibefradil là thuốc chẹn kênh Ca2+ mới có sinh khả dụng cao (~90%) và t1/2 dài (17–25 giờ). Điểm rất khác biệt của thuốc là giãn mạch hạ áp nhưng không gây phản xạ giao cảm làm tăng nhịp tim như các DHP mà thường làm chậm nhịp tim nhẹ, đồng thời lại không ảnh hưởng xấu tới sức co bóp cơ tim như verapamil, giúp kéo dài thời gian gắng sức và chậm tái phát đau thắt ngực.",
+      "Verapamil làm chậm nhịp tim nhưng đồng thời ức chế rất mạnh sức co bóp cơ tim (gây nặng thêm suy tim), không thỏa vế sau của câu hỏi.",
+      "Nicardipin thuộc nhóm DHP giãn mạch ngoại vi và mạch vành mạnh, hầu như không ức chế nút xoang nên không có đặc tính làm chậm nhịp tim."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.4.3.11"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "Ngoài phong tỏa kênh Ca2+, nhóm dihydropyridin còn giãn mạch nhờ cơ chế nào?",
+    "options": [
+      "Kích thích mở kênh K+ nhạy cảm với ATP",
+      "Hoạt hóa trực tiếp enzym guanylat cyclase",
+      "Ức chế nucleotid phosphodiesterase vòng",
+      "Đối kháng chọn lọc thụ thể α1-adrenergic"
+    ],
+    "correct": 2,
+    "explanation": "Cơ chế chính của các thuốc chẹn kênh Ca2+ là gắn đặc hiệu và phong tỏa kênh Ca2+ ở màng tế bào cơ tim và cơ trơn thành mạch. Riêng nhóm dihydropyridin (DHP) theo giáo trình còn ức chế enzym nucleotid phosphodiesterase vòng ở tế bào cơ trơn thành mạch, làm tăng nồng độ nucleotid vòng nội bào → tăng cường giãn cơ trơn mạch máu và hạ huyết áp.",
+    "distractorExplanations": [
+      "Mở kênh K+ gây tăng phân cực màng tế bào cơ trơn là cơ chế của thuốc giãn mạch trực tiếp như hydralazin, minoxidil, diazoxid.",
+      "Hoạt hóa guanylat cyclase để tăng GMP vòng là cơ chế giãn mạch trực tiếp của natri nitroprussiat và các nitrat hữu cơ.",
+      "Cơ chế chính của các thuốc chẹn kênh Ca2+ là gắn đặc hiệu và phong tỏa kênh Ca2+ ở màng tế bào cơ tim và cơ trơn thành mạch. Riêng nhóm dihydropyridin (DHP) theo giáo trình còn ức chế enzym nucleotid phosphodiesterase vòng ở tế bào cơ trơn thành mạch, làm tăng nồng độ nucleotid vòng nội bào → tăng cường giãn cơ trơn mạch máu và hạ huyết áp.",
+      "Đối kháng chọn lọc thụ thể α1-adrenergic là cơ chế giãn mạch của prazosin và terazosin, không phải của nhóm DHP."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.4.2"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng",
+    "question": "Các thuốc sau làm tăng nguy cơ tăng K+ máu khi phối hợp với ACEI, TRỪ:",
+    "options": [
+      "Lợi niệu giữ K+",
+      "Chẹn β-adrenergic",
+      "Thuốc chống viêm NSAID",
+      "Lợi niệu thiazid"
+    ],
+    "correct": 3,
+    "explanation": "ACEI làm giảm aldosteron nên giữ K+ ở thận. Phối hợp ACEI với lợi niệu giữ K+, thuốc chẹn β (giảm renin và giảm đưa K+ vào tế bào) hoặc NSAID (giảm prostaglandin thận, giảm renin và giảm lọc cầu thận) đều hiệp đồng gây tăng K+ máu nguy hiểm. Ngược lại, lợi niệu thiazid gây thải K+ nên trung hòa tác dụng giữ K+ của ACEI, tạo thành một trong những cặp phối hợp tối ưu nhất.",
+    "distractorExplanations": [
+      "Lợi niệu giữ K+ (spironolacton, amilorid) cùng chiều giữ K+ với ACEI nên không dùng chung vì dễ gây tai biến tăng K+ máu nặng.",
+      "Thuốc chẹn β-adrenergic làm giảm tiết renin và ức chế vận chuyển K+ vào nội bào, làm tăng nguy cơ tăng K+ máu khi dùng cùng ACEI.",
+      "NSAID ức chế tổng hợp prostaglandin tại thận, vừa làm giảm hiệu lực hạ áp của ACEI vừa làm tăng nguy cơ tăng K+ máu và suy thận.",
+      "ACEI làm giảm aldosteron nên giữ K+ ở thận. Phối hợp ACEI với lợi niệu giữ K+, thuốc chẹn β (giảm renin và giảm đưa K+ vào tế bào) hoặc NSAID (giảm prostaglandin thận, giảm renin và giảm lọc cầu thận) đều hiệp đồng gây tăng K+ máu nguy hiểm. Ngược lại, lợi niệu thiazid gây thải K+ nên trung hòa tác dụng giữ K+ của ACEI, tạo thành một trong những cặp phối hợp tối ưu nhất."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.5.1 và mục 3"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng cao",
+    "question": "Thuốc chẹn AT1 có sinh khả dụng uống cao (60–80%), 80% thải nguyên dạng qua mật:",
+    "options": [
+      "Irbesartan",
+      "Losartan",
+      "Valsartan",
+      "Candesartan"
+    ],
+    "correct": 0,
+    "explanation": "Trong các thuốc chẹn thụ thể AT1, irbesartan nổi bật với sinh khả dụng đường uống cao nhất (60–80%), gắn protein huyết tương ~90%, t1/2 dài 11–15 giờ và 80% lượng thuốc được thải trừ dưới dạng không chuyển hóa qua mật và phân. Nhờ đặc điểm dược động học ổn định và ít phụ thuộc thận này, thuốc dùng tiện lợi 1 lần/ngày với liều 150–300 mg.",
+    "distractorExplanations": [
+      "Trong các thuốc chẹn thụ thể AT1, irbesartan nổi bật với sinh khả dụng đường uống cao nhất (60–80%), gắn protein huyết tương ~90%, t1/2 dài 11–15 giờ và 80% lượng thuốc được thải trừ dưới dạng không chuyển hóa qua mật và phân. Nhờ đặc điểm dược động học ổn định và ít phụ thuộc thận này, thuốc dùng tiện lợi 1 lần/ngày với liều 150–300 mg.",
+      "Losartan có sinh khả dụng uống chỉ khoảng 33%, bị chuyển hóa ở gan thành chất có hoạt tính mạnh hơn (t1/2 ~9 giờ) và thải 58% qua mật/phân.",
+      "Valsartan có sinh khả dụng đường uống thấp (~25%) và bị thức ăn làm giảm hấp thu rõ rệt (khoảng 46%).",
+      "Candesartan có t1/2 khoảng 9 giờ, thức ăn không ảnh hưởng hấp thu nhưng không phải thuốc có sinh khả dụng 60–80% thải 80% nguyên dạng qua mật."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.5.2"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Thông hiểu",
+    "question": "BN THA dùng phối hợp hydroclorothiazid + enalapril. Lợi ích chuyển hóa chính là:",
+    "options": [
+      "Tăng nhịp tim bù trừ phản xạ giao cảm",
+      "Giảm rối loạn K+, glucose, acid uric",
+      "Ức chế mạnh nút xoang và nút nhĩ thất",
+      "Tăng tái hấp thu Na+ tại ống lượn xa"
+    ],
+    "correct": 1,
+    "explanation": "Phối hợp lợi niệu giảm K+ (hydroclorothiazid) với thuốc ức chế men chuyển (enalapril) được đánh giá tốt nhất nhờ bù trừ tương hỗ cả huyết động lẫn chuyển hóa: lợi niệu khắc phục tình trạng tăng K+ máu do enalapril gây ra; ngược lại, enalapril giúp tăng thải acid uric và tăng nhạy cảm insulin nên làm giảm nguy cơ tăng acid uric máu và tăng glucose máu do thiazid gây ra.",
+    "distractorExplanations": [
+      "Enalapril không gây nhịp tim nhanh phản xạ và việc tăng nhịp tim là bất lợi huyết động chứ không phải lợi ích chuyển hóa của phối hợp.",
+      "Phối hợp lợi niệu giảm K+ (hydroclorothiazid) với thuốc ức chế men chuyển (enalapril) được đánh giá tốt nhất nhờ bù trừ tương hỗ cả huyết động lẫn chuyển hóa: lợi niệu khắc phục tình trạng tăng K+ máu do enalapril gây ra; ngược lại, enalapril giúp tăng thải acid uric và tăng nhạy cảm insulin nên làm giảm nguy cơ tăng acid uric máu và tăng glucose máu do thiazid gây ra.",
+      "Cả hydroclorothiazid lẫn enalapril đều không ức chế trực tiếp nút xoang hay dẫn truyền nhĩ thất như chẹn β hay chẹn Ca2+ Non-DHP.",
+      "Hydroclorothiazid ức chế (làm giảm) tái hấp thu Na+ tại ống lượn xa để lợi tiểu, trái ngược với phát biểu tăng tái hấp thu Na+."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 2.5.1 và mục 3"
+  },
+  {
+    "chapter": "Thuốc điều trị THA",
+    "level": "Vận dụng",
+    "question": "Các cặp phối hợp thuốc hạ huyết áp sau đây hợp lý về dược lý, TRỪ:",
+    "options": [
+      "Hydralazin + propranolol",
+      "Hydroclorothiazid + captopril",
+      "Guanethidin + clonidin",
+      "Amlodipin + perindopril"
+    ],
+    "correct": 2,
+    "explanation": "Theo mục phối hợp thuốc trong giáo trình, KHÔNG nên phối hợp guanethidin với clonidin vì hai thuốc cùng làm giảm hoạt động hệ giao cảm và tương tác đối kháng làm giảm hiệu lực hạ áp của guanethidin (clonidin cản trở tác dụng/thu hồi của guanethidin tại hậu hạch và gây dao động huyết áp khó kiểm soát). Ba cặp còn lại đều phối hợp khác cơ chế và bù trừ tác dụng phụ cho nhau.",
+    "distractorExplanations": [
+      "Phối hợp hợp lý: propranolol chẹn β giúp triệt tiêu phản xạ tăng nhịp tim và tăng tiêu thụ oxy cơ tim do giãn mạch của hydralazin.",
+      "Phối hợp rất hợp lý: hai nhóm khác cơ chế và bù trừ lẫn nhau các rối loạn K+, acid uric và glucose máu.",
+      "Theo mục phối hợp thuốc trong giáo trình, KHÔNG nên phối hợp guanethidin với clonidin vì hai thuốc cùng làm giảm hoạt động hệ giao cảm và tương tác đối kháng làm giảm hiệu lực hạ áp của guanethidin (clonidin cản trở tác dụng/thu hồi của guanethidin tại hậu hạch và gây dao động huyết áp khó kiểm soát). Ba cặp còn lại đều phối hợp khác cơ chế và bù trừ tác dụng phụ cho nhau.",
+      "Phối hợp rất hợp lý: chẹn kênh Ca2+ nhóm DHP phối hợp với ACEI giúp tăng hiệu lực hạ áp và hạn chế phù mắt cá chân do DHP."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị tăng huyết áp, mục 3"
+  }
+]

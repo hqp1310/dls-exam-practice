@@ -1,0 +1,122 @@
+id="dl2-body-dl2_ch20" style="display: ${dl2OpenAccordions['dl2_ch20'] ? 'block' : 'none'};">
+ 🚨 1. NGUYÊN TẮC CẤP CỨU & BIỆN PHÁP HẠN CHẾ HẤP THU CHẤT ĐỘC
+ Biện pháp xử trí
+ Cơ chế & Kỹ thuật thực hiện
+ Chỉ định thích hợp
+ Chống chỉ định & Biến chứng nguy hiểm
+ | Rửa dạ dày (Gastric Lavage)
+ | Dùng ống thông cỡ lớn (36 - 40 Fr ở người lớn), đặt tư thế nằm nghiêng trái đầu thấp, bơm rửa từng lượng nhỏ 200-300ml nước muối sinh lý ấm cho đến khi dịch trong.
+ | Uống chất độc đe dọa tính mạng và ĐẾN SỚM TRONG VÒNG 1 GIỜ ĐẦU sau uống; hoặc thuốc làm liệt dạ dày (kháng cholinergic).
+ | Chống chỉ định tuyệt đối: Ngộ độc acid hoặc kiềm ăn mòn mạnh (nguy cơ thủng thực quản, dạ dày); hóa chất bay hơi / xăng dầu (nguy cơ viêm phổi hít hoại tử); hôn mê chưa đặt ống nội khí quản.
+ | Than hoạt đơn liều (Single-dose Activated Charcoal)
+ | Than được hoạt hóa ở nhiệt độ cao tạo mạng lưới vi mao quản với diện tích bề mặt tiếp xúc khổng lồ (1000 - 2000 m2/g), hấp phụ chất độc trong lòng ống tiêu hóa. Liều: 1 g/kg (tối đa 50 - 100g).
+ | Uống chất độc trong vòng 1-2 giờ đầu sau nuốt; có thể phối hợp Sorbitol liều duy nhất để nhuận tràng đẩy nhanh ra ngoài.
+ | KHÔNG CÓ TÁC DỤNG HẤP PHỤ đối với: Kim loại nặng (Sắt, Chì, Lithi), Rượu / Cồn (Ethanol, Methanol, Ethylene glycol), Acid / Kiềm mạnh, Muối vô cơ (Cyanid, Fluorid); cấm dùng khi tắc ruột thủng ruột.
+ | Than hoạt đa liều (MDAC)
+ | Uống nhắc lại 0.5 g/kg mỗi 2 - 4 giờ; tạo gradient nồng độ kéo chất độc từ máu khuếch tán ngược vào lòng ruột (thẩm tách ruột - gastrointestinal dialysis) và cắt đứt chu kỳ gan - ruột.
+ | Ngộ độc các thuốc có chu kỳ gan - ruột hoặc đào thải qua niêm mạc ruột: Theophyllin, Carbamazepin, Phenobarbital, Dapsone, Quinin.
+ | Tắc ruột cơ học, liệt ruột (nghe mất nhu động ruột), suy giảm ý thức chưa bảo vệ đường thở.
+ | Rửa toàn bộ ruột (Whole Bowel Irrigation - WBI)
+ | Truyền liên tục dung dịch Polyethylene Glycol đẳng trương (PEG) qua sonde dạ dày với tốc độ 1 - 2 L/h ở người lớn cho đến khi dịch tháo ra từ hậu môn trong hoàn toàn.
+ | Uống viên sắt liều lớn; nuốt các gói ma túy bọc nilon (body packers); thuốc phóng thích kéo dài (SR, ER, CR); kim loại nặng không gắn than hoạt.
+ | Thủng tạng rỗng, tắc ruột, xuất huyết tiêu hóa tiến triển, tụt huyết áp huyết động không ổn định.
+ | Kiềm hóa nước tiểu (Urine Alkalinization)
+ | Truyền tĩnh mạch Natri Bicarbonat (NaHCO3) 1.4% để nâng pH nước tiểu lên 7.5 - 8.5. Khi nước tiểu kiềm, chất độc có tính acid yếu bị ion hóa thành dạng phân cực (A-), không tái hấp thu được qua tế bào ống thận và bị đào thải nhanh ra ngoài (bẫy ion - ion trapping).
+ | Ngộ độc nặng các chất acid yếu: Aspirin (Salicylat), Phenobarbital, Methotrexate, Chlorpropamide.
+ | Suy thận nặng vô niệu, suy tim sung huyết nặng, phù phổi cấp; hạ Kali máu (phải bù đủ Kali trước khi kiềm hóa nước tiểu).
+ 💉 2. BẢNG TRA CỨU TOÀN DIỆN 20 CẶP CHẤT ĐỘC & THUỐC GIẢI ĐỘC ĐẶC HIỆU (ANTIDOTE)
+ Chất gây độc
+ Thuốc giải độc đặc hiệu (Antidote)
+ Cơ chế tác động hóa sinh / giải độc phân tử
+ Quy tắc & Điểm lưu ý dược lâm sàng
+ | Paracetamol (Acetaminophen)
+ | N-Acetylcystein (NAC)
+ | Cung cấp nhóm -SH tổng hợp dự trữ Glutathione ở gan, hoặc kết hợp trực tiếp với chất chuyển hóa độc NAPQI thành chất không độc đào thải qua thận.
+ | Hiệu quả bảo vệ gan gần như 100% nếu dùng trong vòng 8 giờ đầu sau uống; dùng phác đồ uống 72h hoặc truyền tĩnh mạch 21h theo biểu đồ Rumack-Matthew.
+ | Opioids (Morphin, Heroin, Fentanyl)
+ | Naloxone (Narcan)
+ | Chất đối kháng thuần túy cạnh tranh trên thụ thể mu, kappa, delta-opioid; đảo ngược nhanh tình trạng ức chế hô hấp và hôn mê.
+ | Thời gian bán thải ngắn (30-90 phút), ngắn hơn nhiều so với Opioid tác dụng kéo dài (Methadone), do đó phải theo dõi sát nguy cơ tái ngộ độc và truyền liên tục nếu cần.
+ | Benzodiazepines (Diazepam, Midazolam)
+ | Flumazenil
+ | Chất đối kháng cạnh tranh chọn lọc tại vị trí gắn kết của benzodiazepine trên thụ thể GABA-A của hệ thần kinh trung ương.
+ | CẢNH BÁO: KHÔNG DÙNG THƯỜNG QUY cho bệnh nhân ngộ độc chưa rõ căn nguyên hoặc dùng chung thuốc chống trầm cảm 3 vòng (TCA), vì có thể gây Cơn co giật kháng trị và tử vong!
+ | Phospho hữu cơ & Carbamat
+ | Atropin + Pralidoxime (2-PAM)
+ | Atropin: Kháng cạnh tranh thụ thể Muscarinic giải quyết hội chứng ngộ độc cường phó giao cảm (SLUDGE: co đồng tử, tăng tiết dịch, co thắt PQ).
+Pralidoxime: Tháo gỡ gốc phospho, TÁI HOẠT HÓA ENZYM ACETYLCHOLINESTERASE (AChE) trước khi enzym bị biến tính vĩnh viễn (hiện tượng lão hóa - aging).
+ | Dùng Atropin liều cao nhắc lại cho đến khi xuất hiện dấu hiệu ngấm Atropin (phổi hết rale ẩm, mạch > 80, đồng tử giãn nhẹ); Pralidoxime phải dùng sớm trước 24-48h (trước khi enzym AChE bị lão hóa).
+ | Hội chứng kháng Cholinergic (Atropin, Cà độc dược)
+ | Physostigmine
+ | Carbamat amin bậc 3, ức chế thuận nghịch AChE, vượt qua được hàng rào máu não làm tăng nồng độ acetylcholin cả ở trung ương và ngoại vi.
+ | Đặc trị mê sảng, kích động cuồng sảng do kháng cholinergic; chống chỉ định khi có phức bộ QRS dãn rộng (ngộ độc TCA).
+ | Methanol & Ethylene Glycol
+ | Fomepizole hoặc Ethanol
+ | Ức chế cạnh tranh mạnh enzym Alcohol Dehydrogenase (ADH), ngăn cản chuyển Methanol thành Acid Formic (gây mù mắt và toan máu) và Ethylene glycol thành Acid Oxalic (gây hoại tử thận).
+ | Fomepizole là thuốc lý tưởng vì không gây say xỉn và hạ đường huyết; nếu không có dùng Ethanol đường uống hoặc truyền TM duy trì nồng độ cồn máu 100-150 mg/dL; phối hợp lọc máu HD.
+ | Sắt (Fe)
+ | Deferoxamine (Desferal)
+ | Chelat hóa ion Fe3+ tự do trong máu và mô tạo thành phức hợp bền vững Ferrioxamine không độc đào thải qua thận.
+ | Làm nước tiểu chuyển sang màu đỏ cam đặc trưng (vin rose); truyền tĩnh mạch liên tục cho đến khi nước tiểu mất màu hồng và sắt huyết thanh giảm an toàn.
+ | Kim loại nặng (Chì, Thủy ngân, Asen)
+ | Dimercaprol (BAL), Succimer (DMSA), EDTA Canxi Dinatri
+ | Cung cấp các nhóm sulfhydryl (-SH) tự do tạo phức chelat vòng càng bền vững với ion kim loại nặng để đào thải qua nước tiểu hoặc phân.
+ | Dimercaprol tiêm bắp sâu tan trong dầu; Succimer là dẫn xuất tan trong nước uống được dùng an toàn cho trẻ em nhiễm độc chì máu; EDTA bắt buộc dùng muối Canxi dinatri (CaNa2EDTA) để tránh hạ Ca2+ máu cấp.
+ | Đồng (Cu) / Bệnh Wilson
+ | Penicillamine (Cuprimine)
+ | Chelat hóa ion đồng tạo phức hòa tan đào thải qua thận.
+ | Dị ứng chéo với Penicillin; cần bổ sung kèm Pyridoxin (B6) vì thuốc gây thiếu hụt vitamin B6.
+ | Thuốc chẹn beta (Beta-blockers)
+ | Glucagon, Liệu pháp Insulin liều cao (HIET)
+ | Glucagon kích hoạt trực tiếp thụ thể glucagon cơ tim -> hoạt hóa adenylate cyclase ĐỘC LẬP HOÀN TOÀN VỚI THỤ THỂ BETA -> tăng cAMP nội bào, tăng nhịp tim và co bóp cơ tim.
+ | Tiêm bolus TM 3-5mg Glucagon sau đó truyền duy trì; phối hợp Glucose + Insulin liều cao (HIET) để nuôi dưỡng chuyển hóa tế bào cơ tim.
+ | Thuốc chẹn kênh Canxi (CCB)
+ | Canxi Clorid / Canxi Gluconat + HIET
+ | Bù trực tiếp nồng độ canxi ngoại bào tạo gradient vượt qua sự phong bế của CCB; HIET (High-dose Insulin Euglycemia Therapy) chuyển hóa năng lượng cho cơ tim.
+ | Canxi clorid chứa nồng độ canxi nguyên tố gấp 3 lần canxi gluconat nhưng kích ứng tĩnh mạch mạnh, ưu tiên truyền qua catheter tĩnh mạch trung tâm.
+ | Digoxin / Glycosid tim
+ | Digoxin Immune Fab (DigiFab)
+ | Kháng thể kháng thể đặc hiệu liên kết gắn chặt Digoxin tự do trong huyết tương kéo Digoxin ra khỏi thụ thể Na+/K+-ATPase cơ tim.
+ | Chỉ định khi loạn nhịp tim nguy hiểm, K+ máu > 5.0 mEq/L hoặc uống lượng lớn; phức hợp đào thải qua thận.
+ | Cyanid (Xyanua)
+ | Hydroxocobalamin (Cyanokit)
+ | Gắn trực tiếp với ion CN- tạo thành Cyanocobalamin (Vitamin B12) không độc đào thải qua nước tiểu.
+ | Thuốc giải độc an toàn hàng đầu không gây tụt HA hay thiếu oxy mô; làm da và nước tiểu chuyển màu đỏ thẫm tạm thời.
+ | Khí CO (Carbon Monoxide)
+ | Oxy 100% hoặc Oxy cao áp (HBO)
+ | Áp lực oxy hòa tan cao đẩy CO ra khỏi thụ thể Hemoglobin; rút ngắn thời gian bán thải của HbCO từ 320 phút (khí trời) xuống 80 phút (O2 100%) và 20 phút (HBO 2.5-3 atm).
+ | Chỉ định oxy cao áp khi nồng độ HbCO > 25% (hoặc > 15% ở phụ nữ có thai), mất ý thức, toan chuyển hóa hoặc có dấu hiệu thiếu máu cơ tim.
+ | Thuốc chống trầm cảm 3 vòng (TCA)
+ | Natri Bicarbonat (NaHCO3)
+ | Kiềm hóa máu (nâng pH lên 7.45 - 7.55) làm giảm tỷ lệ thuốc gắn vào kênh; cung cấp nồng độ Na+ ngoại bào cao cạnh tranh đẩy TCA ra khỏi kênh Natri nhanh của tế bào cơ tim.
+ | Chỉ định khẩn cấp khi Phức bộ QRS dãn rộng > 100ms trên điện tâm đồ hoặc tụt HA; giúp thu hẹp QRS và ngăn ngừa rung thất tử vong.
+ | Heparin không phân đoạn (UFH)
+ | Protamin sulfat
+ | Peptide base mạnh mang điện tích dương tạo liên kết ion muối bền vững trung hòa phân tử Heparin mang điện tích âm mạnh.
+ | 1 mg Protamin trung hòa ~100 IU UFH; tiêm TM chậm để tránh tụt HA và phản ứng phản vệ; với LMWH chỉ trung hòa được ~60%.
+ | Kháng Vitamin K (Warfarin, Sintrom)
+ | Vitamin K1 + Phức hợp Prothrombin cô đặc (PCC)
+ | Vitamin K1 kích hoạt lại quá trình carboxyl hóa yếu tố II, VII, IX, X; PCC cung cấp trực tiếp tức thì các yếu tố đông máu đang thiếu hụt.
+ | Xuất huyết nặng đe dọa tính mạng: Dùng ngay 4-PCC tiêm TM + Vitamin K1 5-10mg tiêm TM chậm; không tiêm bắp Vitamin K1 do nguy cơ tụ máu lớn.
+ | Dabigatran (Pradaxa)
+ | Idarucizumab (Praxbind)
+ | Đoạn kháng thể đơn dòng nhân hóa (Fab) gắn Dabigatran với ái lực mạnh gấp 350 lần so với Thrombin.
+ | Đảo ngược hoàn toàn tác dụng chống đông trong vòng vài phút; liều chuẩn 5g tiêm tĩnh mạch.
+ | Rivaroxaban / Apixaban
+ | Andexanet alfa (Andexxa)
+ | Protein mồi nhử mô phỏng yếu tố Xa bất hoạt gắn chặt các chất ức chế Xa trực tiếp trong tuần hoàn.
+ | Chỉ định cầm máu cấp cứu xuất huyết đe dọa tính mạng hoặc phẫu thuật khẩn cấp khi đang dùng thuốc nhóm -xaban.
+ | Isoniazid (INH)
+ | Pyridoxin (Vitamin B6)
+ | INH tạo phức hydrazone bất hoạt B6 dẫn đến cạn kiệt GABA ở não gây co giật; tiêm bù Pyridoxin tái sinh nồng độ GABA nội sinh.
+ | Liều dùng: Tính theo gram tương đương với lượng INH đã uống (nếu uống 5g INH thì tiêm 5g Pyridoxin; nếu không rõ liều thì tiêm khởi đầu 5g TM chậm). Cắt cơn co giật kháng trị với Benzodiazepine.
+ | Methemoglobin máu (MetHb)
+ | Xanh Methylen (Methylene Blue)
+ | Hoạt động như chất nhận điện tử từ NADPH thông qua enzym MetHb reductase, khử Fe3+ trong Methemoglobin trở lại dạng Fe2+ của Hemoglobin bình thường.
+ | Liều: 1 - 2 mg/kg tiêm TM chậm trong 5 phút; Chống chỉ định tuyệt đối ở bệnh nhân thiếu men G6PD vì thuốc sẽ gây tan máu ồ ạt!
+ ⭐ BẢNG VÀNG ĐIỂM CHÚ Ý ĐẶC BIỆT - BÀI 20: ĐIỀU TRỊ NGỘ ĐỘC CẤP
+ - Cạm bẫy Flumazenil trong cấp cứu hôn mê: Tuyệt đối không bao giờ dùng Flumazenil như một "test chẩn đoán" ở bệnh nhân hôn mê không rõ nguyên nhân! Nếu bệnh nhân có phụ thuộc Benzodiazepine mạn tính hoặc uống kèm thuốc chống trầm cảm 3 vòng (TCA), việc tiêm Flumazenil sẽ triệt tiêu tác dụng bảo vệ thần kinh của GABA, khởi phát ngay lập tức các cơn co giật động kinh liên tục kháng trị và rối loạn nhịp tim tử vong!
+ - Cơ chế cứu sống kỳ diệu của Natri Bicarbonat trong ngộ độc TCA: Thuốc chống trầm cảm 3 vòng (Amitriptylin) chẹn kênh Natri nhanh cơ tim làm phức bộ QRS dãn rộng gây rung thất. Truyền NaHCO3 kiềm hóa máu giải độc qua 2 gọng kìm: (1) Nâng pH máu làm thuốc chuyển thành dạng không ion hóa giảm ái lực với thụ thể kênh, và (2) Cung cấp nồng độ Na+ ngoại bào cao cạnh tranh đẩy bật TCA ra khỏi kênh Natri, lập tức thu hẹp phức bộ QRS về bình thường!
+ - Nguyên tắc "Gram đổi Gram" của Pyridoxin trong ngộ độc INH: Ngộ độc cấp thuốc chống lao Isoniazid gây ra các cơn co giật liên tục không đáp ứng với thuốc chống động kinh thông thường. Liều Vitamin B6 điều trị bắt buộc phải tính theo quy tắc gram đổi gram: Uống bao nhiêu gam INH thì tiêm bấy nhiêu gam Pyridoxin!
+ - Chống chỉ định tuyệt đối Xanh Methylen ở người thiếu G6PD: Xanh methylen muốn khử Methemoglobin bắt buộc phải dựa vào enzym NADPH-MetHb reductase. Ở người thiếu men G6PD không sản xuất đủ NADPH, Xanh methylen không những vô tác dụng mà bản thân nó lại trở thành chất oxy hóa cực mạnh làm tan máu ồ ạt dẫn đến tử vong nhanh chóng!
+ <!--

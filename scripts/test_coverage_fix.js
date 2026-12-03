@@ -124,7 +124,7 @@ if (statsDL2.seenCount !== 0) {
   console.error(`FAIL: Expected seenCount to be 0 for Duoc Ly 2, but got ${statsDL2.seenCount}`);
   process.exit(1);
 }
-console.log('✓ PASS: Duoc Ly 2 seenCount is 0 / 507 (0.0%) as expected!');
+console.log(`✓ PASS: Duoc Ly 2 seenCount is 0 / ${statsDL2.totalBank} (0.0%) as expected!`);
 
 console.log('\n--- TEST 2: Dược Lâm Sàng past coverage preserved ---');
 app.switchSubject('dls', true);
@@ -147,6 +147,6 @@ if (statsDL2_back.seenCount !== 0) {
   console.error(`FAIL: Expected seenCount to still be 0 after switching back, got ${statsDL2_back.seenCount}`);
   process.exit(1);
 }
-console.log('✓ PASS: Dược Lý 2 stays at 0 / 507 (0.0%)!');
+console.log(`✓ PASS: Dược Lý 2 stays at 0 / ${statsDL2_back.totalBank} (0.0%)!`);
 
 console.log('\n--- ALL COVERAGE TESTS PASSED! ---');

@@ -1,0 +1,35 @@
+id="dl2-body-dl2_ch3" style="display: ${dl2OpenAccordions['dl2_ch3'] ? 'block' : 'none'};">
+ 💊 Dược Lý Học Trọng Tâm: Bài 3
+ 1. Phân Loại Cơn Đau Thắt Ngực & Nguyên Tắc Điều Trị
+ 🫀 3 Thể Đau Thắt Ngực Kinh Điển
+ - Đau thắt ngực ổn định (Cơn đau khi gắng sức): Do mảng xơ vữa gây hẹp cố định lòng động mạch vành. Khi nghỉ ngơi cung cấp đủ, khi gắng sức nhu cầu oxy cơ tim vượt quá khả năng cung cấp. Nguyên tắc điều trị: Giảm tiêu thụ oxy cơ tim (giảm nhịp tim, giảm tiền gánh, giảm hậu gánh và sức co bóp). Thuốc lựa chọn: Chẹn beta, Nitrat, Chẹn kênh calci.
+ - Đau thắt ngực không ổn định (Hội chứng vành cấp): Do nứt vỡ mảng xơ vữa kèm huyết khối bán tắc. Cơn đau xuất hiện ngay cả khi nghỉ, tăng dần về tần số và cường độ, đe dọa nhồi máu cơ tim. Bắt buộc can thiệp chống đông, chống kết tập tiểu cầu kép (Aspirin + P2Y12) và tái thông mạch vành.
+ - Đau thắt ngực biến thái Prinzmetal (Co thắt mạch vành): Cơn đau xuất hiện đột ngột lúc nghỉ (thường về đêm gần sáng), đoạn ST chênh lên thoáng qua trên ECG do co thắt cấp tính động mạch vành thượng tâm mạc. Thuốc điều trị số 1: Nitrat và Chẹn kênh Calci (CCB). Chống chỉ định tuyệt đối: Thuốc chẹn beta không chọn lọc (do ức chế β₂ giãn mạch để hở thụ thể &alpha;₁ làm co thắt mạch vành dữ dội hơn).
+ 2. Thuốc Nitrat Hữu Cơ (Nitroglycerin, ISDN, ISMN)
+ 🧪 Cơ Chế Tác Dụng Phân Tử & Dược Động Học
+ - Cơ chế phân tử: Nitrat hữu cơ là tiền chất giải phóng Oxyd Nitric (NO) nhờ khử enzym (như mitochondrial aldehyde dehydrogenase ALDH-2) tại tế bào nội mô mạch máu. NO hoạt hóa Guanylyl Cyclase hòa tan &rarr; tăng sinh tổng hợp cGMP nội bào &rarr; khử phosphoryl chuỗi nhẹ myosin (MLC) &rarr; giãn cơ trơn mạch máu.
+ - Huyết động học chọn lọc: Ở liều điều trị thấp đến trung bình, Nitrat giãn ưu thế hệ tĩnh mạch dung tích hơn tiểu động mạch &rarr; giảm lượng máu dồn về tim &rarr; giảm tiền gánh, giảm thể tích thất cuối tâm trương, giảm sức căng thành tâm thất &rarr; giảm nhu cầu oxy cơ tim rõ rệt. Ở liều cao, thuốc mới gây giãn tiểu động mạch (giảm hậu gánh) và giãn trực tiếp động mạch vành lớn.
+ - Dược động học Nitroglycerin: Thuốc bị chuyển hóa qua gan lần đầu cực kỳ mạnh bởi enzym glutathione-organic nitrate reductase (sinh khả dụng đường uống Cắt cơn đau ngực cấp: Bắt buộc ngậm dưới lưỡi (Sublingual) hoặc xịt niêm mạc miệng để hấp thu thẳng vào tĩnh mạch chủ trên không qua gan; tác dụng xuất hiện sau 1-3 phút.
+&bull; Dự phòng cơn đau ngực: Dùng dạng dán ngoài da phóng thích kéo dài (Transdermal patch), viên uống Isosorbid dinitrat (ISDN) hoặc Isosorbid mononitrat (ISMN - sinh khả dụng uống 100%, không bị chuyển hóa qua gan lần đầu).
+ - Hiện tượng dung nạp thuốc (Nitrate Tolerance): Giảm hoặc mất tác dụng giãn mạch khi dùng Nitrat liên tục suốt 24 giờ. Cơ chế: cạn kiệt nhóm sulfhydryl (-SH) cần thiết để tạo NO, tăng sinh gốc tự do oxy hóa bất hoạt ALDH-2 và hoạt hóa bù trừ hệ RAA. Biện pháp khắc phục: Thiết kế "khoảng thời gian trống không có nitrat" (Nitrate-free interval) kéo dài 8 - 12 giờ mỗi ngày (thường tháo miếng dán vào ban đêm).
+ 3. Các Thuốc Khác Điều Trị Cơn Đau Thắt Ngực
+ 🛡️ Chẹn Beta, CCB & Thuốc Tối Ưu Hóa Chuyển Hóa Cơ Tim
+ - Thuốc chẹn beta-adrenergic (Atenolol, Metoprolol, Bisoprolol): Lựa chọn hàng đầu trong đau thắt ngực ổn định. Giảm nhịp tim và giảm sức co bóp cơ tim &rarr; giảm tiêu thụ oxy; kéo dài thời gian tâm trương giúp tăng tưới máu mạch vành. Phối hợp kinh điển với Nitrat để triệt tiêu phản xạ nhịp nhanh bù trừ của Nitrat.
+ - Thuốc chẹn kênh Calci (CCB):
+&bull; DHP tác dụng kéo dài (Amlodipin, Felodipin): Giãn tiểu động mạch giảm hậu gánh và giãn mạch vành. Tránh dùng DHP tác dụng nhanh ngắn (Nifedipin viên nang cắn/nhỏ giọt) vì gây tụt HA đột ngột kích hoạt nhịp nhanh phản xạ làm nặng thêm thiếu máu cơ tim.
+&bull; Non-DHP (Verapamil, Diltiazem): Giảm nhịp tim, giảm co bóp và giãn mạch vành. Thay thế số 1 cho chẹn beta khi có chống chỉ định (hen suyễn, COPD). Không phối hợp Verapamil với chẹn beta vì nguy cơ ngừng tim và block AV hoàn toàn.
+ - Trimetazidine (Vastarel): Thuốc ức chế chọn lọc enzym 3-ketoacyl-CoA thiolase (3-KAT) ở ty thể tế bào cơ tim. Chuyển hướng chuyển hóa năng lượng từ oxy hóa acid béo (tiêu tốn nhiều oxy) sang con đường oxy hóa glucose (tiết kiệm oxy hơn) &rarr; duy trì ATP cho cơ tim thiếu máu mà không làm thay đổi huyết áp hay nhịp tim. Lưu ý tác dụng phụ: Có thể khởi phát hoặc làm nặng thêm triệu chứng bệnh Parkinson (run tay, cứng cơ).
+ - Ivabradine: Ức chế chọn lọc dòng tạo nhịp If tại nút xoang tim &rarr; làm chậm nhịp tim đơn thuần mà không ảnh hưởng co bóp cơ tim hay dẫn truyền nhĩ thất. Dùng cho đau thắt ngực ổn định có nhịp xoang &ge; 70 ck/phút khi không dung nạp hoặc không kiểm soát được bằng chẹn beta.
+ - Nicorandil: Cơ chế kép: vừa mở kênh K_ATP gây giãn tiểu động mạch, vừa có gốc nitrat giải phóng NO gây giãn hệ tĩnh mạch.
+ 🎯 ĐIỂM CHÚ Ý ĐẶC BIỆT & BẪY THI BÀI 3:
+ - Tương tác chết người Nitrat + Ức chế PDE-5 (Sildenafil, Tadalafil): Cấm dùng đồng thời trong vòng 24 - 48 giờ. Nitrat làm tăng tổng hợp cGMP, PDE-5 inhibitor chặn thoái giáng cGMP &rarr; nồng độ cGMP nội bào tăng vọt mất kiểm soát dẫn tới tụt huyết áp thảm khốc, sốc và nhồi máu cơ tim tử vong.
+ - Hội chứng cướp máu mạch vành (Coronary Steal Syndrome): Xảy ra với Dipyridamol hoặc thuốc giãn mạch mạnh chọn lọc trên tiểu động mạch. Thuốc làm giãn tối đa các mạch máu ở vùng cơ tim lành, hút máu dồn về vùng lành, khiến vùng cơ tim bệnh lý đang thiếu máu trầm trọng càng bị thiếu máu nặng hơn.
+ - Prinzmetal cấm Chẹn Beta không chọn lọc: Đau thắt ngực Prinzmetal bắt buộc dùng Nitrat hoặc CCB, cấm dùng Propranolol vì phong bế thụ thể giãn mạch β₂ sẽ làm co thắt mạch vành ác tính.
+ ${dl2LearnedLessons['dl2_ch3'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 3: Thuốc Chữa Cơn Đau Thắt Ngực
+ ${dl2LearnedLessons['dl2_ch4'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch4'] ? 'Đã học' : 'Chưa học'}
+ ⚡ 1 Tiết • 2 Câu
+ Bài 4: Thuốc Chống Loạn Nhịp Tim (Hệ Thống Vaughan Williams & Amiodaron)
+ ▼
+ <div class="chapter-accordion-body"

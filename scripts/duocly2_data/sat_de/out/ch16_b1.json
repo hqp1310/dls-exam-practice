@@ -1,0 +1,482 @@
+[
+  {
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "question": "Một đơn vị quốc tế (1 IU) vitamin A tương đương với lượng retinol nào sau đây?",
+    "options": [
+      "0,3 µg",
+      "0,6 µg",
+      "0,025 µg",
+      "1,0 µg"
+    ],
+    "correct": 0,
+    "explanation": "Hoạt tính vitamin A được quy đổi theo đơn vị quốc tế (IU): 1 IU tương đương 0,3 µg retinol (vitamin A tinh khiết) hoặc 0,6 µg beta-caroten (tiền vitamin A có hiệu lực quy đổi bằng một nửa retinol do hiệu suất hấp thu và phân cắt tại ruột). Việc nắm rõ hệ số quy đổi giúp tính đúng liều dự phòng, điều trị và tránh ngộ độc khi phối hợp nhiều chế phẩm.",
+    "distractorExplanations": [
+      "Hoạt tính vitamin A được quy đổi theo đơn vị quốc tế (IU): 1 IU tương đương 0,3 µg retinol (vitamin A tinh khiết) hoặc 0,6 µg beta-caroten (tiền vitamin A có hiệu lực quy đổi bằng một nửa retinol do hiệu suất hấp thu và phân cắt tại ruột). Việc nắm rõ hệ số quy đổi giúp tính đúng liều dự phòng, điều trị và tránh ngộ độc khi phối hợp nhiều chế phẩm.",
+      "0,6 µg là lượng beta-caroten (tiền vitamin A từ thực vật) tương đương 1 IU vitamin A, không phải lượng retinol.",
+      "0,025 µg là lượng cholecalciferol tương đương với 1 IU vitamin D (400 IU = 10 µg), không phải đơn vị quy đổi của vitamin A.",
+      "1,0 µg không phải hệ số quy đổi chuẩn của vitamin A; trong khi 1 IU vitamin E lại tương đương 1 mg alpha-tocoferol."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.2 Vitamin A"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "question": "Vitamin tan trong nước thuộc nhóm flavonoid, làm bền và giảm tính thấm thành mạch:",
+    "options": [
+      "Vitamin PP",
+      "Vitamin P",
+      "Vitamin H",
+      "Vitamin B5"
+    ],
+    "correct": 1,
+    "explanation": "Vitamin P bao gồm các hợp chất nhóm flavonoid có nhiều trong hoa hòe (rutin), chè xanh và vỏ cam quýt. Cơ chế chính của vitamin P là làm giảm tính thấm thành mạch, giảm độ giòn mao mạch và tham gia phản ứng oxy hóa khử cùng vitamin C. Trên lâm sàng, vitamin P thường phối hợp với vitamin C để điều trị các tình trạng xuất huyết do tăng tính thấm thành mạch.",
+    "distractorExplanations": [
+      "Vitamin PP (niacin/nicotinamid) là thành phần của coenzym NAD và NADP tham gia oxy hóa khử và điều trị bệnh Pellagra, không thuộc nhóm flavonoid.",
+      "Vitamin P bao gồm các hợp chất nhóm flavonoid có nhiều trong hoa hòe (rutin), chè xanh và vỏ cam quýt. Cơ chế chính của vitamin P là làm giảm tính thấm thành mạch, giảm độ giòn mao mạch và tham gia phản ứng oxy hóa khử cùng vitamin C. Trên lâm sàng, vitamin P thường phối hợp với vitamin C để điều trị các tình trạng xuất huyết do tăng tính thấm thành mạch.",
+      "Vitamin H (biotin, vitamin B8) là đồng yếu tố của phản ứng carboxyl hóa, chống tiết bã nhờn ở da chứ không thuộc nhóm flavonoid.",
+      "Vitamin B5 (acid pantothenic) cấu tạo nên coenzym A tham gia chuyển hóa glucid và acid béo, không có tác dụng đặc hiệu làm bền thành mạch như flavonoid."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.11 Các vitamin tan trong nước khác"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "question": "Vitamin nào sau đây có thể thu nhận từ môi trường nuôi cấy Streptomyces griseus?",
+    "options": [
+      "Vitamin B2",
+      "Acid folic",
+      "Vitamin B12",
+      "Biotin"
+    ],
+    "correct": 2,
+    "explanation": "Vitamin B12 (cobalamin) hầu như không có trong thực vật mà chủ yếu có trong thức ăn động vật (gan, thịt, cá, trứng) và do một số vi sinh vật tổng hợp. Trong công nghiệp dược, ngoài nguồn chiết xuất từ gan động vật, vitamin B12 thường được thu nhận từ môi trường lên men nuôi cấy xạ khuẩn Streptomyces griseus. Mẹo nhớ: người ăn chay trường dễ thiếu B12 vì thực vật không tổng hợp được.",
+    "distractorExplanations": [
+      "Vitamin B2 (riboflavin) có trong sữa, cám, rau quả tươi và hiện nay chủ yếu được sản xuất bằng tổng hợp hóa học, không lấy từ Streptomyces griseus.",
+      "Acid folic (vitamin B9) có nhiều trong rau quả tươi, gan, thịt cá và được tổng hợp hóa học làm thuốc, không chiết xuất từ Streptomyces griseus.",
+      "Vitamin B12 (cobalamin) hầu như không có trong thực vật mà chủ yếu có trong thức ăn động vật (gan, thịt, cá, trứng) và do một số vi sinh vật tổng hợp. Trong công nghiệp dược, ngoài nguồn chiết xuất từ gan động vật, vitamin B12 thường được thu nhận từ môi trường lên men nuôi cấy xạ khuẩn Streptomyces griseus. Mẹo nhớ: người ăn chay trường dễ thiếu B12 vì thực vật không tổng hợp được.",
+      "Biotin (vitamin H) có trong lòng đỏ trứng, gan, sữa và được sản xuất bằng phương pháp tổng hợp hóa học."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.6 Vitamin B12"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "question": "Vitamin có tác dụng chống tiết mỡ và bã nhờn ở da, thường phối hợp điều trị hói đầu:",
+    "options": [
+      "Niacin",
+      "Riboflavin",
+      "Retinol",
+      "Biotin"
+    ],
+    "correct": 3,
+    "explanation": "Biotin (vitamin H/B8) là đồng yếu tố của các enzym carboxyl hóa giúp hoạt hóa, vận chuyển CO2 để chuyển hóa carbohydrat và tổng hợp acid béo ngoài ty thể. Nhờ điều hòa chuyển hóa lipid, biotin có chức năng chống tiết mỡ, bã nhờn ở da và dinh dưỡng da niêm mạc. Khi thiếu sẽ gây tăng tiết bã nhờn, rụng tóc, viêm da, nên được chỉ định trị trứng cá, tăng tiết bã nhờn và phối hợp trị hói đầu.",
+    "distractorExplanations": [
+      "Niacin (vitamin PP) trị bệnh Pellagra và hạ lipid máu ở liều cao; thiếu niacin gây viêm da vùng hở nhạy cảm ánh sáng chứ không trị tăng tiết bã nhờn và hói đầu.",
+      "Riboflavin (vitamin B2) tham gia chuỗi hô hấp tế bào qua FMN, FAD; thiếu gây nứt kẽ mép, viêm lưỡi và viêm kết mạc mắt.",
+      "Retinol (vitamin A) biệt hóa tế bào biểu mô, làm tăng tiết chất nhầy và ức chế sừng hóa (trị khô da, trứng cá, vảy nến) nhưng không dùng trị hói đầu và lạm dụng lại gây rụng tóc.",
+      "Biotin (vitamin H/B8) là đồng yếu tố của các enzym carboxyl hóa giúp hoạt hóa, vận chuyển CO2 để chuyển hóa carbohydrat và tổng hợp acid béo ngoài ty thể. Nhờ điều hòa chuyển hóa lipid, biotin có chức năng chống tiết mỡ, bã nhờn ở da và dinh dưỡng da niêm mạc. Khi thiếu sẽ gây tăng tiết bã nhờn, rụng tóc, viêm da, nên được chỉ định trị trứng cá, tăng tiết bã nhờn và phối hợp trị hói đầu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.10 Vitamin B8"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "question": "Thành phần cấu tạo coenzym A, khi thiếu gây thiểu năng thượng thận và dị cảm tay chân:",
+    "options": [
+      "Acid pantothenic",
+      "Acid ascorbic",
+      "Acid nicotinic",
+      "Acid folic"
+    ],
+    "correct": 0,
+    "explanation": "Acid pantothenic (vitamin B5) là thành phần cấu tạo của coenzym A – đồng yếu tố thiết yếu cho oxy hóa carbohydrat, phân hủy acid béo và tổng hợp sterol, hormon steroid, porphyrin. Thiếu hụt coenzym A biểu hiện bằng thoái hóa thần kinh và thiểu năng tuyến thượng thận với mệt mỏi, rối loạn giấc ngủ, dị cảm tay chân (hội chứng bàn chân bỏng rát) và co thắt cơ.",
+    "distractorExplanations": [
+      "Acid pantothenic (vitamin B5) là thành phần cấu tạo của coenzym A – đồng yếu tố thiết yếu cho oxy hóa carbohydrat, phân hủy acid béo và tổng hợp sterol, hormon steroid, porphyrin. Thiếu hụt coenzym A biểu hiện bằng thoái hóa thần kinh và thiểu năng tuyến thượng thận với mệt mỏi, rối loạn giấc ngủ, dị cảm tay chân (hội chứng bàn chân bỏng rát) và co thắt cơ.",
+      "Acid ascorbic (vitamin C) tham gia tạo collagen và tổng hợp catecholamin nhưng không phải thành phần của coenzym A; thiếu gây bệnh Scorbut.",
+      "Acid nicotinic (vitamin PP) là thành phần của coenzym NAD và NADP; thiếu gây tam chứng Pellagra (viêm da, tiêu chảy, sa sút trí tuệ).",
+      "Acid folic (vitamin B9) tạo coenzym tetrahydrofolat vận chuyển nhóm một carbon tổng hợp ADN; thiếu gây thiếu máu nguyên hồng cầu khổng lồ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.9 Vitamin B5"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Sau khi hấp thu vào máu, vitamin E liên kết chủ yếu với thành phần nào sau đây?",
+    "options": [
+      "Alpha-globulin huyết tương",
+      "Lipoprotein huyết tương",
+      "Albumin huyết tương",
+      "Transcobalamin II"
+    ],
+    "correct": 1,
+    "explanation": "Tương tự các vitamin tan trong dầu khác, vitamin E cần acid mật nhũ hóa để hấp thu qua ruột. Tuy nhiên, khác với vitamin A và D gắn chủ yếu với alpha-globulin, khi vào máu vitamin E liên kết với lipoprotein huyết tương để phân bố rộng rãi vào các mô và tích lũy nhiều ở gan, mô mỡ, bảo vệ màng tế bào khỏi sự peroxid hóa lipid.",
+    "distractorExplanations": [
+      "Alpha-globulin là protein vận chuyển chủ yếu của vitamin A và vitamin D trong huyết tương, không phải chất mang chính của vitamin E.",
+      "Tương tự các vitamin tan trong dầu khác, vitamin E cần acid mật nhũ hóa để hấp thu qua ruột. Tuy nhiên, khác với vitamin A và D gắn chủ yếu với alpha-globulin, khi vào máu vitamin E liên kết với lipoprotein huyết tương để phân bố rộng rãi vào các mô và tích lũy nhiều ở gan, mô mỡ, bảo vệ màng tế bào khỏi sự peroxid hóa lipid.",
+      "Albumin gắn nhiều thuốc acid yếu trong huyết tương nhưng không phải protein vận chuyển đặc trưng của vitamin E.",
+      "Transcobalamin II là protein vận chuyển chuyên biệt của vitamin B12 trong máu để đưa tới các mô, không vận chuyển vitamin E."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.3 Vitamin E"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Trong bóng tối, dạng nào của vitamin A kết hợp trực tiếp với opsin tạo sắc tố rhodopsin?",
+    "options": [
+      "Trans-retinal",
+      "Cis-retinol",
+      "Cis-retinal",
+      "Acid retinoic"
+    ],
+    "correct": 2,
+    "explanation": "Tại tế bào que của võng mạc trong bóng tối, dạng đồng phân cis-retinal kết hợp với protein opsin tạo thành sắc tố thị giác rhodopsin rất nhạy với ánh sáng cường độ thấp. Khi gặp ánh sáng, rhodopsin phân hủy thành opsin và trans-retinal tạo xung động thị giác, sau đó trans-retinal được đồng phân hóa trở lại thành cis-retinal để khép kín chu trình nhìn.",
+    "distractorExplanations": [
+      "Trans-retinal là sản phẩm phân hủy của rhodopsin khi ra ánh sáng, phải chuyển ngược lại thành dạng cis-retinal mới gắn lại được với opsin.",
+      "Cis-retinol là dạng alcol của vitamin A lưu hành hoặc dự trữ, cần được oxy hóa thành dạng aldehyd (cis-retinal) mới kết hợp với opsin.",
+      "Tại tế bào que của võng mạc trong bóng tối, dạng đồng phân cis-retinal kết hợp với protein opsin tạo thành sắc tố thị giác rhodopsin rất nhạy với ánh sáng cường độ thấp. Khi gặp ánh sáng, rhodopsin phân hủy thành opsin và trans-retinal tạo xung động thị giác, sau đó trans-retinal được đồng phân hóa trở lại thành cis-retinal để khép kín chu trình nhìn.",
+      "Acid retinoic điều hòa biểu hiện gen qua thụ thể nhân để biệt hóa tế bào biểu mô và miễn dịch, không tạo sắc tố võng mạc rhodopsin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.2 Vitamin A"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Trên thận, ngoài tổng hợp calcitriol, vitamin D còn tham gia điều hòa calci máu bằng cơ chế:",
+    "options": [
+      "Tăng thải trừ Ca2+ ở ống lượn xa",
+      "Giảm tái hấp thu phosphat ở ống gần",
+      "Ức chế tái hấp thu Ca2+ ở quai Henle",
+      "Tăng tái hấp thu Ca2+ ở ống lượn gần"
+    ],
+    "correct": 3,
+    "explanation": "Vitamin D (dạng hoạt tính calcitriol) giữ hằng định nồng độ calci máu qua nhiều cơ quan: tăng hấp thu calci và phosphat ở ruột non, tham gia calci hóa sụn tăng trưởng, đồng thời tăng tái hấp thu calci ở ống lượn gần của thận. Khi các cơ chế này vẫn không đủ bù calci máu giảm, vitamin D phối hợp với hormon cận giáp (PTH) huy động calci từ xương ra.",
+    "distractorExplanations": [
+      "Vitamin D làm giữ calci cho cơ thể để nâng hoặc ổn định calci máu chứ không làm tăng thải trừ Ca2+ qua thận.",
+      "Vitamin D có tác dụng giữ cả calci và phosphat để tạo xương (tăng hấp thu phosphat ở ruột), không làm tăng thải phosphat như PTH đơn thuần.",
+      "Vitamin D thúc đẩy quá trình giữ lại calci tại thận chứ không ức chế tái hấp thu ion này ở quai Henle.",
+      "Vitamin D (dạng hoạt tính calcitriol) giữ hằng định nồng độ calci máu qua nhiều cơ quan: tăng hấp thu calci và phosphat ở ruột non, tham gia calci hóa sụn tăng trưởng, đồng thời tăng tái hấp thu calci ở ống lượn gần của thận. Khi các cơ chế này vẫn không đủ bù calci máu giảm, vitamin D phối hợp với hormon cận giáp (PTH) huy động calci từ xương ra."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.2 Vitamin D"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Dạng vitamin PP nào vừa điều trị bệnh Pellagra vừa hạ LDL, tăng HDL khi dùng liều cao?",
+    "options": [
+      "Acid nicotinic",
+      "Nicotinamid",
+      "Riboflavin",
+      "Pyridoxin"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin PP gồm acid nicotinic (niacin) và nicotinamid đều là tiền chất tạo NAD/NADP giúp phòng và trị bệnh Pellagra. Tuy nhiên, chỉ có niacin (acid nicotinic) khi dùng liều cao mới có tác dụng làm giảm LDL, tăng HDL và gây giãn mạch ngoại vi (cơn bốc hỏa nửa trên cơ thể), nên được chỉ định phối hợp trị tăng lipid huyết, xơ vữa động mạch.",
+    "distractorExplanations": [
+      "Vitamin PP gồm acid nicotinic (niacin) và nicotinamid đều là tiền chất tạo NAD/NADP giúp phòng và trị bệnh Pellagra. Tuy nhiên, chỉ có niacin (acid nicotinic) khi dùng liều cao mới có tác dụng làm giảm LDL, tăng HDL và gây giãn mạch ngoại vi (cơn bốc hỏa nửa trên cơ thể), nên được chỉ định phối hợp trị tăng lipid huyết, xơ vữa động mạch.",
+      "Nicotinamid là dạng vitamin PP hay dùng để tránh cơn bốc hỏa giãn mạch ở mặt, nhưng không có tác dụng hạ LDL và tăng HDL như acid nicotinic.",
+      "Riboflavin (vitamin B2) tạo FMN và FAD cho chuỗi hô hấp tế bào, không điều trị đặc hiệu Pellagra hay rối loạn lipid máu.",
+      "Pyridoxin (vitamin B6) chuyển hóa acid amin qua pyridoxal phosphat, không có tác dụng hạ LDL và tăng HDL máu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.8 Vitamin PP"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Chất gần giống vitamin được tổng hợp ở gan và thận, vận chuyển acid béo vào ty thể:",
+    "options": [
+      "Biotin",
+      "Carnitin",
+      "Riboflavin",
+      "Tocoferol"
+    ],
+    "correct": 1,
+    "explanation": "Carnitin có trong thịt, sữa và được cơ thể tổng hợp từ gan, thận. Vai trò cốt lõi của carnitin là vận chuyển các acid béo tới ty thể để oxy hóa tạo năng lượng, đồng thời tạo thuận lợi cho chuyển hóa kị khí của glucid và kích thích thải trừ acid hữu cơ. Thiếu carnitin gây rối loạn chuyển hóa lipid, tổn thương cơ vân, cơ tim, rối loạn chức năng gan và hạ đường huyết khi đói.",
+    "distractorExplanations": [
+      "Biotin tham gia carboxyl hóa để tổng hợp acid béo ngoài ty thể, không đóng vai trò chất mang vận chuyển acid béo qua màng ty thể.",
+      "Carnitin có trong thịt, sữa và được cơ thể tổng hợp từ gan, thận. Vai trò cốt lõi của carnitin là vận chuyển các acid béo tới ty thể để oxy hóa tạo năng lượng, đồng thời tạo thuận lợi cho chuyển hóa kị khí của glucid và kích thích thải trừ acid hữu cơ. Thiếu carnitin gây rối loạn chuyển hóa lipid, tổn thương cơ vân, cơ tim, rối loạn chức năng gan và hạ đường huyết khi đói.",
+      "Riboflavin (vitamin B2) là tiền chất của FMN và FAD tham gia vận chuyển điện tử trong chuỗi hô hấp tế bào, không phải chất mang acid béo.",
+      "Tocoferol (vitamin E) là vitamin tan trong dầu chống oxy hóa màng tế bào, cơ thể động vật hầu như không tự tổng hợp được."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.11 Các vitamin tan trong nước khác"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Các đặc điểm sau đúng với nhóm vitamin tan trong dầu, TRỪ:",
+    "options": [
+      "Cần acid mật nhũ hóa để hấp thu",
+      "Tích lũy chủ yếu ở gan và mô mỡ",
+      "Thải trừ nhanh qua thận khi quá liều",
+      "Tương đối bền vững khi nấu nướng"
+    ],
+    "correct": 2,
+    "explanation": "Nhóm vitamin tan trong dầu (A, D, E, K) hấp thu cùng lipid nhờ acid mật làm chất nhũ hóa, tương đối bền với nhiệt khi nấu nướng và triệu chứng thiếu xuất hiện chậm. Khi dùng quá liều, chúng không thải trừ hết qua thận mà tích lũy ở gan và mô mỡ, do đó dùng liều cao kéo dài dễ gây ngộ độc (đặc biệt là vitamin A và D). Thải nhanh qua thận là đặc điểm của vitamin tan trong nước.",
+    "distractorExplanations": [
+      "Vì bản chất thân lipid không tan trong nước, các vitamin tan trong dầu bắt buộc cần acid mật nhũ hóa và nên uống trong hoặc sau bữa ăn.",
+      "Khác với nhóm tan trong nước, vitamin tan trong dầu dự trữ chủ yếu tại gan và mô mỡ nên không cần bổ sung hàng ngày bằng thuốc.",
+      "Nhóm vitamin tan trong dầu (A, D, E, K) hấp thu cùng lipid nhờ acid mật làm chất nhũ hóa, tương đối bền với nhiệt khi nấu nướng và triệu chứng thiếu xuất hiện chậm. Khi dùng quá liều, chúng không thải trừ hết qua thận mà tích lũy ở gan và mô mỡ, do đó dùng liều cao kéo dài dễ gây ngộ độc (đặc biệt là vitamin A và D). Thải nhanh qua thận là đặc điểm của vitamin tan trong nước.",
+      "Các vitamin tan trong dầu tương đối bền vững với nhiệt độ, ít bị phá hủy trong quá trình đun nấu thông thường như vitamin C hay acid folic."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.1 Đặc điểm chung vitamin tan trong dầu"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Vitamin C tham gia vào tất cả các quá trình sau đây, TRỪ:",
+    "options": [
+      "Khử Fe3+ thành Fe2+ tại tá tràng",
+      "Tổng hợp catecholamin và corticoid",
+      "Tăng tạo interferon, chống oxy hóa",
+      "Carboxyl hóa yếu tố đông máu ở gan"
+    ],
+    "correct": 3,
+    "explanation": "Vitamin C (acid ascorbic) tham gia hydroxyl hóa prolin và lysin tạo collagen, tổng hợp catecholamin và hormon vỏ thượng thận, khử Fe3+ thành Fe2+ giúp hấp thu sắt ở tá tràng, tăng tạo interferon, giảm nhạy cảm với histamin và chống oxy hóa. Còn phản ứng gamma-carboxyl hóa hoạt hóa các yếu tố đông máu II, VII, IX, X ở gan là vai trò đặc hiệu của vitamin K.",
+    "distractorExplanations": [
+      "Vitamin C là chất khử mạnh xúc tác chuyển Fe3+ thành Fe2+ (dạng duy nhất được hấp thu ở tá tràng), nên thiếu vitamin C gây thiếu máu thiếu sắt.",
+      "Vitamin C phân bố nồng độ rất cao tại tuyến thượng thận để tham gia sinh tổng hợp các catecholamin và hormon vỏ thượng thận.",
+      "Vitamin C tăng tạo interferon, chống stress và trung hòa gốc tự do bảo vệ màng tế bào khi phối hợp cùng vitamin A và E.",
+      "Vitamin C (acid ascorbic) tham gia hydroxyl hóa prolin và lysin tạo collagen, tổng hợp catecholamin và hormon vỏ thượng thận, khử Fe3+ thành Fe2+ giúp hấp thu sắt ở tá tràng, tăng tạo interferon, giảm nhạy cảm với histamin và chống oxy hóa. Còn phản ứng gamma-carboxyl hóa hoạt hóa các yếu tố đông máu II, VII, IX, X ở gan là vai trò đặc hiệu của vitamin K."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.2 Vitamin C"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "Vitamin D chống chỉ định trong các trường hợp sau, TRỪ:",
+    "options": [
+      "Suy tuyến cận giáp",
+      "Tăng calci máu",
+      "Lao phổi đang tiến triển",
+      "Bệnh cấp tính gan, thận"
+    ],
+    "correct": 0,
+    "explanation": "Suy tuyến cận giáp gây giảm tiết PTH dẫn đến hạ calci máu và cơn co giật (tetany), nên vitamin D liều thích hợp là một chỉ định điều trị quan trọng để nâng và duy trì calci huyết. Ngược lại, vitamin D chống chỉ định khi tăng calci máu (nguy cơ vôi hóa mô mềm, sỏi thận), bệnh cấp tính ở gan thận (giảm chuyển hóa, tăng độc tính), mẫn cảm và lao phổi đang tiến triển.",
+    "distractorExplanations": [
+      "Suy tuyến cận giáp gây giảm tiết PTH dẫn đến hạ calci máu và cơn co giật (tetany), nên vitamin D liều thích hợp là một chỉ định điều trị quan trọng để nâng và duy trì calci huyết. Ngược lại, vitamin D chống chỉ định khi tăng calci máu (nguy cơ vôi hóa mô mềm, sỏi thận), bệnh cấp tính ở gan thận (giảm chuyển hóa, tăng độc tính), mẫn cảm và lao phổi đang tiến triển.",
+      "Tăng calci máu là chống chỉ định tuyệt đối của vitamin D vì làm tăng hấp thu calci ở ruột, gây sỏi thận, vôi hóa mạch máu và tăng huyết áp.",
+      "Theo giáo trình Dược lý Bộ Y tế, lao phổi đang tiến triển là một chống chỉ định của vitamin D do nguy cơ tăng calci hóa và làm nặng tổn thương.",
+      "Bệnh cấp tính ở gan hoặc thận là chống chỉ định của vitamin D do rối loạn quá trình hydroxyl hóa hoạt hóa và thải trừ thuốc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.2 Vitamin D (Chỉ định & Chống chỉ định)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "Phát biểu nào sau đây SAI khi nói về dược động học và sử dụng vitamin B12?",
+    "options": [
+      "Cần yếu tố nội dạ dày để hấp thu",
+      "Thải trừ chậm qua thận sau nhiều tuần",
+      "Tích trữ khoảng 90% tại nhu mô gan",
+      "Chống chỉ định ở người đang bị ung thư"
+    ],
+    "correct": 1,
+    "explanation": "Dù lượng vitamin B12 dự trữ tại gan rất lớn (khoảng 90% tổng lượng cơ thể) giúp thời gian xuất hiện triệu chứng thiếu kéo dài, nhưng lượng thuốc đưa vào vượt quá khả năng gắn transcobalamin II sẽ được thải trừ nhanh qua nước tiểu, phần lớn trong 8 giờ đầu. Đồng thời, cần lưu ý chống chỉ định vitamin B12 ở người bị ung thư vì làm tăng tiến triển khối u.",
+    "distractorExplanations": [
+      "Vitamin B12 muốn hấp thu sinh lý qua đường tiêu hóa bắt buộc phải gắn với yếu tố nội (glycoprotein do tế bào niêm mạc dạ dày tiết ra).",
+      "Dù lượng vitamin B12 dự trữ tại gan rất lớn (khoảng 90% tổng lượng cơ thể) giúp thời gian xuất hiện triệu chứng thiếu kéo dài, nhưng lượng thuốc đưa vào vượt quá khả năng gắn transcobalamin II sẽ được thải trừ nhanh qua nước tiểu, phần lớn trong 8 giờ đầu. Đồng thời, cần lưu ý chống chỉ định vitamin B12 ở người bị ung thư vì làm tăng tiến triển khối u.",
+      "Vitamin B12 sau khi vào máu gắn với transcobalamin II và tích trữ chủ yếu ở gan (khoảng 90%), ngoài ra còn ở thần kinh trung ương, tim và nhau thai.",
+      "Vì vitamin B12 thúc đẩy tổng hợp ADN và phân chia tế bào nhanh nên chống chỉ định cho bệnh nhân ung thư do nguy cơ làm khối u tiến triển."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.6 Vitamin B12"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "Bệnh nhân xơ gan nguyên phát do tắc mật mạn tính cần ưu tiên bổ sung thêm vitamin nào?",
+    "options": [
+      "Vitamin B1",
+      "Vitamin B6",
+      "Vitamin A",
+      "Vitamin C"
+    ],
+    "correct": 2,
+    "explanation": "Ở bệnh nhân xơ gan nguyên phát do tắc mật hoặc gan ứ mật mạn tính, lượng acid mật xuống ruột bị thiếu hụt nghiêm trọng làm giảm nhũ hóa lipid và các vitamin tan trong dầu. Do gan đồng thời là kho dự trữ chính của retinol và suy giảm hấp thu đường tiêu hóa, người bệnh rất dễ thiếu vitamin A (quáng gà, khô mắt, tổn thương biểu mô) nên được chỉ định bổ sung vitamin A.",
+    "distractorExplanations": [
+      "Vitamin B1 tan trong nước, hấp thu trực tiếp qua thành ruột không cần acid mật nhũ hóa nên ít bị ảnh hưởng trực tiếp bởi tắc mật.",
+      "Vitamin B6 tan trong nước, hấp thu dễ dàng qua đường tiêu hóa mà không phụ thuộc sự có mặt của muối mật.",
+      "Ở bệnh nhân xơ gan nguyên phát do tắc mật hoặc gan ứ mật mạn tính, lượng acid mật xuống ruột bị thiếu hụt nghiêm trọng làm giảm nhũ hóa lipid và các vitamin tan trong dầu. Do gan đồng thời là kho dự trữ chính của retinol và suy giảm hấp thu đường tiêu hóa, người bệnh rất dễ thiếu vitamin A (quáng gà, khô mắt, tổn thương biểu mô) nên được chỉ định bổ sung vitamin A.",
+      "Vitamin C tan trong nước, hấp thu trực tiếp ở ruột non không cần muối mật và không dự trữ ở gan."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.2 Vitamin A (Chỉ định)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "Bệnh nhân nam bị bệnh gút kèm thiếu men G6PD, KHÔNG NÊN dùng liều cao:",
+    "options": [
+      "Vitamin B1",
+      "Vitamin B2",
+      "Vitamin B5",
+      "Vitamin C"
+    ],
+    "correct": 3,
+    "explanation": "Vitamin C không tích lũy nhưng khi dùng liều cao kéo dài (> 1 g/ngày) sẽ chuyển hóa mạnh tạo oxalat và urat thải qua nước tiểu, làm tăng nguy cơ sỏi thận và khởi phát bệnh gút do thuốc. Ngoài ra, tiêm tĩnh mạch vitamin C liều cao dễ làm giảm độ bền hồng cầu gây tan máu cấp, đặc biệt nguy hiểm trên người bệnh thiếu men G6PD.",
+    "distractorExplanations": [
+      "Vitamin B1 ít độc khi uống liều cao vì thải nhanh qua thận, chủ yếu chỉ thận trọng sốc phản vệ khi tiêm tĩnh mạch, không gây sỏi urat hay tan máu G6PD.",
+      "Vitamin B2 rất an toàn, không tích lũy gây độc cho bệnh nhân gút hay gây tan máu ở người thiếu G6PD (chỉ làm nước tiểu vàng sáng).",
+      "Vitamin B5 (acid pantothenic) hầu như không gây độc tính nghiêm trọng, không chuyển hóa thành oxalat/urat và không gây tan máu G6PD.",
+      "Vitamin C không tích lũy nhưng khi dùng liều cao kéo dài (> 1 g/ngày) sẽ chuyển hóa mạnh tạo oxalat và urat thải qua nước tiểu, làm tăng nguy cơ sỏi thận và khởi phát bệnh gút do thuốc. Ngoài ra, tiêm tĩnh mạch vitamin C liều cao dễ làm giảm độ bền hồng cầu gây tan máu cấp, đặc biệt nguy hiểm trên người bệnh thiếu men G6PD."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.2 Vitamin C (Tác dụng không mong muốn)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "Bệnh nhân Parkinson đang điều trị bằng L-Dopa đơn độc, tránh phối hợp cùng:",
+    "options": [
+      "Pyridoxin",
+      "Thiamin",
+      "Riboflavin",
+      "Cyanocobalamin"
+    ],
+    "correct": 0,
+    "explanation": "Pyridoxin (vitamin B6) sau khi vào cơ thể chuyển thành pyridoxal phosphat – coenzym của enzym DOPA decarboxylase. Khi dùng chung với L-Dopa đơn độc (không kèm chất ức chế decarboxylase ngoại biên), vitamin B6 thúc đẩy chuyển L-Dopa thành dopamin ngay ở tuần hoàn ngoại biên (không qua được hàng rào máu não), làm mất hiệu lực trị Parkinson và tăng ADR ngoại vi.",
+    "distractorExplanations": [
+      "Pyridoxin (vitamin B6) sau khi vào cơ thể chuyển thành pyridoxal phosphat – coenzym của enzym DOPA decarboxylase. Khi dùng chung với L-Dopa đơn độc (không kèm chất ức chế decarboxylase ngoại biên), vitamin B6 thúc đẩy chuyển L-Dopa thành dopamin ngay ở tuần hoàn ngoại biên (không qua được hàng rào máu não), làm mất hiệu lực trị Parkinson và tăng ADR ngoại vi.",
+      "Thiamin (vitamin B1) là coenzym chuyển hóa glucid (decarboxylase của acid alpha-cetonic và transketolase), không hoạt hóa DOPA decarboxylase ngoại biên.",
+      "Riboflavin (vitamin B2) tham gia tạo FMN và FAD cho chuỗi hô hấp mô, không làm giảm tác dụng trung ương của L-Dopa.",
+      "Cyanocobalamin (vitamin B12) xúc tác tổng hợp methionin và succinyl-CoA, không tương tác đối kháng với chuyển hóa L-Dopa."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.4 Vitamin B6"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "Bệnh nhân động kinh điều trị kéo dài bằng phenytoin (nhóm hydantoin) dễ thiếu:",
+    "options": [
+      "Vitamin B1",
+      "Acid folic",
+      "Vitamin B2",
+      "Vitamin E"
+    ],
+    "correct": 1,
+    "explanation": "Các thuốc chống động kinh nhóm hydantoin (như phenytoin) làm giảm hấp thu và tăng tiêu thụ hoặc chuyển hóa folat, khiến bệnh nhân điều trị dài ngày dễ thiếu acid folic và mắc thiếu máu nguyên hồng cầu khổng lồ. Do đó, người đang dùng hydantoin, thuốc kháng acid folic (methotrexat) hoặc thuốc sốt rét được chỉ định bổ sung acid folic dự phòng.",
+    "distractorExplanations": [
+      "Vitamin B1 thường thiếu ở người nghiện rượu mạn tính hoặc ăn gạo xay xát kỹ, không phải thiếu hụt đặc trưng do thuốc chống động kinh hydantoin.",
+      "Các thuốc chống động kinh nhóm hydantoin (như phenytoin) làm giảm hấp thu và tăng tiêu thụ hoặc chuyển hóa folat, khiến bệnh nhân điều trị dài ngày dễ thiếu acid folic và mắc thiếu máu nguyên hồng cầu khổng lồ. Do đó, người đang dùng hydantoin, thuốc kháng acid folic (methotrexat) hoặc thuốc sốt rét được chỉ định bổ sung acid folic dự phòng.",
+      "Vitamin B2 thiếu hụt chủ yếu do chế độ ăn thiếu sữa, thịt, rau quả tươi hoặc thiếu phối hợp nhiều vitamin nhóm B, không đặc hiệu cho phenytoin.",
+      "Vitamin E chỉ dễ thiếu ở trẻ sinh non hoặc người rối loạn hấp thu mỡ kéo dài, không phải chỉ định bổ sung đặc thù khi dùng hydantoin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.5 Acid folic"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "Bệnh nhân tăng cholesterol dùng niacin liều cao bị cơn bốc hỏa đỏ mặt, thuốc phòng ngừa:",
+    "options": [
+      "Vitamin B6 uống cùng lúc",
+      "Calci gluconat tiêm bắp",
+      "Aspirin uống trước 30 phút",
+      "Vitamin C uống liều cao"
+    ],
+    "correct": 2,
+    "explanation": "Niacin (acid nicotinic) liều cao dùng hạ lipid máu kích thích giải phóng prostaglandin D2 gây giãn mạch mạnh ở vùng mặt và nửa trên cơ thể, tạo cơn bốc hỏa đỏ bừng mặt, ngứa và đánh trống ngực (tự hết sau 30–40 phút). Uống aspirin (khoảng 300 mg) trước 30 phút giúp ức chế tổng hợp prostaglandin, ngăn ngừa hiệu quả cơn đỏ bừng mặt mà vẫn giữ được tác dụng hạ lipid.",
+    "distractorExplanations": [
+      "Vitamin B6 không ức chế tổng hợp prostaglandin nên không ngăn được cơn giãn mạch bốc hỏa do niacin gây ra.",
+      "Calci gluconat dùng điều trị hạ calci máu cấp hoặc ngộ độc tăng kali máu, không phải thuốc dự phòng cơn đỏ bừng mặt do niacin.",
+      "Niacin (acid nicotinic) liều cao dùng hạ lipid máu kích thích giải phóng prostaglandin D2 gây giãn mạch mạnh ở vùng mặt và nửa trên cơ thể, tạo cơn bốc hỏa đỏ bừng mặt, ngứa và đánh trống ngực (tự hết sau 30–40 phút). Uống aspirin (khoảng 300 mg) trước 30 phút giúp ức chế tổng hợp prostaglandin, ngăn ngừa hiệu quả cơn đỏ bừng mặt mà vẫn giữ được tác dụng hạ lipid.",
+      "Vitamin C liều cao không có tác dụng ức chế cyclooxygenase để ngăn giải phóng prostaglandin D2 gây giãn mạch."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.8 Vitamin PP & Tóm tắt trọng tâm"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "question": "Các dấu hiệu sau gặp trong ngộ độc mạn tính vitamin A ở trẻ em, TRỪ:",
+    "options": [
+      "Đầu xương cốt hóa sớm, chậm lớn",
+      "Tăng áp lực nội sọ, phồng thóp",
+      "Môi nứt nẻ, tóc móng khô giòn",
+      "Chậm kín thóp, chân vòng kiềng"
+    ],
+    "correct": 3,
+    "explanation": "Ngộ độc mạn vitamin A (> 100.000 IU/ngày liên tục 10–15 ngày) gây khô nứt môi, rụng tóc, móng giòn dễ gãy, gan lách to, tăng áp lực nội sọ (phồng thóp, ù tai) và đặc biệt làm các đầu xương cốt hóa quá sớm khiến xương dài ngừng phát triển gây chậm lớn. Ngược lại, chậm kín thóp và chân vòng kiềng là biểu hiện kinh điển của bệnh còi xương do thiếu vitamin D.",
+    "distractorExplanations": [
+      "Thừa vitamin A mạn tính kích thích cốt hóa sụn tiếp hợp quá sớm nên trẻ bị ngừng phát triển xương dài và chậm lớn.",
+      "Tăng áp lực nội sọ giả u não (nhức đầu dữ dội, phù gai thị, phồng thóp ở trẻ nhỏ) là dấu hiệu nhiễm độc thần kinh đặc trưng của thừa vitamin A.",
+      "Biến đổi da niêm mạc như môi nứt nẻ, da bong tróc, rụng tóc, tóc và móng khô giòn dễ gãy gặp rất điển hình khi ngộ độc mạn vitamin A.",
+      "Ngộ độc mạn vitamin A (> 100.000 IU/ngày liên tục 10–15 ngày) gây khô nứt môi, rụng tóc, móng giòn dễ gãy, gan lách to, tăng áp lực nội sọ (phồng thóp, ù tai) và đặc biệt làm các đầu xương cốt hóa quá sớm khiến xương dài ngừng phát triển gây chậm lớn. Ngược lại, chậm kín thóp và chân vòng kiềng là biểu hiện kinh điển của bệnh còi xương do thiếu vitamin D."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.2 Vitamin A & Vitamin D"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "question": "Thiếu vitamin B6 thường kéo theo thiếu vitamin PP do B6 là coenzym của enzym:",
+    "options": [
+      "Cynureninase",
+      "Transaminase",
+      "Decarboxylase",
+      "Pyridoxal kinase"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin B6 dạng hoạt tính (pyridoxal phosphat) là coenzym của cynureninase – enzym xúc tác con đường chuyển hóa acid amin tryptophan thành acid nicotinic (vitamin PP). Vì vậy, khi cơ thể thiếu hụt vitamin B6 kéo dài, con đường tổng hợp niacin nội sinh từ tryptophan bị đình trệ, thường dẫn tới thiếu đồng thời vitamin PP.",
+    "distractorExplanations": [
+      "Vitamin B6 dạng hoạt tính (pyridoxal phosphat) là coenzym của cynureninase – enzym xúc tác con đường chuyển hóa acid amin tryptophan thành acid nicotinic (vitamin PP). Vì vậy, khi cơ thể thiếu hụt vitamin B6 kéo dài, con đường tổng hợp niacin nội sinh từ tryptophan bị đình trệ, thường dẫn tới thiếu đồng thời vitamin PP.",
+      "Transaminase (ALAT, ASAT) cần pyridoxal phosphat để chuyển nhóm NH2 của acid amin thành acid cetonic, không trực tiếp tổng hợp vitamin PP.",
+      "Decarboxylase phụ thuộc B6 xúc tác khử CO2 tạo các chất dẫn truyền thần kinh (GABA, histamin, serotonin), không tạo acid nicotinic.",
+      "Pyridoxal kinase là enzym sử dụng ATP để phosphoryl hóa 3 dạng vitamin B6 thành coenzym hoạt tính pyridoxal phosphat, không phải enzym chuyển tryptophan."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.4 Vitamin B6"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "question": "Người dùng vitamin C liều cao kéo dài khi ngừng đột ngột dễ gặp biến chứng gì?",
+    "options": [
+      "Suy vỏ thượng thận cấp tính",
+      "Hội chứng Scorbut dội ngược",
+      "Tan máu cấp do vỡ hồng cầu",
+      "Tăng thải oxalat gây sỏi thận"
+    ],
+    "correct": 1,
+    "explanation": "Khi bổ sung thường xuyên vitamin C liều cao, cơ thể thích nghi bằng cách tăng cường chuyển hóa và phá hủy acid ascorbic để giữ cân bằng. Nếu ngừng cung cấp đột ngột trong khi tốc độ giáng hóa vẫn còn cao, nồng độ vitamin C giảm sâu gây ra hiện tượng 'bật lại' (hội chứng Scorbut dội ngược) với chảy máu nướu, xuất huyết dưới da. Do đó cần giảm liều từ từ khi ngừng.",
+    "distractorExplanations": [
+      "Vitamin C tham gia tổng hợp hormon vỏ thượng thận nhưng ngừng thuốc đột ngột không gây suy thượng thận cấp như ngừng corticoid ngoại sinh.",
+      "Khi bổ sung thường xuyên vitamin C liều cao, cơ thể thích nghi bằng cách tăng cường chuyển hóa và phá hủy acid ascorbic để giữ cân bằng. Nếu ngừng cung cấp đột ngột trong khi tốc độ giáng hóa vẫn còn cao, nồng độ vitamin C giảm sâu gây ra hiện tượng 'bật lại' (hội chứng Scorbut dội ngược) với chảy máu nướu, xuất huyết dưới da. Do đó cần giảm liều từ từ khi ngừng.",
+      "Tan máu cấp ở người thiếu G6PD xảy ra khi tiêm tĩnh mạch vitamin C liều cao, không phải hậu quả của việc ngừng uống thuốc.",
+      "Tăng thải oxalat gây sỏi thận là tác dụng phụ xảy ra trong thời gian đang dùng liên tục vitamin C liều cao, không phải khi ngừng thuốc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.2 Vitamin C"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "question": "Phản ứng phụ thuộc riêng vitamin B12 để bảo vệ hệ thần kinh, không liên quan chuyển hóa acid folic:",
+    "options": [
+      "5-methyl-THF + homocystein → methionin",
+      "Deoxyuridylat → thymidylat tạo ADN",
+      "L-methylmalonyl-CoA → succinyl-CoA",
+      "Serin → glycin cùng vitamin B6"
+    ],
+    "correct": 2,
+    "explanation": "Cobalamin xúc tác 2 phản ứng cốt lõi: (1) chuyển homocystein + 5-methyl-THF thành methionin + THF (liên quan chặt chẽ acid folic để tổng hợp ADN hồng cầu) và (2) đồng phân hóa L-methylmalonyl-CoA thành succinyl-CoA đưa vào chu trình Krebs. Phản ứng thứ 2 độc lập với folat, cần cho chuyển hóa lipid và bao myelin; khi thiếu B12, ứ đọng methylmalonyl-CoA gây thoái hóa thần kinh dù đã bù acid folic.",
+    "distractorExplanations": [
+      "Phản ứng chuyển homocystein thành methionin cần đồng thời methylcobalamin (B12) và 5-methyltetrahydrofolat (dẫn xuất acid folic) để tái tạo THF.",
+      "Phản ứng chuyển deoxyuridylat thành thymidylat để tạo ADN-thymin sử dụng coenzym tetrahydrofolat của acid folic.",
+      "Cobalamin xúc tác 2 phản ứng cốt lõi: (1) chuyển homocystein + 5-methyl-THF thành methionin + THF (liên quan chặt chẽ acid folic để tổng hợp ADN hồng cầu) và (2) đồng phân hóa L-methylmalonyl-CoA thành succinyl-CoA đưa vào chu trình Krebs. Phản ứng thứ 2 độc lập với folat, cần cho chuyển hóa lipid và bao myelin; khi thiếu B12, ứ đọng methylmalonyl-CoA gây thoái hóa thần kinh dù đã bù acid folic.",
+      "Phản ứng chuyển serin thành glycin cần coenzym tetrahydrofolat của acid folic cùng sự tham gia của vitamin B6."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.5 Acid folic & 3.6 Vitamin B12"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "question": "Phát biểu nào sau đây SAI về chuyển hóa và tương tác các vitamin?",
+    "options": [
+      "Ăn nhiều glucid làm tăng nhu cầu B1",
+      "Ăn nhiều protid làm tăng nhu cầu B6",
+      "Vitamin E bảo vệ vitamin A khỏi oxy hóa",
+      "Thiếu B12 kích thích tổng hợp acid folic"
+    ],
+    "correct": 3,
+    "explanation": "Các vitamin tác động qua lại mật thiết: vitamin B1 là coenzym chuyển hóa glucid nên ăn nhiều glucid làm tăng nhu cầu B1; vitamin B6 chuyển hóa acid amin nên ăn nhiều protid làm tăng nhu cầu B6; vitamin E hiệp đồng chống oxy hóa giúp bảo vệ và làm bền vitamin A. Ngược lại, khi thiếu vitamin B12, phản ứng tái tạo tetrahydrofolat bị tắc nghẽn ('bẫy folat'), khiến cơ thể không tổng hợp được dạng acid folic hoạt tính.",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: nhu cầu vitamin B1 hàng ngày phụ thuộc chế độ ăn, ăn nhiều glucid làm tăng tiêu thụ B1 qua decarboxylase và transketolase.",
+      "Đúng theo giáo trình: vitamin B6 tham gia transaminase, decarboxylase chuyển hóa acid amin nên nhu cầu B6 tăng khi khẩu phần giàu protid.",
+      "Đúng theo giáo trình: vitamin E hiệp đồng với vitamin C, selen và caroten, đặc biệt bảo vệ vitamin A khỏi bị oxy hóa.",
+      "Các vitamin tác động qua lại mật thiết: vitamin B1 là coenzym chuyển hóa glucid nên ăn nhiều glucid làm tăng nhu cầu B1; vitamin B6 chuyển hóa acid amin nên ăn nhiều protid làm tăng nhu cầu B6; vitamin E hiệp đồng chống oxy hóa giúp bảo vệ và làm bền vitamin A. Ngược lại, khi thiếu vitamin B12, phản ứng tái tạo tetrahydrofolat bị tắc nghẽn ('bẫy folat'), khiến cơ thể không tổng hợp được dạng acid folic hoạt tính."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 1.2, 2.3, 3.3, 3.4"
+  }
+]

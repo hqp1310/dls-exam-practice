@@ -1,0 +1,562 @@
+[
+  {
+    "chapter": "Hormon",
+    "level": "Nhận biết",
+    "question": "Glucocorticoid thường được sử dụng trong nghiệm pháp chẩn đoán hội chứng Cushing:",
+    "options": [
+      "Hydrocortison",
+      "Dexamethason",
+      "Prednisolon",
+      "Fludrocortison"
+    ],
+    "correct": 1,
+    "explanation": "Trong áp dụng chung của nhóm hormon, dexamethason được dùng làm thuốc chẩn đoán hội chứng Cushing (nghiệm pháp ức chế dexamethason). Nhờ hoạt lực ức chế trục dưới đồi – tuyến yên rất mạnh nhưng không gây nhiễu định lượng cortisol nội sinh trong máu/nước tiểu, dexamethason giúp phân biệt tăng cortisol sinh lý với hội chứng Cushing thực thụ.",
+    "distractorExplanations": [
+      "Hydrocortison chính là cortisol tự nhiên nên sẽ cộng gộp trực tiếp vào kết quả định lượng cortisol máu, không dùng làm nghiệm pháp ức chế Cushing.",
+      "Trong áp dụng chung của nhóm hormon, dexamethason được dùng làm thuốc chẩn đoán hội chứng Cushing (nghiệm pháp ức chế dexamethason). Nhờ hoạt lực ức chế trục dưới đồi – tuyến yên rất mạnh nhưng không gây nhiễu định lượng cortisol nội sinh trong máu/nước tiểu, dexamethason giúp phân biệt tăng cortisol sinh lý với hội chứng Cushing thực thụ.",
+      "Prednisolon tác dụng trung bình, chủ yếu dùng chống viêm và ức chế miễn dịch; giáo trình không nêu thuốc này cho nghiệm pháp chẩn đoán Cushing.",
+      "Fludrocortison là mineralocorticoid tổng hợp chủ yếu giữ muối nước, không dùng để ức chế trục HPA chẩn đoán hội chứng Cushing."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 1.3 & 3.1.5"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Nhận biết",
+    "question": "Các nhóm hormon có cấu trúc protein và acid amin theo phân loại giáo trình, TRỪ:",
+    "options": [
+      "Hormon vùng dưới đồi",
+      "Hormon tuyến yên",
+      "Hormon vỏ thượng thận",
+      "Hormon tuyến cận giáp"
+    ],
+    "correct": 2,
+    "explanation": "Dựa vào cấu trúc hóa học, giáo trình chia hormon thành 2 nhóm lớn: nhóm có cấu trúc protein và acid amin (vùng dưới đồi, tuyến yên, tuyến tụy, tuyến giáp, tuyến cận giáp và tủy thượng thận) và nhóm có cấu trúc steroid (hormon vỏ thượng thận và hormon sinh dục). Vì vậy hormon vỏ thượng thận mang nhân steroid, không thuộc nhóm protein/acid amin.",
+    "distractorExplanations": [
+      "Hormon vùng dưới đồi (như các yếu tố giải phóng và ức chế) có bản chất peptid/protein, thuộc nhóm cấu trúc protein và acid amin.",
+      "Hormon tuyến yên (ACTH, GH, TSH, oxytocin, ADH...) đều có cấu trúc polypeptid/protein nên thuộc nhóm protein và acid amin.",
+      "Dựa vào cấu trúc hóa học, giáo trình chia hormon thành 2 nhóm lớn: nhóm có cấu trúc protein và acid amin (vùng dưới đồi, tuyến yên, tuyến tụy, tuyến giáp, tuyến cận giáp và tủy thượng thận) và nhóm có cấu trúc steroid (hormon vỏ thượng thận và hormon sinh dục). Vì vậy hormon vỏ thượng thận mang nhân steroid, không thuộc nhóm protein/acid amin.",
+      "Hormon tuyến cận giáp (PTH) có cấu trúc polypeptid, thuộc nhóm hormon cấu trúc protein và acid amin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 1.4 Phân loại"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Thông hiểu",
+    "question": "Trong cơ chế thủy phân phospholipid màng của hormon protein, inositol triphosphat (IP3) trực tiếp gây:",
+    "options": [
+      "Mở kênh Ca2+",
+      "Hoạt hóa protein kinase",
+      "Hoạt hóa adenylcyclase",
+      "Gắn trực tiếp lên ADN"
+    ],
+    "correct": 0,
+    "explanation": "Một số hormon (chủ yếu hormon tại chỗ và chất trung gian miễn dịch, dị ứng) gắn receptor màng sẽ thủy phân phospholipid màng tạo hai chất truyền tin thứ hai là inositol triphosphat (IP3) và diacylglycerol (DG). Trong đó IP3 có tác dụng mở kênh Ca2+ làm tăng nồng độ Ca2+ nội bào, còn DG đảm nhiệm vai trò hoạt hóa protein kinase để gây đáp ứng tế bào.",
+    "distractorExplanations": [
+      "Một số hormon (chủ yếu hormon tại chỗ và chất trung gian miễn dịch, dị ứng) gắn receptor màng sẽ thủy phân phospholipid màng tạo hai chất truyền tin thứ hai là inositol triphosphat (IP3) và diacylglycerol (DG). Trong đó IP3 có tác dụng mở kênh Ca2+ làm tăng nồng độ Ca2+ nội bào, còn DG đảm nhiệm vai trò hoạt hóa protein kinase để gây đáp ứng tế bào.",
+      "Hoạt hóa protein kinase là vai trò trực tiếp của diacylglycerol (DG) hoặc phức hợp AMPc – protein điều hòa, không phải tác dụng trực tiếp của IP3.",
+      "Hoạt hóa adenylcyclase là bước diễn ra ngay tại màng tế bào để chuyển ATP thành AMP vòng, thuộc con đường truyền tin AMPc khác với IP3.",
+      "Gắn trực tiếp lên vị trí đặc hiệu của ADN trong nhân tế bào là cơ chế của phức hợp hormon steroid (hoặc hormon tuyến giáp) – receptor nội bào."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 1.5.1 Cơ chế tác dụng"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Vận dụng",
+    "question": "Chống chỉ định của ACTH theo giáo trình bao gồm các bệnh lý sau, TRỪ:",
+    "options": [
+      "Tăng huyết áp nặng",
+      "Loét dạ dày tá tràng",
+      "Viêm nội tâm mạc cấp",
+      "Hen phế quản"
+    ],
+    "correct": 3,
+    "explanation": "ACTH kích thích vỏ thượng thận bài tiết glucocorticoid nên có chỉ định chống viêm, chống dị ứng tương tự glucocorticoid, bao gồm hen phế quản, viêm khớp không do nhiễm khuẩn, dị ứng, tổn thương da và bệnh bạch cầu cấp. Ngược lại, do gây giữ muối nước, tăng đường huyết và ức chế miễn dịch, ACTH chống chỉ định trong tăng huyết áp nặng, đái tháo đường, loét dạ dày, viêm nội tâm mạc cấp và thiểu năng tim nặng.",
+    "distractorExplanations": [
+      "Tăng huyết áp nặng là chống chỉ định của ACTH vì thuốc kích thích vỏ thượng thận gây giữ Na+, nước làm phù và tăng huyết áp.",
+      "Loét dạ dày tá tràng là chống chỉ định của ACTH do tăng tiết glucocorticoid nội sinh làm tăng acid/pepsin và giảm chất nhầy bảo vệ dạ dày.",
+      "Viêm nội tâm mạc cấp là chống chỉ định rõ ràng của ACTH trong giáo trình do nguy cơ làm nặng tình trạng nhiễm khuẩn tim mạch.",
+      "ACTH kích thích vỏ thượng thận bài tiết glucocorticoid nên có chỉ định chống viêm, chống dị ứng tương tự glucocorticoid, bao gồm hen phế quản, viêm khớp không do nhiễm khuẩn, dị ứng, tổn thương da và bệnh bạch cầu cấp. Ngược lại, do gây giữ muối nước, tăng đường huyết và ức chế miễn dịch, ACTH chống chỉ định trong tăng huyết áp nặng, đái tháo đường, loét dạ dày, viêm nội tâm mạc cấp và thiểu năng tim nặng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 2.1 ACTH"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Vận dụng cao",
+    "question": "Theo giáo trình, cơ chế tăng tái hấp thu nước tại ống lượn xa của ADH chủ yếu do giải phóng enzym:",
+    "options": [
+      "Phospholipase C",
+      "Hyaluronidase",
+      "Carbonic anhydrase",
+      "Phosphodiesterase"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình Dược lý 2 Bộ Y tế, tác dụng chính của ADH (vasopressin) là điều hòa chuyển hóa nước bằng cách tăng tái hấp thu nước ở ống lượn xa; cơ chế chủ yếu được trình bày là giải phóng enzym hyaluronidase làm tăng tính thấm thành ống thận đối với nước, qua đó cô đặc nước tiểu và chống bài niệu. Chi tiết này thường xuyên xuất hiện trong câu hỏi kiểm tra lý thuyết sát giáo trình.",
+    "distractorExplanations": [
+      "Phospholipase C là enzym thủy phân phospholipid màng tạo IP3 và DG trong phản ứng dị ứng của dưỡng bào, bị glucocorticoid ức chế.",
+      "Theo giáo trình Dược lý 2 Bộ Y tế, tác dụng chính của ADH (vasopressin) là điều hòa chuyển hóa nước bằng cách tăng tái hấp thu nước ở ống lượn xa; cơ chế chủ yếu được trình bày là giải phóng enzym hyaluronidase làm tăng tính thấm thành ống thận đối với nước, qua đó cô đặc nước tiểu và chống bài niệu. Chi tiết này thường xuyên xuất hiện trong câu hỏi kiểm tra lý thuyết sát giáo trình.",
+      "Carbonic anhydrase là enzym xúc tác trao đổi H+/Na+ ở ống lượn gần (đích bị ức chế của lợi tiểu acetazolamid), không phải enzym do ADH giải phóng.",
+      "Phosphodiesterase là enzym phân hủy AMP vòng thành 5'-AMP làm chấm dứt tín hiệu nội bào, không phải enzym gây tái hấp thu nước của ADH."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 2.3 Hormon chống bài niệu"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Vận dụng",
+    "question": "Sản phụ truyền tĩnh mạch oxytocin quá liều cao, nguy cơ trực tiếp trên tử cung là:",
+    "options": [
+      "Đờ tử cung sau sinh",
+      "Giảm trương lực cơ trơn",
+      "Co cứng cơ tử cung",
+      "Ngừng bài xuất sữa"
+    ],
+    "correct": 2,
+    "explanation": "Tử cung ở giai đoạn cuối thai kỳ rất nhạy cảm với oxytocin. Ở liều điều trị, oxytocin gây tăng co bóp tử cung nhịp nhàng giống cơn co chuyển dạ sinh lý; nhưng khi dùng liều cao sẽ chuyển sang gây co cứng (cơn co cường tính) làm giảm tưới máu nhau thai, đe dọa suy thai và vỡ tử cung. Do đó khi truyền tĩnh mạch oxytocin kích đẻ phải kiểm soát chặt tốc độ nhỏ giọt.",
+    "distractorExplanations": [
+      "Đờ tử cung là tình trạng mất co bóp sau sinh (trái ngược hoàn toàn); thực tế oxytocin lại được chỉ định để co hồi và cầm máu tử cung sau đẻ.",
+      "Oxytocin làm TĂNG trương lực cơ tử cung; chất làm giảm co bóp tử cung và giảm đáp ứng với oxytocin là progesteron hoặc atosiban.",
+      "Tử cung ở giai đoạn cuối thai kỳ rất nhạy cảm với oxytocin. Ở liều điều trị, oxytocin gây tăng co bóp tử cung nhịp nhàng giống cơn co chuyển dạ sinh lý; nhưng khi dùng liều cao sẽ chuyển sang gây co cứng (cơn co cường tính) làm giảm tưới máu nhau thai, đe dọa suy thai và vỡ tử cung. Do đó khi truyền tĩnh mạch oxytocin kích đẻ phải kiểm soát chặt tốc độ nhỏ giọt.",
+      "Oxytocin giúp kích thích co tế bào biểu mô cơ để đẩy sữa ra ngoài chứ không làm ngừng bài xuất sữa (ngừng tiết sữa là tác dụng của estrogen liều cao)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 2.2 Oxytocin"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Nhận biết",
+    "question": "Lớp cầu (lớp ngoài cùng) của vỏ thượng thận bài tiết chủ yếu nhóm hormon:",
+    "options": [
+      "Mineralocorticoid",
+      "Glucocorticoid",
+      "Androgen",
+      "Catecholamin"
+    ],
+    "correct": 0,
+    "explanation": "Cấu trúc mô học tuyến vỏ thượng thận gồm 3 lớp từ ngoài vào trong, mỗi lớp sản xuất một nhóm hormon steroid đặc thù: lớp cầu (ngoài cùng) tiết mineralocorticoid (aldosteron, DOC); lớp bó (lớp giữa) tiết glucocorticoid (cortisol, cortison); lớp lưới (lớp trong) tiết androgen. Mẹo nhớ từ ngoài vào trong: Cầu – Muối, Bó – Đường, Lưới – Sinh dục.",
+    "distractorExplanations": [
+      "Cấu trúc mô học tuyến vỏ thượng thận gồm 3 lớp từ ngoài vào trong, mỗi lớp sản xuất một nhóm hormon steroid đặc thù: lớp cầu (ngoài cùng) tiết mineralocorticoid (aldosteron, DOC); lớp bó (lớp giữa) tiết glucocorticoid (cortisol, cortison); lớp lưới (lớp trong) tiết androgen. Mẹo nhớ từ ngoài vào trong: Cầu – Muối, Bó – Đường, Lưới – Sinh dục.",
+      "Glucocorticoid (hydrocortison và cortison) do lớp bó (lớp giữa) của vỏ thượng thận bài tiết, không phải lớp cầu.",
+      "Androgen vỏ thượng thận được bài tiết bởi lớp lưới (lớp trong cùng), không phải lớp cầu ngoài cùng.",
+      "Catecholamin (adrenalin, noradrenalin) là hormon cấu trúc acid amin do tuyến TỦY thượng thận tiết ra, không thuộc vỏ thượng thận."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 3 Hormon vỏ thượng thận"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Vận dụng",
+    "question": "BN hen phế quản dùng khí dung beclometason bị khàn giọng và nấm họng, biện pháp dự phòng là:",
+    "options": [
+      "Giảm nửa liều thuốc xịt",
+      "Đổi sang uống prednison",
+      "Uống kèm kháng sinh dự phòng",
+      "Súc miệng với nước sau xịt"
+    ],
+    "correct": 3,
+    "explanation": "Các chế phẩm glucocorticoid dạng khí dung (beclometason, budesonid, flunisolid) điều trị hen phế quản thường đọng lại một phần ở niêm mạc miệng – hầu họng, gây ức chế miễn dịch tại chỗ dẫn đến khô miệng, khàn giọng và nhiễm nấm Candida miệng họng. Biện pháp đơn giản và bắt buộc nhất để phòng ngừa là súc miệng kỹ với nước (và nhổ bỏ) ngay sau mỗi lần xịt thuốc.",
+    "distractorExplanations": [
+      "Tự ý giảm nửa liều thuốc xịt sẽ làm mất kiểm soát phản ứng viêm đường thở và dễ khởi phát cơn hen cấp mà không loại bỏ phần thuốc đọng ở họng.",
+      "Đổi sang prednison đường uống gây nhiều tác dụng không mong muốn toàn thân nặng nề (Cushing, loãng xương, suy thượng thận) nên tuyệt đối không thay thế chỉ vì nấm miệng.",
+      "Kháng sinh không diệt được nấm Candida, ngược lại còn tiêu diệt vi khuẩn chí bình thường khiến tình trạng nhiễm nấm miệng họng nặng thêm.",
+      "Các chế phẩm glucocorticoid dạng khí dung (beclometason, budesonid, flunisolid) điều trị hen phế quản thường đọng lại một phần ở niêm mạc miệng – hầu họng, gây ức chế miễn dịch tại chỗ dẫn đến khô miệng, khàn giọng và nhiễm nấm Candida miệng họng. Biện pháp đơn giản và bắt buộc nhất để phòng ngừa là súc miệng kỹ với nước (và nhổ bỏ) ngay sau mỗi lần xịt thuốc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 3.1.7 Các glucocorticoid dùng ngoài"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Thông hiểu",
+    "question": "Glucocorticoid tự nhiên tác dụng ngắn (8–12 giờ), ưu tiên điều trị thay thế suy thượng thận:",
+    "options": [
+      "Hydrocortison",
+      "Dexamethason",
+      "Betamethason",
+      "Triamcinolon"
+    ],
+    "correct": 0,
+    "explanation": "Hydrocortison (cortisol) và cortison là hai glucocorticoid tự nhiên có thời gian tác dụng ngắn (8–12 giờ), hoạt lực chống viêm và giữ muối nước ở mức cân bằng sinh lý (tỷ lệ 1:1). Vì bắt chước tốt hormon nội sinh và ít ức chế kéo dài trục HPA hơn các dẫn xuất tổng hợp tác dụng dài, chúng được ưu tiên dùng điều trị thay thế khi thiểu năng tuyến vỏ thượng thận cấp hoặc mạn.",
+    "distractorExplanations": [
+      "Hydrocortison (cortisol) và cortison là hai glucocorticoid tự nhiên có thời gian tác dụng ngắn (8–12 giờ), hoạt lực chống viêm và giữ muối nước ở mức cân bằng sinh lý (tỷ lệ 1:1). Vì bắt chước tốt hormon nội sinh và ít ức chế kéo dài trục HPA hơn các dẫn xuất tổng hợp tác dụng dài, chúng được ưu tiên dùng điều trị thay thế khi thiểu năng tuyến vỏ thượng thận cấp hoặc mạn.",
+      "Dexamethason là dẫn xuất tổng hợp chứa fluor, tác dụng rất dài (36–72 giờ), không giữ muối nước, không dùng thay thế sinh lý suy thượng thận.",
+      "Betamethason là dẫn xuất tổng hợp tác dụng dài (36–72 giờ), chống viêm cực mạnh (~25–30 lần) và hầu như không có hoạt tính mineralocorticoid.",
+      "Triamcinolon là dẫn xuất tổng hợp tác dụng trung bình (12–36 giờ), không giữ muối nước và chủ yếu dùng chống viêm (nội khớp, ngoài da)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 3.1.7 Các thuốc trong nhóm"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Vận dụng",
+    "question": "Glucocorticoid dạng muối natri succinat tiêm tĩnh mạch nhanh trong sốc phản vệ, cơn hen ác tính:",
+    "options": [
+      "Fludrocortison",
+      "Methylprednisolon",
+      "Cortison",
+      "Budesonid"
+    ],
+    "correct": 1,
+    "explanation": "Methylprednisolon là glucocorticoid tổng hợp tác dụng trung bình (12–36 giờ), chống viêm mạnh gấp 5 lần hydrocortison và ít giữ muối nước hơn (hoạt lực giữ Na+ chỉ khoảng 0,5). Dạng muối natri succinat hòa tan tốt trong nước cho phép tiêm tĩnh mạch nhanh, đạt nồng độ cao tức thì trong cấp cứu sốc phản vệ, cơn hen phế quản ác tính và phù não.",
+    "distractorExplanations": [
+      "Fludrocortison là mineralocorticoid tổng hợp giữ muối nước cực mạnh, chỉ dùng đường uống trị suy vỏ thượng thận chứ không tiêm tĩnh mạch chống sốc.",
+      "Methylprednisolon là glucocorticoid tổng hợp tác dụng trung bình (12–36 giờ), chống viêm mạnh gấp 5 lần hydrocortison và ít giữ muối nước hơn (hoạt lực giữ Na+ chỉ khoảng 0,5). Dạng muối natri succinat hòa tan tốt trong nước cho phép tiêm tĩnh mạch nhanh, đạt nồng độ cao tức thì trong cấp cứu sốc phản vệ, cơn hen phế quản ác tính và phù não.",
+      "Cortison là tiền dược tự nhiên cần chuyển hóa qua gan thành hydrocortison và chống viêm yếu, không dùng tiêm tĩnh mạch cấp cứu hen ác tính.",
+      "Budesonid là glucocorticoid dùng tại chỗ dạng khí dung/xịt mũi để kiểm soát hen mạn và viêm mũi dị ứng, không phải dạng tiêm tĩnh mạch cấp cứu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 3.1.7 & Tóm tắt trọng tâm"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Vận dụng cao",
+    "question": "BN viêm khớp mạn tính cần chống viêm dài ngày, KHÔNG chọn dexamethason làm thuốc hàng đầu vì:",
+    "options": [
+      "Chống viêm yếu nhất nhóm",
+      "Giữ muối nước gây phù nặng",
+      "Ức chế trục HPA kéo dài",
+      "Thời gian tác dụng quá ngắn"
+    ],
+    "correct": 2,
+    "explanation": "Dexamethason và betamethason là dẫn xuất chứa fluor có thời gian tác dụng rất dài (36–72 giờ) và chống viêm mạnh gấp ~30 lần hydrocortison. Dù dùng rất tốt cho viêm cấp, sốc phản vệ hay phù não cấp, hai thuốc này lại ức chế mạnh tăng trưởng, làm tăng tỷ lệ mất xương và ức chế sâu, kéo dài trục dưới đồi – tuyến yên – thượng thận (HPA) nên không được chọn hàng đầu cho viêm mạn.",
+    "distractorExplanations": [
+      "Sai bản chất: dexamethason là một trong những glucocorticoid có hoạt lực chống viêm MẠNH nhất (gấp ~30 lần hydrocortison), không phải yếu nhất.",
+      "Sai bản chất: dexamethason hầu như không có hoạt tính mineralocorticoid (giữ muối nước = 0) nên rất ít gây phù do giữ Na+.",
+      "Dexamethason và betamethason là dẫn xuất chứa fluor có thời gian tác dụng rất dài (36–72 giờ) và chống viêm mạnh gấp ~30 lần hydrocortison. Dù dùng rất tốt cho viêm cấp, sốc phản vệ hay phù não cấp, hai thuốc này lại ức chế mạnh tăng trưởng, làm tăng tỷ lệ mất xương và ức chế sâu, kéo dài trục dưới đồi – tuyến yên – thượng thận (HPA) nên không được chọn hàng đầu cho viêm mạn.",
+      "Sai bản chất: dexamethason thuộc nhóm tác dụng DÀI nhất (36–72 giờ), chính thời gian kéo dài này làm tuyến thượng thận không kịp hồi phục."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 3.1.7 Dexamethason"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Thông hiểu",
+    "question": "Cơ chế làm tăng đường huyết của glucocorticoid bao gồm các tác động sau, TRỪ:",
+    "options": [
+      "Tăng tạo glucose từ protein",
+      "Tăng tổng hợp glucagon",
+      "Đối kháng tác dụng insulin",
+      "Tăng tổng hợp insulin"
+    ],
+    "correct": 3,
+    "explanation": "Trên chuyển hóa glucid, glucocorticoid kích thích dị hóa protid huy động acid amin vào gan để tăng tân tạo glucose và tạo glycogen, đồng thời tăng tổng hợp glucagon, GIẢM tổng hợp insulin và đối kháng với tác dụng của insulin ở mô ngoại vi. Hậu quả là tăng đường huyết kéo dài, có thể khởi phát đái tháo đường do thuốc hoặc làm nặng thêm bệnh đái tháo đường sẵn có.",
+    "distractorExplanations": [
+      "Đúng với glucocorticoid: thuốc kích thích enzym gan tăng tân tạo glucose từ protein và acid amin huy động từ cơ, xương.",
+      "Đúng với glucocorticoid: thuốc làm tăng tổng hợp glucagon (hormon gây tăng đường huyết của tế bào alpha tuyến tụy).",
+      "Đúng với glucocorticoid: thuốc đối kháng tác dụng hạ đường huyết của insulin tại các mô đích ngoại vi.",
+      "Trên chuyển hóa glucid, glucocorticoid kích thích dị hóa protid huy động acid amin vào gan để tăng tân tạo glucose và tạo glycogen, đồng thời tăng tổng hợp glucagon, GIẢM tổng hợp insulin và đối kháng với tác dụng của insulin ở mô ngoại vi. Hậu quả là tăng đường huyết kéo dài, có thể khởi phát đái tháo đường do thuốc hoặc làm nặng thêm bệnh đái tháo đường sẵn có."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 3.1.3 Trên chuyển hóa"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Vận dụng",
+    "question": "Glucocorticoid dùng ngoài chứa fluor ít hấp thu qua da lành, thường bôi điều trị viêm da dị ứng:",
+    "options": [
+      "Fluocinolon",
+      "Prednison",
+      "Fludrocortison",
+      "Cortison"
+    ],
+    "correct": 0,
+    "explanation": "Các dẫn xuất glucocorticoid gắn clo hoặc fluor như fluocinolon, fluometason và clobetason ít hấp thu qua da nguyên vẹn nên phát huy tác dụng chống viêm tại chỗ mạnh mà ít gây ADR toàn thân, thường dùng bôi điều trị viêm da dị ứng. Tuy nhiên khi da bị tổn thương hoặc vết thương hở, khả năng hấp thu thuốc qua da tăng vọt nên vẫn phải thận trọng để tránh ngộ độc toàn thân.",
+    "distractorExplanations": [
+      "Các dẫn xuất glucocorticoid gắn clo hoặc fluor như fluocinolon, fluometason và clobetason ít hấp thu qua da nguyên vẹn nên phát huy tác dụng chống viêm tại chỗ mạnh mà ít gây ADR toàn thân, thường dùng bôi điều trị viêm da dị ứng. Tuy nhiên khi da bị tổn thương hoặc vết thương hở, khả năng hấp thu thuốc qua da tăng vọt nên vẫn phải thận trọng để tránh ngộ độc toàn thân.",
+      "Prednison là tiền dược cần gan chuyển thành prednisolon nên không có tác dụng tại chỗ khi bôi da và không chứa nhóm fluor.",
+      "Fludrocortison tuy có fluor ở vị trí 9α nhưng là mineralocorticoid chỉ dùng đường uống trị suy thượng thận, không dùng bôi viêm da dị ứng.",
+      "Cortison là glucocorticoid tự nhiên không chứa fluor và là tiền dược cần chuyển hóa tại gan, không thuộc nhóm corticoid bôi chứa clo/flo."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 3.1.7 Các glucocorticoid dùng ngoài"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Thông hiểu",
+    "question": "Các glucocorticoid thuộc nhóm thời gian tác dụng trung bình (12–36 giờ), TRỪ:",
+    "options": [
+      "Prednison",
+      "Betamethason",
+      "Methylprednisolon",
+      "Triamcinolon"
+    ],
+    "correct": 1,
+    "explanation": "Dựa vào thời gian tác dụng sinh học, glucocorticoid chia làm 3 nhóm: tác dụng ngắn 8–12 giờ (hydrocortison, cortison); tác dụng trung bình 12–36 giờ (prednison, prednisolon, methylprednisolon, triamcinolon); và tác dụng dài 36–72 giờ (dexamethason, betamethason). Như vậy betamethason thuộc nhóm tác dụng dài chứ không phải trung bình.",
+    "distractorExplanations": [
+      "Prednison (cùng prednisolon) thuộc nhóm glucocorticoid tác dụng trung bình (12–36 giờ), hoạt lực chống viêm gấp ~4 lần hydrocortison.",
+      "Dựa vào thời gian tác dụng sinh học, glucocorticoid chia làm 3 nhóm: tác dụng ngắn 8–12 giờ (hydrocortison, cortison); tác dụng trung bình 12–36 giờ (prednison, prednisolon, methylprednisolon, triamcinolon); và tác dụng dài 36–72 giờ (dexamethason, betamethason). Như vậy betamethason thuộc nhóm tác dụng dài chứ không phải trung bình.",
+      "Methylprednisolon thuộc nhóm tác dụng trung bình (12–36 giờ), hoạt lực chống viêm gấp 5 lần hydrocortison.",
+      "Triamcinolon thuộc nhóm tác dụng trung bình (12–36 giờ), hầu như không giữ muối nước nhưng nhiều ADR cơ xương khớp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 3.1.7 Các thuốc trong nhóm"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Vận dụng",
+    "question": "BN suy giáp uống levothyroxin buổi sáng cùng viên sắt và calci carbonat; hậu quả thường gặp nhất:",
+    "options": [
+      "Tăng độc tính trên tim",
+      "Khởi phát cơn bão giáp",
+      "Giảm hấp thu thuốc giáp",
+      "Hoại tử tế bào gan cấp"
+    ],
+    "correct": 2,
+    "explanation": "Levothyroxin hấp thu tối ưu trong môi trường dạ dày trống acid. Khi uống đồng thời với các ion kim loại hóa trị II/III như viên sắt, muối calci hoặc thuốc kháng acid (antacid), levothyroxin sẽ tạo phức chelat khó tan và kết tủa trong lòng ruột, làm giảm mạnh hoặc mất hấp thu thuốc. Do đó phải uống levothyroxin trước ăn sáng 30–60 phút và cách xa viên sắt/calci ít nhất 4 giờ.",
+    "distractorExplanations": [
+      "Uống cùng sắt và calci làm giảm lượng levothyroxin vào máu nên làm kém hiệu quả điều trị suy giáp chứ không làm tăng độc tính tim.",
+      "Cơn bão giáp xảy ra khi thừa hormon tuyến giáp cấp tính nặng; tương tác tạo chelat với sắt/calci lại làm giảm nồng độ hormon giáp.",
+      "Levothyroxin hấp thu tối ưu trong môi trường dạ dày trống acid. Khi uống đồng thời với các ion kim loại hóa trị II/III như viên sắt, muối calci hoặc thuốc kháng acid (antacid), levothyroxin sẽ tạo phức chelat khó tan và kết tủa trong lòng ruột, làm giảm mạnh hoặc mất hấp thu thuốc. Do đó phải uống levothyroxin trước ăn sáng 30–60 phút và cách xa viên sắt/calci ít nhất 4 giờ.",
+      "Hoại tử tế bào gan cấp là độc tính hộp đen đặc trưng của thuốc kháng giáp propylthiouracil (PTU), không phải hậu quả tương tác sắt với levothyroxin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, Tóm tắt trọng tâm bài Hormon"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Vận dụng cao",
+    "question": "BN cao tuổi suy giáp mạn khởi trị levothyroxin liều cao ngay từ đầu, biến chứng tim mạch đáng ngại nhất:",
+    "options": [
+      "Nhịp tim chậm xoang",
+      "Block nhĩ thất độ III",
+      "Hạ huyết áp tư thế",
+      "Cơn đau thắt ngực"
+    ],
+    "correct": 3,
+    "explanation": "Hormon tuyến giáp làm tăng chuyển hóa cơ bản, tăng nhịp tim, tăng sức co bóp cơ tim và tăng nhạy cảm của tim với catecholamin, qua đó làm tăng đột ngột nhu cầu oxy cơ tim. Ở người cao tuổi thường tiềm ẩn xơ vữa mạch vành, khởi trị levothyroxin liều cao ngay dễ gây mất cân bằng cung – cầu oxy cơ tim, khởi phát cơn đau thắt ngực hoặc nhồi máu cơ tim; do đó cần khởi liều thấp rồi tăng dần chậm.",
+    "distractorExplanations": [
+      "Nhịp tim chậm xoang là biểu hiện của bản thân bệnh SUY GIÁP chưa điều trị; khi dùng quá liều hormon giáp tim sẽ đập nhanh chứ không chậm.",
+      "Block nhĩ thất độ III là rối loạn dẫn truyền chậm, trái ngược với tác dụng tăng tính kích thích và tăng nhịp tim của hormon tuyến giáp.",
+      "Hạ huyết áp tư thế không phải biến chứng đặc thù khi quá liều cấp levothyroxin; thuốc gây tăng cung lượng tim và kích thích giao cảm.",
+      "Hormon tuyến giáp làm tăng chuyển hóa cơ bản, tăng nhịp tim, tăng sức co bóp cơ tim và tăng nhạy cảm của tim với catecholamin, qua đó làm tăng đột ngột nhu cầu oxy cơ tim. Ở người cao tuổi thường tiềm ẩn xơ vữa mạch vành, khởi trị levothyroxin liều cao ngay dễ gây mất cân bằng cung – cầu oxy cơ tim, khởi phát cơn đau thắt ngực hoặc nhồi máu cơ tim; do đó cần khởi liều thấp rồi tăng dần chậm."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 5.1.1 & Tóm tắt trọng tâm"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Nhận biết",
+    "question": "Chế phẩm hormon giáp chiết xuất từ động vật có tỷ lệ T4 : T3 khoảng 2,5 : 1, hiện ít dùng vì hay dị ứng:",
+    "options": [
+      "Thyroglobin",
+      "Levothyroxin",
+      "Liothyronin",
+      "Liotrix"
+    ],
+    "correct": 0,
+    "explanation": "Thyroglobin và thyroid là các chế phẩm hormon tuyến giáp có nguồn gốc tự nhiên chiết xuất từ tuyến giáp động vật, chứa tỷ lệ T4 : T3 khoảng 2,5 : 1. Hiện nay chúng ít được dùng trên lâm sàng vì dễ gây phản ứng dị ứng protein lạ và tỷ lệ T4 : T3 không ổn định giữa các loài động vật, đã được thay thế chủ yếu bằng levothyroxin tổng hợp.",
+    "distractorExplanations": [
+      "Thyroglobin và thyroid là các chế phẩm hormon tuyến giáp có nguồn gốc tự nhiên chiết xuất từ tuyến giáp động vật, chứa tỷ lệ T4 : T3 khoảng 2,5 : 1. Hiện nay chúng ít được dùng trên lâm sàng vì dễ gây phản ứng dị ứng protein lạ và tỷ lệ T4 : T3 không ổn định giữa các loài động vật, đã được thay thế chủ yếu bằng levothyroxin tổng hợp.",
+      "Levothyroxin là chế phẩm T4 tổng hợp tinh khiết, ít gây dị ứng, thời gian bán thải dài và là thuốc lựa chọn hàng đầu điều trị suy giáp.",
+      "Liothyronin là muối L-triiodothyronin (T3) tổng hợp đơn thành phần, hoạt tính mạnh gấp 4 lần T4, không phải chiết xuất động vật.",
+      "Liotrix là chế phẩm phối hợp TỔNG HỢP của T4 và T3 theo tỷ lệ cố định 4 : 1 (không phải 2,5 : 1 tự nhiên từ động vật)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 5.1.1 Thyroglobin và thyroid"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Vận dụng cao",
+    "question": "Thời gian tối đa dùng liên tục dung dịch Lugol 5% trước mổ tuyến giáp để tránh hiện tượng thoát ức chế:",
+    "options": [
+      "1–2 ngày",
+      "10–14 ngày",
+      "30–45 ngày",
+      "2–3 tháng"
+    ],
+    "correct": 1,
+    "explanation": "Dung dịch Lugol (5% I2 + 10% KI) ở liều cao gây hiệu ứng Wolff-Chaikoff giúp ức chế tức thì giải phóng T3/T4, giảm thể tích tuyến và co nhỏ mạch máu tuyến giáp, làm tuyến săn chắc ít chảy máu khi mổ. Tuy nhiên tác dụng này chỉ duy trì trong khoảng 10–14 ngày (giáo trình ghi dùng liên tục 10 ngày trước mổ); dùng kéo dài quá 2–3 tuần sẽ xảy ra hiện tượng thoát ức chế (Jod-Basedow) khiến cường giáp bùng phát dữ dội.",
+    "distractorExplanations": [
+      "Thời gian 1–2 ngày quá ngắn, chưa đủ để làm giảm thể tích nhu mô và co nhỏ hệ mạch máu tuyến giáp trước khi phẫu thuật cắt tuyến giáp.",
+      "Dung dịch Lugol (5% I2 + 10% KI) ở liều cao gây hiệu ứng Wolff-Chaikoff giúp ức chế tức thì giải phóng T3/T4, giảm thể tích tuyến và co nhỏ mạch máu tuyến giáp, làm tuyến săn chắc ít chảy máu khi mổ. Tuy nhiên tác dụng này chỉ duy trì trong khoảng 10–14 ngày (giáo trình ghi dùng liên tục 10 ngày trước mổ); dùng kéo dài quá 2–3 tuần sẽ xảy ra hiện tượng thoát ức chế (Jod-Basedow) khiến cường giáp bùng phát dữ dội.",
+      "Dùng liên tục 30–45 ngày đã vượt quá ngưỡng 2–3 tuần, tuyến giáp sẽ thoát khỏi hiệu ứng Wolff-Chaikoff và sử dụng lượng iod dư thừa tổng hợp ồ ạt hormon giáp.",
+      "Dùng kéo dài 2–3 tháng chắc chắn gây hiện tượng thoát ức chế (Jod-Basedow) kèm ngộ độc iod (viêm tuyến nước bọt, vị kim loại), tuyệt đối không dùng dài hạn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 5.2.1 & Tóm tắt trọng tâm"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Thông hiểu",
+    "question": "Thuốc kháng giáp nhóm thioamid có hoạt lực mạnh gấp 10 lần PTU, thời gian bán thải khoảng 5 giờ:",
+    "options": [
+      "Propylthiouracil",
+      "Kaliclorat",
+      "Methimazol",
+      "Dung dịch Lugol"
+    ],
+    "correct": 2,
+    "explanation": "Methimazol (thiamazol) ức chế tổng hợp hormon tuyến giáp qua chặn enzym peroxidase tuyến giáp (TPO) tương tự propylthiouracil (PTU), nhưng mạnh gấp khoảng 10 lần PTU và có thời gian bán thải dài hơn nhiều (~5 giờ so với ~1 giờ của PTU). Nhờ vậy thuốc dùng liều thấp hơn, tiện lợi hơn và là lựa chọn phổ biến trong bệnh Basedow thông thường cũng như quý 2–3 thai kỳ.",
+    "distractorExplanations": [
+      "Propylthiouracil (PTU) chính là thuốc làm mốc so sánh, có thời gian bán thải ngắn hơn (~1 giờ), phải chia nhiều lần trong ngày nhưng thêm cơ chế chặn T4→T3 ngoại vi.",
+      "Kaliclorat thuộc nhóm ức chế nhập iod vào tuyến giáp chứ không thuộc nhóm thioamid ức chế tổng hợp hormon tuyến giáp.",
+      "Methimazol (thiamazol) ức chế tổng hợp hormon tuyến giáp qua chặn enzym peroxidase tuyến giáp (TPO) tương tự propylthiouracil (PTU), nhưng mạnh gấp khoảng 10 lần PTU và có thời gian bán thải dài hơn nhiều (~5 giờ so với ~1 giờ của PTU). Nhờ vậy thuốc dùng liều thấp hơn, tiện lợi hơn và là lựa chọn phổ biến trong bệnh Basedow thông thường cũng như quý 2–3 thai kỳ.",
+      "Dung dịch Lugol là iod vô cơ liều cao gây ức chế giải phóng hormon giáp ngắn ngày, không thuộc nhóm thioamid và không so sánh hoạt lực 10 lần PTU."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 5.2.2.2 Methimazol"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Vận dụng",
+    "question": "Các nhận định sau về dược lý và chế phẩm của calcitonin đều đúng, TRỪ:",
+    "options": [
+      "Giảm hấp thu calci ở tiêu hóa",
+      "Tăng thải calci, magnesi, phosphat",
+      "Thời gian bán thải khoảng 20 phút",
+      "Hấp thu tốt qua đường uống"
+    ],
+    "correct": 3,
+    "explanation": "Calcitonin có bản chất polypeptid nên bị enzym đường tiêu hóa phá hủy, KHÔNG dùng được đường uống mà chỉ dùng tiêm bắp, tiêm dưới da hoặc dạng xịt mũi (200 UI/lần xịt). Các đặc điểm còn lại đều đúng theo giáo trình: calcitonin hạ calci máu nhờ giảm hấp thu calci tiêu hóa, tăng thải calci/natri/magnesi/phosphat ở thận, ức chế tiêu xương và có t1/2 ngắn khoảng 20 phút.",
+    "distractorExplanations": [
+      "Nhận định đúng: theo giáo trình, một trong ba cơ chế hạ calci máu của calcitonin là làm giảm hấp thu calci từ đường tiêu hóa.",
+      "Nhận định đúng: calcitonin tác động trên thận làm tăng đào thải calci, natri, magnesi và phosphat qua nước tiểu.",
+      "Nhận định đúng: calcitonin ít gắn protein huyết tương, chuyển hóa nhanh ở gan và thận nên thời gian bán thải chỉ khoảng 20 phút.",
+      "Calcitonin có bản chất polypeptid nên bị enzym đường tiêu hóa phá hủy, KHÔNG dùng được đường uống mà chỉ dùng tiêm bắp, tiêm dưới da hoặc dạng xịt mũi (200 UI/lần xịt). Các đặc điểm còn lại đều đúng theo giáo trình: calcitonin hạ calci máu nhờ giảm hấp thu calci tiêu hóa, tăng thải calci/natri/magnesi/phosphat ở thận, ức chế tiêu xương và có t1/2 ngắn khoảng 20 phút."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 5.1.2 Calcitonin"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Thông hiểu",
+    "question": "Biểu hiện của nhược năng tuyến cận giáp (hạ calci máu) bao gồm các triệu chứng sau, TRỪ:",
+    "options": [
+      "Tăng calci niệu, tiêu xương",
+      "Chân tay co quắp",
+      "Dị cảm, co thắt cơ trơn",
+      "Nhịp tim nhanh"
+    ],
+    "correct": 0,
+    "explanation": "Nhược năng tuyến cận giáp làm thiếu PTH dẫn đến hạ calci máu, gây tăng kích thích thần kinh – cơ với biểu hiện điển hình là chân tay co quắp (cơn tetani), dị cảm, co thắt cơ trơn và nhịp tim nhanh. Ngược lại, tăng calci máu, tăng calci niệu và tiêu xương kèm rụng tóc, dễ gãy móng, hỏng men răng là hội chứng đặc trưng của ƯU NĂNG tuyến cận giáp.",
+    "distractorExplanations": [
+      "Nhược năng tuyến cận giáp làm thiếu PTH dẫn đến hạ calci máu, gây tăng kích thích thần kinh – cơ với biểu hiện điển hình là chân tay co quắp (cơn tetani), dị cảm, co thắt cơ trơn và nhịp tim nhanh. Ngược lại, tăng calci máu, tăng calci niệu và tiêu xương kèm rụng tóc, dễ gãy móng, hỏng men răng là hội chứng đặc trưng của ƯU NĂNG tuyến cận giáp.",
+      "Chân tay co quắp là triệu chứng kinh điển do hạ calci máu làm hạ ngưỡng kích thích thần kinh cơ trong nhược năng tuyến cận giáp.",
+      "Dị cảm và co thắt cơ trơn được giáo trình liệt kê rõ là biểu hiện do giảm calci máu ở bệnh nhân nhược năng tuyến cận giáp.",
+      "Nhịp tim nhanh cũng nằm trong nhóm triệu chứng của nhược năng tuyến cận giáp được mô tả trong mục Hormon tuyến cận giáp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 6 Hormon tuyến cận giáp"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Thông hiểu",
+    "question": "Chế phẩm testosteron dung dịch dầu 20% tác dụng kéo dài, tiêm bắp 3–4 tuần một lần:",
+    "options": [
+      "Testosteron propionat",
+      "Testosteron enanthat",
+      "Methyltestosteron",
+      "Oxandrolon"
+    ],
+    "correct": 1,
+    "explanation": "Testosteron nguyên dạng hấp thu uống kém do bị chuyển hóa nhanh ở gan, nên thường bào chế dạng ester tiêm bắp trong dung dịch dầu. Trong đó testosteron enanthat là chế phẩm tác dụng kéo dài (ống 1 mL dung dịch dầu 5% hoặc 20%), với dạng 20% chỉ cần tiêm 1 mL mỗi 3–4 tuần, tiện lợi hơn nhiều cho điều trị thay thế lâu dài so với testosteron propionat phải tiêm hằng ngày.",
+    "distractorExplanations": [
+      "Testosteron propionat (hoặc acetat) có thời gian tác dụng ngắn hơn nhiều, liều thường dùng tiêm bắp 10–15 mg mỗi 24 giờ.",
+      "Testosteron nguyên dạng hấp thu uống kém do bị chuyển hóa nhanh ở gan, nên thường bào chế dạng ester tiêm bắp trong dung dịch dầu. Trong đó testosteron enanthat là chế phẩm tác dụng kéo dài (ống 1 mL dung dịch dầu 5% hoặc 20%), với dạng 20% chỉ cần tiêm 1 mL mỗi 3–4 tuần, tiện lợi hơn nhiều cho điều trị thay thế lâu dài so với testosteron propionat phải tiêm hằng ngày.",
+      "Methyltestosteron (Android) là dạng viên nén đặt dưới lưỡi 5 mg và 10 mg dùng hằng ngày để tránh chuyển hóa lần đầu qua gan.",
+      "Oxandrolon (Anavar) là dẫn xuất 19-nortestosteron thuộc nhóm hormon tăng đồng hóa dạng viên nén uống 2,5 mg, không phải ester tiêm dầu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 7.1.1 Chế phẩm và liều dùng"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Thông hiểu",
+    "question": "Các tác dụng ngoài chức năng sinh dục của estrogen theo giáo trình đều đúng, TRỪ:",
+    "options": [
+      "Ngăn ngừa tiêu xương",
+      "Kích thích giải phóng calcitonin",
+      "Tăng LDL, giảm HDL máu",
+      "Liều cao tăng đông máu"
+    ],
+    "correct": 2,
+    "explanation": "Estrogen có tác dụng có lợi trên chuyển hóa lipid máu là làm GIẢM LDL-cholesterol và TĂNG HDL-cholesterol, nhờ đó giúp bảo vệ thành mạch và ngăn ngừa xơ vữa động mạch ở phụ nữ tiền và hậu mãn kinh (trái ngược với androgen và progestin). Ngoài ra estrogen còn ngăn tiêu xương (ức chế PTH, kích thích tiết calcitonin) nhưng ở liều cao gây tăng đông máu và tăng kết dính tiểu cầu.",
+    "distractorExplanations": [
+      "Đúng với estrogen: thuốc ngăn ngừa mất xương, chống loãng xương nhờ ức chế tác dụng của PTH và kích thích giải phóng calcitonin.",
+      "Đúng với estrogen: một trong các cơ chế bảo vệ mô xương của estrogen được giáo trình nêu là kích thích giải phóng calcitonin.",
+      "Estrogen có tác dụng có lợi trên chuyển hóa lipid máu là làm GIẢM LDL-cholesterol và TĂNG HDL-cholesterol, nhờ đó giúp bảo vệ thành mạch và ngăn ngừa xơ vữa động mạch ở phụ nữ tiền và hậu mãn kinh (trái ngược với androgen và progestin). Ngoài ra estrogen còn ngăn tiêu xương (ức chế PTH, kích thích tiết calcitonin) nhưng ở liều cao gây tăng đông máu và tăng kết dính tiểu cầu.",
+      "Đúng với estrogen: khi dùng liều cao (như trong thuốc tránh thai phối hợp), estrogen tăng tổng hợp yếu tố đông máu và kết dính tiểu cầu gây nguy cơ huyết khối."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 7.2.1 Tác dụng của estrogen"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Nhận biết",
+    "question": "Estrogen tự nhiên có hoạt tính sinh học mạnh nhất và là sản phẩm bài tiết chính của buồng trứng:",
+    "options": [
+      "Estron",
+      "Estriol",
+      "Ethinylestradiol",
+      "Estradiol"
+    ],
+    "correct": 3,
+    "explanation": "Ba estrogen tự nhiên trong cơ thể người là estradiol, estron và estriol do buồng trứng và nhau thai bài tiết (cùng lượng nhỏ từ thượng thận, mô mỡ...). Trong đó estradiol là sản phẩm bài tiết chính của buồng trứng và có hoạt tính sinh học mạnh nhất; estron và estriol là các chất chuyển hóa yếu hơn. Vì bị chuyển hóa nhanh ở gan khi uống, các estrogen tự nhiên chủ yếu dùng tiêm hoặc qua da.",
+    "distractorExplanations": [
+      "Estron (foliculin) là estrogen tự nhiên có hoạt tính yếu hơn estradiol, có thể được chuyển hóa từ estradiol hoặc testosteron.",
+      "Estriol là estrogen tự nhiên có hoạt tính yếu nhất trong ba chất, chủ yếu được tạo ra với lượng lớn ở nhau thai trong thai kỳ.",
+      "Ethinylestradiol là estrogen TỔNG HỢP (cấu trúc steroid dùng đường uống), không phải estrogen tự nhiên do buồng trứng bài tiết.",
+      "Ba estrogen tự nhiên trong cơ thể người là estradiol, estron và estriol do buồng trứng và nhau thai bài tiết (cùng lượng nhỏ từ thượng thận, mô mỡ...). Trong đó estradiol là sản phẩm bài tiết chính của buồng trứng và có hoạt tính sinh học mạnh nhất; estron và estriol là các chất chuyển hóa yếu hơn. Vì bị chuyển hóa nhanh ở gan khi uống, các estrogen tự nhiên chủ yếu dùng tiêm hoặc qua da."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 7.2.1 Nguồn gốc estrogen"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Vận dụng cao",
+    "question": "Hormon sinh dục ở liều cao ức chế cạnh tranh với aldosteron tại ống thận làm tăng thải Na+:",
+    "options": [
+      "Progesteron",
+      "Estradiol",
+      "Testosteron",
+      "Ethinylestradiol"
+    ],
+    "correct": 0,
+    "explanation": "Bên cạnh các tác dụng kinh điển trên nửa sau chu kỳ kinh nguyệt (dày niêm mạc, giảm co bóp tử cung, giảm đáp ứng với oxytocin, liều cao ức chế LH chống phóng noãn), giáo trình nhấn mạnh một đặc tính dược lý đặc biệt của progesteron: ở liều cao, progesteron ức chế cạnh tranh với aldosteron tại receptor mineralocorticoid ở ống thận làm tăng bài xuất Na+ (tác dụng lợi natri nhẹ).",
+    "distractorExplanations": [
+      "Bên cạnh các tác dụng kinh điển trên nửa sau chu kỳ kinh nguyệt (dày niêm mạc, giảm co bóp tử cung, giảm đáp ứng với oxytocin, liều cao ức chế LH chống phóng noãn), giáo trình nhấn mạnh một đặc tính dược lý đặc biệt của progesteron: ở liều cao, progesteron ức chế cạnh tranh với aldosteron tại receptor mineralocorticoid ở ống thận làm tăng bài xuất Na+ (tác dụng lợi natri nhẹ).",
+      "Estradiol là estrogen tự nhiên không đối kháng receptor aldosteron để tăng thải Na+; ngược lại estrogen liều cao có xu hướng giữ muối nước nhẹ.",
+      "Testosteron gây giữ muối nước và có thể gây phù ở người bệnh tim mạch/thận hoặc khi dùng liều cao, trái ngược với tác dụng tăng thải Na+.",
+      "Ethinylestradiol là estrogen tổng hợp dùng đường uống, không có cơ chế đối kháng cạnh tranh aldosteron tại ống thận."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 7.2.2 Tác dụng sinh lý progestin"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Nhận biết",
+    "question": "Progestin tổng hợp dẫn xuất 19-nortestosteron có tác dụng mạnh gấp khoảng 9 lần progesteron tự nhiên:",
+    "options": [
+      "Hydroxyprogesteron",
+      "Norgestrel",
+      "Medroxyprogesteron",
+      "Retroprogesteron"
+    ],
+    "correct": 1,
+    "explanation": "Các progestin tổng hợp chia làm hai nhánh lớn: dẫn xuất tương tự progesteron (hydroxyprogesteron, medroxyprogesteron, megestrol, retroprogesteron) và dẫn xuất 19-nortestosteron (norgestrel, normegestrol, levonorgestrel). Trong đó norgestrel thuộc nhóm 19-nortestosteron, bền khi uống và có hoạt lực mạnh gấp khoảng 9 lần progesteron tự nhiên, thường dùng làm thuốc tránh thai.",
+    "distractorExplanations": [
+      "Hydroxyprogesteron thuộc phân nhóm dẫn xuất tương tự progesteron (dùng trị rối loạn kinh nguyệt, dọa sảy thai), không phải dẫn xuất 19-nortestosteron.",
+      "Các progestin tổng hợp chia làm hai nhánh lớn: dẫn xuất tương tự progesteron (hydroxyprogesteron, medroxyprogesteron, megestrol, retroprogesteron) và dẫn xuất 19-nortestosteron (norgestrel, normegestrol, levonorgestrel). Trong đó norgestrel thuộc nhóm 19-nortestosteron, bền khi uống và có hoạt lực mạnh gấp khoảng 9 lần progesteron tự nhiên, thường dùng làm thuốc tránh thai.",
+      "Medroxyprogesteron acetat là dẫn xuất tương tự progesteron, không thuộc phân nhóm 19-nortestosteron.",
+      "Retroprogesteron (Duphaston) thuộc phân nhóm dẫn xuất tương tự progesteron trong giáo trình, không phải dẫn xuất 19-nortestosteron."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 7.2.2 Chế phẩm tổng hợp"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Vận dụng",
+    "question": "Phụ nữ 43 tuổi tăng huyết áp mạn muốn dùng viên tránh thai phối hợp hằng ngày, xử trí đúng:",
+    "options": [
+      "Chuyển viên phối hợp 3 pha",
+      "Uống kèm thuốc lợi tiểu nhẹ",
+      "Chống chỉ định, đổi cách khác",
+      "Uống cách nhật để giảm liều"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình, viên tránh thai phối hợp (chứa cả estrogen và progestin) có chống chỉ định rõ ràng đối với bệnh nhân tăng huyết áp, đái tháo đường, rối loạn đông máu, viêm gan, ung thư vú/tử cung và phụ nữ trên 40 tuổi do nguy cơ cao viêm tắc tĩnh mạch và tai biến tim mạch. Bệnh nhân này hội tụ cả hai yếu tố (43 tuổi và tăng huyết áp) nên chống chỉ định, phải chuyển sang biện pháp tránh thai khác (như chỉ progestin hoặc không hormon).",
+    "distractorExplanations": [
+      "Viên phối hợp 3 pha tuy giảm bớt tổng lượng hormon nhưng vẫn chứa estrogen nên vẫn nằm trong diện chống chỉ định ở người tăng huyết áp trên 40 tuổi.",
+      "Phối hợp thêm lợi tiểu không loại bỏ được nguy cơ tăng đông máu và thuyên tắc huyết khối do estrogen gây ra ở bệnh nhân tăng huyết áp trên 40 tuổi.",
+      "Theo giáo trình, viên tránh thai phối hợp (chứa cả estrogen và progestin) có chống chỉ định rõ ràng đối với bệnh nhân tăng huyết áp, đái tháo đường, rối loạn đông máu, viêm gan, ung thư vú/tử cung và phụ nữ trên 40 tuổi do nguy cơ cao viêm tắc tĩnh mạch và tai biến tim mạch. Bệnh nhân này hội tụ cả hai yếu tố (43 tuổi và tăng huyết áp) nên chống chỉ định, phải chuyển sang biện pháp tránh thai khác (như chỉ progestin hoặc không hormon).",
+      "Uống cách nhật làm mất hoàn toàn hiệu quả ức chế phóng noãn dẫn đến mang thai ngoài ý muốn và vẫn không đảm bảo an toàn tim mạch."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 7.3.1 Chống chỉ định"
+  },
+  {
+    "chapter": "Hormon",
+    "level": "Vận dụng cao",
+    "question": "Phụ nữ mang thai chạm trực tiếp viên nén finasterid bị vỡ của chồng, nguy cơ lớn nhất:",
+    "options": [
+      "Quá kích buồng trứng cấp",
+      "Suy giáp bẩm sinh thai nhi",
+      "Ung thư nội mạc tử cung",
+      "Dị tật sinh dục thai nam"
+    ],
+    "correct": 3,
+    "explanation": "Finasterid ức chế enzym 5α-reductase ngăn chuyển testosteron thành dihydrotestosteron (DHT) – chất trung gian bắt buộc cho sự biệt hóa cơ quan sinh dục ngoài của bào thai nam. Thuốc có thể hấp thu qua da khi tiếp xúc trực tiếp với viên bị vỡ hoặc nghiền nát, gây nguy cơ quái thai (dị tật cơ quan sinh dục ngoài như lỗ tiểu đóng thấp ở thai nam). Vì vậy cấm tuyệt đối phụ nữ có thai hoặc có khả năng mang thai cầm nắm viên finasterid vỡ.",
+    "distractorExplanations": [
+      "Hội chứng quá kích buồng trứng (OHSS) là biến chứng đặc trưng của thuốc kích thích rụng trứng clomiphen, không phải do finasterid.",
+      "Suy giáp bẩm sinh thai nhi là nguy cơ khi mẹ dùng iod phóng xạ I-131 hoặc quá liều thuốc kháng giáp tổng hợp trong thai kỳ.",
+      "Tăng nguy cơ ung thư nội mạc tử cung là tác dụng phụ điển hình của tamoxifen do tính đồng vận thụ thể estrogen tại tử cung.",
+      "Finasterid ức chế enzym 5α-reductase ngăn chuyển testosteron thành dihydrotestosteron (DHT) – chất trung gian bắt buộc cho sự biệt hóa cơ quan sinh dục ngoài của bào thai nam. Thuốc có thể hấp thu qua da khi tiếp xúc trực tiếp với viên bị vỡ hoặc nghiền nát, gây nguy cơ quái thai (dị tật cơ quan sinh dục ngoài như lỗ tiểu đóng thấp ở thai nam). Vì vậy cấm tuyệt đối phụ nữ có thai hoặc có khả năng mang thai cầm nắm viên finasterid vỡ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hormon và thuốc điều chỉnh rối loạn nội tiết, mục 7.1.1 & Tóm tắt trọng tâm"
+  }
+]

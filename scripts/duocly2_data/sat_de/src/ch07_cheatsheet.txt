@@ -1,0 +1,62 @@
+id="dl2-body-dl2_ch7" style="display: ${dl2OpenAccordions['dl2_ch7'] ? 'block' : 'none'};">
+ 🎯 1. Thuốc Trị Giun (Nematodes):
+ - Nhóm Benzimidazol (Albendazol, Mebendazol, Thiabendazol):
+&bull; Cơ chế chung: Gắn chọn lọc vào β-tubulin của ký sinh trùng → ức chế quá trình trùng hợp vi ống (microtubules) → ngăn cản thu nhận và sử dụng glucose → giun cạn kiệt glycogen, bất động và chết.
+&bull; Albendazol: Phổ rộng nhất (giun đũa, giun kim, giun móc, giun tóc). Uống lúc đói để trị giun đường ruột; bắt buộc uống cùng bữa ăn giàu chất béo để tăng hấp thu gấp 4 &minus; 5 lần khi điều trị ấu trùng sán mô bào (ấu trùng sán lợn ở não Cysticercosis, nang sán chó Echinococcus).
+&bull; Mebendazol: Ít hấp thu qua ruột (< 10%), dùng liều duy nhất 500 mg tẩy giun định kỳ đường ruột cho cộng đồng.
+&bull; Thiabendazol: Độc tính cao hơn, dùng điều trị hội chứng ấu trùng giun di chuyển dưới da/nội tạng (Cutaneous larva migrans) và giun lươn.
+&bull; Chống chỉ định chung: Phụ nữ có thai (nhất là 3 tháng đầu &minus; nguy cơ gây quái thai), trẻ em dưới 1 &minus; 2 tuổi, người suy gan nặng.
+ - Pyrantel pamoat: Khử cực khớp nối thần kinh &minus; cơ của giun qua kích thích mạnh thụ thể nicotinic và ức chế enzym cholinesterase → gây liệt cứng cơ giun → tống giun ra ngoài theo nhu động ruột mà không kích thích giun di chuyển chui ống mật. Dùng trị giun đũa, giun kim, giun móc.
+ - Levamisol: Tác động như chất chủ vận hạch thần kinh gây liệt cứng cơ giun. Ngoài ra, thuốc còn có tác dụng điều hòa và kích thích miễn dịch (phục hồi chức năng lympho T). Độc tính: Nguy cơ mất bạch cầu hạt đặc ứng.
+ - Piperazin: Gắn vào thụ thể GABA tại cơ giun → mở kênh clo, ưu phân cực màng, phong bế dẫn truyền acetylcholin tại synap thần kinh &minus; cơ → gây liệt mềm giun. Giun bị tống ra ngoài khi vẫn còn sống (không bị phân rã, không phóng thích độc tố).
+ - Ivermectin: Gắn chọn lọc vào kênh Clo phụ thuộc Glutamat (GluCl) ở tế bào thần kinh và cơ của ký sinh trùng → tăng tính thấm ion Cl⁻ → ưu phân cực màng và gây liệt mềm giun. Thuốc số 1 điều trị Bệnh giun chỉ Onchocerca volvulus (gây mù sông), Bệnh ấu trùng giun lươn (Strongyloides stercoralis) đường ruột lan tỏa, và Bệnh cái ghẻ (Sarcoptes scabiei) kháng thuốc bôi.
+ - Diethylcarbamazin (DEC / Hetrazan): Dẫn xuất piperazin làm biến đổi bề mặt màng ấu trùng giun chỉ để hệ miễn dịch thực bào. Thuốc lựa chọn số 1 trị Bệnh giun chỉ bạch huyết (Wuchereria bancrofti, Brugia malayi &minus; gây phù chân voi). Lưu ý Phản ứng Mazzotti: Do xác ấu trùng giun chỉ chết hàng loạt phóng thích kháng nguyên ồ ạt → sốt cao, tụt huyết áp, nổi mày đay, sưng đau hạch bạch huyết.
+ 🐛 2. Thuốc Trị Sán (Cestodes & Trematodes):
+ - Praziquantel: Thuốc lựa chọn hàng đầu cho hầu hết các loại sán lá và sán dây.
+&bull; Cơ chế: Làm tăng đột ngột tính thấm màng tế bào sán với ion Ca²⁺ → Ca²⁺ tràn vào bào tương gây co cứng cơ toàn thân sán tức thì; đồng thời làm phồng rộp và phân rã lớp vỏ biểu bì bọc ngoài sán → bộc lộ kháng nguyên cho hệ thống miễn dịch vật chủ tiêu diệt.
+&bull; Chỉ định: Sán lá gan nhỏ (Clonorchis sinensis), sán lá phổi (Paragonimus), tất cả các loài sán máng (Schistosoma), sán dây bò, sán dây lợn, và ấu trùng sán lợn ở não (phối hợp Dexamethason chống phù não).
+ - Triclabendazol: Dẫn xuất benzimidazol đặc biệt, là thuốc đặc hiệu số 1 duy nhất điều trị Sán lá gan lớn (Fasciola hepatica, Fasciola gigantica) tại Việt Nam (Praziquantel kém nhạy cảm với sán lá gan lớn). Cơ chế ức chế trùng hợp vi ống của sán. Uống sau bữa ăn nhiều dầu mỡ.
+ - Niclosamid: Diệt sán dây tại chỗ trong lòng ống tiêu hóa (ức chế phosphoryl oxy hóa ở ty thể của sán). Thuốc diệt đầu và đốt sán dải lợn (Taenia solium) nhưng không diệt được trứng sán. Đốt rã phóng thích trứng; nếu nở thành ấu trùng xuyên thành ruột lên não sẽ gây bệnh ấu trùng sán lợn ở não (Cysticercosis) tử vong → BẮT BUỘC uống thuốc nhuận tràng muối (Magnesi sulfat) sau 2 giờ để tống nhanh đốt và trứng sán ra ngoài!
+ - Oxamniquin: Thuốc đặc hiệu thay thế điều trị sán máng Schistosoma mansoni bằng cách gắn vào DNA làm ngừng tổng hợp acid nucleic của sán.
+ 🦠 3. Thuốc Trị Amip (Entamoeba histolytica):
+ - Thuốc diệt amip ở mô (Metronidazol, Tinidazol, Secnidazol, Ornidazol):
+&bull; Cơ chế: Nhóm nitro (-NO₂) bị enzym ferredoxin của ký sinh trùng khử thành các gốc tự do nitro ngắn hạn phá hủy chuỗi xoắn kép DNA.
+&bull; Phổ tác dụng: Diệt thể hoạt động ăn hồng cầu (trophozoite) ở thành ruột, gan (áp xe gan amip), phổi, não; diệt trùng roi âm đạo Trichomonas vaginalis và vi khuẩn kỵ khí.
+&bull; Đặc tính từng thuốc:
+&minus; Metronidazol: Tác dụng nhanh, T1/2 = 8h. ADR: vị kim loại khó chịu, làm nước tiểu sẫm màu nâu đỏ, phản ứng giống Disulfiram khi dùng chung với rượu (ức chế aldehyde dehydrogenase → đỏ bừng mặt, nhức đầu, tụt huyết áp).
+&minus; Tinidazol, Secnidazol, Ornidazol: Dẫn xuất thế hệ mới, T1/2 kéo dài hơn (Secnidazol T1/2 = 12 &minus; 14h), dung nạp tốt hơn, có thể dùng liều duy nhất.
+ - Alkaloid Ipeca (Emetin & Dehydroemetin):
+&bull; Cơ chế: Ức chế tổng hợp protein amip bằng cách phong bế sự dịch mã chuỗi peptid trên ribosome. Tác dụng diệt amip thể mô cực mạnh.
+&bull; Độc tính tim mạch đặc thù: Rất độc trên cơ tim (gây viêm cơ tim hoại tử, tụt huyết áp, loạn nhịp tim nguy hiểm, biến đổi sóng T và đoạn ST trên ECG). Chỉ tiêm khi không dung nạp hoặc thất bại với Metronidazol; chống chỉ định tuyệt đối cho người có bệnh tim mạch, phụ nữ có thai và trẻ nhỏ.
+ - Chloroquin phosphat: Thuốc chống sốt rét nhưng có đặc tính tích lũy tập trung nồng độ tại nhu mô gan cao gấp 200 &minus; 500 lần nồng độ trong huyết tương → Thuốc lựa chọn tuyệt hảo để phối hợp điều trị Áp xe gan do amip (phối hợp với Metronidazol hoặc Emetin), không có tác dụng trên amip ở ruột.
+ - Thuốc diệt amip trong lòng ruột (Diloxanid furoat, Paromomycin, Iodoquinol):
+&bull; Diloxanid furoat: Thuốc số 1 diệt thể bào nang (cyst) amip trong lòng đại tràng. Hầu như không hấp thu vào máu, rất ít tác dụng phụ toàn thân. Bắt buộc dùng tiếp nối sau đợt Metronidazol để tiệt trừ mầm bệnh, ngừa tái phát và quét sạch người lành mang kén.
+&bull; Paromomycin: Kháng sinh Aminoglycosid uống không hấp thu qua ruột, diệt kén amip tại chỗ, là thuốc an toàn hàng đầu điều trị amip ruột cho phụ nữ mang thai.
+&bull; Iodoquinol (Diiodohydroxyquin): Dẫn xuất halogen của hydroxyquinolin diệt kén amip; lưu ý không dùng kéo dài vì nguy cơ tổn thương dây thần kinh thị giác.
+ 🔥 3. Những Điểm Chú Ý Đặc Biệt & Độc Nhất Vô Nhị (Chỉ Có Ở Thuốc Trị Giun Sán & Amip - Trọng Tâm Đề Thi):
+ - 
+ 1. Nghịch lý hấp thu chất béo: Trị giun đường ruột đói vs Trị sán mô no:
+&bull; Trị giun đường ruột (giun đũa, giun móc, giun tóc): Uống Albendazole lúc bụng đói để thuốc ít hấp thu qua niêm mạc ruột, tập trung nồng độ tối đa tại lòng ống tiêu hóa để diệt giun tại chỗ.
+&bull; Trị ấu trùng sán mô bào (Nang sán chó Echinococcus, Ấu trùng sán lợn ở não): Bắt buộc uống cùng bữa ăn giàu chất béo để tăng độ tan và tăng hấp thu vào máu gấp 4 - 5 lần thì thuốc mới ngấm tới các mô bào sâu!
+ - 
+ 2. Phản ứng kiểu Disulfiram (Antabuse Effect) của Metronidazol khi uống rượu:
+&bull; Metronidazol ức chế enzym Aldehyd dehydrogenase tại gan khiến acetaldehyd ứ đọng dữ dội khi uống rượu → gây đỏ bừng mặt, nhịp tim nhanh, nôn mửa dữ dội, tụt huyết áp. Cấm uống rượu trong suốt đợt dùng và sau khi ngừng thuốc ít nhất 48 - 72 giờ!
+ - 
+ 3. Cơ chế mở kênh Calci gây co cứng cơ sán lập tức của Praziquantel:
+&bull; Praziquantel làm tăng vọt tính thấm của màng tế bào sán đối với ion Ca²⁺ → ion Ca²⁺ tràn vào bào tương gây co cứng cơ toàn thân sán tức thì, làm tổn thương và phân rã lớp vỏ ngoài, bộc lộ kháng nguyên cho hệ miễn dịch của vật chủ tấn công tiêu diệt.
+ - 
+ 4. Nguyên tắc bắt buộc: Điều trị amip thể mô phải phối hợp thuốc diệt amip lòng ruột:
+&bull; Metronidazol chỉ diệt thể amip hoạt động ăn hồng cầu ở mô (thành ruột, áp xe gan), hoàn toàn không diệt được thể bào nang amip trong lòng ruột → Sau đợt Metronidazol bắt buộc phải dùng tiếp thuốc diệt amip lòng ruột (như Diloxanid furoat) để tiệt trừ hoàn toàn mầm bệnh, tránh tái phát và ngừa người lành mang trùng.
+ - 
+ 5. Bẫy thoát ấu trùng sán dải lợn của Niclosamid:
+&bull; Niclosamid giết chết đốt sán dây dải lợn (Taenia solium) nhưng không giết được trứng sán. Đốt sán bị phân rã giải phóng hàng triệu trứng sán trong lòng ruột; nếu trứng nở thành ấu trùng xuyên qua thành ruột vào máu lên não sẽ gây bệnh ấu trùng sán lợn ở não (Cysticercosis) cực kỳ nguy hiểm → Bắt buộc phải uống thuốc nhuận tràng muối (Magnesi sulfat) sau khi uống Niclosamid 2 giờ để tống sạch xác sán và trứng ra ngoài!
+ 🛑 Bẫy thi trắc nghiệm Bài 7:
+ &bull; Bẫy phối hợp điều trị lỵ amip: Metronidazol chỉ diệt amip ở mô chứ không diệt được thể kén trong lòng ruột! Do đó sau khi hết triệu chứng lỵ cấp bằng Metronidazol, bắt buộc phải uống thêm thuốc diệt kén (Diloxanid hoặc Paromomycin).
+ ${dl2LearnedLessons['dl2_ch7'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 7: Thuốc Chống Giun Sán & Amip
+ ${dl2LearnedLessons['dl2_ch8'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch8'] ? 'Đã học' : 'Chưa học'}
+ ⚡ 1 Tiết • 2 Câu
+ Bài 8: Thuốc Điều Trị Rối Loạn Hô Hấp (Giảm Ho, Tiêu Nhầy, Hen & COPD)
+ ▼
+ <div class="chapter-accordion-body"

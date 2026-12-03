@@ -1,0 +1,582 @@
+[
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Thông hiểu",
+    "question": "Tại ống lượn gần, khoảng 80% ion nào được tái hấp thu nhờ xúc tác của enzym carbonic anhydrase?",
+    "options": [
+      "HCO3-",
+      "Na+",
+      "Cl-",
+      "K+"
+    ],
+    "correct": 0,
+    "explanation": "Tại tế bào biểu mô ống lượn gần, enzym carbonic anhydrase (CA) xúc tác phản ứng H2O + CO2 ⇌ H2CO3 ⇌ H+ + HCO3-, giúp tạo và tái hấp thu khoảng 80% lượng HCO3- lọc qua cầu thận trở lại máu cùng với Na+. Do đó, khi ức chế CA bằng acetazolamid, HCO3- không được tái hấp thu và thải mạnh ra nước tiểu, gây nhiễm acid chuyển hóa. Mẹo nhớ: ống lượn gần tái hấp thu 65% Na+ và 80% HCO3-.",
+    "distractorExplanations": [
+      "Tại tế bào biểu mô ống lượn gần, enzym carbonic anhydrase (CA) xúc tác phản ứng H2O + CO2 ⇌ H2CO3 ⇌ H+ + HCO3-, giúp tạo và tái hấp thu khoảng 80% lượng HCO3- lọc qua cầu thận trở lại máu cùng với Na+. Do đó, khi ức chế CA bằng acetazolamid, HCO3- không được tái hấp thu và thải mạnh ra nước tiểu, gây nhiễm acid chuyển hóa. Mẹo nhớ: ống lượn gần tái hấp thu 65% Na+ và 80% HCO3-.",
+      "Na+ được tái hấp thu khoảng 65% (không phải 80%) tại ống lượn gần qua cả cơ chế trao đổi ngược chiều với H+ và đồng vận chuyển với HCO3-, chất hữu cơ, anion.",
+      "Cl- được tái hấp thu một phần cùng Na+ ở ống lượn gần và mạnh tại nhánh lên quai Henle (Na+/K+/2Cl-) cùng ống lượn xa, không đạt tỷ lệ 80% phụ thuộc CA.",
+      "K+ chủ yếu được bài xuất chủ động vào lòng ống thận tại ống lượn xa dưới ảnh hưởng của aldosteron và thăng bằng acid – base, không phải 80% tái hấp thu nhờ CA."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Đại cương (Chức năng sinh lý thận)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Thông hiểu",
+    "question": "Khi cơ thể nhiễm acid, sự vận chuyển ion tại ống lượn xa thay đổi theo hướng:",
+    "options": [
+      "Giảm thải H+, tăng thải K+",
+      "Tăng thải H+, giảm thải K+",
+      "Tăng thải cả H+ và K+",
+      "Giảm tái hấp thu Na+ và H+"
+    ],
+    "correct": 1,
+    "explanation": "Tại ống lượn xa, ion H+ và K+ cạnh tranh nhau trong quá trình bài xuất vào lòng ống thận để trao đổi với Na+ tái hấp thu. Khi cơ thể bị nhiễm acid, thận bù trừ bằng cách tăng bài xuất H+ ra nước tiểu và tăng tái hấp thu Na+; do sự tranh chấp bài xuất, lượng K+ bài xuất sẽ giảm đi, dễ dẫn tới giữ K+ máu. Mẹo nhớ: nhiễm acid → giữ K+; nhiễm base → mất K+.",
+    "distractorExplanations": [
+      "Giảm thải H+ và tăng thải K+ xảy ra khi cơ thể bị nhiễm base (hoặc khi dùng thuốc phong tỏa CA làm thiếu H+), ngược lại hoàn toàn với trạng thái nhiễm acid.",
+      "Tại ống lượn xa, ion H+ và K+ cạnh tranh nhau trong quá trình bài xuất vào lòng ống thận để trao đổi với Na+ tái hấp thu. Khi cơ thể bị nhiễm acid, thận bù trừ bằng cách tăng bài xuất H+ ra nước tiểu và tăng tái hấp thu Na+; do sự tranh chấp bài xuất, lượng K+ bài xuất sẽ giảm đi, dễ dẫn tới giữ K+ máu. Mẹo nhớ: nhiễm acid → giữ K+; nhiễm base → mất K+.",
+      "Vì H+ và K+ bài xuất theo cơ chế cạnh tranh với nhau tại ống lượn xa nên hai ion này thường biến đổi ngược chiều nhau, không cùng tăng thải trong nhiễm acid.",
+      "Trong nhiễm acid, tăng bài xuất H+ vào lòng ống thận sẽ kéo theo tăng tái hấp thu Na+ qua cơ chế trao đổi Na+/H+, không phải giảm tái hấp thu Na+."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Đại cương (Vận chuyển Na+ và K+)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Nhận biết",
+    "question": "Thuốc nào sau đây thuộc nhóm lợi tiểu phong tỏa carbonic anhydrase?",
+    "options": [
+      "Indapamid",
+      "Bumetanid",
+      "Methazolamid",
+      "Chlorthalidon"
+    ],
+    "correct": 2,
+    "explanation": "Nhóm thuốc lợi tiểu phong tỏa enzym carbonic anhydrase (CA) theo giáo trình gồm 3 đại diện: acetazolamid, diclophenamid và methazolamid. Các thuốc này ức chế CA tại tế bào ống lượn gần làm giảm giải phóng H+, giảm tái hấp thu Na+ và HCO3-, đồng thời giảm tiết thủy dịch ở mắt nên chủ yếu dùng điều trị tăng nhãn áp hơn là lợi tiểu đơn thuần.",
+    "distractorExplanations": [
+      "Indapamid là thuốc lợi tiểu thuộc nhóm thiazid (hoặc giống thiazid), tác dụng tại đoạn pha loãng ống lượn xa và có thêm tác dụng giãn mạch hạ áp.",
+      "Bumetanid là thuốc lợi tiểu quai tác dụng mạnh tại nhánh lên quai Henle (ức chế đồng vận chuyển Na+/K+/2Cl-), cùng nhóm với furosemid và acid ethacrynic.",
+      "Nhóm thuốc lợi tiểu phong tỏa enzym carbonic anhydrase (CA) theo giáo trình gồm 3 đại diện: acetazolamid, diclophenamid và methazolamid. Các thuốc này ức chế CA tại tế bào ống lượn gần làm giảm giải phóng H+, giảm tái hấp thu Na+ và HCO3-, đồng thời giảm tiết thủy dịch ở mắt nên chủ yếu dùng điều trị tăng nhãn áp hơn là lợi tiểu đơn thuần.",
+      "Chlorthalidon là thuốc lợi tiểu nhóm thiazid có thời gian tác dụng kéo dài nhất (48–72 giờ), tác dụng ở đoạn đầu ống lượn xa chứ không thuộc nhóm ức chế CA."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Thuốc phong tỏa carbonic anhydrase"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Vận dụng",
+    "question": "BN tăng nhãn áp kèm bệnh phổi mạn suy hô hấp và tăng CO2 máu, CHỐNG CHỈ ĐỊNH:",
+    "options": [
+      "Mannitol",
+      "Furosemid",
+      "Hydrochlorothiazid",
+      "Acetazolamid"
+    ],
+    "correct": 3,
+    "explanation": "Acetazolamid ức chế carbonic anhydrase làm tăng thải trừ HCO3- qua nước tiểu, làm giảm dự trữ base và gây nhiễm acid chuyển hóa. Ở bệnh nhân tim phổi mạn hoặc bệnh phổi mạn có suy hô hấp và tăng CO2 máu (toan hô hấp), acetazolamid sẽ làm nặng trầm trọng tình trạng toan máu và suy hô hấp nên bị chống chỉ định tuyệt đối dù thuốc có tác dụng hạ nhãn áp.",
+    "distractorExplanations": [
+      "Mannitol truyền tĩnh mạch làm giảm áp lực thẩm thấu dịch mắt nên dùng được trong tăng nhãn áp cấp; thuốc chống chỉ định trong suy tim và mất nước nội bào, không chống chỉ định riêng vì tăng CO2 máu.",
+      "Furosemid là thuốc lợi tiểu quai gây nhiễm base chuyển hóa nhẹ (không gây toan máu) và không phải thuốc điều trị tăng nhãn áp, không bị chống chỉ định vì suy hô hấp tăng CO2.",
+      "Hydrochlorothiazid không tăng thải HCO3- nên không gây nhiễm acid máu; thuốc không nằm trong nhóm chống chỉ định do bệnh phổi mạn có tăng CO2 máu.",
+      "Acetazolamid ức chế carbonic anhydrase làm tăng thải trừ HCO3- qua nước tiểu, làm giảm dự trữ base và gây nhiễm acid chuyển hóa. Ở bệnh nhân tim phổi mạn hoặc bệnh phổi mạn có suy hô hấp và tăng CO2 máu (toan hô hấp), acetazolamid sẽ làm nặng trầm trọng tình trạng toan máu và suy hô hấp nên bị chống chỉ định tuyệt đối dù thuốc có tác dụng hạ nhãn áp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Thuốc phong tỏa carbonic anhydrase (Chống chỉ định)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Vận dụng cao",
+    "question": "BN xơ gan dùng acetazolamid dễ bị biến chứng não – gan chủ yếu do:",
+    "options": [
+      "Thiếu H+ ống thận, hạn chế tạo NH4+ từ NH3",
+      "Gây kiềm chuyển hóa, tăng khuếch tán NH3",
+      "Ức chế trực tiếp chu trình ure tại gan",
+      "Tăng tái hấp thu NH4+ mạnh ở quai Henle"
+    ],
+    "correct": 0,
+    "explanation": "Khi enzym carbonic anhydrase bị phong tỏa, tế bào ống thận giảm giải phóng H+ vào lòng ống nên hạn chế phản ứng gắn H+ để chuyển NH3 thành ion NH4+ thải ra nước tiểu. Hệ quả là NH3 tự do không bị bẫy ion trong nước tiểu mà khuếch tán ngược vào máu; ở người xơ gan suy giảm khử độc NH3, lượng NH3 tăng cao thấm qua hàng rào máu não gây biến chứng não – gan. Vì vậy acetazolamid chống chỉ định ở người xơ gan, suy gan.",
+    "distractorExplanations": [
+      "Khi enzym carbonic anhydrase bị phong tỏa, tế bào ống thận giảm giải phóng H+ vào lòng ống nên hạn chế phản ứng gắn H+ để chuyển NH3 thành ion NH4+ thải ra nước tiểu. Hệ quả là NH3 tự do không bị bẫy ion trong nước tiểu mà khuếch tán ngược vào máu; ở người xơ gan suy giảm khử độc NH3, lượng NH3 tăng cao thấm qua hàng rào máu não gây biến chứng não – gan. Vì vậy acetazolamid chống chỉ định ở người xơ gan, suy gan.",
+      "Acetazolamid gây nhiễm acid chuyển hóa trong máu (chỉ nước tiểu bị kiềm hóa do mất HCO3-), không gây nhiễm kiềm chuyển hóa như lợi tiểu quai hay thiazid.",
+      "Acetazolamid tác động chọn lọc lên enzym carbonic anhydrase ở thận, mắt và thần kinh trung ương, không ức chế trực tiếp các enzym của chu trình tổng hợp ure tại gan.",
+      "Ion NH4+ phân cực kém thấm qua màng tế bào và cơ chế tích lũy NH3 của acetazolamid xảy ra do thiếu H+ ống thận làm giảm tạo NH4+, không phải do tăng tái hấp thu NH4+ ở quai Henle."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Thuốc phong tỏa carbonic anhydrase (Cơ chế & ADR)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Thông hiểu",
+    "question": "Các tác dụng hoặc chỉ định sau đều đúng với acetazolamid, TRỪ:",
+    "options": [
+      "Giảm tiết thủy dịch và dịch não tủy",
+      "Giảm Ca2+ niệu, ngừa sỏi thận",
+      "Điều trị nhiễm base chuyển hóa mạn",
+      "Hỗ trợ điều trị bệnh động kinh"
+    ],
+    "correct": 1,
+    "explanation": "Trái ngược với nhóm thiazid, acetazolamid làm tăng phosphat niệu và tăng Ca2+ niệu trên nền nước tiểu kiềm hóa (nhiều HCO3-), từ đó dễ kết tủa tạo sỏi thận chứ không ngừa sỏi thận. Ngoài chỉ định tăng nhãn áp nhờ giảm tiết thủy dịch, acetazolamid còn giảm tạo dịch não tủy, được dùng hỗ trợ điều trị động kinh và điều trị nhiễm base chuyển hóa mạn nhờ làm giảm dự trữ base.",
+    "distractorExplanations": [
+      "Đúng với acetazolamid: enzym CA có mặt tại thần kinh trung ương và mắt nên khi bị phong tỏa sẽ làm giảm sản xuất dịch não tủy và giảm tiết thủy dịch.",
+      "Trái ngược với nhóm thiazid, acetazolamid làm tăng phosphat niệu và tăng Ca2+ niệu trên nền nước tiểu kiềm hóa (nhiều HCO3-), từ đó dễ kết tủa tạo sỏi thận chứ không ngừa sỏi thận. Ngoài chỉ định tăng nhãn áp nhờ giảm tiết thủy dịch, acetazolamid còn giảm tạo dịch não tủy, được dùng hỗ trợ điều trị động kinh và điều trị nhiễm base chuyển hóa mạn nhờ làm giảm dự trữ base.",
+      "Đúng với acetazolamid: thuốc làm tăng thải HCO3-, giảm dự trữ base và tác dụng mạnh hơn khi có nhiễm base chuyển hóa nên được chỉ định trị nhiễm base chuyển hóa mạn.",
+      "Đúng với acetazolamid: tác dụng ức chế CA tại thần kinh trung ương làm giảm tính hưng phấn neuron và giảm tạo dịch não tủy nên thuốc được chỉ định hỗ trợ điều trị động kinh."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Thuốc phong tỏa carbonic anhydrase (Chỉ định & ADR)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Nhận biết",
+    "question": "Thuốc lợi tiểu quai có sinh khả dụng đường uống khoảng 100%, liều uống 0,5–2 mg/ngày:",
+    "options": [
+      "Furosemid",
+      "Acid ethacrynic",
+      "Bumetanid",
+      "Torsemid"
+    ],
+    "correct": 2,
+    "explanation": "Trong nhóm thuốc lợi tiểu quai, bumetanid hấp thu rất tốt qua đường tiêu hóa với sinh khả dụng đường uống xấp xỉ 100% (so với furosemid chỉ khoảng 60%) và có hoạt lực tính theo trọng lượng rất mạnh nên liều uống chỉ 0,5–2 mg/ngày. Thuốc đạt nồng độ đỉnh sau uống 75–90 phút, tác dụng kéo dài 4–5 giờ và chống chỉ định trong 3 tháng đầu thai kỳ.",
+    "distractorExplanations": [
+      "Furosemid có sinh khả dụng đường uống khoảng 60% (thấp hơn bumetanid) và liều uống thông thường từ 20–80 mg/ngày, cao hơn khoảng 40 lần theo khối lượng.",
+      "Acid ethacrynic có liều uống thông thường 50–200 mg/ngày, chống chỉ định ở cả thai kỳ và cho con bú, không phải thuốc có liều 0,5–2 mg/ngày.",
+      "Trong nhóm thuốc lợi tiểu quai, bumetanid hấp thu rất tốt qua đường tiêu hóa với sinh khả dụng đường uống xấp xỉ 100% (so với furosemid chỉ khoảng 60%) và có hoạt lực tính theo trọng lượng rất mạnh nên liều uống chỉ 0,5–2 mg/ngày. Thuốc đạt nồng độ đỉnh sau uống 75–90 phút, tác dụng kéo dài 4–5 giờ và chống chỉ định trong 3 tháng đầu thai kỳ.",
+      "Torsemid là thuốc lợi tiểu quai có sinh khả dụng đường uống khoảng 80% và liều dùng thường 5–20 mg/ngày, không khớp với sinh khả dụng ~100% và liều 0,5–2 mg/ngày của bumetanid."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Thuốc lợi tiểu quai (Dược động học & Liều dùng)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Thông hiểu",
+    "question": "Các nhận định về nhóm thuốc lợi tiểu quai sau đây đều đúng, TRỪ:",
+    "options": [
+      "Furosemid tiêm tĩnh mạch tác dụng sau 3–5 phút",
+      "Các thuốc đều gắn 90–98% vào protein huyết tương",
+      "Thuốc tăng thải Ca2+, Mg2+ ngược với thiazid",
+      "Acid ethacrynic ưu tiên tiêm bắp hơn tĩnh mạch"
+    ],
+    "correct": 3,
+    "explanation": "Acid ethacrynic (dạng bột pha tiêm natri ethacrynat) tuyệt đối KHÔNG được tiêm bắp hay tiêm dưới da vì gây kích ứng mô rất mạnh và đau nhức, chỉ được dùng đường tiêm tĩnh mạch. Ngược lại, furosemid và bumetanid có thể tiêm bắp hoặc tiêm tĩnh mạch; furosemid tiêm tĩnh mạch khởi phát rất nhanh sau 3–5 phút nên là lựa chọn cấp cứu hàng đầu trong phù phổi cấp.",
+    "distractorExplanations": [
+      "Nhận định đúng: furosemid xuất hiện tác dụng sau 3–5 phút khi tiêm tĩnh mạch và 10–20 phút sau uống, kéo dài 4–6 giờ.",
+      "Nhận định đúng: cả furosemid, bumetanid và acid ethacrynic đều gắn rất mạnh vào protein huyết tương ở mức 90–98%, cần bài tiết chủ động qua ống lượn gần để tới vị trí tác dụng.",
+      "Nhận định đúng: lợi tiểu quai làm tăng đào thải Ca2+ và Mg2+ dẫn tới hạ Ca2+ và Mg2+ máu, trái ngược với thiazid làm giảm thải Ca2+ niệu.",
+      "Acid ethacrynic (dạng bột pha tiêm natri ethacrynat) tuyệt đối KHÔNG được tiêm bắp hay tiêm dưới da vì gây kích ứng mô rất mạnh và đau nhức, chỉ được dùng đường tiêm tĩnh mạch. Ngược lại, furosemid và bumetanid có thể tiêm bắp hoặc tiêm tĩnh mạch; furosemid tiêm tĩnh mạch khởi phát rất nhanh sau 3–5 phút nên là lựa chọn cấp cứu hàng đầu trong phù phổi cấp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Thuốc lợi tiểu quai (Dược động học & Chế phẩm)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Vận dụng",
+    "question": "BN động kinh đang uống phenytoin, phối hợp furosemid sẽ gây tương tác nào?",
+    "options": [
+      "Giảm tác dụng lợi tiểu của furosemid",
+      "Tăng độc tính trên dây thần kinh số VIII",
+      "Gây cơn hạ huyết áp thế đứng đột ngột",
+      "Tăng mạnh nồng độ K+ trong huyết tương"
+    ],
+    "correct": 0,
+    "explanation": "Phenytoin làm giảm hấp thu furosemid qua đường tiêu hóa và làm giảm đáp ứng của ống thận đối với thuốc, từ đó làm giảm rõ rệt tác dụng lợi tiểu của furosemid. Trên lâm sàng, khi bắt buộc phối hợp hai thuốc này cần theo dõi sát lượng nước tiểu và cân nhắc điều chỉnh liều furosemid cho phù hợp.",
+    "distractorExplanations": [
+      "Phenytoin làm giảm hấp thu furosemid qua đường tiêu hóa và làm giảm đáp ứng của ống thận đối với thuốc, từ đó làm giảm rõ rệt tác dụng lợi tiểu của furosemid. Trên lâm sàng, khi bắt buộc phối hợp hai thuốc này cần theo dõi sát lượng nước tiểu và cân nhắc điều chỉnh liều furosemid cho phù hợp.",
+      "Tăng độc tính trên dây thần kinh số VIII (ù tai, điếc) xảy ra khi phối hợp lợi tiểu quai với kháng sinh nhóm aminoglycosid, không phải với phenytoin.",
+      "Cơn hạ huyết áp đột ngột xảy ra điển hình khi phối hợp thuốc lợi tiểu quai với thuốc ức chế men chuyển (ACEI), đặc biệt ở liều đầu.",
+      "Furosemid là thuốc lợi tiểu làm giảm K+ máu; nguy cơ tăng K+ máu nặng xảy ra khi phối hợp thuốc lợi tiểu giữ K+ với ACEI hoặc với nhau."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Thuốc lợi tiểu quai (Tương tác thuốc)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Vận dụng cao",
+    "question": "BN phù phổi cấp đang dùng furosemid, phối hợp thuốc nào dễ gây loạn nhịp xoắn đỉnh?",
+    "options": [
+      "Phenytoin",
+      "Quinidin",
+      "Allopurinol",
+      "Probenecid"
+    ],
+    "correct": 1,
+    "explanation": "Furosemid thải mạnh K+ và Mg2+ gây hạ K+ máu – yếu tố làm kéo dài thời gian tái cực cơ tim (khoảng QT). Khi phối hợp với các thuốc gây xoắn đỉnh như quinidin, amiodaron, disopyramid, astemizol, terfenadin hoặc erythromycin tiêm tĩnh mạch, nguy cơ khởi phát loạn nhịp thất xoắn đỉnh đe dọa tính mạng tăng lên rất cao. Cần theo dõi điện giải và điện tâm đồ chặt chẽ khi phối hợp.",
+    "distractorExplanations": [
+      "Phenytoin là thuốc chống động kinh (và chống loạn nhịp nhóm IB làm ngắn khoảng QT); tương tác của phenytoin với furosemid là làm giảm tác dụng lợi tiểu, không gây xoắn đỉnh.",
+      "Furosemid thải mạnh K+ và Mg2+ gây hạ K+ máu – yếu tố làm kéo dài thời gian tái cực cơ tim (khoảng QT). Khi phối hợp với các thuốc gây xoắn đỉnh như quinidin, amiodaron, disopyramid, astemizol, terfenadin hoặc erythromycin tiêm tĩnh mạch, nguy cơ khởi phát loạn nhịp thất xoắn đỉnh đe dọa tính mạng tăng lên rất cao. Cần theo dõi điện giải và điện tâm đồ chặt chẽ khi phối hợp.",
+      "Allopurinol là thuốc giảm tổng hợp acid uric, thường được phối hợp để khắc phục tác dụng phụ tăng acid uric máu của thuốc lợi tiểu dài ngày, không gây xoắn đỉnh.",
+      "Probenecid là thuốc tăng thải trừ acid uric qua thận, không thuộc nhóm thuốc kéo dài khoảng QT hay gây xoắn đỉnh khi dùng cùng furosemid."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Thuốc lợi tiểu quai (Tương tác thuốc)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Vận dụng",
+    "question": "Các tương tác bất lợi của thuốc lợi tiểu quai sau đây đều đúng, TRỪ:",
+    "options": [
+      "Phối hợp ACEI gây cơn hạ huyết áp đột ngột",
+      "Dùng cùng digitalis tăng độc tính trợ tim",
+      "Antacid làm tăng hấp thu bumetanid đường uống",
+      "Phối hợp aminoglycosid tăng độc thính giác"
+    ],
+    "correct": 2,
+    "explanation": "Các thuốc kháng acid (antacid) làm GIẢM hấp thu bumetanid qua đường uống chứ không làm tăng hấp thu, do đó cần uống cách xa nhau để bảo toàn hiệu lực lợi tiểu. Các tương tác còn lại đều là tương tác kinh điển của lợi tiểu quai: phối hợp ACEI gây tụt huyết áp liều đầu, hạ K+ máu làm tăng độc tính digitalis, và phối hợp aminoglycosid tăng nguy cơ điếc không hồi phục.",
+    "distractorExplanations": [
+      "Tương tác đúng: lợi tiểu quai làm giảm thể tích tuần hoàn và hoạt hóa hệ renin – angiotensin nên khi phối hợp thuốc ức chế men chuyển (ACEI) dễ gây cơn hạ huyết áp đột ngột.",
+      "Tương tác đúng: lợi tiểu quai gây hạ K+ và hạ Mg2+ máu, làm tăng ái lực gắn và tăng độc tính gây loạn nhịp của các glycosid tim loại digitalis.",
+      "Các thuốc kháng acid (antacid) làm GIẢM hấp thu bumetanid qua đường uống chứ không làm tăng hấp thu, do đó cần uống cách xa nhau để bảo toàn hiệu lực lợi tiểu. Các tương tác còn lại đều là tương tác kinh điển của lợi tiểu quai: phối hợp ACEI gây tụt huyết áp liều đầu, hạ K+ máu làm tăng độc tính digitalis, và phối hợp aminoglycosid tăng nguy cơ điếc không hồi phục.",
+      "Tương tác đúng: phối hợp lợi tiểu quai với kháng sinh nhóm aminoglycosid làm hiệp đồng độc tính trên dây thần kinh số VIII, có thể dẫn đến điếc vĩnh viễn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Thuốc lợi tiểu quai (Tương tác thuốc)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Vận dụng",
+    "question": "BN ung thư di căn xương tăng Ca2+ máu cấp kèm suy thận, thuốc lợi tiểu ưu tiên:",
+    "options": [
+      "Hydrochlorothiazid",
+      "Spironolacton",
+      "Acetazolamid",
+      "Furosemid"
+    ],
+    "correct": 3,
+    "explanation": "Furosemid ức chế kênh Na+/K+/2Cl- ở nhánh lên quai Henle làm mất điện thế dương lòng ống nên tăng đào thải Ca2+ qua nước tiểu, giúp hạ nhanh nồng độ Ca2+ máu. Đồng thời, furosemid gây giãn mạch thận, tăng lưu lượng máu qua thận và vẫn giữ được hiệu lực tốt ngay cả khi bệnh nhân suy thận urê huyết cao, nên là lựa chọn ưu tiên hàng đầu trong tình huống này.",
+    "distractorExplanations": [
+      "Hydrochlorothiazid làm giảm thải Ca2+ niệu dẫn tới tăng Ca2+ máu (làm nặng thêm tình trạng bệnh) và mất hiệu lực lợi tiểu khi suy thận nặng (eGFR < 30 mL/phút).",
+      "Spironolacton lợi tiểu rất yếu, không dùng cấp cứu hạ Ca2+ máu và bị chống chỉ định trong suy thận vì nguy cơ tăng K+ máu nguy hiểm.",
+      "Acetazolamid lợi tiểu yếu, gây nhiễm acid chuyển hóa và không được chỉ định điều trị cấp cứu tăng Ca2+ máu hay suy thận nặng.",
+      "Furosemid ức chế kênh Na+/K+/2Cl- ở nhánh lên quai Henle làm mất điện thế dương lòng ống nên tăng đào thải Ca2+ qua nước tiểu, giúp hạ nhanh nồng độ Ca2+ máu. Đồng thời, furosemid gây giãn mạch thận, tăng lưu lượng máu qua thận và vẫn giữ được hiệu lực tốt ngay cả khi bệnh nhân suy thận urê huyết cao, nên là lựa chọn ưu tiên hàng đầu trong tình huống này."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Thuốc lợi tiểu quai (Chỉ định)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Nhận biết",
+    "question": "Thuốc lợi tiểu nhóm thiazid có thời gian tác dụng kéo dài nhất (48–72 giờ):",
+    "options": [
+      "Chlorthalidon",
+      "Hydrochlorothiazid",
+      "Chlorothiazid",
+      "Indapamid"
+    ],
+    "correct": 0,
+    "explanation": "Các thuốc lợi tiểu nhóm thiazid đều hấp thu tốt qua đường uống, khởi phát tác dụng sau khoảng 1 giờ và kéo dài hơn thuốc lợi tiểu quai. Trong nhóm này, hydrochlorothiazid và chlorothiazid tác dụng kéo dài 6–12 giờ, còn chlorthalidon (Hygroton) có thời gian tác dụng dài nhất từ 48–72 giờ nên rất thuận tiện kiểm soát huyết áp ổn định với liều dùng 1 lần/ngày.",
+    "distractorExplanations": [
+      "Các thuốc lợi tiểu nhóm thiazid đều hấp thu tốt qua đường uống, khởi phát tác dụng sau khoảng 1 giờ và kéo dài hơn thuốc lợi tiểu quai. Trong nhóm này, hydrochlorothiazid và chlorothiazid tác dụng kéo dài 6–12 giờ, còn chlorthalidon (Hygroton) có thời gian tác dụng dài nhất từ 48–72 giờ nên rất thuận tiện kiểm soát huyết áp ổn định với liều dùng 1 lần/ngày.",
+      "Hydrochlorothiazid (Hypothiazid) có thời gian tác dụng ngắn hơn nhiều, chỉ kéo dài khoảng 6–12 giờ nên thường phải uống chia 2 lần/ngày khi dùng liều cao.",
+      "Chlorothiazid (Diurilix) cũng chỉ có thời gian tác dụng kéo dài khoảng 6–12 giờ, ngắn hơn rất nhiều so với 48–72 giờ của chlorthalidon.",
+      "Indapamid (Fludex) là thuốc lợi tiểu giống thiazid có tác dụng kéo dài khoảng 24 giờ, không đạt mức dài nhất 48–72 giờ như chlorthalidon."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Thuốc lợi tiểu nhóm thiazid (Dược động học)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Thông hiểu",
+    "question": "Các đặc điểm của thuốc lợi tiểu nhóm thiazid sau đây đều đúng, TRỪ:",
+    "options": [
+      "Tác dụng được cả ở môi trường acid và base",
+      "Tăng thải HCO3- gây nhiễm acid chuyển hóa",
+      "Tăng thải lượng Na+ và Cl- tương đương nhau",
+      "Dùng lâu làm giảm Ca2+ niệu, hạ Mg2+ máu"
+    ],
+    "correct": 1,
+    "explanation": "Ở liều điều trị, thiazid không làm tăng thải trừ HCO3- nên không gây nhiễm acid máu; ngược lại, dùng lâu dài gây mất K+, Cl- và H+ dẫn đến nhiễm base chuyển hóa. Điểm mạnh của thiazid là tác dụng được cả trong môi trường acid lẫn base, tăng thải Na+ và Cl- tương đương nhau (thuốc thải trừ muối), giảm Ca2+ niệu nhưng tăng thải Mg2+ gây hạ Mg2+ máu.",
+    "distractorExplanations": [
+      "Đặc điểm đúng: khác với acetazolamid giảm tác dụng khi nhiễm acid, thiazid vẫn giữ được hiệu lực lợi tiểu trung bình (thải 5–10% Na+) ở cả môi trường acid và base.",
+      "Ở liều điều trị, thiazid không làm tăng thải trừ HCO3- nên không gây nhiễm acid máu; ngược lại, dùng lâu dài gây mất K+, Cl- và H+ dẫn đến nhiễm base chuyển hóa. Điểm mạnh của thiazid là tác dụng được cả trong môi trường acid lẫn base, tăng thải Na+ và Cl- tương đương nhau (thuốc thải trừ muối), giảm Ca2+ niệu nhưng tăng thải Mg2+ gây hạ Mg2+ máu.",
+      "Đặc điểm đúng: do ức chế đồng vận chuyển Na+/Cl- ở đoạn pha loãng ống lượn xa, thiazid làm tăng thải Na+ và Cl- tương đương nhau nên được gọi là thuốc thải trừ muối.",
+      "Đặc điểm đúng: dùng thiazid kéo dài làm giảm bài xuất Ca2+ niệu (lợi ích ngừa sỏi calci) nhưng tăng thải trừ Mg2+ qua nước tiểu dẫn tới hạ Mg2+ huyết."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Thuốc lợi tiểu nhóm thiazid (Tác dụng và cơ chế)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Thông hiểu",
+    "question": "Thuốc lợi tiểu có tác dụng tăng khi nhiễm base chuyển hóa và giảm khi nhiễm acid chuyển hóa:",
+    "options": [
+      "Hydrochlorothiazid",
+      "Furosemid",
+      "Acetazolamid",
+      "Spironolacton"
+    ],
+    "correct": 2,
+    "explanation": "Acetazolamid gây lợi tiểu nhờ ức chế carbonic anhydrase làm tăng bài xuất HCO3- kèm Na+. Khi cơ thể đang nhiễm base chuyển hóa (dư HCO3-), lượng HCO3- lọc qua cầu thận lớn nên hiệu lực lợi tiểu của thuốc tăng lên; ngược lại, khi nhiễm acid chuyển hóa (giảm HCO3- máu), thuốc mất dần nguồn HCO3- để thải nên giảm tác dụng rõ rệt. Vì vậy acetazolamid gây dung nạp nhanh sau vài ngày dùng liên tục.",
+    "distractorExplanations": [
+      "Hydrochlorothiazid tác dụng ổn định ở cả môi trường acid và base, ít làm rối loạn thành phần dịch ngoại bào hơn so với acetazolamid.",
+      "Furosemid ức chế trực tiếp kênh Na+/K+/2Cl- ở nhánh lên quai Henle, tác dụng lợi tiểu rất mạnh và không phụ thuộc vào nồng độ HCO3- như nhóm ức chế CA.",
+      "Acetazolamid gây lợi tiểu nhờ ức chế carbonic anhydrase làm tăng bài xuất HCO3- kèm Na+. Khi cơ thể đang nhiễm base chuyển hóa (dư HCO3-), lượng HCO3- lọc qua cầu thận lớn nên hiệu lực lợi tiểu của thuốc tăng lên; ngược lại, khi nhiễm acid chuyển hóa (giảm HCO3- máu), thuốc mất dần nguồn HCO3- để thải nên giảm tác dụng rõ rệt. Vì vậy acetazolamid gây dung nạp nhanh sau vài ngày dùng liên tục.",
+      "Spironolacton tác dụng phụ thuộc vào nồng độ aldosteron nội sinh (mạnh khi cường aldosteron) và chống chỉ định trong nhiễm acid chuyển hóa, không phải cơ chế tăng thải HCO3-."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Thuốc phong tỏa carbonic anhydrase (Tác dụng)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Thông hiểu",
+    "question": "Theo giáo trình Bộ Y tế, thuốc lợi tiểu thiazid làm tăng glucose máu chủ yếu do:",
+    "options": [
+      "Tăng tân tạo đường trực tiếp tại gan",
+      "Chẹn cạnh tranh thụ thể insulin ngoại vi",
+      "Kích thích tụy tăng bài xuất glucagon",
+      "Ức chế tiết insulin, tăng catecholamin"
+    ],
+    "correct": 3,
+    "explanation": "Thuốc lợi tiểu nhóm thiazid làm nặng thêm bệnh đái tháo đường tụy do ức chế giải phóng insulin từ tế bào beta tụy (liên quan đến tình trạng hạ K+ máu) và làm tăng bài xuất catecholamin, dẫn đến tăng glucose máu và tăng cholesterol huyết. Do đó cần thận trọng, theo dõi đường huyết và bổ sung K+ khi điều trị tăng huyết áp bằng thiazid trên bệnh nhân có rối loạn chuyển hóa.",
+    "distractorExplanations": [
+      "Thiazid không kích thích trực tiếp các enzym tân tạo đường tại gan như nhóm glucocorticoid mà tác động chủ yếu qua giảm giải phóng insulin và tăng catecholamin.",
+      "Thiazid không gắn hay chẹn cạnh tranh tại thụ thể insulin trên màng tế bào mô đích, mà làm giảm lượng insulin được giải phóng từ tụy.",
+      "Giáo trình không mô tả cơ chế kích thích trực tiếp tế bào alpha tụy tăng tiết glucagon là nguyên nhân chính gây tăng đường huyết của nhóm thiazid.",
+      "Thuốc lợi tiểu nhóm thiazid làm nặng thêm bệnh đái tháo đường tụy do ức chế giải phóng insulin từ tế bào beta tụy (liên quan đến tình trạng hạ K+ máu) và làm tăng bài xuất catecholamin, dẫn đến tăng glucose máu và tăng cholesterol huyết. Do đó cần thận trọng, theo dõi đường huyết và bổ sung K+ khi điều trị tăng huyết áp bằng thiazid trên bệnh nhân có rối loạn chuyển hóa."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Thuốc lợi tiểu nhóm thiazid (Tác dụng không mong muốn)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Vận dụng",
+    "question": "BN tăng huyết áp dùng hydrochlorothiazid dài ngày bị tăng acid uric máu, có thể phối hợp:",
+    "options": [
+      "Allopurinol",
+      "Phenytoin",
+      "Indomethacin",
+      "Erythromycin"
+    ],
+    "correct": 0,
+    "explanation": "Hydrochlorothiazid thải trừ qua thận và cạnh tranh bài tiết với acid uric tại ống thận nên khi dùng dài ngày trong tăng huyết áp hay suy tim dễ gây tăng acid uric máu, khởi phát cơn gút. Theo mục Phối hợp thuốc của giáo trình, có thể kết hợp với thuốc làm giảm acid uric máu như allopurinol (ức chế tổng hợp acid uric) hoặc probenecid để kiểm soát biến chứng chuyển hóa này.",
+    "distractorExplanations": [
+      "Hydrochlorothiazid thải trừ qua thận và cạnh tranh bài tiết với acid uric tại ống thận nên khi dùng dài ngày trong tăng huyết áp hay suy tim dễ gây tăng acid uric máu, khởi phát cơn gút. Theo mục Phối hợp thuốc của giáo trình, có thể kết hợp với thuốc làm giảm acid uric máu như allopurinol (ức chế tổng hợp acid uric) hoặc probenecid để kiểm soát biến chứng chuyển hóa này.",
+      "Phenytoin là thuốc chống động kinh, không có tác dụng hạ acid uric máu và còn làm giảm hiệu lực của thuốc lợi tiểu quai.",
+      "Indomethacin là thuốc chống viêm không steroid (NSAID) ức chế tổng hợp prostaglandin giãn mạch thận nên làm giảm tác dụng lợi tiểu và hạ huyết áp, không dùng phối hợp lâu dài để hạ acid uric.",
+      "Erythromycin là kháng sinh nhóm macrolid không hạ acid uric máu; dạng tiêm tĩnh mạch còn làm tăng nguy cơ xoắn đỉnh khi dùng cùng thuốc lợi tiểu hạ K+ máu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Phối hợp thuốc"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Thông hiểu",
+    "question": "Thuốc lợi tiểu chuyển hóa qua gan lần đầu tạo canrenon còn hoạt tính và có chu kỳ gan – ruột:",
+    "options": [
+      "Triamteren",
+      "Spironolacton",
+      "Amilorid",
+      "Chlorthalidon"
+    ],
+    "correct": 1,
+    "explanation": "Spironolacton hấp thu 70–90% qua đường uống, gắn 90% vào protein huyết tương và chuyển hóa qua gan lần đầu rất cao tạo chất chuyển hóa canrenon có hoạt tính kháng aldosteron tương tự chất mẹ. Nhờ có chất chuyển hóa hoạt tính và chu kỳ gan – ruột, thuốc có thời gian bán thải 12–24 giờ và tác dụng kéo dài 48–72 giờ sau khi khởi phát chậm.",
+    "distractorExplanations": [
+      "Triamteren hấp thu ~50%, gắn protein ~60%, đạt đỉnh sau 2 giờ, tác dụng ngắn 8–12 giờ và thải qua thận; thuốc không tạo chất chuyển hóa canrenon.",
+      "Spironolacton hấp thu 70–90% qua đường uống, gắn 90% vào protein huyết tương và chuyển hóa qua gan lần đầu rất cao tạo chất chuyển hóa canrenon có hoạt tính kháng aldosteron tương tự chất mẹ. Nhờ có chất chuyển hóa hoạt tính và chu kỳ gan – ruột, thuốc có thời gian bán thải 12–24 giờ và tác dụng kéo dài 48–72 giờ sau khi khởi phát chậm.",
+      "Amilorid liên kết protein huyết tương ít, không chuyển hóa tạo canrenon và được thải trừ nguyên dạng qua thận với thời gian bán thải khoảng 6 giờ.",
+      "Chlorthalidon là thuốc lợi tiểu thiazid kéo dài 48–72 giờ nhưng thải trừ qua thận dưới dạng không đổi là chính, không chuyển hóa tạo canrenon."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Spironolacton (Dược động học)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Vận dụng",
+    "question": "BN nam suy tim mạn dùng spironolacton bị vú to, thuốc kháng aldosteron thay thế phù hợp:",
+    "options": [
+      "Triamteren",
+      "Amilorid",
+      "Eplerenon",
+      "Indapamid"
+    ],
+    "correct": 2,
+    "explanation": "Spironolacton có cấu trúc steroid kém chọn lọc nên ngoài đối kháng thụ thể mineralocorticoid còn chẹn thụ thể androgen và gắn thụ thể progesteron, gây vú to ở nam giới và rối loạn kinh nguyệt ở nữ. Eplerenon là thuốc kháng aldosteron thế hệ mới có tính chọn lọc rất cao trên thụ thể mineralocorticoid, hầu như không gắn thụ thể androgen hay estrogen nên khắc phục được tác dụng phụ vú to ở nam giới.",
+    "distractorExplanations": [
+      "Triamteren giữ K+ bằng cách chẹn trực tiếp kênh Na+ (ENaC) ở ống góp chứ không phải thuốc kháng aldosteron, nên không thay thế được vai trò kháng aldosteron trong suy tim.",
+      "Amilorid chẹn trực tiếp kênh biểu mô Na+ không phụ thuộc aldosteron, không thuộc nhóm kháng aldosteron và ít bằng chứng cải thiện tiên lượng suy tim mạn bằng eplerenon.",
+      "Spironolacton có cấu trúc steroid kém chọn lọc nên ngoài đối kháng thụ thể mineralocorticoid còn chẹn thụ thể androgen và gắn thụ thể progesteron, gây vú to ở nam giới và rối loạn kinh nguyệt ở nữ. Eplerenon là thuốc kháng aldosteron thế hệ mới có tính chọn lọc rất cao trên thụ thể mineralocorticoid, hầu như không gắn thụ thể androgen hay estrogen nên khắc phục được tác dụng phụ vú to ở nam giới.",
+      "Indapamid là thuốc lợi tiểu giống thiazid làm giảm K+ máu, không có cơ chế kháng aldosteron và không dùng thay thế spironolacton trong vai trò này."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Trọng tâm bài 5 – Thuốc lợi tiểu giữ K+ (Spironolacton, Eplerenon)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Vận dụng",
+    "question": "Các trạng thái sau là chống chỉ định của spironolacton theo giáo trình, TRỪ:",
+    "options": [
+      "Bệnh loét dạ dày – tá tràng",
+      "Tình trạng nhiễm acid chuyển hóa",
+      "Suy thận mạn kèm tăng K+ máu",
+      "Tăng aldosteron huyết nguyên phát"
+    ],
+    "correct": 3,
+    "explanation": "Spironolacton đối kháng cạnh tranh trực tiếp với aldosteron tại thụ thể ở ống lượn xa nên tăng aldosteron huyết nguyên phát (hội chứng Conn) và thứ phát chính là CHỈ ĐỊNH đặc hiệu của thuốc, không phải chống chỉ định. Theo giáo trình Bộ Y tế, các chống chỉ định của spironolacton bao gồm tăng K+ máu, nhiễm acid chuyển hóa, suy thận mạn, suy gan và loét dạ dày – tá tràng.",
+    "distractorExplanations": [
+      "Là chống chỉ định có trong giáo trình: spironolacton gây rối loạn tiêu hóa và chống chỉ định ở người bệnh loét dạ dày – tá tràng.",
+      "Là chống chỉ định đúng: spironolacton làm giảm bài xuất H+ dẫn đến nhiễm acid chuyển hóa, nên chống chỉ định khi người bệnh đang nhiễm acid chuyển hóa.",
+      "Là chống chỉ định tuyệt đối: ở bệnh nhân suy thận mạn hoặc đang tăng K+ máu, spironolacton làm tích lũy K+ nghiêm trọng dễ gây ngừng tim.",
+      "Spironolacton đối kháng cạnh tranh trực tiếp với aldosteron tại thụ thể ở ống lượn xa nên tăng aldosteron huyết nguyên phát (hội chứng Conn) và thứ phát chính là CHỈ ĐỊNH đặc hiệu của thuốc, không phải chống chỉ định. Theo giáo trình Bộ Y tế, các chống chỉ định của spironolacton bao gồm tăng K+ máu, nhiễm acid chuyển hóa, suy thận mạn, suy gan và loét dạ dày – tá tràng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Spironolacton (Chỉ định & Chống chỉ định)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Nhận biết",
+    "question": "Thuốc lợi tiểu giữ K+ là dẫn chất của pteridin, đạt đỉnh huyết tương sau uống 2 giờ:",
+    "options": [
+      "Triamteren",
+      "Amilorid",
+      "Spironolacton",
+      "Eplerenon"
+    ],
+    "correct": 0,
+    "explanation": "Triamteren là dẫn chất của pteridin, thuộc nhóm lợi tiểu giữ K+ không phụ thuộc aldosteron. Thuốc hấp thu khoảng 50% qua đường uống, gắn protein huyết tương khoảng 60%, đạt nồng độ đỉnh trong huyết tương sau uống 2 giờ và duy trì tác dụng ngắn hơn amilorid (8–12 giờ). Do hiệu lực lợi tiểu yếu, triamteren thường được phối hợp với hydrochlorothiazid (như Dyazid, Maxzid).",
+    "distractorExplanations": [
+      "Triamteren là dẫn chất của pteridin, thuộc nhóm lợi tiểu giữ K+ không phụ thuộc aldosteron. Thuốc hấp thu khoảng 50% qua đường uống, gắn protein huyết tương khoảng 60%, đạt nồng độ đỉnh trong huyết tương sau uống 2 giờ và duy trì tác dụng ngắn hơn amilorid (8–12 giờ). Do hiệu lực lợi tiểu yếu, triamteren thường được phối hợp với hydrochlorothiazid (như Dyazid, Maxzid).",
+      "Amilorid là dẫn chất của amiprazimid (không phải pteridin), gắn protein huyết tương ít hơn, đạt đỉnh sau uống 4 giờ và tác dụng kéo dài tới 24 giờ.",
+      "Spironolacton có cấu trúc nhân steroid tương tự aldosteron, gắn protein 90%, đạt đỉnh sau 2–4 giờ và tác dụng kéo dài 48–72 giờ.",
+      "Eplerenon là dẫn chất steroid kháng aldosteron chọn lọc, không phải dẫn chất của pteridin và có cơ chế phụ thuộc thụ thể mineralocorticoid."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Triamteren và Amilorid (Dược động học)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Thông hiểu",
+    "question": "Thuốc lợi tiểu giữ K+ không qua aldosteron, tác dụng kéo dài 24 giờ và t1/2 khoảng 6 giờ:",
+    "options": [
+      "Triamteren",
+      "Amilorid",
+      "Spironolacton",
+      "Furosemid"
+    ],
+    "correct": 1,
+    "explanation": "Cả amilorid và triamteren đều ức chế trực tiếp tái hấp thu Na+ tại ống lượn xa và ống góp mà không phụ thuộc aldosteron, nhưng khác nhau rõ về dược động học. Amilorid liên kết protein huyết tương ít hơn, đạt đỉnh sau uống 4 giờ, thời gian bán thải khoảng 6 giờ và tác dụng kéo dài tới 24 giờ (liều uống 5–20 mg/ngày), dài gấp đôi thời gian tác dụng của triamteren.",
+    "distractorExplanations": [
+      "Triamteren cũng giữ K+ không qua aldosteron nhưng đạt đỉnh nhanh hơn (2 giờ), thời gian bán thải ngắn hơn và chỉ duy trì tác dụng 8–12 giờ.",
+      "Cả amilorid và triamteren đều ức chế trực tiếp tái hấp thu Na+ tại ống lượn xa và ống góp mà không phụ thuộc aldosteron, nhưng khác nhau rõ về dược động học. Amilorid liên kết protein huyết tương ít hơn, đạt đỉnh sau uống 4 giờ, thời gian bán thải khoảng 6 giờ và tác dụng kéo dài tới 24 giờ (liều uống 5–20 mg/ngày), dài gấp đôi thời gian tác dụng của triamteren.",
+      "Spironolacton giữ K+ qua cơ chế đối kháng cạnh tranh aldosteron, có t1/2 khoảng 12–24 giờ và thời gian tác dụng kéo dài 48–72 giờ.",
+      "Furosemid là thuốc lợi tiểu quai làm giảm K+ máu, có t1/2 rất ngắn (1–1,5 giờ) và thời gian tác dụng chỉ 4–6 giờ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Triamteren và Amilorid (Dược động học)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Vận dụng cao",
+    "question": "Dùng kéo dài triamteren hoặc amilorid làm biến đổi pH máu và nước tiểu theo hướng:",
+    "options": [
+      "Nhiễm base máu, nước tiểu hơi acid",
+      "Nhiễm acid máu, nước tiểu rất acid",
+      "Nhiễm acid máu, nước tiểu hơi base",
+      "Nhiễm base máu, nước tiểu hơi base"
+    ],
+    "correct": 2,
+    "explanation": "Triamteren và amilorid làm giảm tính thấm với Na+ ở ống lượn xa và ống góp, làm mất điện thế âm trong lòng ống nên kéo theo giảm bài xuất cả K+ lẫn H+ ra nước tiểu, đồng thời tăng thải trừ HCO3-. Hậu quả là H+ bị giữ lại trong cơ thể gây nhiễm acid chuyển hóa trong máu, còn nước tiểu chứa ít H+ và nhiều HCO3- hơn nên có phản ứng hơi base. Mẹo nhớ: giữ H+ trong máu → máu acid, nước tiểu kiềm.",
+    "distractorExplanations": [
+      "Nhiễm base chuyển hóa kèm nước tiểu acid (acid niệu nghịch thường) là biến đổi điển hình của thuốc lợi tiểu quai hoặc thiazid gây mất K+ và H+, ngược với thuốc giữ K+.",
+      "Vì thuốc làm giảm bài xuất H+ và tăng thải trừ HCO3- vào lòng ống thận nên pH nước tiểu không thể trở nên rất acid mà chuyển sang hơi base.",
+      "Triamteren và amilorid làm giảm tính thấm với Na+ ở ống lượn xa và ống góp, làm mất điện thế âm trong lòng ống nên kéo theo giảm bài xuất cả K+ lẫn H+ ra nước tiểu, đồng thời tăng thải trừ HCO3-. Hậu quả là H+ bị giữ lại trong cơ thể gây nhiễm acid chuyển hóa trong máu, còn nước tiểu chứa ít H+ và nhiều HCO3- hơn nên có phản ứng hơi base. Mẹo nhớ: giữ H+ trong máu → máu acid, nước tiểu kiềm.",
+      "Nhóm lợi tiểu giữ K+ làm giảm bài xuất H+ nên gây nhiễm acid chuyển hóa trong máu (cũng là chống chỉ định của nhóm), không gây nhiễm base máu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Triamteren và Amilorid (Cơ chế & ADR)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Nhận biết",
+    "question": "Hoạt chất nào sau đây thuộc cùng nhóm thuốc lợi tiểu thẩm thấu với mannitol?",
+    "options": [
+      "Acetazolamid",
+      "Bumetanid",
+      "Triamteren",
+      "Isosorbid"
+    ],
+    "correct": 3,
+    "explanation": "Nhóm thuốc lợi tiểu thẩm thấu theo giáo trình Bộ Y tế gồm mannitol, sorbitol và isosorbid, trong đó mannitol là thuốc được dùng phổ biến nhất trên lâm sàng. Cần lưu ý phân biệt isosorbid (đường đa dùng gây lợi tiểu thẩm thấu, hạ nhãn áp) với isosorbid dinitrat/mononitrat thuộc nhóm nitrat hữu cơ giãn mạch vành trị đau thắt ngực.",
+    "distractorExplanations": [
+      "Acetazolamid thuộc nhóm thuốc lợi tiểu phong tỏa enzym carbonic anhydrase tại ống lượn gần, không hoạt động theo cơ chế tăng áp lực thẩm thấu dịch lọc.",
+      "Bumetanid thuộc nhóm thuốc lợi tiểu quai, ức chế đồng vận chuyển Na+/K+/2Cl- ở nhánh lên quai Henle và làm giảm K+ máu mạnh.",
+      "Triamteren là dẫn chất pteridin thuộc nhóm thuốc lợi tiểu giữ K+ máu tác động ở ống lượn xa và ống góp, không phải lợi tiểu thẩm thấu.",
+      "Nhóm thuốc lợi tiểu thẩm thấu theo giáo trình Bộ Y tế gồm mannitol, sorbitol và isosorbid, trong đó mannitol là thuốc được dùng phổ biến nhất trên lâm sàng. Cần lưu ý phân biệt isosorbid (đường đa dùng gây lợi tiểu thẩm thấu, hạ nhãn áp) với isosorbid dinitrat/mononitrat thuộc nhóm nitrat hữu cơ giãn mạch vành trị đau thắt ngực."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Thuốc lợi tiểu thẩm thấu"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Vận dụng cao",
+    "question": "Thuốc lợi tiểu gây hạ Na+ huyết do thừa dịch thể và chống chỉ định khi mất nước nội bào:",
+    "options": [
+      "Mannitol",
+      "Furosemid",
+      "Hydrochlorothiazid",
+      "Acetazolamid"
+    ],
+    "correct": 0,
+    "explanation": "Mannitol có phân tử lượng lớn, không thấm vào tế bào nên khi truyền tĩnh mạch sẽ làm tăng áp lực thẩm thấu dịch ngoại bào và rút nước mạnh từ trong tế bào ra lòng mạch. Sự gia tăng đột ngột thể tích dịch ngoại bào làm pha loãng nồng độ Na+ gây hạ Na+ huyết do thừa dịch thể (và có thể gây phù phổi cấp ở người suy tim), đồng thời làm trầm trọng thêm tình trạng mất nước nội bào nên bị chống chỉ định.",
+    "distractorExplanations": [
+      "Mannitol có phân tử lượng lớn, không thấm vào tế bào nên khi truyền tĩnh mạch sẽ làm tăng áp lực thẩm thấu dịch ngoại bào và rút nước mạnh từ trong tế bào ra lòng mạch. Sự gia tăng đột ngột thể tích dịch ngoại bào làm pha loãng nồng độ Na+ gây hạ Na+ huyết do thừa dịch thể (và có thể gây phù phổi cấp ở người suy tim), đồng thời làm trầm trọng thêm tình trạng mất nước nội bào nên bị chống chỉ định.",
+      "Furosemid làm giảm thể tích dịch ngoại bào và giảm tiền gánh (dùng cấp cứu phù phổi cấp), không gây tình trạng thừa dịch thể pha loãng Na+ hay rút nước nội bào mạnh như mannitol.",
+      "Hydrochlorothiazid có thể gây hạ Na+ máu do tăng thải muối Na+ kéo dài, nhưng không gây thừa dịch thể trong lòng mạch và không chống chỉ định đặc thù vì mất nước trong tế bào.",
+      "Acetazolamid chủ yếu gây nhiễm acid chuyển hóa, hạ K+ máu và sỏi thận do tăng thải HCO3-, không gây giãn nở thể tích ngoại bào pha loãng Na+ như thuốc thẩm thấu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Mannitol (ADR & Chống chỉ định)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Vận dụng cao",
+    "question": "Các phát biểu về thuốc lợi tiểu thẩm thấu mannitol sau đây đều đúng, TRỪ:",
+    "options": [
+      "Phòng đái ít sau mổ, chấn thương, suy thận cấp",
+      "Dùng đường uống để lợi tiểu thay truyền dịch",
+      "Lợi tiểu bắt buộc trong thẩm phân phúc mạc",
+      "Tăng lợi tiểu để thải độc trong nhiễm độc"
+    ],
+    "correct": 1,
+    "explanation": "Mannitol hầu như không được hấp thu qua niêm mạc tiêu hóa nên tuyệt đối KHÔNG được dùng đường uống vì thuốc nằm lại trong lòng ruột, làm tăng áp lực thẩm thấu kéo nước vào ruột gây tiêu chảy thẩm thấu. Muốn gây lợi tiểu phải truyền nhỏ giọt tĩnh mạch dung dịch mannitol 10–20% để thuốc lọc tự do qua cầu thận và giữ nước trong lòng ống thận.",
+    "distractorExplanations": [
+      "Phát biểu đúng: mannitol giúp duy trì dòng chảy nước tiểu trong suy thận cấp giai đoạn đầu, hoại tử ống thận và phòng đái ít sau mổ hoặc sau chấn thương.",
+      "Mannitol hầu như không được hấp thu qua niêm mạc tiêu hóa nên tuyệt đối KHÔNG được dùng đường uống vì thuốc nằm lại trong lòng ruột, làm tăng áp lực thẩm thấu kéo nước vào ruột gây tiêu chảy thẩm thấu. Muốn gây lợi tiểu phải truyền nhỏ giọt tĩnh mạch dung dịch mannitol 10–20% để thuốc lọc tự do qua cầu thận và giữ nước trong lòng ống thận.",
+      "Phát biểu đúng: giáo trình ghi rõ mannitol được chỉ định gây lợi tiểu bắt buộc trong thẩm phân phúc mạc, bên cạnh phù não và tăng nhãn áp.",
+      "Phát biểu đúng: tăng lưu lượng nước tiểu bằng mannitol giúp đẩy nhanh tốc độ đào thải một số chất độc lọc qua cầu thận trong xử trí ngộ độc cấp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Mannitol (Chỉ định & Chống chỉ định)"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Nhận biết",
+    "question": "Chế phẩm phối hợp Frumil chứa cặp hoạt chất lợi tiểu nào?",
+    "options": [
+      "Hydrochlorothiazid + Amilorid",
+      "Furosemid + Spironolacton",
+      "Furosemid + Amilorid",
+      "Hydrochlorothiazid + Triamteren"
+    ],
+    "correct": 2,
+    "explanation": "Theo Bảng 2.1 các chế phẩm phối hợp thuốc lợi tiểu trong giáo trình, Frumil là viên phối hợp giữa furosemid 40 mg (lợi tiểu quai giảm K+ máu) và amilorid 5 mg (lợi tiểu giữ K+ máu), liều 1–2 viên/ngày. Phối hợp này giúp duy trì hiệu lực lợi tiểu mạnh của furosemid đồng thời hạn chế nguy cơ hạ K+ máu và rối loạn nhịp tim.",
+    "distractorExplanations": [
+      "Cặp hydrochlorothiazid 50 mg + amilorid 5 mg là thành phần của chế phẩm Moduretic, không phải Frumil.",
+      "Furosemid phối hợp spironolacton là nguyên tắc phối hợp hợp lý trên lâm sàng nhưng không phải thành phần của biệt dược Frumil trong bảng chế phẩm giáo trình.",
+      "Theo Bảng 2.1 các chế phẩm phối hợp thuốc lợi tiểu trong giáo trình, Frumil là viên phối hợp giữa furosemid 40 mg (lợi tiểu quai giảm K+ máu) và amilorid 5 mg (lợi tiểu giữ K+ máu), liều 1–2 viên/ngày. Phối hợp này giúp duy trì hiệu lực lợi tiểu mạnh của furosemid đồng thời hạn chế nguy cơ hạ K+ máu và rối loạn nhịp tim.",
+      "Cặp hydrochlorothiazid + triamteren là thành phần của các biệt dược Dyazid (25/50 mg), Maxzid (50/75 mg) và Maxzid-25 (25/37,5 mg)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Bảng 2.1 Chế phẩm phối hợp"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Vận dụng",
+    "question": "Chế phẩm phối hợp hydrochlorothiazid 50 mg với amilorid 5 mg có biệt dược là:",
+    "options": [
+      "Aldactazid",
+      "Dyazid",
+      "Maxzid",
+      "Moduretic"
+    ],
+    "correct": 3,
+    "explanation": "Moduretic là chế phẩm phối hợp cố định chứa hydrochlorothiazid 50 mg và amilorid 5 mg, dùng liều 1/4–1/2 viên/ngày (tối đa 2 viên/ngày). Sự kết hợp giữa thuốc lợi tiểu nhóm thiazid làm mất K+ với thuốc chẹn trực tiếp kênh Na+ giữ K+ giúp kiểm soát phù và tăng huyết áp hiệu quả mà vẫn cân bằng được nồng độ K+ huyết tương.",
+    "distractorExplanations": [
+      "Aldactazid (Aldactil) là chế phẩm phối hợp hydrochlorothiazid 25 mg + spironolacton 25 mg, không chứa amilorid.",
+      "Dyazid (Dytenzid, Prestol) là chế phẩm phối hợp hydrochlorothiazid 25 mg + triamteren 50 mg.",
+      "Maxzid là chế phẩm phối hợp hydrochlorothiazid 50 mg + triamteren 75 mg (bản Maxzid-25 là 25 mg + 37,5 mg), không chứa amilorid.",
+      "Moduretic là chế phẩm phối hợp cố định chứa hydrochlorothiazid 50 mg và amilorid 5 mg, dùng liều 1/4–1/2 viên/ngày (tối đa 2 viên/ngày). Sự kết hợp giữa thuốc lợi tiểu nhóm thiazid làm mất K+ với thuốc chẹn trực tiếp kênh Na+ giữ K+ giúp kiểm soát phù và tăng huyết áp hiệu quả mà vẫn cân bằng được nồng độ K+ huyết tương."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Bảng 2.1 Chế phẩm phối hợp"
+  },
+  {
+    "chapter": "Thuốc lợi niệu",
+    "level": "Vận dụng cao",
+    "question": "Các phối hợp thuốc lợi tiểu sau đây đều hợp lý về dược lý, TRỪ:",
+    "options": [
+      "Hydrochlorothiazid phối hợp triamteren giữ K+",
+      "Furosemid phối hợp spironolacton trị phù mạn",
+      "Furosemid phối hợp bumetanid tăng hiệu lực",
+      "Hydrochlorothiazid phối hợp thuốc hạ áp khác"
+    ],
+    "correct": 2,
+    "explanation": "Furosemid và bumetanid đều là thuốc lợi tiểu quai có cùng vị trí và cơ chế ức chế kênh Na+/K+/2Cl- ở nhánh lên quai Henle. Theo nguyên tắc phối hợp thuốc trong giáo trình, KHÔNG phối hợp hai thuốc lợi tiểu cùng cơ chế vì không làm tăng thêm tác dụng lợi tiểu mà chỉ làm tăng nặng tác dụng không mong muốn (rối loạn điện giải, độc thính giác, hạ huyết áp quá mức).",
+    "distractorExplanations": [
+      "Phối hợp hợp lý (như chế phẩm Dyazid, Maxzid): kết hợp lợi tiểu thiazid mất K+ với thuốc giữ K+ giúp giữ hiệu lực lợi tiểu và ổn định K+ máu.",
+      "Phối hợp hợp lý: kết hợp lợi tiểu quai giảm K+ với kháng aldosteron giữ K+ thường dùng trong phù mạn do suy tim hoặc xơ gan để tăng hiệu quả và bù trừ K+.",
+      "Furosemid và bumetanid đều là thuốc lợi tiểu quai có cùng vị trí và cơ chế ức chế kênh Na+/K+/2Cl- ở nhánh lên quai Henle. Theo nguyên tắc phối hợp thuốc trong giáo trình, KHÔNG phối hợp hai thuốc lợi tiểu cùng cơ chế vì không làm tăng thêm tác dụng lợi tiểu mà chỉ làm tăng nặng tác dụng không mong muốn (rối loạn điện giải, độc thính giác, hạ huyết áp quá mức).",
+      "Phối hợp hợp lý: trong tăng huyết áp, hydrochlorothiazid thường được phối hợp với các thuốc hạ huyết áp khác để tăng hiệu quả kiểm soát huyết áp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc lợi tiểu, Phối hợp thuốc"
+  }
+]

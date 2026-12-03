@@ -1,0 +1,449 @@
+
+===== [PDF trang 338 ≈ sách trang 340] =====
+Chương 18
+HISTAMIN VÀ THUỐC KHÁNG HISTAMIN
+Ế ii
+ỉược tác
+'.ácthuối ','i / Ị y < <' * '
+được đặ
+gĩĩiong
+trong b
+isMẵm
+muộn
+1. HISTAM IN
+1.1. Đại cương
+1.1.1. N g u ồ n gốc
+H istam in có nghĩa là am in ở mô (histos), chúng có m ặt ở khắp các mô
+trong cơ thể loài có vú.
+1.1.2. C ông th ứ c hoá học
+| = Ị - O V C H - N H 1 = 1 . CH2 - CHz. - NHz
+NH N COOH histamin decarboxylase NH N
+V -c	o	T	t V
+Histidin Histamin
+Tổng hợp từ 1907 (P - am inoethyl imidazo!)
+Hình 18.1. Phản ứng tạo histamin
+
+
+===== [PDF trang 339 ≈ sách trang 341] =====
+1.2.1. H ấ p th u
+- Khi uống histam in hầu như không được hấp th u vì bị phá huỷ ở đường
+tiêu hoá và chuyển hoá qua gan.
+- Khi tiêm thuốc được hấp th u rấ t nhanh vì gây giãn mạch và tăng tính
+thấm nơi tiêm.
+Tiêm trong da gây ra phản ứng đặc trư ng do gây phù nề và tăng tính
+thấm , đồng thời histam in cũng là tác nhân gây đau.
+1.2.2. P h ả n b ố
+- Người ta tìm thấy histam in ở khắp các mô trong cơ thể nhưng sự phân bô"
+của chúng không đồng đều (từ dưới lp.g/g đến 100|!g/g - Hj).
+- H istam in phân bô" chủ yếu ở các mô phổi, ruột, da, đó là nơi mà lượng tế
+bào m ast có tương đối nhiều. Một số mô không chứa các tế bào m ast
+nhưng vẫn có m ặt histam in như: não, biểu bì.
+- Nồng độ của histam in trong m áu và trong các dịch khác của cơ thể nói
+chung rấ t thấp, nhưng ở dịch não tuỷ của người lượng histam in có cao
+hơn. Nồng độ của histam in trong m áu vào khoảng 50- 60ịig/ lít.
+1.2.3. C h u yển h o á và th ả i tr ừ
+Trong cơ thể sau khi được hình thành, histam in hoặc là được dự trữ hoặc
+mau chóng bị m ất tác dụng và đào thải qua nưốc tiểu.
+H istam in được dự trữ nhiều n h ất trong các tế bào m ast ỏ các mô và trong
+các h ạt bài tiết của tế bào ưa base. Ở trong các h ạ t này, histam in tồn tại dưới
+dạng phức hợp histam in - heparin bằng lực h ú t tĩnh điện. Từ đây histam in sẽ
+được giải phóng khi cần th iết qua một vài cơ chê khác nhau.
+Có 2 quá trìn h chuyển hoá quan trọng n h ất của histam in trong cơ thể:
+- Histamin chịu sự tác động của enzym Histamin - N - Methyl - transferase và
+chuyển thành N - Methyl - Histamin sau đó N - Methyl - Histamin chịu tác
+dụng của MAO tạo thành N - Methyl - Imidazol acctic acid.
+Phản ứng này có thể ngăn chặn bằng các yếu tô' ức chế enzym MAO.
+- H istam in chịu tác dụng của enzym diam in oxidase (DAO) tạo thành
+imidazol acetic acid.
+Các sản phẩm chuyển hoá của histamin, có ít hoặc không có hoạt tính cùng
+với một phần histam in tự do được bài tiết vào nưốc tiểu và thải trừ ra ngoài.
+1.2. Dược động học
+This is triai version
+
+
+===== [PDF trang 340 ≈ sách trang 342] =====
+Histam in là một am in có hoạt tính sinh học m ạnh giữ nhiệm vụ chính
+trong những phản ứng dị ứng và phản ứng quá mẫn. Ngoài ra, histam in còn có
+tác dụng điều hoà sự bài tiết dịch vị và có tác dụng như là một chất dẫn
+truyền thần kinh.
+1.3.1. Cơ c h ế tá c d u n g
+H istam ine phát huy tác dụng thông qua Receptor của histam in. Có 3 loại
+receptor histam in là Hj, H2, và Hg. Hj và H2 là những receptor hậu synap,
+trong khi Hg là receptor tiền synap, có nhiều ở não. Sự phân bố receptor và cơ
+chế tác dụng của receptor được tổng kết qua bảng sau.
+1.3. Tác dụng và cơ c h ế tác dụng
+Loại R e ce p to r Phân b ố Cơ c h ế tá c d ụ n g
+H, Cơ trơn, tế bào nội mô, não T IP3, DAG
+h 2 Nội mô dạ dày, cơ tim, tế bào Mast, não t AM PV
+h 3 Tiến synap: não, đám rối TK ruột, các tế bào TK khác Receptor cặp đôi
+Protein G
+• Trên thần kinh trung ương
+Histam in là một chất có vai trò quan trọng trong các phản ứng đau và
+ngứa do kích thích vào tận cùng của dây th ần kinh cảm giác. Tác dụng này
+thông qua receptor Hj. Receptor H3 tiền synap đóng vai trò quan trọng trong
+việc điều hòa giải phóng các chất truyền đạt th ần kinh ở th ần kinh trung
+ương. Các chất chủ vận Hg làm giảm giải phóng histam in, norepinephrin,
+dopamin, 5-HT và trong một số nghiên cứu còn thấy làm giảm giải phóng
+acetylcholin ở một sô" vùng trên não. Các receptor này có th ể có vai trò tương
+tự ở th ần kinh ngoại vi.
+• Trên hệ tim mạch
+Tác dụng của histam in trên tim mạch thông qua cả receptor HjVà H2 khi
+dùng liều cao, bởi vì thực tế cho thấy sự kết hợp các thuốc phong bế cả receptor
+HjVà H2 có hiệu quả ngăn ngừa tác dụng của histam in hơn là thuốc phong bế
+một receptor đơn thuần. Tuy nhiên, trên người, tác dụng của histam in ở liều
+thẩptên tim mạch thường bị đối kháng bởi thuốc kháng receptor Hiđơn thuần.
+- Giãn mạch
+Với mao mạch, histam in gây giãn mạch mạnh qua cả 2 loại receptor Hj &
+receptor H2, tác dụng qua receptor Hj nhanh và ngắn, qua receptor H2 xuất
+hiện chậm nhưng kéo dài.
+- Tăng tính thấm mao mạch
+Đây là tác dụng cổ điển của histam in, qua receptor Hi của hệ vi tuần
+hoàn đặc biệt là tiểu tĩnh mạch sau mao mạch.
+
+
+===== [PDF trang 341 ≈ sách trang 343] =====
+H istam in gây tăng tính thấm của các mô, làm thoát huyết tương ra khỏi
+thành mao mạch gây phù nề, ngứa, phát ban, viêm .
+Cơ chế: histam in làm co các tế bào nội mô, làm cho khoảng gian bào tăng
+lến, để lộ ra các m àng đáy khiến protein huyết tương và các tê bào máu (chủ
+yếu là bạch cầu) đi qua một cách dễ dàng.
+- Trên tim
+H istam in có tác dụng trực tiếp trên tim, làm tăng lực co bóp của cả cơ nhĩ
+và cơ thất, làm tăng nhịp tim do nó thúc đẩy sự khử cực thì tâm trương.
+H istam in cũng có tác dụng làm chậm sự dẫn truyền nhĩ thất.
+- Trên huyết áp
+H istam in gây giãn mạch nên gây hạ huyết áp. Mức độ hạ huyết áp phụ
+thuộc vào liều dùng. Do hạ huyết áp, cơ thể có phản xạ tăng áp nên tim đập
+nhanh, thượng th ậ n tăng tiết catecholamin.
+Sốc do histamin: Khi histamin được đưa vào cơ thế một lượng lớn hoặc được
+giải phóng trong các phản ứng quá mẫn (ví dụ do bị dị ứng penicillin) thì sẽ gây ra
+hạ huyết áp trầm trọng do các mạch máu nhỏ bị giãn, tính thấm mao mạch tăng,
+mất protein huyết tương, thoát dịch nội bào, giảm thể tích máu dẫn đến tình trạng
+choáng.
+* Trên cơ trơn
+H istam in chủ yếu gây co cơ trơn rấ t m ạnh do kích thích receptor H, trên
+thành cơ trơn.
+- Cơ trơn đường hô hấp
+Vói một liều nhỏ histam in cũng có thể gây co th ắ t cơ trơn khí phế quản,
+làm xuất hiện các cơn khó thở giống cơn hen phế quản. Tác dụng này xuất
+hiện m ạnh trên bệnh nhân hen phế quản.
+- Cơ trơn đường tiêu hoá
+H istam in gây tăng co bóp cơ trơn dạ dày, ruột, liều cao gây co th ắ t dạ
+dày, ruột dẫn tối đau bụng hoặc ỉa chảy.
+- Với các cơ trơn khác
+H istam in cũng gây tăng co bóp các cơ trơn tiết niệu, sinh dục, mông
+mắt... tuy nhiên tác dụng không mạnh, không đặc trưng. Ở một sô' loài vật,
+histam in làm tăng co bóp cơ trơn tử cung nhưng tử cung người có thai thì
+không hoặc rấ t ít bị ảnh hưởng.
+• Trên tuyến ngoại tiết
+H istam in có tác dụng kích thích các tuyến gây tăng tiết, đặc biệt kích
+thích receptor H 2 ở tế bào th àn h dạ dày gây tăng tiết dịch vị: tảng th ể tích,
+tăng lượng acid hydrochloric! và lượng men pepsin.
+
+
+===== [PDF trang 342 ≈ sách trang 344] =====
+Cơ chế: histam in làm tăng lượng AMP vòng, tăng hoạt động của các AMP
+vòng, kết quả làm tăng bài tiết acid trong tế bào th àn h dạ dày.
+Tác dụng này của histam in không bị đối kháng với các thuốc kháng
+histam in tổng hợp loại kháng Hj.
+Ở nồng độ cao, histam in gây tăng bài tiết hormon tuỷ thượng thận.
+1.4. C hỉ đ ịn h
+Histamin ít được dừng trong điều trị, chủ yếu được dùng trong phòng thí nghiệm.
+- Kích thích tiết dịch vị để lấy dịch vị làm xét nghiệm: tiêm dưới da hoặc
+tiêm bắp 0,25 - lmg, sau 30 phút lấy dịch vị.
+- Histam in phosphat được dùng làm test chẩn đoán bệnh hen phế quản và
+phản ứng dị ứng ở da.
+- Ngưòi ta cũng dùng histam in và đồng phân của nó là betazole đê đánh
+giá khả năng bài tiết của acid dạ dày trong các bệnh:
++ Viêm teo dạ dày.
++ Thiếu máu ác tính.
++ K dạ dày.
++ Loét dạ dày - tá tràng.
++ Hội chứng Zollinger - Ellison.
+- Dùng chẩn đoán bệnh u tế bào ưa chrom.
+2. THUỐC KHÁNG HISTAMIN Hj
+2.1. Đại cương
+Tác dụng kháng histam in được xác định lần đầu tiên vào năm 1937 do
+Bovet và Staub.
+Năm 1944, Bovet và cộng sự đã mô tả chất pyrilam in maleat.
+Năm 1950, diphenhydram in và tripelenam in được ph át hiện.
+Năm 1980, ngưòi ta tìm ra các thuốc kháng histam in không gây an thần.
+Tác dụng của histam in được phóng thích trong cơthể có thể bị làm m ất
+đi bởi những lý do sau:
+- Nhò các chất đối kháng sinh lý học đặc biệt.
+- Các yếu tô" ngăn cản sự giải phóng histam in.
++ Các yếu tố làm bền vững tế bào mast.
++ Các chất kháng histam in.
+Trong phần này chúng ta đề cập đến các thuốc kháng histam in Hj.
+This is triai version
+
+
+===== [PDF trang 343 ≈ sách trang 345] =====
+2.2. Cấu trú c và phân loại các th u ố c k h áng
+Hình 18.2. Cấu trúc phân tử của thuốc kháng histamin Hì
+Các thuốc kháng Hj được chia làm hai th ế hệ (xem bảng 18.1)
+• T h ế hệ 1 gồm 5 nhóm
+(1 ) Ethanolam in: diphenhydram in; doxylamin; dim enhydrinat.
+(2) Ethylendiamin: mepramin; methapyrilen; tripelenamin; thonzylamin.
+(3) Alkylamin: chlopheniram in; phenyram in; tolpropamin.
+(4) Piperazin: buclizin; cyclizin; oxatomid; cinarizin.
+(5) Phenothiazin: promethazin; propiomazin; dim ethothiazin...
+* T h ế hệ 2 gồm 3 nhóm
+(1 ) Alkylamin: Acryvastin
+(2 ) Piperazin: Cetirizin
+(3) Piperidin: Astemizol, loratadin
+2.3. D ược đ ộ n g h ọ c
+Các thuốc kháng là những am in hoà ta n trong lipid, phần lón chúng
+giông nhau về hấp th u và phân bố trong cơ thể.
+- Hấp th u nhanh qua đường tiêu hoá, sau 1 5 - 3 0 ph ú t có tác dụng, đạt
+nồng độ tối đa sau 2 giò, kéo dài 3 - 6 giờ (một số thuốc kháng histam in
+th ế hệ 2 có th ể kéo dài đến 2 0 giờ).
+- P hân bô" khắp các tổ chức của cơ thể kể cả th ầ n kinh trung ương, sự khác
+nhau cơ bản giữa các th ế hệ của các thuốc kháng histam in Hx là mức độ
+ức chế th ầ n kinh tru n g ương gây tác dụng an th ầ n (thuốc kháng tttế
+hệ 2 do liên kết protein huyết tương tỷ lệ cao nên khó qua hàng rào máu
+não vì vậy ít gây tác dụng an th ầ n gây ngủ hơn).
+- Phần lớn các thuốc kháng histam in Hj được chuyển hoá ỏ gan th à n h các
+chất không có hoạt tính, tuy nhiên một scí thuốc kháng Hj thê hệ 2 được
+chuyển hoá tạo ra các chất có hoạt tính như Terfenadin chuyển hoá
+thành fexofenadin còn tác dụng, hydroyzin chuyển hoá th à n h cetirizin,
+
+
+===== [PDF trang 344 ≈ sách trang 346] =====
+ebastine thành cerebastine. Hiện nay có xu hướng dùng luôn các chất
+chuyển hoá có hoạt tính của các thuốc kháng Hj th ế hệ 2 đế hạn chế tác
+dụng không mong muốn trên tim mạch.
+- Thải trừ chủ yếu qua thận (một sô" ở dạng không chuyển hoá). Một sô"
+kháng Hj th ế hệ 1 có thời gian bán thải khoảng 2 0 giò nhưng chỉ ở người
+lốn, còn ở trẻ em thì ngắn hơn, cho nên khi cho trẻ em uống thuốc cần
+chia làm nhiều lần.
+2.4. T ác d ụ n g và cơ c h ế
+• Tác dụng kháng histamin thực thụ
+- Trên mạch và huyết áp: làm m ất tác dụng giãn mạch và tăng tính thấm
+thành mạch của histam in trên mao mạch nên làm giảm hoặc m ất các
+phản ứng viêm và dị ứng, giảm phù, giảm ngứa.
+- Trên cơ trơn: làm giảm các cơn co th ắ t cơ trơn đường tiêu hoá nên giảm
+đau bụng do dị ứng.
++ Cơ trơn hô hấp: Tác dụng đối kháng xuất hiện chậm -và không triệt để,
+do đó không dùng để cắt cơn hen được, mà khi đó phải dùng các thuốc
+đặc trị như theophyllin, epinephrin, cromolyn natri.
++ Cơ trơn mạch máu: ức chế tác dụng co mạch của histam in.
+Các tác dụng này đều chỉ phát huy tốt nếu dùng dự phòng, còn khi
+histam in đã tiết ra thi hàng loạt chất tru n g gian hoá học khác cũng sẽ giải
+phóng, khi đó các thuốc kháng sẽ không đốì kháng được.
+- Trên tuyến ngoại tiết: ức chế sự bài tiết của nước bọt, nưốc m ắt... liên
+quan đến histam in.
+• Cơ chế
+Các thuốc kháng Hi đối kháng cạnh tran h với histam in tại receptor Hj
+của tế bào đích, vì vậy nó ngăn được tác dụng của histam in lên tế bào đích.
+• Trên hệ thần kinh trung ương
+Phần lốn các thuôc kháng Hj th ế hệ 1 đều có tác dụng ức chế hệ thần
+kinh trung ương gây an thần, tuy nhiên mức độ tác dụng không giống nhau
+giữa các thuôc và các cá thể. Dẫn xuất phenothiazin và ethanolam in gây tác
+dụng an th ần m ạnh hơn, trong khi tác dụng này ỏ dẫn xuất piperazin lại yếu.
+Các thuốc kháng H 1 th ế hệ 2 hầu như không có tác dụng này.
+- Ớ liều điều trị, đôi khi có thể thấy tác dụng kích thích th ần kinh trung
+ương xảy ra, đặc biệt là ở trẻ nhỏ khiến bệnh n h ân bồn chồn, khó ngủ
+- Ớ liều rấ t cao (liều độc) tác dụng kích thích th ần kinh trung ương sẽ thấy ị
+rõ hơn, thậm chí có thể gây co giật và hôn mê. j
+
+
+===== [PDF trang 345 ≈ sách trang 347] =====
+• Kháng cholinergic
+Các thuốc kháng Hj th ế hệ 1 có tác dụng này ngay ở liều điều trị, do đó
+được dùng tốt đê chống nôn, chông say tàu xe và phối hợp để điều trị
+Parkinson. Một số thuốc có thế được dùng để chống nôn cho phụ nữ có thai.
+• Kháng a - adrenergic
+Một số thuốc kháng Hj, đặc biệt là dẫn xuất phenothizin (promethazin) có
+tác dụng ức chế a - Adrenergic nên có thổ gây giãn mạch, hạ huyết áp th ế đứng.
+• K háng serotonin
+Một sô" thuốc kháng Hj th ế hệ 1 có tác dụng kháng serotonin (điển hình
+là cyproheptadin), do đó có thể dùng để điều trị hội chứng serotonin (xem bài
+thuốc chông trầm cảm, sách Dược lý 1 ) hoặc dùng ngắn hạn để tăng cảm giác
+thèm ăn.
+• Gây tê tại chỗ
+Một số thuốc kháng H, có tác dụng gây tê tại chỗ, đặc biệt là promethazin
+và diphenhydramin. Các thuốc này phong bế kênh Na+ ở m ặt trong màng tế
+bào, tương tự như procain hoặc lidocain, có thể gây tê tại chỗ cho những bệnh
+nhân dị ứng với thuốc tê thông thường.
+2.5. C hỉ đ ịn h
+- Chống dị ứng: viêm mũi dị ứng; nôi mề đay; ban da, viêm da dị ứng; viêm
+da tiếp xúc, phù mạch; các trường hợp bị côn trù n g cắn và nhiễm độc dây
+thường xuân, các tình trạng ngứa do dị ứng. Các thuốc kháng histam in
+thường là lựa chọn hàng đầu dể điểu trị các trường hợp dị ứng và thường
+mang lại hiệu quả tốt, Tuy nhiên, vối các trường hợp hen phế quản và
+phù mạch th ầ n kinh, ngoài vai trò của histam in còn có sự tham gia của
+nhiều chất trung gian hoá họckhác nên tác dụng của các thuốc kháng
+histam in trong những trường hợp này bị hạn chế.
+- Chống say tàu xe, máy bay (cinarizin, dim enhydrinat, promethazin,
+diphenhydram in).
+- Chống nôn do dùng các thuốc điều trị ung thư: diphenhydram in.
+- Chống nôn sau phẫu thuật: Cyclizin, prom ethazin.
+- Hội chứng Meinère: cinarizin
+- Buồn nôn và nôn trong thai nghén (nhóm phenothiazin).
+- Phối hợp để điều trị ho (promethazin, diphenhydram in).
+- Tiền mê: phenothiazin, cyclizin
+- Cảm cúm.
+
+
+===== [PDF trang 346 ≈ sách trang 348] =====
+2.6. T ác d ụ n g k h ô n g m o n g m u ô n
+- Tác dụng không mong muôn hay gặp n h ất của thuốc kháng histam in H :
+th ế hệ 1 là gây ngủ, an th ần và kháng cholinergic. T hế hệ 2 ít gặp tác
+dụng này.
+- Tác dụng an th ần của kháng Hj th ế hệ 1 gây nguy hiểm cho người sử
+dụng thuốc khi lái tầu, xe, làm việc trên cao, công việc cần sự tỉn h táo.
+- Các kháng H, th ế hệ 1 làm tăng tác dụng của rượu và các thuốc ức chế
+th ần kinh trung ương, gây chóng mặt, mệt mỏi, m ất sự phối hợp nhịp
+nhàng, ù tai, bồn chồn, tăng co giật (động kinh) ở trẻ em. ở cùng liều điều
+trị, các kháng H : th ế hệ 2 ít gây tác dụng không mong muôn hơn.
+- Trên hệ tiêu hoá: ăn kém ngon, nôn, buồn nôn, tiêu chảy (thường do
+kháng H t th ế hệ 1 gây nên).
+- Các kháng Hj th ế hệ 1 có tác dụng kháng cholinergic nên gây khô miệng,
+họng và mũi. Ngoài ra còn gây căng ngực, hồi hộp, đau đầu, khó tiêu. Các
+tác dụng không mong muốn này không gặp ở các kháng H x th ế hệ 2 .
+- Gây hiện tượng xoắn đỉnh có liên quan tối điều trị bằng terfenadin, n h ất
+là bệnh nhân đang điều trị bằng kháng sinh nhóm macrolid (ví dụ:
+erythromycin), các thuốc nhóm chống nấm như ketoconazol; có thể gây
+kéo dài khoảng QT dẫn đến loạn nhịp tâm thất.
+2.7. C h ô n g c h ỉ đ ịn h
+Mẫn cảm với thuốc.
+Người mang thai, thòi kỳ cho con bú.
+u xơ tiền liệt tuyến.
+Nhược cơ.
+Tăng nhãn áp.
+2.8. C ác th u ố c tr o n g n h ó m
+2.8.1. D ip h e n h y d r a m in
+Thuộc nhóm ethanolamin. Có tính chất giông như hầu hết các kháng H1 khác.
+D ược đ ộ n g hoc
+Hấp thu tốt khi dùng đưòng uống. P hân bô' đến hầu hết các cơ quan, xâm
+nhập vào hệ th ần kinh trung ương, tu ầ n hoàn rau th a i và sữa mẹ. Chuyển hoá
+qua gan. Thời gian bán thải khoảng 4 giờ.
+D iphenhydram in và một số thuốc liên quan khác có thể gây cảm ứng
+men chuyển hoá giống như bacbituric. Khi dùng liều nhắc lại, thời gian tác
+dụng có thể rú t ngắn và có thể xảy ra tương tác thuốc.
+This is trial, version
+
+
+===== [PDF trang 347 ≈ sách trang 349] =====
+Chống nôn, gây tê tại chỗ, an thần. Ngoài ra còn có tác dụng kháng
+muscarinic giống như atropin.
+- Trên hô hấp:
++ Giãn cơ trơn khí phế quản do đối kháng tác dụng co cơ trơn phế quản
+của histam in.
++ Giảm tiết dịch đường hô hấp, một phần do tác dụng kháng histam in,
+một phần do tác dụng kháng muscarinic.
+- Trên mạch: gây co mạch làm giảm đau, giảm ngứa.
+- Trên hệ th ần kinh trung ương: có tác dụng an thần, vớiliều cao kích
+thích th ần kinh trung ương. Đây thường là tác dụng không mong muốn.
+- Gây tê: diphenhydram in có tác dụng gây tê tại chỗ.
+- Tác dụng khác: giãn đồng tử, liệt cơ thể mi, tăng nhịp tim, giảm sự bài
+tiết nước tiểu. Tác dụng này giông như của atropin và phần lốn là tác
+dụng không mong muốn.
+C hỉ đ ịn h
+Chữa dị ứng do mọi nguyên nhân (thuốc, mỹ phẩm, thức ăn, thời tiết...)
+Được dùng đê làm giảm các triệu chứng của cơn hen phế quản m ãn tính.
+C h ế p h ẩ m và liề u d ù n g
+- Người lón:
++ Uống: 20 - 50mg X 3 lần/24h dạng viên nén hoặc viên bọc đường lOmg.
++ Tiêm bắp: 10 - 20mg X 2 lần/24h dạng thuốc tiêm ông lOmg/lmL.
+- Truyền nhỏ giọt tĩnh mạch: 10 - 20mg/ lần, pha với dung dịch NaCl Trẻ
+em: uống 10 - 20mg X 3 lần/24h dạng viên nán hoặc viên bọc đưòng
+lOmg.
+2.8.2. L o r a ta d in
+Loratadin là thuốc kháng histam in 3 vòng có tác dụng kéo dài đối kháng
+chọn lọc trên th ụ thế Hj ngoại biên và không có tác dụng trên th ầ n kinh
+trung ương.
+Dươc đ ô n g hoc
+Hấp th u nhanh sau khi uống. Tác dụng kháng histam in xuất hiện trong
+vòng 1 - 4 giò, đạt tối đa sau 8 - 1 2 giờ, và kéo dài hơn 24 giờ. đạt nồng độ tối
+đa trong huyết tương sau 1,5 giò. Liên kết protein huyết tương 97%. ở liều
+điều trị thuốc không qua được hàng rào máu não nên không phân bô" vào não.
+Thuốc chuyên hoá qua gan lần đầu th à n h sản phẩm chủ yếu là
+descarboethoxyloratadin, là chất chuyển hoá có tác dụng dược lý. Khỏang 80%
+Tác d ụ n g
+
+
+===== [PDF trang 348 ≈ sách trang 350] =====
+tổng liều thải trừ qua nước tiểu và qua phân ngang nhau dưới dạng đã chuyên
+hoá. Thời gian bán thải của thuốc là 17 giờ, tăng lên ở người cao tuổi và người
+xơ gan.
+Tác d ụ n g
+Làm nhẹ bổt triệu chứng của viêm mũi và viêm kết mạc dị ứng do giải
+phóng histam in. Còn có tác dụng chống ngứa và nổi mày đay. Không có tác
+dụng bảo vệ hoặc trợ giúp với trường hợp giải phóng histam in nặng như
+choáng phản vệ. Thuốc không có tác dụng an thần. ít có tác dụng phụ trên
+thần kinh tru n g ương so với các thuốc kháng Hj th ế hệ II khác. L oratadin
+dùng ngày một lần, là thuốc được lựa chọn đầu tiên để điều trị viêm mũi dị
+ứng và mày đay dị ứng.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Khi dùng với liều lốn hơn lOmg hàng ngày có thể xảy ra một số tác dụng
+không mong muốn như: đau đầu, khô miệng, chóng mặt, khô mũi, h ắt hơi,
+viêm kết mạc...
+C hi đ in h
+Viêm mũi dị ứng. Viêm kết mạc dị ứng.
+Ngứa và mày đay có liên quan đến histam in.
+C hống c h ỉ đ ịn h
+Quá mẫn với bất kỳ thành phần nào của thuốc.
+T h ậ n trọ n g
+Suy gan.
+Khi dùng loratađin có nguy cơ khô miệng, đặc biệt ỏ người cao tuổi, và
+tăng nguy cơ sâu răng. Do đó, cần phải vệ sinh răng miệng sạch sẽ khi dùng
+loratadin. Với phụ nữ có thai, chỉ dùng loratadin khi cần thiết, với liều thấp và
+trong thời gian ngắn. Loratadin và chất chuyển hoá của nó tiết vào sữa mẹ, vì
+vậy phụ nữ đang cho con bú nếu cần dùng thuốc nên dùng liều thấp và trong
+thời gian ngắn.
+Tương tá c th u ố c
+Khi dùng loratadin cùng một số thuốc như cimetidin, ketoeonazol,
+Erythrom ycin sẽ làm tăng nồng độ của loratadin trong huyết tương.
+L iề u d ù n g t c á c h d ù n g
+- Người lốn và trẻ em từ 12 tuổi trở lên: lOmg/ 24 giò.
+- Có thể dùng dạng viên nén lOmg, siro lmg/ml, viên nén C la ritin - D
+(lOmg loratadin + 240mg pseudoephedrin sulphat)
+- Trẻ em từ 2 - 12 tuổi:
+
+
+===== [PDF trang 349 ≈ sách trang 351] =====
+Trọng lượng cơ thể >30 kg: 10ml (lmg/ml) siro loratadin/24 giờ.
+Trọng lượng cơ thể <30 kg: 5ml (lmg/ml) siro loratadin/24 giờ.
+- An toàn và hiệu quả khi dùng loratadin cho trẻ em dưới 1 2 tuổi chưa
+được xác định.
+- Người bị suy gan hoặc suy thận nặng: Dùng liều ban đầu lOmg (viên nén
+hoặc siro), cứ 2 ngày dùng một lần.
+Bảng 18.1. Liều dùng của một số thuốc kháng histamin Hn
+Tên phân nh óm , tên th u ố c B iệ t dược Thời gian tá c
+d ụ n g (giờ)
+Liều 1 lần ỏ người
+lớn
+T H Ế H Ệ I
+1. N hóm e th a n o la m in
+Carbinoxamin Cardec 3 - 6 4 - 8mg
+Clem astin fum arat Tavist 1 2 - 2 4 1,36 - 2,68mg
+Diphenhydramin hydrochloric! Benadryl 4 - 6 25 - 50mg
+Dim enhydrinat Dramamin 4 - 6 50 - 100mg
+2. Nhóm e th y le n e d ia m in
+Pyrilamin maleat Nisaval 4 - 6 25 - 50mg
+Tripelenam in citrat PBZ 4 - 6 37,5 - 75mg
+Tripelenam ỉn hydrochloricl PBZ 4 - 6 2 5 - 5 0 - 100mg
+3. N hóm a lk y la m in
+Chlofeniram in maleat Chlortrimetons 4 - 6 4 - 8 - 12mg
+Brompheniramin maleat Dimetane 4 - 6 4 - 8 - 12mg
+4. N hóm p ip e ra z in
+Hydroxyzin hydrochloric! Atarax 6 - 2 4 25 - lOOmg
+Hydroxyzin pamoat Vistaril 6 - 2 4 25 - 100mg
+Cyclizin hydrochloric! Marezin 4 - 6 50mg
+Meclizin hydrochloric! Antivert 1 2 - 2 4 12,5 - 50mg
+5. N hóm p h e n o th ia z in
+Promethazin hydrochloric! Phenergan 4 - 6 25mg
+THÊ HỆ II
+1. N hóm p jp e rid in
+A stem izole Hismanal,
+Histalong 24 10mg
+Levocabastin hydrochloric! Livostin 1 6 - 2 4 1 giọt
+Loratadin Clarityne 24 10mg
+2. Nhóm a lk y la m in
+Acrivastin Semprex 6 - 8 8mg
+3. Nhóm p ip e ra zin
+Cetirizin hydrochloric! 1 2 - 2 4 5 - 10mg
+This is triai version
+

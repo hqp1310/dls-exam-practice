@@ -1,0 +1,502 @@
+[
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Nhận biết",
+    "question": "Theo bảng phân loại Fredrickson trong giáo trình, tăng lipoprotein máu typ III đặc trưng bởi:",
+    "options": [
+      "Cấu trúc bất thường của LDL",
+      "Tăng đơn thuần chylomicron",
+      "Tăng đơn thuần VLDL máu",
+      "Tăng đồng thời LDL và VLDL"
+    ],
+    "correct": 0,
+    "explanation": "Trong Bảng 3.1 phân loại các typ tăng lipid máu theo Fredrickson của giáo trình, typ III đặc trưng bởi sự xuất hiện cấu trúc bất thường của LDL (liên quan đột biến đồng hợp tử apo E2/apo E2). Thể này ít gặp hơn typ IIa, IIb và IV nhưng làm tăng nguy cơ xơ vữa mạch sớm và có thuốc chọn lọc điều trị là gemfibrozil.",
+    "distractorExplanations": [
+      "Trong Bảng 3.1 phân loại các typ tăng lipid máu theo Fredrickson của giáo trình, typ III đặc trưng bởi sự xuất hiện cấu trúc bất thường của LDL (liên quan đột biến đồng hợp tử apo E2/apo E2). Thể này ít gặp hơn typ IIa, IIb và IV nhưng làm tăng nguy cơ xơ vữa mạch sớm và có thuốc chọn lọc điều trị là gemfibrozil.",
+      "Tăng đơn thuần chylomicron là đặc trưng của tăng lipoprotein máu typ I theo bảng phân loại Fredrickson.",
+      "Tăng đơn thuần VLDL (lipoprotein tỉ trọng rất thấp) là đặc trưng của tăng lipoprotein máu typ IV.",
+      "Tăng đồng thời cả LDL và VLDL là đặc trưng của tăng lipoprotein máu typ IIb, một trong ba thể thường gặp trên lâm sàng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Bảng 3.1"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Nhận biết",
+    "question": "Resin tạo chelat acid mật có tính base mạnh, không tan trong nước, tác dụng xuất hiện chậm sau 4–7 ngày và kéo dài 2 tuần:",
+    "options": [
+      "Colestipol",
+      "Cholestyramin",
+      "Ezetimibe",
+      "Neomycin"
+    ],
+    "correct": 1,
+    "explanation": "Cholestyramin là nhựa trao đổi ion có tính base mạnh, không tan trong nước và rất ít hấp thu qua đường tiêu hóa. Do hạ cholesterol gián tiếp qua việc gắn acid mật ở ruột, cắt chu kỳ gan – ruột và kích thích gan dùng cholesterol tổng hợp acid mật mới, tác dụng của thuốc xuất hiện chậm (4–7 ngày sau khi uống) nhưng kéo dài khoảng 2 tuần; biệt dược thường gặp là Questran, Quantalan, Cholybar gói 4 g.",
+    "distractorExplanations": [
+      "Colestipol ngược với cholestyramin ở tính chất lý hóa: là polyme tan trong nước và hút ẩm rất mạnh, biệt dược Colestid gói cốm 5 g.",
+      "Cholestyramin là nhựa trao đổi ion có tính base mạnh, không tan trong nước và rất ít hấp thu qua đường tiêu hóa. Do hạ cholesterol gián tiếp qua việc gắn acid mật ở ruột, cắt chu kỳ gan – ruột và kích thích gan dùng cholesterol tổng hợp acid mật mới, tác dụng của thuốc xuất hiện chậm (4–7 ngày sau khi uống) nhưng kéo dài khoảng 2 tuần; biệt dược thường gặp là Questran, Quantalan, Cholybar gói 4 g.",
+      "Ezetimibe không phải resin tạo chelat acid mật mà là thuốc ức chế chọn lọc hấp thu cholesterol qua protein NPC1L1 ở ruột non.",
+      "Neomycin là kháng sinh aminoglycosid được xếp vào nhóm giảm hấp thu lipid ở tiêu hóa nhưng không phải resin tạo chelat có tính base mạnh kéo dài 2 tuần."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Cholestyramin"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Vận dụng cao",
+    "question": "BN vàng da ứ mật do sỏi gây tắc mật hoàn toàn kèm tăng cholesterol máu, vì sao CHỐNG CHỈ ĐỊNH dùng cholestyramin?",
+    "options": [
+      "Acid mật không xuống ruột nên thuốc vô hiệu",
+      "Thuốc ức chế mạnh CYP3A4 gây hoại tử gan",
+      "Thuốc tăng tiết cholesterol gây vỡ túi mật",
+      "Thuốc bị tái hấp thu mạnh gây tiêu cơ vân"
+    ],
+    "correct": 0,
+    "explanation": "Cholestyramin không hấp thu vào tuần hoàn mà chỉ phát huy tác dụng tại lòng ruột nhờ tạo phức chelat với acid mật và dẫn chất bilirubin được bài tiết qua đường mật xuống tá tràng. Khi bệnh nhân bị tắc mật hoàn toàn, dịch mật không thể đi xuống ruột nên cholestyramin không có cơ chất để gắn kết, hoàn toàn mất hiệu lực hạ cholesterol và bilirubin, đồng thời làm nặng thêm rối loạn tiêu hóa và kém hấp thu vitamin tan trong dầu.",
+    "distractorExplanations": [
+      "Cholestyramin không hấp thu vào tuần hoàn mà chỉ phát huy tác dụng tại lòng ruột nhờ tạo phức chelat với acid mật và dẫn chất bilirubin được bài tiết qua đường mật xuống tá tràng. Khi bệnh nhân bị tắc mật hoàn toàn, dịch mật không thể đi xuống ruột nên cholestyramin không có cơ chất để gắn kết, hoàn toàn mất hiệu lực hạ cholesterol và bilirubin, đồng thời làm nặng thêm rối loạn tiêu hóa và kém hấp thu vitamin tan trong dầu.",
+      "Cholestyramin hầu như không hấp thu qua đường tiêu hóa nên không vào gan để ức chế CYP3A4 hay gây hoại tử tế bào gan trực tiếp.",
+      "Nhóm làm tăng bài tiết cholesterol vào dịch mật và tăng nguy cơ sỏi mật là dẫn xuất acid fibric, không phải cholestyramin.",
+      "Cholestyramin không được hấp thu vào máu và không gây độc tính trên cơ vân như statin hay fibrat."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Cholestyramin"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Nhận biết",
+    "question": "Polyme của diethylpentamin và epiclohydrin (biệt dược Colestid gói 5 g kèm 0,2% oxyd silic keo), chỉ định cho typ II và xơ cứng mạch máu:",
+    "options": [
+      "Cholestyramin",
+      "Neomycin",
+      "Colestipol",
+      "Probucol"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình, colestipol là polyme cao phân tử của diethylpentamin và epiclohydrin, tan trong nước, hút ẩm rất mạnh và ít hấp thu qua ruột. Chế phẩm biệt dược là Colestid đóng gói thuốc cốm chứa 5 g hoạt chất kèm 0,2% oxyd silic dạng keo, được chỉ định trong tăng lipoprotein máu typ II và xơ cứng mạch máu, với cơ chế chung tạo chelat với acid mật ở ruột.",
+    "distractorExplanations": [
+      "Cholestyramin có biệt dược Questran, Quantalan, Cholybar gói bột 4 g dạng khan, không tan trong nước và không phải polyme của diethylpentamin – epiclohydrin.",
+      "Neomycin là kháng sinh aminoglycosid đường uống, không phải polyme cao phân tử biệt dược Colestid gói cốm 5 g.",
+      "Theo giáo trình, colestipol là polyme cao phân tử của diethylpentamin và epiclohydrin, tan trong nước, hút ẩm rất mạnh và ít hấp thu qua ruột. Chế phẩm biệt dược là Colestid đóng gói thuốc cốm chứa 5 g hoạt chất kèm 0,2% oxyd silic dạng keo, được chỉ định trong tăng lipoprotein máu typ II và xơ cứng mạch máu, với cơ chế chung tạo chelat với acid mật ở ruột.",
+      "Probucol có biệt dược Lurselle viên nén 250 mg, không phải resin cao phân tử dùng dạng gói cốm 5 g."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Colestipol"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Vận dụng",
+    "question": "BN động kinh dùng phenobarbital và tăng huyết áp dùng clorothiazid, nếu uống đồng thời colestipol sẽ gây tương tác gì?",
+    "options": [
+      "Tăng độc tính thần kinh của phenobarbital",
+      "Giảm hấp thu và giảm hiệu lực hai thuốc",
+      "Tăng bài tiết K+ quá mức do clorothiazid",
+      "Tăng nồng độ colestipol tự do trong máu"
+    ],
+    "correct": 1,
+    "explanation": "Giống cholestyramin, colestipol là nhựa trao đổi ion cao phân tử mang điện tích dương nên khi uống đồng thời sẽ hấp phụ trực tiếp các thuốc mang tính acid hoặc thân dầu trong lòng ruột như phenobarbital, clorothiazid, digitoxin, phenylbutazon, dicoumarin và thyroxin. Hệ quả là giảm hấp thu và làm mất kiểm soát cơn động kinh cũng như huyết áp; cần uống các thuốc này cách xa colestipol.",
+    "distractorExplanations": [
+      "Colestipol giữ phenobarbital trong ống tiêu hóa làm giảm nồng độ thuốc trong máu chứ không làm tăng độc tính thần kinh trung ương.",
+      "Giống cholestyramin, colestipol là nhựa trao đổi ion cao phân tử mang điện tích dương nên khi uống đồng thời sẽ hấp phụ trực tiếp các thuốc mang tính acid hoặc thân dầu trong lòng ruột như phenobarbital, clorothiazid, digitoxin, phenylbutazon, dicoumarin và thyroxin. Hệ quả là giảm hấp thu và làm mất kiểm soát cơn động kinh cũng như huyết áp; cần uống các thuốc này cách xa colestipol.",
+      "Do bị colestipol gắn tại ruột làm giảm hấp thu, tác dụng lợi tiểu và thải K+ của clorothiazid bị suy giảm chứ không tăng quá mức.",
+      "Colestipol hầu như không được hấp thu qua niêm mạc ruột vào máu nên không xảy ra tương tác làm tăng nồng độ colestipol trong huyết tương."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Colestipol"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Thông hiểu",
+    "question": "Statin thân dầu chuyển hóa qua CYP3A4, thời gian bán thải 14 giờ, chỉ định tốt cho tăng cholesterol gia đình và typ IIa, IIb, III, IV:",
+    "options": [
+      "Pravastatin",
+      "Simvastatin",
+      "Fluvastatin",
+      "Atorvastatin"
+    ],
+    "correct": 3,
+    "explanation": "Trong 5 statin trình bày ở giáo trình, atorvastatin là thuốc duy nhất có thời gian bán thải kéo dài tới 14 giờ (các statin còn lại chỉ 1–3 giờ), cho phép uống bất kỳ thời điểm nào trong ngày. Thuốc có tính thân dầu, qua được hàng rào máu – não, chuyển hóa qua CYP3A4 và được chỉ định tốt cho tăng cholesterol máu đồng/dị hợp tử có tính gia đình cùng các typ IIa, IIb, III và IV.",
+    "distractorExplanations": [
+      "Pravastatin là statin thân nước không qua hàng rào máu – não, liên hợp sulfat không qua CYP3A4 và có t1/2 ngắn 1–3 giờ.",
+      "Simvastatin cũng thân dầu và chuyển hóa qua CYP3A4 nhưng có thời gian bán thải ngắn (1–3 giờ), bắt buộc phải uống vào buổi tối.",
+      "Fluvastatin không qua hàng rào máu – não, không chuyển hóa qua CYP3A4 và có thời gian bán thải ngắn 1–3 giờ.",
+      "Trong 5 statin trình bày ở giáo trình, atorvastatin là thuốc duy nhất có thời gian bán thải kéo dài tới 14 giờ (các statin còn lại chỉ 1–3 giờ), cho phép uống bất kỳ thời điểm nào trong ngày. Thuốc có tính thân dầu, qua được hàng rào máu – não, chuyển hóa qua CYP3A4 và được chỉ định tốt cho tăng cholesterol máu đồng/dị hợp tử có tính gia đình cùng các typ IIa, IIb, III và IV."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Các dẫn xuất statin"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Thông hiểu",
+    "question": "Statin dạng tiền chất lacton (biệt dược Mevacor), uống vào lúc ăn tối, phụ nữ mãn kinh tăng cholesterol nhẹ–vừa dùng 10 mg/ngày:",
+    "options": [
+      "Lovastatin",
+      "Atorvastatin",
+      "Pravastatin",
+      "Rosuvastatin"
+    ],
+    "correct": 0,
+    "explanation": "Lovastatin (biệt dược Mevacor, Lochol, Recol) là statin thân dầu dạng tiền chất vòng lacton, vào cơ thể thủy phân thành dạng acid beta-hydroxy có hoạt tính. Thuốc có t1/2 ngắn nên phải uống vào lúc ăn tối (thức ăn tăng hấp thu và khớp đỉnh tổng hợp cholesterol ban đêm); liều khởi đầu thông thường 20 mg/ngày, riêng phụ nữ mãn kinh tăng cholesterol nhẹ đến vừa dùng 10 mg/ngày và chỉnh liều sau mỗi 4 tuần.",
+    "distractorExplanations": [
+      "Lovastatin (biệt dược Mevacor, Lochol, Recol) là statin thân dầu dạng tiền chất vòng lacton, vào cơ thể thủy phân thành dạng acid beta-hydroxy có hoạt tính. Thuốc có t1/2 ngắn nên phải uống vào lúc ăn tối (thức ăn tăng hấp thu và khớp đỉnh tổng hợp cholesterol ban đêm); liều khởi đầu thông thường 20 mg/ngày, riêng phụ nữ mãn kinh tăng cholesterol nhẹ đến vừa dùng 10 mg/ngày và chỉnh liều sau mỗi 4 tuần.",
+      "Atorvastatin (biệt dược Atocor) không phải tiền chất dạng vòng lacton và có t1/2 dài 14 giờ nên uống bất kỳ thời điểm nào không bắt buộc ăn tối.",
+      "Pravastatin (biệt dược Vasten, Elisor) là statin thân nước đã ở dạng hoạt tính chứ không phải tiền chất lacton biệt dược Mevacor.",
+      "Rosuvastatin là statin thân nước t1/2 19 giờ, uống bất kỳ lúc nào trong ngày, không phải tiền chất lacton biệt dược Mevacor."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Chế phẩm và liều dùng statin"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Vận dụng",
+    "question": "Nước ép bưởi chùm và kháng sinh nhóm macrolid làm tăng rõ nguy cơ tiêu cơ vân khi dùng cùng các statin sau, TRỪ:",
+    "options": [
+      "Lovastatin",
+      "Simvastatin",
+      "Atorvastatin",
+      "Pravastatin"
+    ],
+    "correct": 3,
+    "explanation": "Nước ép bưởi chùm và các kháng sinh macrolid (erythromycin, clarithromycin) ức chế mạnh enzym CYP3A4 tại ruột và gan. Do đó chúng làm tăng vọt nồng độ huyết tương và nguy cơ tiêu cơ vân của các statin chuyển hóa qua CYP3A4 là lovastatin, simvastatin và atorvastatin. Ngược lại, pravastatin chuyển hóa bằng phản ứng liên hợp sulfat và thải qua thận, không phụ thuộc CYP3A4 nên tránh được tương tác này.",
+    "distractorExplanations": [
+      "Lovastatin chuyển hóa mạnh qua CYP3A4 nên bị nước ép bưởi chùm và macrolid làm tăng vọt nồng độ máu và độc tính trên cơ vân.",
+      "Simvastatin là cơ chất nhạy cảm cao với CYP3A4, rất dễ gây tiêu cơ vân cấp khi phối hợp macrolid hoặc uống cùng nước ép bưởi chùm.",
+      "Atorvastatin cũng chuyển hóa chủ yếu qua CYP3A4 ở gan nên nồng độ và nguy cơ độc cơ tăng lên khi dùng kèm chất ức chế CYP3A4.",
+      "Nước ép bưởi chùm và các kháng sinh macrolid (erythromycin, clarithromycin) ức chế mạnh enzym CYP3A4 tại ruột và gan. Do đó chúng làm tăng vọt nồng độ huyết tương và nguy cơ tiêu cơ vân của các statin chuyển hóa qua CYP3A4 là lovastatin, simvastatin và atorvastatin. Ngược lại, pravastatin chuyển hóa bằng phản ứng liên hợp sulfat và thải qua thận, không phụ thuộc CYP3A4 nên tránh được tương tác này."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Tương tác thuốc statin"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Vận dụng cao",
+    "question": "BN dùng simvastatin bị mất ngủ, đau đầu và chóng mặt kéo dài (ADR thần kinh trung ương), đổi sang cặp statin nào không qua hàng rào máu – não?",
+    "options": [
+      "Pravastatin và fluvastatin",
+      "Lovastatin và atorvastatin",
+      "Atorvastatin và fluvastatin",
+      "Lovastatin và pravastatin"
+    ],
+    "correct": 0,
+    "explanation": "Các statin thân dầu như simvastatin, lovastatin và atorvastatin dễ vượt qua hàng rào máu – não nên dễ gây tác dụng không mong muốn thần kinh trung ương (đau đầu, chóng mặt, mất ngủ, nhìn mờ, suy nhược). Theo dược động học nhóm statin trong giáo trình, chỉ có hai thuốc không qua được hàng rào máu – não là pravastatin và fluvastatin, nên chuyển đổi sang cặp này giúp hạn chế tối đa độc tính trên thần kinh trung ương.",
+    "distractorExplanations": [
+      "Các statin thân dầu như simvastatin, lovastatin và atorvastatin dễ vượt qua hàng rào máu – não nên dễ gây tác dụng không mong muốn thần kinh trung ương (đau đầu, chóng mặt, mất ngủ, nhìn mờ, suy nhược). Theo dược động học nhóm statin trong giáo trình, chỉ có hai thuốc không qua được hàng rào máu – não là pravastatin và fluvastatin, nên chuyển đổi sang cặp này giúp hạn chế tối đa độc tính trên thần kinh trung ương.",
+      "Cả lovastatin và atorvastatin đều thân dầu và qua được hàng rào máu – não nên vẫn có thể gây rối loạn giấc ngủ, đau đầu và chóng mặt.",
+      "Dù fluvastatin không qua hàng rào máu – não nhưng atorvastatin là statin thân dầu qua được hàng rào máu – não nên cặp này không thỏa mãn.",
+      "Dù pravastatin không qua hàng rào máu – não nhưng lovastatin qua được hàng rào máu – não nên vẫn mang nguy cơ gây ADR thần kinh trung ương."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Dược động học statin"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Thông hiểu",
+    "question": "Theo giáo trình, khi bệnh nhân dùng statin bị tăng transaminase gấp 3 lần bình thường, men gan thường trở về bình thường sau ngừng thuốc bao lâu?",
+    "options": [
+      "Sau 24–48 giờ",
+      "Sau 3–5 ngày",
+      "Sau 1–2 tháng",
+      "Sau 6–12 tháng"
+    ],
+    "correct": 2,
+    "explanation": "Tăng transaminase (AST, ALT cao gấp 3 lần giới hạn trên bình thường) là tác dụng không mong muốn phụ thuộc liều cần theo dõi định kỳ khi dùng statin. Theo mục tác dụng không mong muốn của giáo trình, tổn thương tăng men gan này có khả năng hồi phục hoàn toàn và các chỉ số transaminase sẽ bình thường trở lại sau khoảng 1–2 tháng ngừng thuốc.",
+    "distractorExplanations": [
+      "Sau 24–48 giờ là quá ngắn; dù statin đã thải trừ phần lớn nhưng quá trình hồi phục enzym gan transaminase cần nhiều tuần lễ.",
+      "Sau 3–5 ngày men gan mới bắt đầu xu hướng giảm, chưa đủ thời gian để trở về mức sinh lý bình thường theo mốc ghi nhận trong giáo trình.",
+      "Tăng transaminase (AST, ALT cao gấp 3 lần giới hạn trên bình thường) là tác dụng không mong muốn phụ thuộc liều cần theo dõi định kỳ khi dùng statin. Theo mục tác dụng không mong muốn của giáo trình, tổn thương tăng men gan này có khả năng hồi phục hoàn toàn và các chỉ số transaminase sẽ bình thường trở lại sau khoảng 1–2 tháng ngừng thuốc.",
+      "6–12 tháng dài hơn nhiều so với thời gian hồi phục 1–2 tháng sau ngừng thuốc nêu trong giáo trình; nếu kéo dài cần tìm nguyên nhân bệnh gan khác."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Tác dụng không mong muốn statin"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Thông hiểu",
+    "question": "Nhận định nào sau đây SAI khi phân loại và theo dõi độc tính trên cơ của nhóm statin?",
+    "options": [
+      "Viêm cơ (myositis) có tăng CK > 3–5 lần",
+      "Tiêu cơ vân cấp có myoglobin niệu sẫm màu",
+      "Ngừng statin ngay khi CK > 10 lần kèm đau cơ",
+      "Đau cơ nhẹ (myalgia) có tăng CK > 5 lần"
+    ],
+    "correct": 3,
+    "explanation": "Độc tính cơ của statin phân chia thành ba mức rõ rệt: đau cơ nhẹ (myalgia, gặp 5–10%) biểu hiện mỏi cơ nhưng KHÔNG tăng men creatin kinase (CK); viêm cơ (myositis) có tăng CK > 3–5 lần giới hạn trên bình thường; nặng nhất là tiêu cơ vân cấp (rhabdomyolysis) khi CK tăng > 10–40 lần kèm đái myoglobin sẫm màu (buộc ngừng thuốc ngay). Do đó nói đau cơ nhẹ có tăng CK > 5 lần là sai bản chất.",
+    "distractorExplanations": [
+      "Đúng phân loại lâm sàng: viêm cơ (myositis) phân biệt với đau cơ nhẹ nhờ có tăng men CK vượt quá 3–5 lần giới hạn trên bình thường.",
+      "Đúng bản chất bệnh học: trong tiêu cơ vân cấp, cơ vân hoại tử phóng thích ồ ạt myoglobin ra nước tiểu làm nước tiểu màu sẫm như coca/nước vối.",
+      "Đúng quy tắc xử trí cấp cứu: bắt buộc ngừng statin ngay lập tức khi CK tăng > 10 lần giới hạn trên kèm đau cơ dữ dội để ngừa suy thận cấp vô niệu.",
+      "Độc tính cơ của statin phân chia thành ba mức rõ rệt: đau cơ nhẹ (myalgia, gặp 5–10%) biểu hiện mỏi cơ nhưng KHÔNG tăng men creatin kinase (CK); viêm cơ (myositis) có tăng CK > 3–5 lần giới hạn trên bình thường; nặng nhất là tiêu cơ vân cấp (rhabdomyolysis) khi CK tăng > 10–40 lần kèm đái myoglobin sẫm màu (buộc ngừng thuốc ngay). Do đó nói đau cơ nhẹ có tăng CK > 5 lần là sai bản chất."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Độc tính trên cơ của statin"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Vận dụng",
+    "question": "BN rối loạn lipid máu hỗn hợp nặng đang dùng rosuvastatin, nếu buộc phối hợp thêm một fibrat thì theo khuyến cáo chỉ được phép chọn:",
+    "options": [
+      "Gemfibrozil",
+      "Fenofibrat",
+      "Clofibrat",
+      "Ciprofibrat"
+    ],
+    "correct": 1,
+    "explanation": "Khi phối hợp statin với nhóm fibrat đều có nguy cơ cộng hợp độc tính trên cơ, nhưng gemfibrozil bị chống chỉ định tuyệt đối vì ức chế OATP1B1 và quá trình glucuronid hóa statin, làm tăng nguy cơ tiêu cơ vân cấp lên gấp 15 lần. Do fenofibrat không ức chế hai con đường thanh thải này của statin, trong trường hợp rối loạn lipid hỗn hợp nặng bắt buộc phối hợp statin với fibrat thì chỉ được phép chọn fenofibrat.",
+    "distractorExplanations": [
+      "Gemfibrozil bị chống chỉ định tuyệt đối khi phối hợp với statin vì làm tăng vọt nồng độ statin tự do và đẩy nguy cơ tiêu cơ vân cấp gấp 15 lần.",
+      "Khi phối hợp statin với nhóm fibrat đều có nguy cơ cộng hợp độc tính trên cơ, nhưng gemfibrozil bị chống chỉ định tuyệt đối vì ức chế OATP1B1 và quá trình glucuronid hóa statin, làm tăng nguy cơ tiêu cơ vân cấp lên gấp 15 lần. Do fenofibrat không ức chế hai con đường thanh thải này của statin, trong trường hợp rối loạn lipid hỗn hợp nặng bắt buộc phối hợp statin với fibrat thì chỉ được phép chọn fenofibrat.",
+      "Clofibrat là fibrat thế hệ cũ có nhiều tác dụng phụ (sỏi mật, độc tính tim mạch) và không phải lựa chọn an toàn để phối hợp với statin.",
+      "Ciprofibrat không phải hoạt chất được khuyến cáo ưu tiên phối hợp với statin; khuyến cáo an toàn chỉ cho phép chọn fenofibrat khi thật cần thiết."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Phối hợp statin – fibrat"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Nhận biết",
+    "question": "Dẫn xuất acid fibric có thời gian bán thải ngắn nhất (1,5 giờ), giảm triglycerid ≥ 50% và tác dụng tốt ở hội chứng vi chylomicron huyết:",
+    "options": [
+      "Fenofibrat",
+      "Bezafibrat",
+      "Gemfibrozil",
+      "Ciprofibrat"
+    ],
+    "correct": 2,
+    "explanation": "Theo Bảng 3.2 dược động học fibrat, gemfibrozil có thời gian bán thải ngắn nhất chỉ 1,5 giờ (nên dùng 300 mg × 2 lần/ngày, biệt dược Lopid, Lipur). Thuốc chủ vận PPAR-alpha làm tăng mạnh hoạt tính lipoprotein lipase nên giảm triglycerid máu tới 50% hoặc hơn, tăng HDL 15–25% và tác dụng rất tốt ở bệnh nhân tăng triglycerid nặng kèm hội chứng vi chylomicron huyết.",
+    "distractorExplanations": [
+      "Fenofibrat có thời gian bán thải dài nhất trong Bảng 3.2 (20 giờ) và mức giảm triglycerid ghi nhận khoảng 40–45%.",
+      "Bezafibrat có thời gian bán thải 2,1 giờ (dài hơn gemfibrozil) và không phải thuốc được nêu đích danh cho hội chứng vi chylomicron huyết.",
+      "Theo Bảng 3.2 dược động học fibrat, gemfibrozil có thời gian bán thải ngắn nhất chỉ 1,5 giờ (nên dùng 300 mg × 2 lần/ngày, biệt dược Lopid, Lipur). Thuốc chủ vận PPAR-alpha làm tăng mạnh hoạt tính lipoprotein lipase nên giảm triglycerid máu tới 50% hoặc hơn, tăng HDL 15–25% và tác dụng rất tốt ở bệnh nhân tăng triglycerid nặng kèm hội chứng vi chylomicron huyết.",
+      "Ciprofibrat có tác dụng kéo dài (dùng 1 viên 100 mg/ngày), không phải thuốc có thời gian bán thải ngắn nhất 1,5 giờ trong Bảng 3.2."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Gemfibrozil và Bảng 3.2"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Thông hiểu",
+    "question": "Thuốc hạ lipid máu bản chất là vitamin nhóm B dùng liều cao 2–6 g/ngày, giảm LDL sau 5–7 ngày và tăng HDL-cholesterol mạnh nhất:",
+    "options": [
+      "Acid oxiniacic",
+      "Acid nicotinic",
+      "Benfluorex",
+      "Cholestyramin"
+    ],
+    "correct": 1,
+    "explanation": "Acid nicotinic (vitamin PP, vitamin B3, niacin) khi dùng ở liều dược lý rất cao (2–6 g/ngày chia 3 lần theo giáo trình) sẽ ức chế ly giải mỡ mô mỡ, giảm nguồn acid béo về gan và giảm tổng hợp VLDL. Thuốc làm giảm triglycerid 20–80%, bắt đầu hạ tỷ lệ LDL-cholesterol sau 5–7 ngày uống và đặc biệt là thuốc làm tăng HDL-cholesterol mạnh nhất (15–35%) trong các nhóm hạ lipid máu.",
+    "distractorExplanations": [
+      "Acid oxiniacic là dẫn chất olamin (ethanolamin của acid oxiniacic, biệt dược Novacyl) chỉ định hạ cholesterol máu, không phải vitamin B3 tăng HDL mạnh nhất.",
+      "Acid nicotinic (vitamin PP, vitamin B3, niacin) khi dùng ở liều dược lý rất cao (2–6 g/ngày chia 3 lần theo giáo trình) sẽ ức chế ly giải mỡ mô mỡ, giảm nguồn acid béo về gan và giảm tổng hợp VLDL. Thuốc làm giảm triglycerid 20–80%, bắt đầu hạ tỷ lệ LDL-cholesterol sau 5–7 ngày uống và đặc biệt là thuốc làm tăng HDL-cholesterol mạnh nhất (15–35%) trong các nhóm hạ lipid máu.",
+      "Benfluorex là dẫn chất trifluoromethyl benzoat liều 100–300 mg/ngày giúp hạ lipid và tăng sử dụng glucose, không phải vitamin nhóm B.",
+      "Cholestyramin là nhựa trao đổi ion gắn acid mật ở ruột (liều 4–12 g/ngày), chủ yếu hạ LDL chứ không phải vitamin B3 tăng HDL mạnh nhất."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Acid nicotinic"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Vận dụng",
+    "question": "Nhóm dẫn xuất acid fibric CHỐNG CHỈ ĐỊNH trong các trường hợp sau theo giáo trình, TRỪ:",
+    "options": [
+      "Bệnh nhân có sỏi mật",
+      "Suy gan, suy thận nặng",
+      "Trẻ em dưới 10 tuổi",
+      "Tăng lipid máu typ IV"
+    ],
+    "correct": 3,
+    "explanation": "Theo mục chống chỉ định chung của các dẫn xuất acid fibric trong giáo trình, thuốc bị chống chỉ định ở suy gan hoặc suy thận nặng (do chuyển hóa gan và thải trừ chủ yếu qua nước tiểu), phụ nữ mang thai và cho con bú, bệnh nhân có sỏi mật (vì thuốc tăng bão hòa cholesterol trong dịch mật) và trẻ em dưới 10 tuổi. Ngược lại, tăng lipoprotein máu typ IV (tăng VLDL giàu triglycerid) chính là chỉ định tiêu biểu của nhóm fibrat.",
+    "distractorExplanations": [
+      "Sỏi mật là chống chỉ định kinh điển của nhóm fibrat vì thuốc làm tăng bài tiết cholesterol vào dịch mật, thúc đẩy hình thành sỏi mới.",
+      "Suy gan và suy thận nặng làm giảm chuyển hóa và tích lũy thuốc (vốn thải chủ yếu qua nước tiểu dạng glucuronic), gây độc cơ nặng nên bị chống chỉ định.",
+      "Trẻ em dưới 10 tuổi nằm trong danh sách chống chỉ định chung của các dẫn xuất acid fibric trong giáo trình.",
+      "Theo mục chống chỉ định chung của các dẫn xuất acid fibric trong giáo trình, thuốc bị chống chỉ định ở suy gan hoặc suy thận nặng (do chuyển hóa gan và thải trừ chủ yếu qua nước tiểu), phụ nữ mang thai và cho con bú, bệnh nhân có sỏi mật (vì thuốc tăng bão hòa cholesterol trong dịch mật) và trẻ em dưới 10 tuổi. Ngược lại, tăng lipoprotein máu typ IV (tăng VLDL giàu triglycerid) chính là chỉ định tiêu biểu của nhóm fibrat."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Chống chỉ định fibrat"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Vận dụng cao",
+    "question": "BN trầm cảm đang dùng thuốc ức chế MAO (IMAO) kèm tăng triglycerid máu, nếu phối hợp nhóm fibrat cần cảnh giác tương tác nào theo giáo trình?",
+    "options": [
+      "Tăng độc tính trên gan của thuốc",
+      "Gây cơn tăng huyết áp kịch phát",
+      "Giảm hấp thu fibrat ở ruột non",
+      "Gây hạ huyết áp tư thế nghiêm trọng"
+    ],
+    "correct": 0,
+    "explanation": "Các dẫn xuất acid fibric tự thân đã có thể gây tăng transaminase và rối loạn chức năng gan. Trong mục tương tác thuốc nhóm fibrat, giáo trình cảnh báo rõ việc phối hợp fibrat với các thuốc có độc tính trên gan như thuốc ức chế monoamin oxidase (IMAO) hoặc perhexilin sẽ làm cộng hợp và tăng mạnh độc tính gan của thuốc, do đó cần tránh phối hợp hoặc theo dõi chặt chức năng gan.",
+    "distractorExplanations": [
+      "Các dẫn xuất acid fibric tự thân đã có thể gây tăng transaminase và rối loạn chức năng gan. Trong mục tương tác thuốc nhóm fibrat, giáo trình cảnh báo rõ việc phối hợp fibrat với các thuốc có độc tính trên gan như thuốc ức chế monoamin oxidase (IMAO) hoặc perhexilin sẽ làm cộng hợp và tăng mạnh độc tính gan của thuốc, do đó cần tránh phối hợp hoặc theo dõi chặt chức năng gan.",
+      "Cơn tăng huyết áp kịch phát là tương tác giữa IMAO với thức ăn giàu tyramin hoặc thuốc cường giao cảm gián tiếp, không phải với nhóm fibrat.",
+      "IMAO không gắn kết fibrat trong ống tiêu hóa nên không gây tương tác giảm hấp thu fibrat tại ruột non.",
+      "Hạ huyết áp tư thế là tác dụng phụ có thể gặp của bản thân IMAO chứ không phải hậu quả tương tác đặc thù khi phối hợp với nhóm fibrat."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Tương tác thuốc fibrat"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Thông hiểu",
+    "question": "Thuốc hạ lipid máu viên bọc đường 100 mg (biệt dược Mediator) có phác đồ tăng liều bậc thang mỗi tuần từ 1 viên tối lên 3 viên/3 bữa ăn:",
+    "options": [
+      "Probucol",
+      "Benfluorex",
+      "Acid oxiniacic",
+      "Ezetimibe"
+    ],
+    "correct": 1,
+    "explanation": "Benfluorex (dẫn chất trifluoromethyl benzoat, biệt dược Mediator, Mediaxal, Minolip dạng viên bọc đường 100 mg) có lịch dùng tăng liều bậc thang rất đặc thù trong giáo trình để tăng dung nạp: tuần đầu uống 1 viên vào bữa ăn tối; tuần thứ hai uống 2 viên vào bữa trưa và tối; từ tuần thứ ba uống 3 viên chia vào mỗi bữa ăn. Thuốc giúp giảm tổng hợp cholesterol, triglycerid và cải thiện sử dụng glucose ở tế bào.",
+    "distractorExplanations": [
+      "Probucol (biệt dược Lurselle) là viên nén 250 mg, dùng đều 1 viên × 2 lần/ngày vào bữa ăn chứ không tăng liều bậc thang từng tuần từ 1 đến 3 viên.",
+      "Benfluorex (dẫn chất trifluoromethyl benzoat, biệt dược Mediator, Mediaxal, Minolip dạng viên bọc đường 100 mg) có lịch dùng tăng liều bậc thang rất đặc thù trong giáo trình để tăng dung nạp: tuần đầu uống 1 viên vào bữa ăn tối; tuần thứ hai uống 2 viên vào bữa trưa và tối; từ tuần thứ ba uống 3 viên chia vào mỗi bữa ăn. Thuốc giúp giảm tổng hợp cholesterol, triglycerid và cải thiện sử dụng glucose ở tế bào.",
+      "Acid oxiniacic (biệt dược Novacyl) là viên nang 670 mg, dùng 2 viên × 3 lần/ngày vào bữa ăn, không dùng phác đồ tăng bậc thang 1–2–3 viên.",
+      "Ezetimibe dùng liều cố định 1 lần/ngày (nhờ có chu kỳ gan – ruột kéo dài tác dụng), không có biệt dược Mediator hay phác đồ tăng liều theo tuần."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Benfluorex"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Thông hiểu",
+    "question": "Thuốc hạ LDL-cholesterol không gây tích lũy cholesterol ở mô nhờ vừa ức chế chuyển cholesterol từ ruột vào máu vừa ức chế tổng hợp giai đoạn đầu:",
+    "options": [
+      "Ezetimibe",
+      "Avasimibe",
+      "Probucol",
+      "Cholestyramin"
+    ],
+    "correct": 2,
+    "explanation": "Theo mục tác dụng và cơ chế của giáo trình, probucol hạ LDL-cholesterol mà không gây tích lũy cholesterol ở các mô thông qua cơ chế kép: ức chế chuyển cholesterol từ ruột vào máu và tham gia ức chế sự tổng hợp cholesterol ngay trong giai đoạn đầu của quá trình sinh tổng hợp. Tuy nhiên do không hạ triglycerid và lại làm giảm mạnh HDL-cholesterol kéo dài, thuốc chỉ được lựa chọn hàng sau.",
+    "distractorExplanations": [
+      "Ezetimibe chỉ ức chế chọn lọc hấp thu cholesterol tại ruột non (qua NPC1L1), không tham gia ức chế tổng hợp cholesterol ở giai đoạn đầu.",
+      "Avasimibe hạ cả LDL, triglycerid, VLDL và chylomicron bằng cách ức chế ACAT1 và ACAT2, không phải cơ chế mô tả cho probucol.",
+      "Theo mục tác dụng và cơ chế của giáo trình, probucol hạ LDL-cholesterol mà không gây tích lũy cholesterol ở các mô thông qua cơ chế kép: ức chế chuyển cholesterol từ ruột vào máu và tham gia ức chế sự tổng hợp cholesterol ngay trong giai đoạn đầu của quá trình sinh tổng hợp. Tuy nhiên do không hạ triglycerid và lại làm giảm mạnh HDL-cholesterol kéo dài, thuốc chỉ được lựa chọn hàng sau.",
+      "Cholestyramin chỉ tạo chelat với acid mật ở ruột để tăng chuyển cholesterol thành acid mật ở gan, không ức chế tổng hợp cholesterol giai đoạn đầu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Probucol"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Vận dụng",
+    "question": "Pentosan polysulfat CHỐNG CHỈ ĐỊNH trong các tình trạng sau theo giáo trình, TRỪ:",
+    "options": [
+      "Tai biến mạch máu não",
+      "Viêm màng trong tim",
+      "Nhiễm khuẩn cấp tính",
+      "Xơ vữa động mạch mạn"
+    ],
+    "correct": 3,
+    "explanation": "Pentosan polysulfat là dẫn chất heparin bán tổng hợp đặt dưới lưỡi có tác dụng phân hủy fibrin và giải phóng lipoprotein lipase, giúp giảm tỷ lệ (LDL+VLDL)/HDL. Do hoạt tính tiêu fibrin/chống huyết khối và nguồn gốc heparin, thuốc chống chỉ định khi có nguy cơ xuất huyết nặng (loét dạ dày – tá tràng tiến triển, tai biến mạch máu não, viêm màng trong tim, nhiễm khuẩn cấp) hoặc dị ứng/giảm tiểu cầu do heparin; còn biểu hiện xơ vữa động mạch lại chính là chỉ định của thuốc.",
+    "distractorExplanations": [
+      "Tai biến mạch máu não là chống chỉ định tuyệt đối của pentosan polysulfat do nguy cơ xuất huyết nội sọ nặng từ tác dụng phân hủy fibrin.",
+      "Viêm màng trong tim (nguy cơ chảy máu và thuyên tắc nhiễm khuẩn) được giáo trình liệt kê rõ trong chống chỉ định của pentosan polysulfat.",
+      "Nhiễm khuẩn cấp tính nằm trong danh sách chống chỉ định của pentosan polysulfat theo giáo trình.",
+      "Pentosan polysulfat là dẫn chất heparin bán tổng hợp đặt dưới lưỡi có tác dụng phân hủy fibrin và giải phóng lipoprotein lipase, giúp giảm tỷ lệ (LDL+VLDL)/HDL. Do hoạt tính tiêu fibrin/chống huyết khối và nguồn gốc heparin, thuốc chống chỉ định khi có nguy cơ xuất huyết nặng (loét dạ dày – tá tràng tiến triển, tai biến mạch máu não, viêm màng trong tim, nhiễm khuẩn cấp) hoặc dị ứng/giảm tiểu cầu do heparin; còn biểu hiện xơ vữa động mạch lại chính là chỉ định của thuốc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Pentosan polysulfat"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Vận dụng",
+    "question": "Hai thuốc hạ lipid máu đều bào chế dạng viên nén đặt dưới lưỡi và hoạt hóa giải phóng enzym lipoprotein lipase:",
+    "options": [
+      "Dioparin và pentosan polysulfat",
+      "Probucol và acid oxiniacic",
+      "Benfluorex và avasimibe",
+      "Ezetimibe và cholestyramin"
+    ],
+    "correct": 0,
+    "explanation": "Trong nhóm các thuốc hạ lipid máu khác, dioparin (iodoheparinat) và pentosan polysulfat (dẫn chất heparin bán tổng hợp) là hai thuốc có cùng gốc cấu trúc heparin nên đều không bền qua đường uống thông thường mà phải bào chế dạng viên nén đặt dưới lưỡi (hấp thu qua niêm mạc miệng) và đều hoạt hóa giải phóng lipoprotein lipase. Điểm khác biệt cốt lõi là dioparin hầu như không chống đông, còn pentosan polysulfat có tác dụng phân hủy fibrin phòng huyết khối.",
+    "distractorExplanations": [
+      "Trong nhóm các thuốc hạ lipid máu khác, dioparin (iodoheparinat) và pentosan polysulfat (dẫn chất heparin bán tổng hợp) là hai thuốc có cùng gốc cấu trúc heparin nên đều không bền qua đường uống thông thường mà phải bào chế dạng viên nén đặt dưới lưỡi (hấp thu qua niêm mạc miệng) và đều hoạt hóa giải phóng lipoprotein lipase. Điểm khác biệt cốt lõi là dioparin hầu như không chống đông, còn pentosan polysulfat có tác dụng phân hủy fibrin phòng huyết khối.",
+      "Probucol (viên nén 250 mg) và acid oxiniacic (viên nang 670 mg) đều dùng đường uống vào bữa ăn, không đặt dưới lưỡi và không giải phóng LPL.",
+      "Benfluorex (viên bọc đường 100 mg) và avasimibe (ức chế ACAT1/ACAT2) không bào chế đặt dưới lưỡi và không có cơ chế giải phóng LPL.",
+      "Ezetimibe và cholestyramin đều dùng đường uống để tác động tại lòng ruột non, không đặt dưới lưỡi và không giải phóng lipoprotein lipase."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Dioparin và Pentosan polysulfat"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Thông hiểu",
+    "question": "Thuốc avasimibe làm giảm VLDL và chylomicron chủ yếu nhờ ức chế enzym nào sau đây?",
+    "options": [
+      "Enzym ACAT2",
+      "Enzym ACAT1",
+      "Enzym LPL",
+      "Enzym PCSK9"
+    ],
+    "correct": 0,
+    "explanation": "Avasimibe ức chế cả hai isoform của enzym cholesterol acyltransferase (ACAT) với hai tác động riêng biệt được giáo trình phân tách rõ: ức chế ACAT1 giúp giảm triglycerid và LDL-cholesterol tới 50%, còn ức chế ACAT2 (enzym chủ yếu ở tế bào ruột và gan tham gia lắp ráp lipoprotein giàu triglycerid) giúp làm giảm hình thành VLDL và chylomicron. Mẹo nhớ: ACAT1 → LDL/TG; ACAT2 → VLDL/chylomicron.",
+    "distractorExplanations": [
+      "Avasimibe ức chế cả hai isoform của enzym cholesterol acyltransferase (ACAT) với hai tác động riêng biệt được giáo trình phân tách rõ: ức chế ACAT1 giúp giảm triglycerid và LDL-cholesterol tới 50%, còn ức chế ACAT2 (enzym chủ yếu ở tế bào ruột và gan tham gia lắp ráp lipoprotein giàu triglycerid) giúp làm giảm hình thành VLDL và chylomicron. Mẹo nhớ: ACAT1 → LDL/TG; ACAT2 → VLDL/chylomicron.",
+      "Theo giáo trình, ức chế ACAT1 giúp avasimibe giảm triglycerid và LDL-cholesterol tới 50%, còn giảm VLDL và chylomicron là do ức chế ACAT2.",
+      "Lipoprotein lipase (LPL) là enzym thủy phân triglycerid được tăng hoạt hóa (chứ không bị ức chế) bởi nhóm fibrat, dioparin và pentosan polysulfat.",
+      "PCSK9 là enzym phân hủy thụ thể LDL bị bất hoạt bởi các kháng thể đơn dòng (evolocumab, alirocumab) hoặc siRNA (inclisiran), không phải đích của avasimibe."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Avasimibe"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Vận dụng",
+    "question": "BN dùng statin chưa đạt mục tiêu LDL-C và không dung nạp liều cao, phối hợp thêm ezetimibe giúp hạ thêm LDL-C khoảng:",
+    "options": [
+      "5–10%",
+      "15–20%",
+      "40–50%",
+      "60–70%"
+    ],
+    "correct": 1,
+    "explanation": "Statin ức chế tổng hợp cholesterol tại gan, nhưng cơ thể có xu hướng bù trừ bằng cách tăng hấp thu cholesterol qua ruột. Khi phối hợp thêm ezetimibe (ức chế chọn lọc protein vận chuyển NPC1L1 ở bờ bàn chải ruột non), hai cơ chế khóa hai đầu bổ sung nhau giúp hạ thêm 15–20% LDL-C với độ an toàn rất cao, tránh phải tăng statin lên liều tối đa dễ gây đau cơ hoặc tiêu cơ vân.",
+    "distractorExplanations": [
+      "5–10% là mức tăng HDL-C trung bình của statin (5–15%), thấp hơn hiệu quả hạ thêm LDL-C thực tế (15–20%) khi phối hợp ezetimibe.",
+      "Statin ức chế tổng hợp cholesterol tại gan, nhưng cơ thể có xu hướng bù trừ bằng cách tăng hấp thu cholesterol qua ruột. Khi phối hợp thêm ezetimibe (ức chế chọn lọc protein vận chuyển NPC1L1 ở bờ bàn chải ruột non), hai cơ chế khóa hai đầu bổ sung nhau giúp hạ thêm 15–20% LDL-C với độ an toàn rất cao, tránh phải tăng statin lên liều tối đa dễ gây đau cơ hoặc tiêu cơ vân.",
+      "40–50% là mức giảm triglycerid của fenofibrat (40–45%) hoặc mức hạ LDL của statin cường độ trung bình – cao đơn trị, không phải mức hạ cộng thêm của ezetimibe.",
+      "60–70% là mức hạ LDL-C cực mạnh đặc trưng của nhóm thuốc sinh học ức chế PCSK9 (evolocumab, alirocumab, inclisiran), cao hơn nhiều so với ezetimibe."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Ezetimibe"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Nhận biết",
+    "question": "Thuốc hạ LDL-C 60–70% tiêm dưới da mỗi 2–4 tuần bằng cơ chế gắn trực tiếp bất hoạt enzym PCSK9 lưu hành:",
+    "options": [
+      "Inclisiran",
+      "Ezetimibe",
+      "Alirocumab",
+      "Avasimibe"
+    ],
+    "correct": 2,
+    "explanation": "Alirocumab (cùng với evolocumab) là kháng thể đơn dòng tiêm dưới da mỗi 2–4 tuần, gắn trực tiếp và bất hoạt enzym PCSK9 đang lưu hành trong máu. Khi PCSK9 bị bất hoạt, thụ thể LDL trên màng tế bào gan không bị đưa vào lysosom phân hủy mà được tái sử dụng nhiều lần, giúp hạ cực mạnh LDL-cholesterol từ 60–70% ở bệnh nhân tăng cholesterol gia đình hoặc nguy cơ tim mạch rất cao.",
+    "distractorExplanations": [
+      "Inclisiran cũng nhắm vào PCSK9 và hạ LDL-C mạnh nhưng có bản chất là siRNA can thiệp ARN ức chế tổng hợp PCSK9 nội bào, tiêm dưới da mỗi 6 tháng/lần.",
+      "Ezetimibe là thuốc đường uống ức chế kênh NPC1L1 ở ruột non, hạ thêm 15–20% LDL-C chứ không tiêm dưới da bất hoạt PCSK9.",
+      "Alirocumab (cùng với evolocumab) là kháng thể đơn dòng tiêm dưới da mỗi 2–4 tuần, gắn trực tiếp và bất hoạt enzym PCSK9 đang lưu hành trong máu. Khi PCSK9 bị bất hoạt, thụ thể LDL trên màng tế bào gan không bị đưa vào lysosom phân hủy mà được tái sử dụng nhiều lần, giúp hạ cực mạnh LDL-cholesterol từ 60–70% ở bệnh nhân tăng cholesterol gia đình hoặc nguy cơ tim mạch rất cao.",
+      "Avasimibe là thuốc ức chế enzym ACAT1 và ACAT2, không phải kháng thể đơn dòng tiêm dưới da ức chế PCSK9."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Thuốc ức chế PCSK9"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Vận dụng cao",
+    "question": "Các cơ chế dưới đây giải thích tác dụng đa hiệu (pleiotropic) bảo vệ mạch máu của statin, TRỪ:",
+    "options": [
+      "Tăng biểu hiện eNOS tạo nitric oxid",
+      "Giảm hs-CRP giúp chống viêm thành mạch",
+      "Tăng tổng hợp các trung gian isoprenoid",
+      "Chống tăng sinh cơ trơn thành mạch máu"
+    ],
+    "correct": 2,
+    "explanation": "Khi statin ức chế HMG-CoA reductase ngăn chuyển HMG-CoA thành mevalonat, không chỉ cholesterol giảm mà các chất trung gian isoprenoid (farnesyl pyrophosphat, geranylgeranyl pyrophosphat) cũng GIẢM tổng hợp. Chính sự suy giảm isoprenoid này ức chế các protein tín hiệu Rho/Ras gây viêm, từ đó tăng biểu hiện eNOS tạo NO bảo vệ nội mô, giảm hs-CRP chống viêm, ổn định mảng xơ vữa và chống tăng sinh cơ trơn mạch máu. Do đó nói \"tăng tổng hợp isoprenoid\" là sai ngược cơ chế.",
+    "distractorExplanations": [
+      "Đúng cơ chế đa hiệu: statin cải thiện chức năng nội mô mạch máu nhờ làm tăng biểu hiện enzym eNOS tạo nitric oxid (NO) giãn mạch.",
+      "Đúng cơ chế đa hiệu: statin chống viêm mạch máu hiệu quả, thể hiện trên lâm sàng qua giảm nồng độ dấu ấn viêm hs-CRP huyết tương.",
+      "Khi statin ức chế HMG-CoA reductase ngăn chuyển HMG-CoA thành mevalonat, không chỉ cholesterol giảm mà các chất trung gian isoprenoid (farnesyl pyrophosphat, geranylgeranyl pyrophosphat) cũng GIẢM tổng hợp. Chính sự suy giảm isoprenoid này ức chế các protein tín hiệu Rho/Ras gây viêm, từ đó tăng biểu hiện eNOS tạo NO bảo vệ nội mô, giảm hs-CRP chống viêm, ổn định mảng xơ vữa và chống tăng sinh cơ trơn mạch máu. Do đó nói \"tăng tổng hợp isoprenoid\" là sai ngược cơ chế.",
+      "Đúng cơ chế đa hiệu: bên cạnh ức chế kết tập tiểu cầu và làm bền mảng xơ vữa, statin còn chống tăng sinh tế bào cơ trơn thành mạch."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Tác dụng đa hiệu của statin"
+  },
+  {
+    "chapter": "Thuốc hạ lipid máu",
+    "level": "Vận dụng cao",
+    "question": "Nhận định nào sau đây SAI về tương tác thuốc của các nhóm hạ lipid máu?",
+    "options": [
+      "Cholestyramin làm giảm hấp thu thyroxin",
+      "Fibrat đẩy warfarin làm tăng xuất huyết",
+      "Probucol tránh phối hợp chống loạn nhịp I",
+      "Pravastatin bị ketoconazol ức chế mạnh"
+    ],
+    "correct": 3,
+    "explanation": "Ketoconazol là thuốc kháng nấm nhóm azol ức chế mạnh enzym CYP3A4 ở gan, làm tăng mạnh độc tính của lovastatin, simvastatin và atorvastatin. Tuy nhiên pravastatin không chuyển hóa qua hệ CYP450 mà chuyển hóa bằng phản ứng liên hợp sulfat và thải trừ qua thận nên ít tương tác thuốc nhất, không bị ketoconazol ức chế chuyển hóa mạnh. Ba tương tác còn lại với cholestyramin, fibrat và probucol đều hoàn toàn đúng theo giáo trình.",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: cholestyramin gắn trực tiếp thyroxin tại lòng ruột khi uống gần nhau, làm giảm hấp thu và giảm hiệu quả điều trị suy giáp.",
+      "Đúng theo giáo trình: fibrat gắn rất mạnh vào albumin huyết tương (95–98%) nên đẩy warfarin sang dạng tự do, làm tăng mạnh nguy cơ xuất huyết.",
+      "Đúng theo giáo trình: probucol kéo dài khoảng QT nên chống chỉ định dùng đồng thời thuốc chống loạn nhịp nhóm I, II, chống trầm cảm 3 vòng và phenothiazin.",
+      "Ketoconazol là thuốc kháng nấm nhóm azol ức chế mạnh enzym CYP3A4 ở gan, làm tăng mạnh độc tính của lovastatin, simvastatin và atorvastatin. Tuy nhiên pravastatin không chuyển hóa qua hệ CYP450 mà chuyển hóa bằng phản ứng liên hợp sulfat và thải trừ qua thận nên ít tương tác thuốc nhất, không bị ketoconazol ức chế chuyển hóa mạnh. Ba tương tác còn lại với cholestyramin, fibrat và probucol đều hoàn toàn đúng theo giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc hạ lipid máu, Tổng hợp tương tác thuốc"
+  }
+]

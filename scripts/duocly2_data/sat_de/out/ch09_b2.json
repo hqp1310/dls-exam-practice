@@ -1,0 +1,602 @@
+[
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Nhận biết",
+    "question": "Mô KHÔNG chứa tế bào mast nhưng vẫn có mặt histamin trong cơ thể người:",
+    "options": [
+      "Phổi và ruột",
+      "Não và biểu bì",
+      "Da và phổi",
+      "Ruột và da"
+    ],
+    "correct": 1,
+    "explanation": "Histamin phân bố không đồng đều ở hầu hết các mô (từ dưới 1 mcg/g đến 100 mcg/g), tập trung nhiều nhất tại phổi, ruột và da – những cơ quan giàu tế bào mast. Tuy nhiên, giáo trình Bộ Y tế lưu ý đặc biệt một số mô không chứa tế bào mast nhưng vẫn có mặt histamin với vai trò dẫn truyền thần kinh hoặc điều hòa tại chỗ là não và biểu bì.",
+    "distractorExplanations": [
+      "Phổi và ruột là hai cơ quan chứa rất nhiều tế bào mast và dự trữ lượng lớn histamin dưới dạng phức hợp với heparin.",
+      "Histamin phân bố không đồng đều ở hầu hết các mô (từ dưới 1 mcg/g đến 100 mcg/g), tập trung nhiều nhất tại phổi, ruột và da – những cơ quan giàu tế bào mast. Tuy nhiên, giáo trình Bộ Y tế lưu ý đặc biệt một số mô không chứa tế bào mast nhưng vẫn có mặt histamin với vai trò dẫn truyền thần kinh hoặc điều hòa tại chỗ là não và biểu bì.",
+      "Da và phổi đều là những mô điển hình có mật độ tế bào mast cao, nơi phản ứng dị ứng do histamin biểu hiện rõ rệt nhất.",
+      "Ruột và da đều giàu tế bào mast, không phải các mô không chứa tế bào mast theo mô tả trong giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Histamin, Phân bố"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Nhận biết",
+    "question": "Enzym chuyển hóa trực tiếp histamin thành acid imidazol acetic:",
+    "options": [
+      "Diamin oxidase (DAO)",
+      "Monoamin oxidase (MAO)",
+      "Histamin methyltransferase",
+      "Histidin decarboxylase"
+    ],
+    "correct": 0,
+    "explanation": "Histamin bị bất hoạt trong cơ thể theo hai con đường chính rồi thải trừ qua nước tiểu dưới dạng ít hoặc không còn hoạt tính. Nhánh thứ nhất do enzym diamin oxidase (DAO) xúc tác oxy hóa khử amin trực tiếp histamin thành acid imidazol acetic; nhánh thứ hai cần hai bước liên tiếp là histamin-N-methyl-transferase rồi MAO tạo acid N-methyl-imidazol acetic.",
+    "distractorExplanations": [
+      "Histamin bị bất hoạt trong cơ thể theo hai con đường chính rồi thải trừ qua nước tiểu dưới dạng ít hoặc không còn hoạt tính. Nhánh thứ nhất do enzym diamin oxidase (DAO) xúc tác oxy hóa khử amin trực tiếp histamin thành acid imidazol acetic; nhánh thứ hai cần hai bước liên tiếp là histamin-N-methyl-transferase rồi MAO tạo acid N-methyl-imidazol acetic.",
+      "Monoamin oxidase (MAO) không tác dụng trực tiếp lên histamin mà chuyển hóa chất trung gian N-methyl-histamin thành acid N-methyl-imidazol acetic.",
+      "Histamin-N-methyl-transferase methyl hóa histamin tạo N-methyl-histamin, không tạo trực tiếp acid imidazol acetic.",
+      "Histidin decarboxylase là enzym xúc tác tổng hợp histamin từ acid amin histidin, không phải enzym chuyển hóa bất hoạt histamin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Histamin, Chuyển hóa và thải trừ"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Thông hiểu",
+    "question": "Cặp thụ thể histamin – chất truyền tin thứ hai tương ứng đúng:",
+    "options": [
+      "H1 tăng AMPv; H2 tăng IP3, DAG",
+      "H1 giảm AMPv; H2 mở kênh Cl-",
+      "H1 tăng IP3, DAG; H2 tăng AMPv",
+      "H1 mở kênh K+; H2 tăng IP3, DAG"
+    ],
+    "correct": 2,
+    "explanation": "Theo bảng tổng kết cơ chế tác dụng các thụ thể histamin, thụ thể H1 ghép cặp protein Gq hoạt hóa phospholipase C làm tăng IP3 và DAG (tăng Ca2+ nội bào gây co cơ trơn, co tế bào nội mô tăng tính thấm). Trong khi đó, thụ thể H2 ghép cặp protein Gs hoạt hóa adenylyl cyclase làm tăng AMP vòng (AMPv), thúc đẩy tế bào thành dạ dày bài tiết HCl và làm tăng nhịp tim.",
+    "distractorExplanations": [
+      "Bị đảo ngược hoàn toàn giữa hai thụ thể: H1 gắn với tăng IP3, DAG chứ không phải AMPv, còn H2 gắn với tăng AMPv.",
+      "Cả H1 và H2 đều là thụ thể ghép cặp protein G kích thích (Gq và Gs), không hoạt động qua cơ chế giảm AMPv hay mở kênh Cl-.",
+      "Theo bảng tổng kết cơ chế tác dụng các thụ thể histamin, thụ thể H1 ghép cặp protein Gq hoạt hóa phospholipase C làm tăng IP3 và DAG (tăng Ca2+ nội bào gây co cơ trơn, co tế bào nội mô tăng tính thấm). Trong khi đó, thụ thể H2 ghép cặp protein Gs hoạt hóa adenylyl cyclase làm tăng AMP vòng (AMPv), thúc đẩy tế bào thành dạ dày bài tiết HCl và làm tăng nhịp tim.",
+      "H1 không hoạt động bằng cách mở kênh K+ và H2 không truyền tin qua con đường tăng IP3, DAG."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Histamin, Bảng phân bố và cơ chế tác dụng receptor"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Thông hiểu",
+    "question": "Chế phẩm được dùng làm test chẩn đoán bệnh hen phế quản và phản ứng dị ứng ở da:",
+    "options": [
+      "Betazol hydroclorid",
+      "Cromolyn natri",
+      "Epinephrin tartrat",
+      "Histamin phosphat"
+    ],
+    "correct": 3,
+    "explanation": "Histamin hầu như không dùng trong điều trị mà chủ yếu dùng làm công cụ chẩn đoán trong phòng thí nghiệm. Dạng muối histamin phosphat được dùng trong nghiệm pháp kích thích phế quản chẩn đoán hen (vì người hen rất nhạy cảm, liều nhỏ đã gây co thắt phế quản) và làm chứng dương trong test đánh giá phản ứng dị ứng ngoài da.",
+    "distractorExplanations": [
+      "Betazol là đồng phân của histamin ưu thế trên H2, được dùng để đánh giá khả năng bài tiết acid dịch vị chứ không làm test chẩn đoán hen phế quản.",
+      "Cromolyn natri là thuốc làm bền vững màng tế bào mast dùng dự phòng hen phế quản, không phải chất kích thích làm test chẩn đoán.",
+      "Epinephrin là thuốc cường giao cảm dùng cắt cơn hen cấp và cấp cứu sốc phản vệ nhờ giãn phế quản, ngược lại với test kích thích phế quản.",
+      "Histamin hầu như không dùng trong điều trị mà chủ yếu dùng làm công cụ chẩn đoán trong phòng thí nghiệm. Dạng muối histamin phosphat được dùng trong nghiệm pháp kích thích phế quản chẩn đoán hen (vì người hen rất nhạy cảm, liều nhỏ đã gây co thắt phế quản) và làm chứng dương trong test đánh giá phản ứng dị ứng ngoài da."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Histamin, Chỉ định"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Thông hiểu",
+    "question": "Sau khi uống, đa số thuốc kháng H1 bắt đầu có tác dụng và đạt nồng độ tối đa sau:",
+    "options": [
+      "15–30 phút và 2 giờ",
+      "5–10 phút và 30 phút",
+      "1–2 giờ và 6 giờ",
+      "4–6 giờ và 12 giờ"
+    ],
+    "correct": 0,
+    "explanation": "Các thuốc kháng H1 nhìn chung là các amin tan trong lipid nên hấp thu nhanh qua đường tiêu hóa. Theo giáo trình Bộ Y tế, thuốc thường khởi phát tác dụng sau uống khoảng 15–30 phút, đạt nồng độ tối đa trong huyết tương sau khoảng 2 giờ và duy trì tác dụng 3–6 giờ ở đa số thuốc thế hệ 1 (riêng thế hệ 2 có thể kéo dài 20–24 giờ).",
+    "distractorExplanations": [
+      "Các thuốc kháng H1 nhìn chung là các amin tan trong lipid nên hấp thu nhanh qua đường tiêu hóa. Theo giáo trình Bộ Y tế, thuốc thường khởi phát tác dụng sau uống khoảng 15–30 phút, đạt nồng độ tối đa trong huyết tương sau khoảng 2 giờ và duy trì tác dụng 3–6 giờ ở đa số thuốc thế hệ 1 (riêng thế hệ 2 có thể kéo dài 20–24 giờ).",
+      "Mốc 5–10 phút quá nhanh so với đường uống (phù hợp hơn với đường tiêm), và nồng độ đỉnh đường uống cần khoảng 2 giờ chứ không phải 30 phút.",
+      "Khởi phát sau 1–2 giờ thường chỉ gặp ở một số thuốc thế hệ 2 chuyển hóa tạo chất có hoạt tính như loratadin (1–4 giờ), không phải đặc điểm chung của đa số kháng H1.",
+      "Khoảng 4–6 giờ là thời gian kéo dài tác dụng của phần lớn thuốc kháng H1 thế hệ 1, không phải thời gian khởi phát tác dụng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng histamin H1, Dược động học"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Nhận biết",
+    "question": "Thuốc kháng H1 thế hệ 1 thuộc nhóm dẫn chất alkylamin, thường có trong viên trị cảm cúm:",
+    "options": [
+      "Diphenhydramin",
+      "Clorpheniramin",
+      "Promethazin",
+      "Pyrilamin"
+    ],
+    "correct": 1,
+    "explanation": "Clorpheniramin (cùng với brompheniramin, pheniramin, tolpropamin) thuộc nhóm dẫn chất alkylamin của thuốc kháng H1 thế hệ 1. So với nhóm ethanolamin và phenothiazin, dẫn chất alkylamin gây an thần nhẹ hơn trong khi vẫn giảm hắt hơi, sổ mũi rất tốt nên được phối hợp phổ biến nhất trong các chế phẩm điều trị cảm cúm ban ngày.",
+    "distractorExplanations": [
+      "Diphenhydramin thuộc nhóm dẫn chất ethanolamin, có tác dụng an thần gây ngủ mạnh hơn nhiều so với nhóm alkylamin.",
+      "Clorpheniramin (cùng với brompheniramin, pheniramin, tolpropamin) thuộc nhóm dẫn chất alkylamin của thuốc kháng H1 thế hệ 1. So với nhóm ethanolamin và phenothiazin, dẫn chất alkylamin gây an thần nhẹ hơn trong khi vẫn giảm hắt hơi, sổ mũi rất tốt nên được phối hợp phổ biến nhất trong các chế phẩm điều trị cảm cúm ban ngày.",
+      "Promethazin thuộc nhóm dẫn chất phenothiazin, an thần rất mạnh và hay gây hạ huyết áp thế đứng, không thuộc nhóm alkylamin.",
+      "Pyrilamin thuộc nhóm dẫn chất ethylendiamin của kháng H1 thế hệ 1, không phải nhóm alkylamin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng histamin H1, Cấu trúc và phân loại"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Nhận biết",
+    "question": "Dẫn chất piperazin thế hệ 1 dùng phòng say tàu xe, hiệu lực duy trì 12–24 giờ:",
+    "options": [
+      "Cyclizin",
+      "Dimenhydrinat",
+      "Meclizin",
+      "Clorpheniramin"
+    ],
+    "correct": 2,
+    "explanation": "Trong Bảng 18.1 giáo trình Bộ Y tế, phần lớn thuốc kháng H1 thế hệ 1 chỉ tác dụng ngắn 4–6 giờ, nhưng meclizin hydrochlorid (biệt dược Antivert, nhóm piperazin) là ngoại lệ có thời gian tác dụng kéo dài 12–24 giờ (liều 12,5–50 mg). Nhờ tác dụng kéo dài và ít gây buồn ngủ hơn ethanolamin, meclizin rất thuận tiện để dự phòng say tàu xe đường dài.",
+    "distractorExplanations": [
+      "Cyclizin cũng thuộc nhóm piperazin thế hệ 1 nhưng thời gian tác dụng ngắn, chỉ khoảng 4–6 giờ.",
+      "Dimenhydrinat thuộc nhóm ethanolamin thế hệ 1 và thời gian tác dụng ngắn khoảng 4–6 giờ.",
+      "Trong Bảng 18.1 giáo trình Bộ Y tế, phần lớn thuốc kháng H1 thế hệ 1 chỉ tác dụng ngắn 4–6 giờ, nhưng meclizin hydrochlorid (biệt dược Antivert, nhóm piperazin) là ngoại lệ có thời gian tác dụng kéo dài 12–24 giờ (liều 12,5–50 mg). Nhờ tác dụng kéo dài và ít gây buồn ngủ hơn ethanolamin, meclizin rất thuận tiện để dự phòng say tàu xe đường dài.",
+      "Clorpheniramin thuộc nhóm alkylamin thế hệ 1 với thời gian tác dụng ngắn 4–6 giờ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng histamin H1, Bảng 18.1"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Nhận biết",
+    "question": "Thuốc kháng H1 thế hệ 1 nhóm piperazin được dùng nổi bật với tác dụng an thần, giải lo âu:",
+    "options": [
+      "Cinarizin",
+      "Cyclizin",
+      "Meclizin",
+      "Hydroxyzin"
+    ],
+    "correct": 3,
+    "explanation": "Hydroxyzin (biệt dược Atarax, Vistaril) thuộc nhóm dẫn chất piperazin thế hệ 1, có thời gian tác dụng kéo dài 6–24 giờ. Khác với các piperazin khác như cyclizin hay cinarizin thiên về chống say tàu xe và rối loạn tiền đình, hydroxyzin thấm tốt vào thần kinh trung ương nên được ứng dụng rộng rãi để giảm ngứa dị ứng kèm an thần, giải lo âu.",
+    "distractorExplanations": [
+      "Cinarizin (nhóm piperazin) được dùng chủ yếu để chống say tàu xe và điều trị rối loạn tiền đình (hội chứng Ménière), không dùng để giải lo âu.",
+      "Cyclizin (nhóm piperazin) được chỉ định chống say tàu xe, chống nôn sau phẫu thuật và tiền mê, tác dụng an thần yếu hơn hydroxyzin.",
+      "Meclizin (nhóm piperazin) có tác dụng kéo dài 12–24 giờ, chủ yếu dùng phòng say tàu xe và chống chóng mặt.",
+      "Hydroxyzin (biệt dược Atarax, Vistaril) thuộc nhóm dẫn chất piperazin thế hệ 1, có thời gian tác dụng kéo dài 6–24 giờ. Khác với các piperazin khác như cyclizin hay cinarizin thiên về chống say tàu xe và rối loạn tiền đình, hydroxyzin thấm tốt vào thần kinh trung ương nên được ứng dụng rộng rãi để giảm ngứa dị ứng kèm an thần, giải lo âu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng histamin H1, Bảng 18.1 và trọng tâm bài học"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Nhận biết",
+    "question": "Promethazin và propiomazin thuộc nhóm dẫn chất nào của thuốc kháng H1 thế hệ 1?",
+    "options": [
+      "Phenothiazin",
+      "Ethanolamin",
+      "Ethylendiamin",
+      "Piperazin"
+    ],
+    "correct": 0,
+    "explanation": "Theo phân loại 5 nhóm của thuốc kháng H1 thế hệ 1 trong giáo trình Bộ Y tế, nhóm dẫn chất phenothiazin bao gồm promethazin, propiomazin và dimethothiazin. Nhóm này có khung ba vòng phenothiazin nên gây ức chế thần kinh trung ương (an thần, chống nôn) rất mạnh và còn chẹn thụ thể alpha-adrenergic gây giãn mạch, hạ huyết áp thế đứng.",
+    "distractorExplanations": [
+      "Theo phân loại 5 nhóm của thuốc kháng H1 thế hệ 1 trong giáo trình Bộ Y tế, nhóm dẫn chất phenothiazin bao gồm promethazin, propiomazin và dimethothiazin. Nhóm này có khung ba vòng phenothiazin nên gây ức chế thần kinh trung ương (an thần, chống nôn) rất mạnh và còn chẹn thụ thể alpha-adrenergic gây giãn mạch, hạ huyết áp thế đứng.",
+      "Nhóm ethanolamin gồm diphenhydramin, doxylamin, dimenhydrinat, carbinoxamin và clemastin; không chứa promethazin.",
+      "Nhóm ethylendiamin gồm pyrilamin (mepyramin), tripelenamin, methapyrilen và thonzylamin.",
+      "Nhóm piperazin gồm buclizin, cyclizin, oxatomid, cinarizin, hydroxyzin và meclizin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng histamin H1, Cấu trúc và phân loại"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Thông hiểu",
+    "question": "Theo dược lý phân tử hiện đại, đa số thuốc kháng H1 tác động lên thụ thể H1 với bản chất:",
+    "options": [
+      "Chất chủ vận toàn phần",
+      "Chất chủ vận nghịch",
+      "Chất chủ vận từng phần",
+      "Chất ức chế không hồi phục"
+    ],
+    "correct": 1,
+    "explanation": "Thụ thể H1 có hoạt tính nền tự phát ngay cả khi không gắn histamin (cân bằng giữa trạng thái hoạt động và bất hoạt). Về bản chất phân tử, hầu hết thuốc kháng H1 không chỉ là chất chẹn thụ động mà là chất chủ vận nghịch (inverse agonist): thuốc gắn ưu tiên và ổn định thụ thể H1 ở trạng thái bất hoạt bền vững, kéo giảm cả tín hiệu nền lẫn đáp ứng do histamin.",
+    "distractorExplanations": [
+      "Chất chủ vận toàn phần (như chính histamin) sẽ hoạt hóa tối đa thụ thể H1 và gây ra triệu chứng dị ứng thay vì ức chế chúng.",
+      "Thụ thể H1 có hoạt tính nền tự phát ngay cả khi không gắn histamin (cân bằng giữa trạng thái hoạt động và bất hoạt). Về bản chất phân tử, hầu hết thuốc kháng H1 không chỉ là chất chẹn thụ động mà là chất chủ vận nghịch (inverse agonist): thuốc gắn ưu tiên và ổn định thụ thể H1 ở trạng thái bất hoạt bền vững, kéo giảm cả tín hiệu nền lẫn đáp ứng do histamin.",
+      "Chất chủ vận từng phần vẫn kích hoạt thụ thể ở mức yếu hơn chất chủ vận toàn phần, không làm giảm hoạt tính nền của thụ thể H1.",
+      "Thuốc kháng H1 gắn thuận nghịch với thụ thể H1 (nên còn gọi là đối kháng cạnh tranh theo quan điểm cổ điển), không tạo liên kết cộng hóa trị bất thuận nghịch."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Trọng tâm bài Thuốc kháng H1 – Cơ chế phân tử"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Thông hiểu",
+    "question": "Thuốc kháng H1 được giáo trình nêu chỉ định chống nôn do dùng thuốc điều trị ung thư:",
+    "options": [
+      "Cinarizin",
+      "Loratadin",
+      "Diphenhydramin",
+      "Acrivastin"
+    ],
+    "correct": 2,
+    "explanation": "Nhờ khả năng thấm mạnh vào hệ thần kinh trung ương và ức chế đồng thời thụ thể H1 cùng thụ thể muscarinic tại trung tâm nôn và vùng nhận cảm hóa học, diphenhydramin được giáo trình Bộ Y tế nêu rõ là thuốc kháng H1 chỉ định chống nôn do các thuốc hóa trị điều trị ung thư (bên cạnh chống say tàu xe, chống dị ứng và phối hợp trị ho).",
+    "distractorExplanations": [
+      "Cinarizin được giáo trình nêu chỉ định chống say tàu xe và điều trị hội chứng Ménière, không phải thuốc chỉ định chống nôn do hóa trị ung thư.",
+      "Loratadin là kháng H1 thế hệ 2 không qua hàng rào máu não nên hoàn toàn không có tác dụng chống nôn.",
+      "Nhờ khả năng thấm mạnh vào hệ thần kinh trung ương và ức chế đồng thời thụ thể H1 cùng thụ thể muscarinic tại trung tâm nôn và vùng nhận cảm hóa học, diphenhydramin được giáo trình Bộ Y tế nêu rõ là thuốc kháng H1 chỉ định chống nôn do các thuốc hóa trị điều trị ung thư (bên cạnh chống say tàu xe, chống dị ứng và phối hợp trị ho).",
+      "Acrivastin là kháng H1 thế hệ 2 nhóm alkylamin chỉ dùng chống dị ứng, không có tác dụng chống nôn do thuốc ung thư."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng histamin H1, Chỉ định"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Thông hiểu",
+    "question": "Cặp thuốc kháng H1 thường được phối hợp để điều trị ho theo giáo trình:",
+    "options": [
+      "Loratadin và cetirizin",
+      "Cinarizin và acrivastin",
+      "Levocabastin và fexofenadin",
+      "Promethazin và diphenhydramin"
+    ],
+    "correct": 3,
+    "explanation": "Promethazin và diphenhydramin là hai thuốc kháng H1 thế hệ 1 có tác dụng ức chế thần kinh trung ương mạnh (giảm kích thích trung tâm ho) kết hợp với tác dụng kháng muscarinic làm giảm tiết dịch đường hô hấp và gây tê nhẹ tại chỗ. Vì vậy, giáo trình Bộ Y tế chỉ rõ hai thuốc này thường được phối hợp trong các chế phẩm điều trị ho (nhất là ho khan, ho do dị ứng về đêm).",
+    "distractorExplanations": [
+      "Loratadin và cetirizin là kháng H1 thế hệ 2 hầu như không qua hàng rào máu não và không kháng muscarinic, nên không dùng phối hợp trị ho.",
+      "Cinarizin thiên về rối loạn tiền đình còn acrivastin thuộc thế hệ 2; cả hai không phải cặp thuốc phối hợp trị ho trong giáo trình.",
+      "Levocabastin là thuốc nhỏ mắt tại chỗ và fexofenadin thuộc thế hệ 2 không vào não, đều không có chỉ định điều trị ho.",
+      "Promethazin và diphenhydramin là hai thuốc kháng H1 thế hệ 1 có tác dụng ức chế thần kinh trung ương mạnh (giảm kích thích trung tâm ho) kết hợp với tác dụng kháng muscarinic làm giảm tiết dịch đường hô hấp và gây tê nhẹ tại chỗ. Vì vậy, giáo trình Bộ Y tế chỉ rõ hai thuốc này thường được phối hợp trong các chế phẩm điều trị ho (nhất là ho khan, ho do dị ứng về đêm)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng histamin H1, Chỉ định"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Thông hiểu",
+    "question": "Nhóm thuốc kháng H1 được giáo trình nêu chỉ định chống buồn nôn và nôn trong thai nghén:",
+    "options": [
+      "Nhóm phenothiazin",
+      "Nhóm ethylendiamin",
+      "Nhóm alkylamin",
+      "Nhóm piperidin"
+    ],
+    "correct": 0,
+    "explanation": "Trong mục chỉ định thuốc kháng H1, giáo trình Bộ Y tế ghi rõ nhóm phenothiazin (tiêu biểu là promethazin) có tác dụng chống nôn trung ương rất mạnh nhờ ức chế đồng thời H1, thụ thể muscarinic và một phần thụ thể dopamin ở vùng nhận cảm hóa học, nên được nêu dùng trong buồn nôn và nôn thai nghén (khi thật sự cần thiết và cân nhắc lợi ích – nguy cơ).",
+    "distractorExplanations": [
+      "Trong mục chỉ định thuốc kháng H1, giáo trình Bộ Y tế ghi rõ nhóm phenothiazin (tiêu biểu là promethazin) có tác dụng chống nôn trung ương rất mạnh nhờ ức chế đồng thời H1, thụ thể muscarinic và một phần thụ thể dopamin ở vùng nhận cảm hóa học, nên được nêu dùng trong buồn nôn và nôn thai nghén (khi thật sự cần thiết và cân nhắc lợi ích – nguy cơ).",
+      "Nhóm ethylendiamin (pyrilamin, tripelenamin) chủ yếu dùng chống dị ứng và bản thân dễ gây kích ứng tiêu hóa, buồn nôn.",
+      "Nhóm alkylamin (clorpheniramin, brompheniramin) chủ yếu dùng chống dị ứng và cảm cúm, không nổi bật về chỉ định chống nôn thai nghén.",
+      "Nhóm piperidin (loratadin, astemizol) là kháng H1 thế hệ 2 không vào não nên không có tác dụng chống nôn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng histamin H1, Chỉ định"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Thông hiểu",
+    "question": "Thuốc kháng H1 là lựa chọn hàng đầu mang lại hiệu quả tốt trong các bệnh sau, TRỪ:",
+    "options": [
+      "Viêm mũi dị ứng",
+      "Phù mạch thần kinh",
+      "Nổi mày đay cấp",
+      "Viêm da tiếp xúc"
+    ],
+    "correct": 1,
+    "explanation": "Các thuốc kháng H1 thường là lựa chọn hàng đầu và đạt hiệu quả cao trong viêm mũi dị ứng, nổi mày đay, ban da, viêm da dị ứng, viêm da tiếp xúc và côn trùng cắn (nơi histamin giữ vai trò chủ đạo). Riêng với hen phế quản và phù mạch thần kinh, ngoài histamin còn có sự tham gia của nhiều chất trung gian hóa học khác (như bradykinin, leukotrien) nên hiệu quả của kháng H1 bị hạn chế.",
+    "distractorExplanations": [
+      "Viêm mũi dị ứng có triệu chứng hắt hơi, ngứa mũi, chảy nước mũi khởi phát trực tiếp qua H1 nên đáp ứng rất tốt với kháng H1.",
+      "Các thuốc kháng H1 thường là lựa chọn hàng đầu và đạt hiệu quả cao trong viêm mũi dị ứng, nổi mày đay, ban da, viêm da dị ứng, viêm da tiếp xúc và côn trùng cắn (nơi histamin giữ vai trò chủ đạo). Riêng với hen phế quản và phù mạch thần kinh, ngoài histamin còn có sự tham gia của nhiều chất trung gian hóa học khác (như bradykinin, leukotrien) nên hiệu quả của kháng H1 bị hạn chế.",
+      "Nổi mày đay cấp hình thành do giãn mạch và thoát huyết tương qua thụ thể H1 ngoài da nên kháng H1 là thuốc điều trị đầu tay.",
+      "Viêm da tiếp xúc và ngứa da dị ứng nằm trong nhóm chỉ định đáp ứng tốt với thuốc kháng H1 theo giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng histamin H1, Chỉ định"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Thông hiểu",
+    "question": "Tác dụng dược lý nào sau đây KHÔNG phải của thuốc kháng histamin H1?",
+    "options": [
+      "Giảm tiết nước bọt, nước mắt",
+      "Giảm phù nề và ngứa ngoài da",
+      "Giảm tiết acid HCl dịch vị",
+      "Giảm co thắt cơ trơn tiêu hóa"
+    ],
+    "correct": 2,
+    "explanation": "Thuốc kháng H1 chẹn chọn lọc thụ thể H1 nên làm giảm giãn mạch – tăng tính thấm (giảm phù, ngứa), giảm co thắt cơ trơn tiêu hóa do dị ứng và giảm tiết tuyến ngoại tiết liên quan histamin/muscarinic (nước bọt, nước mắt). Tuy nhiên, bài tiết acid HCl và pepsin tại tế bào thành dạ dày hoàn toàn do thụ thể H2 chi phối nên thuốc kháng H1 KHÔNG làm giảm tiết acid dịch vị.",
+    "distractorExplanations": [
+      "Thuốc kháng H1 ức chế bài tiết nước bọt và nước mắt liên quan đến histamin (và thế hệ 1 còn tăng cường tác dụng này nhờ kháng cholinergic).",
+      "Đối kháng H1 làm mất tác dụng giãn mạch, tăng tính thấm mao mạch và kích thích ngọn thần kinh cảm giác nên giảm phù nề và ngứa rõ rệt.",
+      "Thuốc kháng H1 chẹn chọn lọc thụ thể H1 nên làm giảm giãn mạch – tăng tính thấm (giảm phù, ngứa), giảm co thắt cơ trơn tiêu hóa do dị ứng và giảm tiết tuyến ngoại tiết liên quan histamin/muscarinic (nước bọt, nước mắt). Tuy nhiên, bài tiết acid HCl và pepsin tại tế bào thành dạ dày hoàn toàn do thụ thể H2 chi phối nên thuốc kháng H1 KHÔNG làm giảm tiết acid dịch vị.",
+      "Kháng H1 ức chế thụ thể H1 trên cơ trơn đường tiêu hóa giúp giảm các cơn co thắt và đau bụng do dị ứng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Histamin và Thuốc kháng histamin H1, Tác dụng"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Vận dụng",
+    "question": "Đặc điểm sau đúng về tác dụng không mong muốn của thuốc kháng H1 thế hệ 1, TRỪ:",
+    "options": [
+      "Làm tăng tác dụng ức chế của rượu",
+      "Gây khô miệng, họng, mũi và hồi hộp",
+      "Gây tăng co giật động kinh ở trẻ em",
+      "Gây xoắn đỉnh điển hình với erythromycin"
+    ],
+    "correct": 3,
+    "explanation": "Thuốc kháng H1 thế hệ 1 dễ qua hàng rào máu não và kháng muscarinic nên gây buồn ngủ, hiệp đồng mạnh với rượu/thuốc ức chế TKTW, gây khô miệng – họng – mũi, hồi hộp và có thể kích thích TKTW làm tăng co giật ở trẻ em. Ngược lại, hiện tượng kéo dài khoảng QT gây xoắn đỉnh khi phối hợp erythromycin hoặc ketoconazol là độc tính tim mạch đặc trưng của thuốc thế hệ 2 là terfenadin (và astemizol).",
+    "distractorExplanations": [
+      "Đúng với thế hệ 1: các thuốc này làm tăng mạnh tác dụng ức chế thần kinh trung ương của rượu và các thuốc an thần khác.",
+      "Đúng với thế hệ 1: tác dụng kháng cholinergic gây khô miệng, họng, mũi, căng ngực, hồi hộp và khó tiêu (không gặp ở thế hệ 2).",
+      "Đúng với thế hệ 1: giáo trình nêu rõ các thuốc này có thể gây bồn chồn, tăng co giật (động kinh) đặc biệt ở trẻ em.",
+      "Thuốc kháng H1 thế hệ 1 dễ qua hàng rào máu não và kháng muscarinic nên gây buồn ngủ, hiệp đồng mạnh với rượu/thuốc ức chế TKTW, gây khô miệng – họng – mũi, hồi hộp và có thể kích thích TKTW làm tăng co giật ở trẻ em. Ngược lại, hiện tượng kéo dài khoảng QT gây xoắn đỉnh khi phối hợp erythromycin hoặc ketoconazol là độc tính tim mạch đặc trưng của thuốc thế hệ 2 là terfenadin (và astemizol)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng histamin H1, Tác dụng không mong muốn"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Vận dụng",
+    "question": "Tác dụng dược lý sau đây có ở diphenhydramin, TRỪ:",
+    "options": [
+      "Làm chậm nhịp tim xoang rõ rệt",
+      "Giãn đồng tử và liệt cơ thể mi",
+      "Giảm tiết dịch đường hô hấp",
+      "Giảm sự bài tiết nước tiểu"
+    ],
+    "correct": 0,
+    "explanation": "Bên cạnh tác dụng kháng H1, an thần và gây tê tại chỗ, diphenhydramin có hoạt tính kháng muscarinic (giống atropin) rất rõ rệt. Do ức chế hệ phó giao cảm (dây X) tại tim và ngoại vi, diphenhydramin gây TĂNG nhịp tim (chứ không làm chậm nhịp tim), đồng thời gây giãn đồng tử, liệt cơ thể mi, giảm tiết dịch đường hô hấp và giảm bài tiết nước tiểu (nguy cơ bí tiểu).",
+    "distractorExplanations": [
+      "Bên cạnh tác dụng kháng H1, an thần và gây tê tại chỗ, diphenhydramin có hoạt tính kháng muscarinic (giống atropin) rất rõ rệt. Do ức chế hệ phó giao cảm (dây X) tại tim và ngoại vi, diphenhydramin gây TĂNG nhịp tim (chứ không làm chậm nhịp tim), đồng thời gây giãn đồng tử, liệt cơ thể mi, giảm tiết dịch đường hô hấp và giảm bài tiết nước tiểu (nguy cơ bí tiểu).",
+      "Diphenhydramin có tác dụng kiểu atropin gây giãn đồng tử và liệt cơ thể mi (nhìn mờ, chống chỉ định ở người tăng nhãn áp).",
+      "Diphenhydramin làm giảm tiết dịch đường hô hấp nhờ kết hợp cả hai cơ chế kháng histamin H1 và kháng muscarinic.",
+      "Do tác dụng kháng muscarinic kiểu atropin, diphenhydramin làm giảm sự bài tiết nước tiểu và dễ gây bí tiểu ở người u xơ tiền liệt tuyến."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Diphenhydramin, Tác dụng"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Vận dụng",
+    "question": "Các thuốc sau làm tăng nồng độ loratadin trong huyết tương khi dùng đồng thời, TRỪ:",
+    "options": [
+      "Cimetidin",
+      "Rifampicin",
+      "Ketoconazol",
+      "Erythromycin"
+    ],
+    "correct": 1,
+    "explanation": "Loratadin trải qua chuyển hóa qua gan lần đầu nhờ hệ enzym cytochrom P450. Khi dùng cùng các thuốc ức chế enzym chuyển hóa ở gan như cimetidin, ketoconazol hoặc erythromycin, quá trình chuyển hóa bị chậm lại làm tăng nồng độ loratadin trong huyết tương. Ngược lại, rifampicin là chất cảm ứng mạnh enzym CYP450 nên làm tăng chuyển hóa và giảm chứ không làm tăng nồng độ loratadin.",
+    "distractorExplanations": [
+      "Cimetidin là thuốc kháng H2 ức chế mạnh enzym chuyển hóa ở gan, được giáo trình nêu trực tiếp là làm tăng nồng độ loratadin huyết tương.",
+      "Loratadin trải qua chuyển hóa qua gan lần đầu nhờ hệ enzym cytochrom P450. Khi dùng cùng các thuốc ức chế enzym chuyển hóa ở gan như cimetidin, ketoconazol hoặc erythromycin, quá trình chuyển hóa bị chậm lại làm tăng nồng độ loratadin trong huyết tương. Ngược lại, rifampicin là chất cảm ứng mạnh enzym CYP450 nên làm tăng chuyển hóa và giảm chứ không làm tăng nồng độ loratadin.",
+      "Ketoconazol (chống nấm azol) ức chế mạnh CYP3A4 ở gan nên làm tăng nồng độ loratadin trong máu khi dùng đồng thời.",
+      "Erythromycin (kháng sinh macrolid) ức chế chuyển hóa ở gan và được giáo trình liệt kê làm tăng nồng độ loratadin huyết tương."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Loratadin, Tương tác thuốc"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Vận dụng",
+    "question": "Phát biểu SAI về dược động học và sử dụng của loratadin:",
+    "options": [
+      "Tác dụng tối đa đạt sau 8–12 giờ",
+      "Thải qua phân và nước tiểu ngang nhau",
+      "Không tiết vào sữa mẹ khi cho con bú",
+      "Dùng trên 10 mg/ngày dễ gây đau đầu"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình Bộ Y tế, loratadin và chất chuyển hóa có hoạt tính của nó (descarboethoxyloratadin) CÓ bài tiết vào sữa mẹ, vì vậy phụ nữ đang cho con bú nếu cần thiết phải dùng chỉ nên dùng liều thấp trong thời gian ngắn. Các đặc điểm còn lại đều đúng: tác dụng tối đa sau 8–12 giờ, ~80% liều thải ngang nhau qua phân và nước tiểu dạng chuyển hóa, và dùng >10 mg/ngày làm tăng đau đầu, khô miệng, chóng mặt.",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: loratadin khởi phát trong vòng 1–4 giờ, đạt tác dụng tối đa sau 8–12 giờ và kéo dài hơn 24 giờ.",
+      "Đúng theo giáo trình: khoảng 80% tổng liều loratadin được thải trừ ngang nhau qua nước tiểu và qua phân dưới dạng đã chuyển hóa.",
+      "Theo giáo trình Bộ Y tế, loratadin và chất chuyển hóa có hoạt tính của nó (descarboethoxyloratadin) CÓ bài tiết vào sữa mẹ, vì vậy phụ nữ đang cho con bú nếu cần thiết phải dùng chỉ nên dùng liều thấp trong thời gian ngắn. Các đặc điểm còn lại đều đúng: tác dụng tối đa sau 8–12 giờ, ~80% liều thải ngang nhau qua phân và nước tiểu dạng chuyển hóa, và dùng >10 mg/ngày làm tăng đau đầu, khô miệng, chóng mặt.",
+      "Đúng theo giáo trình: khi dùng loratadin liều lớn hơn 10 mg hàng ngày có thể xuất hiện đau đầu, khô miệng, chóng mặt, khô mũi."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Loratadin, Dược động học, ADR và thận trọng"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Vận dụng cao",
+    "question": "Nhận định SAI về nguyên tắc sử dụng thuốc kháng histamin H1:",
+    "options": [
+      "Phát huy hiệu quả tốt nhất khi dùng dự phòng",
+      "Không ngăn giải phóng histamin từ tế bào mast",
+      "Kém hiệu quả khi dùng đơn độc trong hen cấp",
+      "Loại bỏ hoàn toàn các chất trung gian đã tiết"
+    ],
+    "correct": 3,
+    "explanation": "Thuốc kháng H1 hoạt động bằng cách chiếm giữ thụ thể H1 trên tế bào đích chứ không làm bền màng tế bào mast và không hóa giải được các chất trung gian hóa học khác (leukotrien, PAF, prostaglandin) đã được phóng thích ồ ạt sau khi phản ứng dị ứng xảy ra. Vì vậy thuốc chỉ phát huy hiệu quả tối ưu khi dùng dự phòng trước phơi nhiễm và không thể thay thế thuốc cắt cơn trong hen cấp hay sốc phản vệ.",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: kháng H1 phát huy tác dụng tốt nhất khi dùng dự phòng, phong bế sẵn thụ thể H1 trước khi histamin được giải phóng.",
+      "Đúng theo cơ chế: thuốc kháng H1 chỉ tác động tại thụ thể H1 ở tế bào đích, còn cơ chế ngăn giải phóng histamin thuộc về thuốc ổn định tế bào mast như cromolyn natri.",
+      "Đúng theo giáo trình: trên cơ trơn hô hấp tác dụng kháng H1 chậm và không triệt để, không đủ cắt cơn hen phế quản cấp.",
+      "Thuốc kháng H1 hoạt động bằng cách chiếm giữ thụ thể H1 trên tế bào đích chứ không làm bền màng tế bào mast và không hóa giải được các chất trung gian hóa học khác (leukotrien, PAF, prostaglandin) đã được phóng thích ồ ạt sau khi phản ứng dị ứng xảy ra. Vì vậy thuốc chỉ phát huy hiệu quả tối ưu khi dùng dự phòng trước phơi nhiễm và không thể thay thế thuốc cắt cơn trong hen cấp hay sốc phản vệ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng histamin H1, Tác dụng và cơ chế"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Vận dụng",
+    "question": "BN nam 72 tuổi dùng loratadin kéo dài trị viêm mũi dị ứng, cần dặn dò lưu ý đặc biệt:",
+    "options": [
+      "Vệ sinh răng miệng kỹ phòng sâu răng",
+      "Tránh lái xe do thuốc an thần rất mạnh",
+      "Uống chia 3 lần mỗi ngày vì t1/2 ngắn",
+      "Ngừng thuốc nếu không giảm đau dạ dày"
+    ],
+    "correct": 0,
+    "explanation": "Ở người cao tuổi, thời gian bán thải của loratadin tăng lên so với người trẻ (trên 17 giờ) nên dễ tích lũy và gây tác dụng phụ khô miệng. Giáo trình Bộ Y tế cảnh báo đặc biệt tình trạng khô miệng ở người cao tuổi khi dùng loratadin làm giảm tác dụng bảo vệ của nước bọt và tăng nguy cơ sâu răng, do đó cần hướng dẫn bệnh nhân vệ sinh răng miệng sạch sẽ.",
+    "distractorExplanations": [
+      "Ở người cao tuổi, thời gian bán thải của loratadin tăng lên so với người trẻ (trên 17 giờ) nên dễ tích lũy và gây tác dụng phụ khô miệng. Giáo trình Bộ Y tế cảnh báo đặc biệt tình trạng khô miệng ở người cao tuổi khi dùng loratadin làm giảm tác dụng bảo vệ của nước bọt và tăng nguy cơ sâu răng, do đó cần hướng dẫn bệnh nhân vệ sinh răng miệng sạch sẽ.",
+      "Loratadin là kháng H1 thế hệ 2 không qua hàng rào máu não ở liều điều trị, không có tác dụng an thần mạnh như thế hệ 1.",
+      "Loratadin có tác dụng kéo dài trên 24 giờ (t1/2 khoảng 17 giờ và còn dài hơn ở người cao tuổi) nên chỉ uống 1 lần/ngày, không chia 3 lần.",
+      "Loratadin là thuốc kháng H1 không tác dụng lên thụ thể H2 dạ dày và không dùng để điều trị đau dạ dày."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Loratadin, Thận trọng"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Vận dụng",
+    "question": "Trẻ 6 tuổi nặng 22 kg bị viêm mũi dị ứng, liều siro loratadin (1 mg/mL) phù hợp:",
+    "options": [
+      "10 mL/24 giờ",
+      "5 mL/24 giờ",
+      "15 mL/24 giờ",
+      "20 mL/24 giờ"
+    ],
+    "correct": 1,
+    "explanation": "Theo hướng dẫn liều dùng loratadin cho trẻ em từ 2–12 tuổi trong giáo trình Bộ Y tế, liều dựa vào mốc cân nặng 30 kg: trẻ nặng dưới 30 kg dùng 5 mL siro (nồng độ 1 mg/mL, tương đương 5 mg) mỗi 24 giờ; trẻ nặng trên 30 kg dùng 10 mL (10 mg) mỗi 24 giờ. Bệnh nhi 6 tuổi nặng 22 kg (< 30 kg) nên dùng liều 5 mL/24 giờ (uống 1 lần duy nhất).",
+    "distractorExplanations": [
+      "Liều 10 mL/24 giờ (10 mg) áp dụng cho trẻ từ 2–12 tuổi có cân nặng trên 30 kg hoặc người lớn và trẻ từ 12 tuổi trở lên.",
+      "Theo hướng dẫn liều dùng loratadin cho trẻ em từ 2–12 tuổi trong giáo trình Bộ Y tế, liều dựa vào mốc cân nặng 30 kg: trẻ nặng dưới 30 kg dùng 5 mL siro (nồng độ 1 mg/mL, tương đương 5 mg) mỗi 24 giờ; trẻ nặng trên 30 kg dùng 10 mL (10 mg) mỗi 24 giờ. Bệnh nhi 6 tuổi nặng 22 kg (< 30 kg) nên dùng liều 5 mL/24 giờ (uống 1 lần duy nhất).",
+      "Liều 15 mL/24 giờ (15 mg) vượt quá cả liều chuẩn của người lớn (10 mg/24 giờ) và làm tăng nguy cơ tác dụng không mong muốn.",
+      "Liều 20 mL/24 giờ (20 mg) gấp bốn lần liều khuyến cáo cho trẻ dưới 30 kg, gây quá liều và tăng ADR."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Loratadin, Liều dùng và cách dùng"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Vận dụng",
+    "question": "BN đang dùng ketoconazol trị nấm da xuất hiện nổi mày đay, thuốc kháng H1 phải TRÁNH tuyệt đối:",
+    "options": [
+      "Fexofenadin",
+      "Cetirizin",
+      "Terfenadin",
+      "Bilastin"
+    ],
+    "correct": 2,
+    "explanation": "Ketoconazol là thuốc chống nấm azol ức chế rất mạnh enzym CYP3A4 ở gan. Khi phối hợp với terfenadin, quá trình chuyển hóa terfenadin thành fexofenadin bị chặn lại khiến nồng độ thuốc mẹ terfenadin tăng vọt trong máu, gây kéo dài khoảng QT và loạn nhịp tâm thất xoắn đỉnh nguy hiểm tính mạng. Các thuốc còn lại đều không bị tích lũy gây xoắn đỉnh bởi ketoconazol.",
+    "distractorExplanations": [
+      "Fexofenadin chính là chất chuyển hóa có hoạt tính của terfenadin, không chuyển hóa qua CYP3A4 và an toàn tuyệt đối trên tim mạch.",
+      "Cetirizin bài xuất chủ yếu dạng nguyên vẹn qua thận, không phụ thuộc chuyển hóa CYP3A4 và không gây xoắn đỉnh với ketoconazol.",
+      "Ketoconazol là thuốc chống nấm azol ức chế rất mạnh enzym CYP3A4 ở gan. Khi phối hợp với terfenadin, quá trình chuyển hóa terfenadin thành fexofenadin bị chặn lại khiến nồng độ thuốc mẹ terfenadin tăng vọt trong máu, gây kéo dài khoảng QT và loạn nhịp tâm thất xoắn đỉnh nguy hiểm tính mạng. Các thuốc còn lại đều không bị tích lũy gây xoắn đỉnh bởi ketoconazol.",
+      "Bilastin hầu như không chuyển hóa qua CYP450 và không gây kéo dài khoảng QT khi dùng cùng thuốc chống nấm azol."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng histamin H1, Tác dụng không mong muốn"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Vận dụng",
+    "question": "Tài xế lái xe tải đường dài bị mày đay cấp, thuốc kháng H1 KHÔNG NÊN kê đơn:",
+    "options": [
+      "Loratadin",
+      "Fexofenadin",
+      "Bilastin",
+      "Diphenhydramin"
+    ],
+    "correct": 3,
+    "explanation": "Diphenhydramin là thuốc kháng H1 thế hệ 1 thuộc nhóm ethanolamin, rất thân dầu nên dễ vượt qua hàng rào máu não gây ức chế thần kinh trung ương và an thần ngủ gà rất mạnh, làm giảm phản xạ và sự tỉnh táo. Do đó giáo trình cảnh báo tác dụng an thần của kháng H1 thế hệ 1 cực kỳ nguy hiểm cho người lái tàu xe hoặc làm việc trên cao; cần chọn thuốc thế hệ 2 không gây ngủ.",
+    "distractorExplanations": [
+      "Loratadin là kháng H1 thế hệ 2 không qua hàng rào máu não ở liều điều trị, không gây buồn ngủ nên phù hợp cho người lái xe.",
+      "Fexofenadin là kháng H1 thế hệ 2 rất phân cực, không vào não và hầu như không gây an thần, an toàn cho người vận hành phương tiện.",
+      "Bilastin là kháng H1 thế hệ 2 mới không gây buồn ngủ, không ảnh hưởng khả năng tập trung khi lái xe.",
+      "Diphenhydramin là thuốc kháng H1 thế hệ 1 thuộc nhóm ethanolamin, rất thân dầu nên dễ vượt qua hàng rào máu não gây ức chế thần kinh trung ương và an thần ngủ gà rất mạnh, làm giảm phản xạ và sự tỉnh táo. Do đó giáo trình cảnh báo tác dụng an thần của kháng H1 thế hệ 1 cực kỳ nguy hiểm cho người lái tàu xe hoặc làm việc trên cao; cần chọn thuốc thế hệ 2 không gây ngủ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng histamin H1, Tác dụng không mong muốn"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Vận dụng",
+    "question": "BN suy gan nặng bị viêm mũi dị ứng cần dùng kháng H1 thế hệ 2, lựa chọn an toàn nhất:",
+    "options": [
+      "Bilastin",
+      "Loratadin",
+      "Terfenadin",
+      "Ebastin"
+    ],
+    "correct": 0,
+    "explanation": "Bilastin là thuốc kháng H1 thế hệ 2 mới có ưu thế dược động học vượt trội: khoảng 95% liều được đào thải dưới dạng nguyên vẹn qua phân và nước tiểu, hoàn toàn không chuyển hóa qua hệ enzym CYP450 ở gan. Nhờ không phụ thuộc chức năng gan, bilastin không bị tích lũy và cực kỳ an toàn cho bệnh nhân suy gan nặng mà không cần hiệu chỉnh liều phức tạp.",
+    "distractorExplanations": [
+      "Bilastin là thuốc kháng H1 thế hệ 2 mới có ưu thế dược động học vượt trội: khoảng 95% liều được đào thải dưới dạng nguyên vẹn qua phân và nước tiểu, hoàn toàn không chuyển hóa qua hệ enzym CYP450 ở gan. Nhờ không phụ thuộc chức năng gan, bilastin không bị tích lũy và cực kỳ an toàn cho bệnh nhân suy gan nặng mà không cần hiệu chỉnh liều phức tạp.",
+      "Loratadin chuyển hóa qua gan lần đầu thành descarboethoxyloratadin; ở người suy gan nặng t1/2 kéo dài nên phải thận trọng và giãn liều 2 ngày một lần.",
+      "Terfenadin phụ thuộc chuyển hóa CYP3A4 tại gan; khi suy gan thuốc mẹ tích lũy mạnh gây kéo dài QT và xoắn đỉnh rất nguy hiểm.",
+      "Ebastin phải chuyển hóa qua gan thành chất có hoạt tính carebastin nên chịu ảnh hưởng rõ khi chức năng gan suy giảm nặng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Trọng tâm bài Thuốc kháng H1 – Thế hệ 2"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Vận dụng cao",
+    "question": "BN tăng huyết áp uống viên Claritin-D trị viêm mũi dị ứng có thể bị tăng huyết áp hơn do chứa:",
+    "options": [
+      "Loratadin",
+      "Pseudoephedrin",
+      "Diphenhydramin",
+      "Cromolyn natri"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình Bộ Y tế, viên nén phối hợp Claritin-D gồm 10 mg loratadin kết hợp với 240 mg pseudoephedrin sulfat. Trong đó loratadin chỉ chẹn H1 không làm tăng huyết áp, còn pseudoephedrin là chất cường giao cảm tác động lên thụ thể alpha-adrenergic gây co mạch giảm nghẹt mũi nhưng đồng thời gây co mạch toàn thân và tăng nhịp tim, làm tăng huyết áp ở người bệnh tăng huyết áp.",
+    "distractorExplanations": [
+      "Loratadin là thành phần kháng H1 thế hệ 2 trong Claritin-D, chỉ làm giảm ngứa, hắt hơi, chảy nước mũi và không có tác dụng co mạch gây tăng huyết áp.",
+      "Theo giáo trình Bộ Y tế, viên nén phối hợp Claritin-D gồm 10 mg loratadin kết hợp với 240 mg pseudoephedrin sulfat. Trong đó loratadin chỉ chẹn H1 không làm tăng huyết áp, còn pseudoephedrin là chất cường giao cảm tác động lên thụ thể alpha-adrenergic gây co mạch giảm nghẹt mũi nhưng đồng thời gây co mạch toàn thân và tăng nhịp tim, làm tăng huyết áp ở người bệnh tăng huyết áp.",
+      "Diphenhydramin không có trong thành phần Claritin-D (và nhóm kháng H1 thế hệ 1 không phải nguyên nhân co mạch gây cơn tăng huyết áp).",
+      "Cromolyn natri là thuốc ổn định tế bào mast dùng tại chỗ/hít, không có trong công thức của viên Claritin-D."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Loratadin, Liều dùng và chế phẩm"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Vận dụng cao",
+    "question": "Trong sốc do histamin, cơ chế chính gây giảm thể tích máu tuần hoàn dẫn đến choáng là:",
+    "options": [
+      "Co thắt động mạch vành gây suy bơm thất trái",
+      "Ức chế tủy thượng thận làm cạn catecholamin",
+      "Giãn mạch nhỏ và thoát protein huyết tương",
+      "Tăng bài tiết nước tiểu ồ ạt qua thụ thể H1"
+    ],
+    "correct": 2,
+    "explanation": "Khi một lượng lớn histamin phóng thích ồ ạt (như trong phản ứng quá mẫn dị ứng penicilin), histamin làm giãn mạnh các mạch máu nhỏ (qua H1 và H2) đồng thời làm co tế bào nội mô tại tiểu tĩnh mạch sau mao mạch gây tăng tính thấm mao mạch dữ dội. Hậu quả là protein huyết tương và dịch thoát ồ ạt ra gian bào, làm tụt mạnh thể tích tuần hoàn hữu hiệu, hạ huyết áp trầm trọng và dẫn đến choáng.",
+    "distractorExplanations": [
+      "Trong sốc do histamin, nguyên nhân tụt huyết áp chủ yếu là sốc phân bố – giảm thể tích do giãn vi mạch và thoát dịch, không phải suy bơm do co mạch vành.",
+      "Ngược lại, hạ huyết áp do histamin còn kích hoạt phản xạ giao cảm và ở liều cao histamin kích thích tủy thượng thận tăng tiết catecholamin.",
+      "Khi một lượng lớn histamin phóng thích ồ ạt (như trong phản ứng quá mẫn dị ứng penicilin), histamin làm giãn mạnh các mạch máu nhỏ (qua H1 và H2) đồng thời làm co tế bào nội mô tại tiểu tĩnh mạch sau mao mạch gây tăng tính thấm mao mạch dữ dội. Hậu quả là protein huyết tương và dịch thoát ồ ạt ra gian bào, làm tụt mạnh thể tích tuần hoàn hữu hiệu, hạ huyết áp trầm trọng và dẫn đến choáng.",
+      "Histamin không gây lợi tiểu ồ ạt qua thụ thể H1; giảm thể tích máu là do thoát huyết tương ra khoang gian bào chứ không phải mất qua nước tiểu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Histamin, Sốc do histamin"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Vận dụng cao",
+    "question": "BN loét dạ dày uống clorpheniramin không làm giảm tiết acid dịch vị vì bài tiết HCl do:",
+    "options": [
+      "Kích thích thụ thể H3 tiền synap dạ dày",
+      "Kích thích thụ thể H1 nhưng qua kênh Ca2+",
+      "Cơ chế độc lập hoàn toàn với histamin",
+      "Kích thích thụ thể H2 làm tăng AMP vòng"
+    ],
+    "correct": 3,
+    "explanation": "Tại tế bào thành niêm mạc dạ dày, histamin gắn đặc hiệu lên thụ thể H2 (không phải H1), hoạt hóa protein Gs làm tăng nồng độ AMP vòng nội bào, từ đó kích hoạt bơm proton bài tiết mạnh acid HCl và men pepsin. Vì clorpheniramin chỉ đối kháng chọn lọc thụ thể H1 nên không ức chế được thụ thể H2 dạ dày; để giảm tiết acid phải dùng thuốc kháng H2 (như famotidin) hoặc thuốc ức chế bơm proton.",
+    "distractorExplanations": [
+      "Thụ thể H3 là thụ thể tiền synap có vai trò ức chế giải phóng chất dẫn truyền thần kinh ở não và đám rối ruột, không trực tiếp kích thích tiết HCl.",
+      "Quá trình kích thích tế bào thành tiết HCl không thông qua thụ thể H1; nếu qua H1 thì clorpheniramin đã có thể đối kháng được.",
+      "Histamin nội sinh giữ vai trò rất quan trọng trong điều hòa sinh lý bài tiết acid dịch vị thông qua thụ thể H2, không hề độc lập với histamin.",
+      "Tại tế bào thành niêm mạc dạ dày, histamin gắn đặc hiệu lên thụ thể H2 (không phải H1), hoạt hóa protein Gs làm tăng nồng độ AMP vòng nội bào, từ đó kích hoạt bơm proton bài tiết mạnh acid HCl và men pepsin. Vì clorpheniramin chỉ đối kháng chọn lọc thụ thể H1 nên không ức chế được thụ thể H2 dạ dày; để giảm tiết acid phải dùng thuốc kháng H2 (như famotidin) hoặc thuốc ức chế bơm proton."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Histamin, Tác dụng trên tuyến ngoại tiết"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Vận dụng cao",
+    "question": "Diphenhydramin làm giảm tiết dịch đường hô hấp nhờ phối hợp hai cơ chế đối kháng:",
+    "options": [
+      "Kháng H1 và kháng muscarinic",
+      "Kháng H1 và kháng alpha-1",
+      "Kháng H1 và kháng serotonin",
+      "Kháng H2 và ổn định dưỡng bào"
+    ],
+    "correct": 0,
+    "explanation": "Giáo trình Bộ Y tế nêu rõ trên hệ hô hấp, diphenhydramin vừa giãn cơ trơn khí phế quản do đối kháng histamin, vừa làm giảm rõ rệt tiết dịch niêm mạc đường hô hấp nhờ hai cơ chế hiệp đồng: một phần do tác dụng kháng histamin H1 (giảm tiết tuyến ngoại tiết liên quan histamin) và một phần quan trọng do tác dụng kháng muscarinic giống atropin (làm khô chất tiết phế quản).",
+    "distractorExplanations": [
+      "Giáo trình Bộ Y tế nêu rõ trên hệ hô hấp, diphenhydramin vừa giãn cơ trơn khí phế quản do đối kháng histamin, vừa làm giảm rõ rệt tiết dịch niêm mạc đường hô hấp nhờ hai cơ chế hiệp đồng: một phần do tác dụng kháng histamin H1 (giảm tiết tuyến ngoại tiết liên quan histamin) và một phần quan trọng do tác dụng kháng muscarinic giống atropin (làm khô chất tiết phế quản).",
+      "Kháng alpha-1 đặc trưng cho nhóm phenothiazin (promethazin) gây giãn mạch hạ huyết áp thế đứng, không phải cơ chế giảm tiết dịch hô hấp của diphenhydramin.",
+      "Kháng serotonin là đặc tính nổi bật của cyproheptadin, không phải cơ chế làm khô dịch tiết đường hô hấp của diphenhydramin.",
+      "Diphenhydramin không chẹn thụ thể H2 và cũng không hoạt động theo cơ chế ổn định màng tế bào dưỡng bào như cromolyn natri."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Diphenhydramin, Tác dụng trên hô hấp"
+  },
+  {
+    "chapter": "Thuốc kháng H1",
+    "level": "Vận dụng cao",
+    "question": "Terfenadin và astemizol khi tăng nồng độ máu gây kéo dài khoảng QT và xoắn đỉnh do ức chế:",
+    "options": [
+      "Kênh Calci typ L nút xoang",
+      "Kênh Kali hERG (IKr) cơ tim",
+      "Bơm Na+/K+-ATPase cơ tim",
+      "Thụ thể beta-1 giao cảm tim"
+    ],
+    "correct": 1,
+    "explanation": "Khi terfenadin hoặc astemizol bị ức chế chuyển hóa qua CYP3A4 (do ketoconazol, erythromycin hoặc suy gan), nồng độ thuốc mẹ tăng vọt và chẹn trực tiếp kênh Kali chỉnh lưu muộn hERG (dòng IKr) trên màng tế bào cơ tim. Điều này làm chậm giai đoạn tái cực điện thế hoạt động thất, kéo dài khoảng QT trên điện tâm đồ và dễ khởi phát khử cực sớm dẫn đến cơn nhịp nhanh thất xoắn đỉnh gây đột tử.",
+    "distractorExplanations": [
+      "Ức chế kênh Calci typ L ở nút xoang và nút nhĩ thất (như verapamil, diltiazem) làm chậm nhịp tim và kéo dài khoảng PR, không phải cơ chế kéo dài QT gây xoắn đỉnh.",
+      "Khi terfenadin hoặc astemizol bị ức chế chuyển hóa qua CYP3A4 (do ketoconazol, erythromycin hoặc suy gan), nồng độ thuốc mẹ tăng vọt và chẹn trực tiếp kênh Kali chỉnh lưu muộn hERG (dòng IKr) trên màng tế bào cơ tim. Điều này làm chậm giai đoạn tái cực điện thế hoạt động thất, kéo dài khoảng QT trên điện tâm đồ và dễ khởi phát khử cực sớm dẫn đến cơn nhịp nhanh thất xoắn đỉnh gây đột tử.",
+      "Ức chế bơm Na+/K+-ATPase là cơ chế tác dụng và gây độc của glycosid tim (digoxin), không phải cơ chế gây xoắn đỉnh của terfenadin.",
+      "Chẹn thụ thể beta-1 giao cảm (như metoprolol, bisoprolol) làm giảm nhịp tim và giảm lực co bóp cơ tim, không gây kéo dài QT do ức chế tái cực."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Trọng tâm bài Thuốc kháng H1 – Độc tính tim mạch"
+  }
+]

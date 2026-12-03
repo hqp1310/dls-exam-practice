@@ -1,0 +1,447 @@
+
+===== [PDF trang 205 ≈ sách trang 207] =====
+Chương 10
+THUỐC DIỆT AMIP VÀ TRICHOMONAS VAGINALIS
+1 . ĐẠI CƯƠNG
+1.1. V ài n é t vể b ệ n h do a m ip v à tric h o m o n a s
+- Bệnh do amip và do Trichomonas phổ biến ở nưóc ta và ở các nước nhiệt
+đới, điều kiện vệ sinh kém.
+- Bệnh amip do sinh vật đơn bào Entamoeba histolytica gây ra với nhiều
+biểu hiện lâm sàng khác nhau như lỵ ở đại tràn g (gọi là lỵ amip), áp xe
+gan, não, phổi...
+- Trichomonas vaginalis là sinh vật đơn bào sống ở âm đạo và tuyến tiền
+liệt nhưng chủ yếu gây bệnh cho phụ nữ, như viêm âm đạo, âm hộ, khí
+hư, viêm cổ tử cung... Nam giối nhiễm Trichomonas thưòng không có
+triệu chứng gì nhưng là nguồn lây cho nữ, làm bệnh dai dẳng khó chữa
+và gây tái phát bệnh.
+1.2. C hu kỳ p h á t tr i ể n c ủ a am ip
+Trong cơ thể, amip tồn tại dưối 2 thể: thể bào tử (thể kén) và thể hoạt
+động (gồm 2 thể là m inuta và histolytica).
+Các bào tử sau khi xâm nhập vào cơ thể (qua đưòng phân - thức ăn, nước
+uống), sẽ thoát vỏ ở ruột non th à n h thể m inuta.
+Thể m inuta sống trong đại tràng, chưa h ú t hồng cầu và chưa gây bệnh.
+Khi gặp th u ậ n lợi, chúng nhân lên nhanh chóng và phát triển th à n h thể
+trưởng thành histolytica.
+
+
+===== [PDF trang 206 ≈ sách trang 208] =====
+Thể histolytica là thể h ú t hồng cầu, chế ra enzym tiêu huỷ các mô ở đại
+tràng gây tổn thương niêm mạc đại tràng, tạo ra những rối loạn đặc trưng của
+bệnh lỵ amip cấp. Bên cạnh đó, một số còn di chuyển tói mạch máu và cơ quan
+nội tạng gây tắc mạch máu, áp xe gan, áp xe phổi, áp xe não và nhiều biến
+chứng nguy hiểm khác.
+Khi gặp bất lợi, thể histolytica sẽ chuyển thành thể bào tử có sức bền lớn,
+sống trong đại tràng, không gây bệnh nhưng là nguồn tái phát nếu không điều
+trị triệt để. Khi thải ra ngoài theo phân sẽ là nguồn lây bệnh cho ngưòi lành.
+1.3. P h â n lo ạ i th u ố c
+1.3.1. T huốc d iệ t a m ip
+D iệt a m ip tro n g lò n g ru ộ t
+- Dẫn xuất 5 nitroimidazol: metronidazol, tinidazol, secnidazol, ornidazol.
+- Dẫn xuất halogen của hydroxyquinolein: diiodohydroxyquinolein,
+methylbromoxyquinolein, cloroiodoxyquinolein.
+- Dẫn xuất amid: diloxanid, clefamid, ectofamid, tecloson.
+- Các kháng sinh: paramomycin, tetracyclin, erythromycin.
+T huốc d iệ t a m ip ỏ mô
+- Dẫn xuất 5 nitroimidazol: metronidazol, tinidazol, secnidazol, ornidazol.
+- Em etin và dehydroemetin.
+- Chloroquin.
+1.3.2. T h u ố c d iệ t T rich o m o n a s v a g in a lis
+Dẫn xuất 5 nitroimidazol: metronidazol, tinidazol, secnidazol, ornidazol.
+2. CÁC THUỐC Đ IỂU TRỊ
+2.1. M e tro n id a z o l
+Metronidazol là dẫn xuất của 5 nitro imidazol th ế hệ 1.
+Dươc d ô n g hue
+M etronidazol hấp th u nh an h và hoàn toàn qua đưòng tiêu hoá. Sau ị
+khi uống 500mg 1 giò, thuốc đ ạt nồng độ tối đa trong huyết tương là
+1 0 |ig/mL. M etronidazol xâm nhập tốt vào các mô và dịch cơ thể, kể cả nưốc
+bọt, dịch âm đạo, tin h dịch, sữa mẹ và dịch não tuỷ. Liên kết vói protein
+huyết tương 1 0 % - 2 0 %. Chuyển hoá ỏ gan bằng p h ản ứng oxy hoá (khoảng
+50%), chất chuyển hoá còn hoạt tính, th ả i trừ chủ yếu qua nưốc tiểu, thời
+gian bán th ả i khoảng 8 giò.
+
+
+===== [PDF trang 207 ≈ sách trang 209] =====
+M etronidazol có tác dụng tốt với amip ỏ trong và ngoài ruột, cả thể cấp
+và thể mạn. Với lỵ amip mạn ở ruột, thuốc có tác dụng yếu hơn do khó xâm
+nhập vào đại tràng.
+Ngoài ra thuốc có tác dụng tốt với Trichomonas vaginalis, G iardia, các vi
+khuẩn kỵ khí gram âm kể cả Bacteroid, Clostridium, Helicobacter, nhưng
+không có tác dụng trên vi khuẩn ưa khí.
+Cơ chế: nhóm nitro của metronidazol bị khử bởi protein vận chuyển
+electron hoặc bởi ferredoxin. Metronidazol dạng khử phá vỡ cấu trúc xoắn của
+ADN, tiêu diệt vi khuẩn và sinh vật đơn bào.
+C hỉ đ ịn h
+- Điều trị lỵ amip các thể: amip ruột, amip gan và amip ở các mô.
+- Trị nhiễm Trichomonas vaginalis và các bệnh do sinh vật đơn bào khác.
+- Trị các nhiễm khuẩn răng miệng, tiêu hoá, ổ bụng, phụ khoa, hệ thần
+kinh tru n g ương, nhiễm khuẩn huyết do các vi khuẩn kỵ khí nhạy cảm.
+- Dự phòng phẫu th u ậ t đường tiêu hoá, phụ khoa (phối hợp với các kháng
+sinh khác).
+Tác duivg k h ô n g m o n g m u ố n
+Thường gặp: chán ăn, buồn nôn, khô miệng, nôn mửa, tiêu chảy, nhức
+đầu, miệng có vị kim loại. Nặng: co giật, m ất điều hoà, bệnh não, giảm bạch
+cầu, rối loạn đông máu.
+C hống c h ỉ đ ịn h
+M ẫn cảm với thuốc.
+Bệnh nhân động kinh.
+Rối loạn đông máu.
+Ngươi mang thai 3 tháng đầu, thời kỳ cho con bú.
+Tương tá c th u ố c
+M etronidazol làm tăng tác dụng của w arfarin, lithium , thuốc giãn cơ
+nhóm chống khử cực.
+Các thuốc gây cảm ứng enzym như phenobarbital, rifam picin...làm giảm
+tác dụng của metronidazol.
+Thuốc gây hội chứng giống disulfiram vì vậy không nên uống rượu trong
+thời gian điều trị.
+L iề u d ù n g và c h ế p h ẩ m
+Flagyl, Klion, viên nén 250mg và 500mg; thuốc đặt 500mg, lOOOmg; dịch
+truyền 100ml chứa 500mg; dạng gel 10% và nhiều chế phẩm phốỉ hợp.
+Tác d ụ n g và cơ c h ế
+This is triad version
+
+
+===== [PDF trang 208 ≈ sách trang 210] =====
+Lỵ amip ruột cấp và amip gan:
+Người lớn: 500 - 750mg/lần X 2 - 3 lần/24h X 5 - 10 ngày.
+Trẻ em: 35 - 40mg/kg/24h chia 3 lần, đợt điều trị 5 - 1 0 ngày.
+Diệt Trichomonas vaginalis:
+Uông 750mg/24h chia 3 lần X 5 - 7 ngày hoặc 2g/24h X 3 ngày.
+Kết hợp đặt âm đạo 1 viên/ngày (điều trị đồng thời cả bạn tình).
+Dự phòng phẫu thuật: 2g trước khi phẫu th u ậ t 2 giò.
+2.2. D ẩ n x u ấ t c ủ a m e tro n id a z o l
+T in id a z o l (Fasigyn), se c n id a z o l (Flagentyl) và o rn id a z o l (Ornizol,
+Tiberal) là dẫn xuất 5 - nitroimidazol thê hệ 2.
+Các thuốc đều có đặc điểm tương tự như metronidazol, nhưng dung nạp
+tốt hơn, hiệu lực m ạnh hơn, thòi gian bán th ải dài hơn nên rú t ngắn được thời
+gian điều trị.
+L iề u d ù n g
+- Trị amip ruột và amip gan:
++ Tinidazol: Người lổn 2g/ngày. Trẻ em 30mg/kg/24h.
++ Secnidazol: Người lổn liều duy n h ất 2g (với amip ruột), hoặc l,5g/ngày
+X 5 ngày (với amip gan). Trẻ em 30mg - 50mg/kg/ngày X 5 ngày.
++ Ornidazol: l,5m g/ngày X 3 - 5 ngày.
+- Trị Trichomonas: liều duy n h ất 2 g.
+- Dự phòng phẫu thuật: liều duy n h ất 2g.
+2.2.1. D eh yd ro e m e tin
+Dehydroemetin là dẫn xuất tổng hợp có tác dụng tương tự em etin, thời
+gian bán thải ngắn hơn và ít độc hơn emetin.
+Dược đ ô n g hoc
+Thuốc gây kích ứng mạnh đường tiêu hóa nên chỉ dùng dạng viên bao để
+diệt amip ruột. Tiêm tĩnh mạch gây độc với tim nên thường dùng đường tiêm bắp
+sâu. Thuốc khuếch tán tốt vào các mô, tập trung nhiều ỏ gan, lách, phổi, thận.
+Thải trừ chậm qua thận, thời gian bán thải của dehydroemetin là 2 ngày.
+Tác d ụ n g và cơ c h ế
+Thuốc diệt amip chủ yếu ở ngoài ruột, ít có tác dụng vỏi amip trong lòng
+ruột (trừ khi dùng dạng uống dehydroemetin). Vì vậy, thuốc thường dùng phối
+hợp với chloroquin để điều trị các trường hợp bệnh nhân không dùng được dẫn
+xuất nitroimidazol. Thuốc không diệt được thể bào tử.
+Cơ chế: thuốc ức chế sự di chuyển của ribosom dọc theo mARN, ức chế
+tổng hợp ARN do đó ức chế không hồi phục sự tổng hợp protein của amip.
+This is triai version
+
+
+===== [PDF trang 209 ≈ sách trang 211] =====
+C hỉ đ ịn h
+Điều trị amip ruột và amip gan.
+Chỉ nên dùng khi các thuốc an toàn hơn không thể dùng được. Phối hợp
+với thuốc trị thể kén để điều trị tận gốc và chông lây truyền bệnh.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Trên tiêu hoá: buồn nôn, nôn, tiêu chảy.
+Trên tim mạch: loạn nhịp, suy tim sung huyết.
+Thần kinh cơ: yếu cơ, mỏi cơ, run n h ất là cơ chi và cổ.
+Để hạn chế tác dụng không mong muốn, cần dùng kèm vitam in Bx và
+strychnin.
+C hống c h ỉ đ ịn h
+Bệnh tim mạch, bệnh thận, viêm đa dây thần kinh và người mang thai.
+C h ế p h ẩ m và liều d ù n g
+Ống tiêm 30mg/mL; 60mg/2mL và 2 0 mg/2 mL.
+Liều dùng: 1 - l,5mg/kg/24h (tốì đa 60mg/24h), đợt điều trị 5 - 1 0 ngày.
+2.2.2. C h lo ro q u in
+Chloroquin có khả năng tập trung nhiều ồ gan, nên chủ yếu điều trị amip
+gan. Thuốc không có tác dụng với amip trong lòng ruột vì phần lớn được hấp
+thu ở ruột non. Chloroquin thường dùng phối hợp với thuốc điều trị amip ruột
+để trán h tái phát.
+Các tác dụng khác (xin đọc bài thuốc phòng và điều trị sốt rét).
+Liều dùng: lg/24h trong 2 ngày đầu.
+0,5g/24h trong các ngày sau. Đợt điều trị 2 - 3 tuần.
+2.3. T h u ố c d iệ t am ip tr o n g lò n g ru ộ t
+2.3.1. D ilo x a n ìd
+Dược đ ộ n g hoc
+Diloxanid thường dùng dạng muối furoat. Sau khi uống, thuốc vào ruột
+thuỷ phân tạo diloxanid base và acid furoic. Chỉ có diloxanid được hấp thu vào
+máu và phần hấp thu này được thải trừ qua nưóc tiểu trong vòng 48 giờ.
+Tác d ụ n g và cơ c h ế
+Diloxanid là dẫn xuất dicloroacetanilid, có tác dụng chủ yếu là diệt amip
+trong lòng ruột. Thuốc có hiệu quả cao vói thể kén.
+Cơ chế tác dụng: ức chế tổng hợp protein của amip.
+C hỉ đ ịn h
+Điều trị amip ruột và amip thể kén.
+
+
+===== [PDF trang 210 ≈ sách trang 212] =====
+Chương 11
+THUỐC ĐIỀU TRỊ GIUN SÁN
+ạạgiUlỉ
+MỤC TIÊU
+1. Trình bầy được các đặc điểm
+chỉ định, tác dụng không mo,
+của các thuốc điều trị giun.
+2. ,. Trinh bầy được các đặc điểm
+chỉ định, tác dụng không moi
+của các thuốc điều trị sán.
+: / ; 7:.
+học cơ bản, tác dụ,
+í í*/ ;
+mmíứẫế
+1 . ĐẠI CƯƠNG
+1.1. V ài n é t về b ệ n h g iu n s á n
+- Bệnh giun sán phổ biến trên th ế giới và phân bố chủ yếu ci các nước kém
+p h át triển, điểu kiện vệ sinh kém.
+- Ở Việt Nam, do khí hậu nóng ẩm, điều kiện vệ sinh kém nên tỉ lệ nhiễm
+giun sán rấ t cao.
+- Giun sán có thể ký sinh ở nhiều cơ quan nhưng chủ yếu là ở ruột.
+- Các loại giun sán khác nhau có sự nhạy cảm với thuốc khác nhau. Vì vậy,
+cần xét nghiệm xem cơ thể nhiễm loại giun sán nào đê lựa chọn thuốc
+điều trị cho phù hợp.
+1.2. P h â n lo ạ i th u ố c
+• Thuốc trị giun
+Trị giun trong lòng ruột: piperazin, mebendazol, albendazol, thiabendazol,
+pyrantel...
+Trị giun ngoài ruột: diethylcarbam azin, suram in, thiabendazol.
+• Thuốc trị sán
+Trị sán trong ruột: nicloxamid, quinacrin.
+Trị sán ngoài ruột: praziquantel, chloroquin, quinacrin...
+
+
+===== [PDF trang 211 ≈ sách trang 213] =====
+2 . THUỐC TR Ị GIUN
+2 .1 . M eb en d az o l
+Mebendazol là dẫn xuất benzimidazol. Các thuốc cùng dẫn xuất là
+albendazol, thiabendazol và flubendazol.
+Dược đ ộ n g hoc
+Thuốc hấp th u qua đường uống, sinh khả dụng thấp (20%). C hất béo làm
+tăng hấp th u thuốc. Thải trừ chủ yếu qua phân (90 - 95%), chỉ một lượng nhỏ
+thải qua nước tiểu.
+Tác d ụ n g và cơ c h ế
+Thuốc có phổ chống giun rộng, tác dụng trên nhiều loại giun, như giun
+đũa, giun tóc, giun móc, giun kim. Thuốc diệt cả trứ ng giun lẫn giun trưởng
+thành. Liều cao có tác dụng trên cả nang sán, trùng roi Giardia ỉum bỉia.
+Hiệu quả điều trị: với giun đũa, giun kim, giun tóc là 90 - 100%, với giun
+móc khoảng '70%.
+Cơ chế tác dụng: thuốc ức chế tổng hợp các vi cấu trúc hình ống nên ức
+chế sự sinh sản của giun. Thuốic còn ức chế không hồi phục sự hấp th u glucose,
+gây cạn kiệt dự trữ glycogen làm thiếu năng lượng cho hoạt động của giun.
+Thuốic không ảnh hưỏng tói chuyển hoá glucose ỏ người nên ít độc.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Thuốc dung nạp tốt và ít tác dụng không mong muốn, có th ể gặp rối loạn
+tiêu hoá (đau bụng, tiêu chảy, buồn nôn) phát ban, ngứa... Các tác dụng không
+mong muôn chủ yếu do độc tô" của giun giải phóng ra khi bị phân huỷ.
+C hỉ đ ịn h và liề u d ù n g
+- Trị giun kim: liều duy nhất lOOmg/lần, có thể lặp lại liều trên sau 2 tuần.
+- Trị giun đũa và các giun khác: lOOmg X 2 lần/ngày X 3 ngày hoặc dùng
+liều duy n h ất 500mg/lần.
+- Trị nang sán: 200mg X 2 - 3 lần/ngày, đợt điều trị 20 - 30 ngày.
+C hống c h ỉ đ ịn h
+Ngưòi mang thai, trẻ em dưói 2 tuổi và người m ẫn cảm vối thuốc.
+C h ế p h ẩ m
+Vermox, Fugaca, viên nén lOOmg vỉ 6 viên và 500mg vỉ 1 viên. Hỗn dịch
+uống 20mg/mL.
+
+
+===== [PDF trang 212 ≈ sách trang 214] =====
+Albendazol có phổ chống giun, cơ chế tác dụng và tác dụng không mong
+muốn tương tự mebendazol.
+Ưu điểm: tác dụng trên giun tóc m ạnh hơn mebendazol. Tác dụng tốt
+trên giun xoắn, ấu trùng giun di chuyển dưối da, cơ, ấu trù n g sán ộ các mô và
+sán dây các loại. Vì vậy ngoài trị giun, albendazol còn dùng trị nang sán, sán
+lá gan, sán bò, sán lợn.
+C hỉ đ ịn h và liê u d ù n g
+- Trị các loại giun và ấu trùng: Ngưồi lón 400mg/lần.
+Trẻ em 200mg/lần, liều duy nhất.
+- Trị giun lươn và sán dây: 400mg/lần/ngày, đợt điều trị 3 - 14 ngày.
+- Trị nang sán: 10 - 15mg/kg/ngày chia 3 lần, đợt điều trị 28 ngày.
+- Trị ấu trùng sán th ần kinh: 5mg/kg/lần X 3 lần/ngày, đợt 28 ngày.
+C h ế p h ẩ m
+Zentel, viên nén 200mg hoặc 400mg. Hỗn dịch uống 2% và 4%, lọ lOmL.
+2.3. T h ia b e n d a z o l (Mintozol)
+Tác d ụ n g
+Thiabendazol có tác dụng tương tự như mebendazol. Ngoài ra,
+thiabendazol còn có tác dụng cả với ấu trùng giun di chuyển dưới da và làm
+giảm các triệu chứng viêm do các ký sinh trùng gây ra.
+C hỉ đ ịn h và liề u d ù n g
+- Tri giun lươn: 25mg/kg X2 lần/24h. Có thể nghỉ 1 tuần rồi dùng tiếp đợt khác.
+- Âu trùng di chuyển dưối da: 25mg/kg X 2 lần/24h X 2 ngày. Kết hợp với
+đắp tạ i chỗ.
+Thuốc nên uống sau bữa ăn để giảm tác dụng không mong muốn.
+2.4. P ỵ r a n te l
+Dược đ ộ n g học
+Thuốc ít hấp th u qua đường tiêu hoá nên có tác dụng tốt với các loại giun
+ký sinh ở trong lòng ruột. Thuốc th ải trừ chủ yếu qua phân ỏ dạng không
+chuyển hoá, dưới 7% thải trừ qua nước tiểu.
+Tác d ụ n g và cơ c h ế
+Pyrantel là thuốc chống giun phổ rộng, có hoạt tính cao trên giun đũa,
+giun kim, giun móc, giun xoắn... Hiệu quả diệt giun trên 90%.
+2. 2. A lbendazol
+Tác d ụ n g
+
+
+===== [PDF trang 213 ≈ sách trang 215] =====
+Thuốc không có tác dụng trên giun tóc, không có tác dụng trên các loại
+ấu trùng giun di chuyển dưối da và ở mô.
+Cơ chế: thuốc phong bê thần kinh cơ, làm liệt giun theo kiểu các chất cura
+gây khử cực lâu bền, co cứng và bất động giun rồi tống ra ngoài theo phân.
+C hỉ đ ịn h và liề u d ù n g
+- Trị giun đũa và giun kim: lOmg/kg/lần (tốì đa 750mg) liều duy nhất.
+- Trị giun móc: 10mg/kg/lần/24h X 2 - 3 ngày.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Thường nhẹ, thoáng qua và ít gặp: nhức đầu, chóng mặt, rối loạn tiêu hoá.
+C h ế p h ẩ m
+Combantrin, Helmintox, viên 125mg hộp 6 viên và 250mg hộp 3 viên;
+hỗn dịch uống 125mg/5 mL và 250mg/5mL.
+2.5. P ip e ra z in
+Dược đ ộ n g hoc
+Piperazin hấp th u được qua đường tiêu hoá. Thuốc đ ạt nồng độ tối đa
+trong máu sau khi uống 2 - 4 giờ. Khoảng 25% thuốc chuyển hoá ở gan và thải
+trừ qua nước tiểu khoảng 20% trong 24 giờ đầu.
+Tác d ụ n g và cơ c h ế
+Có tác dụng với giun đũa, giun kim. Tỉ lệ diệt giun đạt trên 90%.
+Cơ chế: làm liệt giun theo kiểu cura chống khử cực ỏ cơ giun, nghĩa là
+làm giảm đáp ứng với acetylcholin, ngăn cản sự thấm ion qua m àng tế bào,
+làm cơ giun bị liệt không còn khả năng bám vào th àn h ruột và bị nhu động
+ruột đẩy ra ngoài.
+Thuốc còn làm giảm acid uric huyết, nên còn dùng điều trị bệnh gút.
+C hỉ đ ịn h và liề u d ù n g
+- Trị giun đũa: 75mg/kg/24h (tối đa 3,5g/24h) X 2 - 3 ngày.
+- Trẻ em 2 - 1 2 tuổi: liều như trên nhưng tối đa 2,5g/24h.
+- Trị giun kim: 50mg/kg/24h, đợt 7 ngày.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Thường gặp là rối loạn tiêu hoá, ban da, gây tắc ruột hoặc giun chui ống
+mật. Quá liều gây rối loạn th ần kinh, nhức đầu, chóng mặt, rối loạn vận động.
+C h ế p h ẩ m
+Viên nén 2 0 0 , 300 và 500mg.
+
+
+===== [PDF trang 214 ≈ sách trang 216] =====
+Siro 500 và 750mg/5 mL.
+Dung dịch, hỗn dịch uống 600mg/5 mL.
+Các dạng muối piperazin phosphat, adipat, citrat và hexahydrat.
+2.6. D ie th y lc a rb a m a z in
+Dược đ ộ n g học
+Thuốc hấp thu tốt qua đường tiêu hoá. Sau khi uống 1 - 2 giờ, thuốc đạt
+nồng độ tối đa trong máu. Thải trừ chủ yếu qua nước tiểu, thời gian bán thải
+2 - 1 0 giò tuỳ thuộc vào pH của nước tiểu. Nếu pH nước tiểu kiểm, thuốc thải
+trừ chậm.
+Tác d ụ n g và cơ c h ế
+Diethylcarbam azin là dẫn xuất piperazin, có tác dụng diệt các loại giun
+trưởng thành và ấu trùng của một sô" loài giun chỉ Wuchere.ria bancrofti,
+Brugia maleyi, Brugia tirrwji, Loa loa, nhưng không có tác dụng vối
+Wuchereria bancrofti trong thể thuỷ tinh.
+Vói giun chỉ Onchocerca volvolus, thuốc diệt được các ấu trùng giun di
+chuyển dưới da, nhưng ít có tác dụng trên giun trưởng thành nằm ỏ các hạch nhỏ.
+Cơ chế: có thể thuốc tác dụng theo 2 cơ chế sau:
+- Làm giảm hoạt động và gây liệt cơ giun do gây ưu cực hoá, làm giun rời
+khỏi vị trí cư trú rồi bị tống ra ngoài.
+- Làm thay đổi màng ngoài của ấu trùng giun chỉ, làm lộ bê' m ặt phôi để
+tạo điều kiện th u ận lợi cho hệ thống kháng thể của vật chủ tiêu diệt.
+Thuốc làm tăng phản ứng viêm và miễn dịch trên người.
+Chỉ. đ ịn h và liều d ù n g
+- Trị các loại giun chỉ: w. bancrofti, B. malayi, L. loa: 2mg/kg/lần X 3
+lần/24 giờ, đợt điều trị 3 tuần, Để điều trị khỏi hản phải dùng nhiều đợt,
+liên tục trong 2 - 3 năm.
+- Trị o. uolvolus: 4 - 5mg/kg/24h, chia 2 lần, đợt 3 • 4 tuần.
+Thuốc nên khởi đầu liều thấp sau tăng dần tới liều có hiệu quả, uống sau
+khi ăn. Nên phối hợp với suram in để diột cả giun chỉ trưởng thành.
+Tác d u n g k h ô n g m o n g m u ố n
+- Do thuốc: thường gặp là nhức đầu, khó chịu, chán ăn, mệt mỏi. ít gặp là
+buồn nôn, nôn, chóng mặt.
+- Do giun: gây phù, ngứa, tổn thương thị giác, sô”t, nhức đầu, rối loạn tiêu
+hoá, khó chịu.
+Để giảm các tác dụng không mong muổn, nên dùng liều tăng dần và
+dùng các corticoid hoặc các thuốc kháng histam in Hj trước để dự phòng.
+
+
+===== [PDF trang 215 ≈ sách trang 217] =====
+C h ế p h ẩ m
+Banocid, N otezin, viên nén 50mg và lOOmg dạng muối citrat.
+Siro hay dung dịch uống lOmg/mL, 24mg/mL.
+2.7. Iv e rm e c tin
+Thuốc được phân lập từ Streptomyces averm itilis, có tác dụng vối nhiều
+loại giun như: giun đũa, giun kim, giun móc và giun chỉ. Tuy nhiên thuốc chủ
+yếu dùng điều trị ấu trùng giun chỉ Onchocerca volvolus di trú dưối da. Thuốc
+ít có tác dụng trên giun chỉ trưởng thành, không có tác dụng trên sán.
+Cơ chế: thuốc làm liệt cơ giun do kích thích GABA ở th ầ n kinh cơ giun.
+Thuốc tương đối an toàn, các tác dụng không mong muốn chủ yếu do độc
+tô" của giun tiết ra sau khi phân hủy, như ngứa, sốt, hoa mát, chóng mặt, đau
+cơ, đau khớp, hạ huyết áp th ế đứng...
+Thuốc không dùng cho trẻ em dưới 5 tuổi.
+Chế phẩm và liều dùng:
+Mectizan, Ivomec, Stromectol, viên nén 5mg.
+Ngưòi lớn và trẻ em trên 5 tuổi uống liều duy n h ất 2,5 - lOmg/lần, 1 - 2
+lần/năm . Thuốc nên uống vào buổi sáng trước khi ăn.
+2.8. S u ra m in
+Suram in có tác dụng diệt cả ấu trùng và giun chỉ trưởng thành. Thuốc
+gây độc tính cao, n h ất là với gan và th ậ n nên chỉ dùng khi có giám sát chặt
+chẽ của thày thuốíc.
+Liều dùng: liều tăng dần từ 0,2; 0,4; 0,6; 0,8 và lg/24h tiêm tĩnh mạch.
+3. THUỐC T R Ị SÁN
+3.1. P ra z iq u a n te l
+Dược đ ộ n g học
+Thuốc hấp thư nhanh và gần như hoàn toàn khi uống (>80%). Thuốic đạt
+nồng độ tôi đa sau 1 - 3 giồ. Liên kết với protein huyết tương 80 - 85%. Thuốc
+qua được vào dịch não tuỷ và sữa mẹ. Bài tiết qua nưóc tiểu dưới dạng chuyển
+hoá. Thòi gian bán thải của chất mẹ là 1 - 1,5 giờ và chất chuyển hoá là 4 giờ.
+Tác d ụ n g
+Praziquantel có hoạt phổ chống sán rộng, bao gồm các loại sán lá, sán
+máng và sán dây. Có tác dụng trên cả ấu trù n g và sán trưởng thành.
+Cơ chế: thuốc xâm nhập nhanh vào toàn bộ cơ thể sán, làm tăng tính
+thấm của màng tế bào ỏ sán dẫn đến m ất Ca++ nội bào, làm co cứng và liệt cơ.
+
+
+===== [PDF trang 216 ≈ sách trang 218] =====
+Ngoài ra thuốc còn tạo ra các không bào trên da sán sau đó vỡ ra phân huỷ
+làm sán bị tiêu diệt.
+C hỉ đ ịn h và liề u d ù n g
+- Sán máng, sán lá: 25mg/kg/lần X 3 lần/24h, dùng 1 - 2 ngày.
+- Sán dây: 5 - 1 0 mg/kg liều duy nhất.
+- Au trù n g sán: 50mg/kg/24h chia 3 lần, đợt 15 - 20 ngày.
+Thuốc nên uống trong bữa ăn, không được nhai.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Thường gặp là khó chịu, nhức đầu, chóng mặt, buồn ngủ, mệt mỏi. Các
+tác dụng không mong muốn chủ yếu do độc tô" của sán tiết ra khi phân hủy là
+buồn nôn, nôn, kích thích th ần kinh, nhức đầu, động kinh. Để giảm các tác
+dụng không mong muốn nên phối hợp vói dexam ethason hoặc prednisolon.
+C hống c h ỉ đ ịn h
+Trẻ em dưối 4 tuổi, người mang thai, thời kỳ cho con bú.
+C h ế p h ẩ m
+Biltricid, Cysticid, viên nén 600mg.
+3.2. N ic lo sa m id
+Tác d ụ n g
+Hấp thu rấ t ít qua ruột, nên chủ yếu dùng điều trị sán ký sinh trong
+ruột. Có tác dụng với các loại sán dây. Hiệu quả trị sán đạt 85 - 95%. Không
+có tác dụng với ấu trù n g ở các mô ngoài ruột.
+Cơ chế: thuốc tác dụng vào khâu chuyển hoá năng lượng của sán. Có thể
+do ức chế tổng hợp adenosin triphosphat ỏ ty thể. Cũng có thể ức chế sự hấp
+thu glucose của sán làm cho đầu sán và các đốt sán bị chết rồi bị tống ra ngoài
+theo phân.
+Tác d u n g k h ô n g m o n g m u ố n
+Thường gặp là buồn nôn, nôn, đau bụng, tiêu chảy. Hiếm gặp là ban đỏ, ngứa...
+C h ế p h ẩ m và liề u d ù n g
+Niclocide, Cestocid, viên nén 500mg.
+Uống liều duy nhất: Ngưòi lốn: 2 g
+Trẻ em 1 1 - 34kg: lg. Trẻ em trên 34 kg: l,5g.
+Thuốc nên uống vào buổi sáng, lúc đói nhai viên thuốc và uống vối ít
+nưóc. Không uống rượu trong, trước và sau khi uống thuốic ít n h ất 1 ngày.
+
+
+===== [PDF trang 217 ≈ sách trang 219] =====
+3.3. Q u in a c rin
+Q uinacrin là thuốc trị sốt rét, nhưng do hiệu lực trị sốt ré t kém nên ngày
+nay chủ yếu dùng trị amip và sán. Có tác dụng với sán cả trong và ngoài ruột.
+Nhược điểm: tồn tại lâu trong cơ thể và gắn m ạnh vào mô làm cho mô có
+màu vàng.
+Viên nén lOOmg. Liều dùng lg kèm thuốc tẩy muối. Có thể phối hợp với
+niclosamid.
+3.4. C h lo ro q u in
+Chủ yếu có tác dụng với sán lá gan (xin đọc bài thuốc phòng và trị sốt rét).
+Liều dùng: 0,5 g/24 h, đợt điều trị 5 ngày.
+

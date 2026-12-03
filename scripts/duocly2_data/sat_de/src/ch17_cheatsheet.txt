@@ -1,0 +1,65 @@
+id="dl2-body-dl2_ch17" style="display: ${dl2OpenAccordions['dl2_ch17'] ? 'block' : 'none'};">
+ 🔬 1. DƯỢC ĐỘNG HỌC & NGUYÊN TẮC BỔ SUNG SẮT (FE)
+ Thông số / Chế phẩm
+ Cơ chế sinh học & Dược lý học
+ Điểm lưu ý thực hành dược lâm sàng
+ | Quá trình hấp thu tại ruột
+ | Sắt được hấp thu chủ yếu tại tá tràng và đầu hỗng tràng dưới dạng Sắt II (Fe2+) thông qua chất vận chuyển kim loại hóa trị 2 (DMT1).
+ | Acid dịch vị dạ dày và Vitamin C (Acid ascorbic) khử Fe3+ thành Fe2+ giúp tăng hấp thu; Tanin trong trà, cà phê, phytat trong ngũ cốc, calci và thuốc antacid tạo tủa làm giảm hấp thu trầm trọng.
+ | Vận chuyển & Dự trữ
+ | Vận chuyển trong máu bởi protein Transferrin; dự trữ trong tế bào niêm mạc ruột và đại thực bào dưới dạng Ferritin và Hemosiderin.
+ | Xét nghiệm nồng độ Ferritin huyết thanh phản ánh chính xác nhất lượng sắt dự trữ trong cơ thể (giảm trong thiếu máu thiếu sắt thực sự; tăng trong viêm mạn do phản ứng giai đoạn cấp).
+ | Vai trò của Hepcidin
+ | Hormon peptide do gan sản xuất; gắn kết và kích thích phân hủy kênh Ferroportin ở màng đáy tế bào ruột và đại thực bào.
+ | Nồng độ Hepcidin tăng cao trong các bệnh viêm nhiễm mạn tính và ung thư -> khóa chặt sắt trong tế bào, không giải phóng vào máu -> gây hội chứng Thiếu máu do bệnh mạn tính (ACD).
+ | Sắt đường uống
+(Sắt sulfat, Sắt fumarat, Sắt gluconat)
+ | Chứa hàm lượng sắt nguyên tố khác nhau (Sắt fumarat ~33%, Sắt sulfat khô ~30%, Sắt sulfat ngậm nước ~20%, Sắt gluconat ~12%).
+ | Tác dụng phụ phổ biến: Táo bón, buồn nôn, đau thượng vị, phân có màu đen sẫm (vô hại); uống lúc đói hấp thu tốt nhất nhưng nếu kích ứng tiêu hóa có thể uống trong bữa ăn.
+ | Sắt đường tiêm tĩnh mạch
+(Sắt Dextran, Sắt Sucrose, Ferric Carboxymaltose)
+ | Chỉ định khi không dung nạp sắt uống, kém hấp thu ruột (Celiac, viêm ruột mạn IBD), suy thận mạn lọc máu hoặc mất máu cấp liên tục.
+ | Sắt Dextran có nguy cơ cao gây Sốc phản vệ do dị ứng với phức hợp dextran (bắt buộc tiêm liều test thử trước khi truyền); các chế phẩm mới (Sắt sucrose, Carboxymaltose) an toàn hơn nhiều.
+ | Ngộ độc sắt cấp tính & Chất giải độc
+ | Thường gặp ở trẻ em uống nhầm viên sắt liều lớn: Nôn ra máu, hoại tử niêm mạc ruột, trụy mạch, toan chuyển hóa nặng nề.
+ | Chất giải độc đặc hiệu: Deferoxamine (Desferal) tiêm truyền tĩnh mạch, tạo phức chelat hòa tan với Fe3+ thải trừ qua thận làm nước tiểu có màu đỏ cam đặc trưng (vin rose).
+ | Ứ đọng sắt mạn tính (Nhiễm sắt)
+ | Do truyền máu nhiều lần ở bệnh nhân Thalassemia hoặc tan máu mạn tính.
+ | Thuốc gắp sắt đường uống: Deferasirox hoặc Deferiprone giúp đào thải sắt qua phân và nước tiểu, bảo vệ gan và cơ tim khỏi nhiễm hemosiderin.
+ 🧬 2. YẾU TỐ KÍCH THÍCH TẠO MÁU (HEMATOPOIETIC GROWTH FACTORS)
+ Yếu tố tăng trưởng
+ Chế phẩm đại diện
+ Cơ chế tác động sinh học
+ Chỉ định then chốt & Cảnh báo an toàn
+ | Erythropoietin (EPO)
+ | Epoetin alfa, Darbepoetin alfa (chu kỳ bán thải dài hơn nhờ bổ sung chuỗi sialic acid)
+ | Kích thích thụ thể EPO trên tế bào tiền thân dòng hồng cầu (CFU-E) trong tủy xương -> tăng sinh, biệt hóa và giải phóng hồng cầu lưới vào máu.
+ | Thiếu máu do suy thận mạn tính (thiếu hụt EPO nội sinh của tế bào quanh ống thận); thiếu máu do hóa trị liệu ung thư, BN HIV điều trị Zidovudine.
+CẢNH BÁO AN TOÀN HỘP ĐEN: Không được nâng mục tiêu Hemoglobin > 11.5 - 12 g/dL vì làm tăng đột biến nguy cơ Tử vong tim mạch, Nhồi máu cơ tim, Đột quỵ và Huyết khối tĩnh mạch sâu! Phải đảm bảo đủ kho sắt dự trữ trước khi dùng EPO.
+ | Kích thích dòng bạch cầu hạt (G-CSF)
+ | Filgrastim, Pegfilgrastim (gắn phân tử PEG kéo dài thời gian tác dụng)
+ | Kích thích thụ thể chọn lọc trên tiền thân dòng bạch cầu hạt trong tủy xương, đẩy nhanh quá trình sinh sản và giải phóng bạch cầu trung tính (Neutrophil).
+ | Dự phòng và điều trị hạ bạch cầu trung tính do hóa trị liệu ức chế tủy ung thư (ngăn ngừa sốt giảm bạch cầu hạt nguy hiểm); huy động tế bào gốc tạo máu ra máu ngoại vi trước ghép tủy.
+ADR đặc thù: Đau nhức xương dữ dội (do tủy xương tăng sinh mạnh); nguy cơ vỡ lách (hiếm nhưng đe dọa tử vong).
+ | Kích thích dòng hạt - đại thực bào (GM-CSF)
+ | Sargramostim
+ | Tác động phổ rộng hơn G-CSF, kích thích cả tiền thân bạch cầu trung tính, bạch cầu ái toan và đại thực bào monocyte.
+ | Phục hồi tủy sau ghép tủy xương tự thân hoặc đồng loại.
+ADR: Sốt, đau xương, hội chứng rò rỉ mao mạch phù nề nhiều hơn Filgrastim.
+ | Kích thích tạo tiểu cầu (TPO Receptor Agonists)
+ | Romiplostim (peptibody tiêm dưới da), Eltrombopag (phân tử nhỏ đường uống)
+ | Kích hoạt trực tiếp thụ thể thrombopoietin (c-Mpl) trên bề mặt mẫu tiểu cầu (megakaryocyte) trong tủy xương -> tăng sinh tạo tiểu cầu.
+ | Xuất huyết giảm tiểu cầu miễn dịch vô căn (ITP) mạn tính kháng corticoid/cắt lách; giảm tiểu cầu ở bệnh nhân viêm gan C mạn tính cần điều trị interferon.
+ ⭐ BẢNG VÀNG ĐIỂM CHÚ Ý ĐẶC BIỆT - BÀI 17: THUỐC CHỮA THIẾU MÁU
+ - Giới hạn an toàn sống còn khi dùng Erythropoietin (EPO): Không bao giờ được dùng EPO để nâng nồng độ Hemoglobin lên mức bình thường của người khỏe mạnh (> 12 g/dL)! Các thử nghiệm lâm sàng lớn đã chứng minh khi Hb vượt 11.5 - 12 g/dL, độ nhớt máu tăng vọt gây biến cố nhồi máu cơ tim, thuyên tắc mạch não và tử vong sớm. Mục tiêu chuẩn chỉ duy trì Hb từ 10 - 11.5 g/dL!
+ - Dấu hiệu "Nước tiểu màu rượu vang hồng" (Vin rose) của Deferoxamine: Khi dùng Deferoxamine giải độc ngộ độc sắt cấp, phân tử thuốc kết hợp với Fe3+ tự do tạo thành phức hợp chelat Ferrioxamine bền vững đào thải qua thận, làm nước tiểu chuyển sang màu hồng đỏ đậm đặc trưng. Khi nước tiểu nhạt màu dần chứng tỏ lượng sắt tự do gây độc trong cơ thể đã được dọn sạch!
+ - Nguyên tắc "Sắt đi trước, EPO đi sau": Erythropoietin kích thích tủy xương sản xuất ồ ạt hồng cầu mới, quá trình này đòi hỏi tiêu thụ một lượng sắt cực lớn. Nếu không xét nghiệm Ferritin và bù đủ sắt dự trữ trước, tủy xương sẽ rơi vào tình trạng "thiếu sắt chức năng" và bệnh nhân hoàn toàn trơ lỳ kháng với EPO!
+ - Phản ứng phản vệ chết người của Sắt Dextran tiêm TM: Khác với các muối sắt đường uống hay chế phẩm sắt nano thế hệ mới, gốc cao phân tử Dextran có tính kháng nguyên cao gây tỷ lệ sốc phản vệ chết người đáng kể. BẮT BUỘC tiêm liều thử nghiệm (test dose 25mg) và chờ ít nhất 60 phút theo dõi huyết động trước khi truyền liều điều trị đầy đủ!
+ ${dl2LearnedLessons['dl2_ch17'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 17: Thuốc Chữa Thiếu Máu
+ ${dl2LearnedLessons['dl2_ch18'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch18'] ? 'Đã học' : 'Chưa học'}
+ 🔥 2 Tiết • 4 Câu
+ Bài 18: Thuốc Kháng Virus (Acyclovir, Tamiflu, ARV Điều Trị HIV, Viêm Gan)
+ ▼
+ <div class="chapter-accordion-body"

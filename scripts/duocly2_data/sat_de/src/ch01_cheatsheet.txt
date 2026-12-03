@@ -1,0 +1,69 @@
+id="dl2-body-dl2_ch1" style="display: ${dl2OpenAccordions['dl2_ch1'] ? 'block' : 'none'};">
+ 💊 Dược Lý Học Trọng Tâm: Bài 1
+ 1. Phân Loại Hoạt Chất & Nguồn Gốc Dược Liệu
+ 🌿 Glycosid tim (Digitalis)
+ - Digoxin: Chiết xuất từ lá cây Dương địa hoàng lông (Digitalis lanata). Cấu trúc phân tử mang 3 nhóm -OH tự do &rarr; phân cực, tan tốt trong nước, thải trừ chủ yếu qua thận nguyên vẹn (80%).
+ - Digitoxin: Chiết xuất từ Dương địa hoàng tía (Digitalis purpurea). Cấu trúc chỉ có 2 nhóm -OH &rarr; kém phân cực, tan rất mạnh trong lipid, hấp thu ruột 100%, gắn protein huyết tương 97%, chuyển hóa qua gan (90%), có chu kỳ gan - ruột kéo dài (T1/2 = 5-7 ngày).
+ - Strophantin G (Ouabain): Chiết xuất từ hạt cây Strophanthus gratus. Tan rất mạnh trong nước (chứa tới 5 nhóm -OH), không hấp thu qua đường tiêu hóa, không gắn protein huyết tương. Bắt buộc tiêm tĩnh mạch cấp cứu: tác dụng xuất hiện cực nhanh sau 5-10 phút, không tích lũy trong cơ thể, thải trừ nguyên vẹn qua thận.
+ - Cấu trúc hóa học quyết định tác dụng: Phân tử gồm 2 phần:
+&bull; Phần Aglycon (Genin): Nhân steroid (cyclopentanoperhydrophenanthren) gắn với một vòng lacton 5 cạnh (Cardenolid) hoặc 6 cạnh (Bufadienolid) ở vị trí C17. Đây là phần quyết định trực tiếp hoạt tính trợ tim và độc tính.
+&bull; Phần đường (Ose): Gắn ở vị trí C3, gồm các đường đặc biệt (Digitoxose, Cymarose). Quyết định tính hòa tan, hấp thu, phân bố, gắn protein và thời gian bán thải.
+ ⚡ Thuốc Tăng Co Bóp Không Glycosid
+ - Ức chế Phosphodiesterase-3 (PDE-3): Milrinon, Inamrinon. Ngăn chặn thoái giáng cAMP. Tăng cAMP trong cơ tim làm tăng dòng Ca²⁺ nội bào &rarr; tăng co bóp cơ tim (Inotropic +); đồng thời tăng cAMP ở tế bào cơ trơn mạch máu gây giãn mạch hạ áp (tác dụng "Inodilator"). Chỉ dùng tiêm TM ngắn hạn trong suy tim cấp mất bù; chống chỉ định dùng đường uống kéo dài vì làm tăng tỷ lệ tử vong do loạn nhịp thất (thử nghiệm PROMISE).
+ - Chủ vận thụ thể Adrenergic:
+&bull; Dobutamin: Chủ vận ưu thế trên thụ thể β₁ ở tim, tăng mạnh sức co bóp cơ tim với mức tăng nhịp tim và tiêu thụ oxy tương đối ít.
+&bull; Dopamin: Phụ thuộc liều kinh điển:
+&bull; Liều thấp ("liều thận", 1 - 3 &mu;g/kg/phút): Kích hoạt thụ thể dopaminergic D₁ tại giường mạch thận, mạc treo &rarr; giãn mạch thận, tăng lọc cầu thận và tăng bài niệu.
+&bull; Liều trung bình ("liều tim", 5 - 10 &mu;g/kg/phút): Chủ vận trên thụ thể β₁ &rarr; tăng co bóp cơ tim.
+&bull; Liều cao ("liều mạch", > 10 - 15 &mu;g/kg/phút): Kích hoạt thụ thể &alpha;₁ &rarr; co mạch ngoại vi nâng huyết áp trong sốc tim.
+ - Thuốc tăng nhạy cảm Calci (Levosimendan): Gắn vào Troponin C phụ thuộc nồng độ Ca²⁺, tăng lực co bóp mà không làm tăng nồng độ Ca²⁺ tự do nội bào &rarr; không làm tăng tiêu thụ oxy cơ tim và ít gây loạn nhịp tim.
+ 2. Cơ Chế Tác Dụng Phân Tử Của Glycosid Tim
+ 🔬 Ức chế enzym Na⁺/K⁺-ATPase & Quy luật 4 tác dụng
+ Cơ chế phân tử: Glycosid tim cạnh tranh vị trí gắn của ion K⁺ tại mặt ngoài của enzym Na⁺/K⁺-ATPase trên màng tế bào cơ tim. Enzym bị phong bế làm giảm bơm Na⁺ ra ngoài &rarr; tăng Na⁺ nội bào &rarr; ức chế hoạt động của kênh trao đổi Na⁺/Ca²⁺ (NCX) &rarr; giảm tống Ca²⁺ ra ngoài màng &rarr; tăng tích lũy Ca²⁺ trong lưới nội chất (Sarcoplasmic Reticulum). Khi có xung động khử cực, lượng lớn Ca²⁺ tự do phóng thích vào bào tương gắn Troponin C kích hoạt phức hợp Actin - Myosin gây tăng co bóp cơ tim.
+ Quy luật 4 tác dụng tim mạch kinh điển:
+ - Tăng co bóp (Inotropic dương): Tăng tốc độ và biên độ co tâm thu, rút ngắn thời gian tâm thu, tim bóp rỗng hơn, giảm ứ trệ máu cuối tâm trương.
+ - Làm chậm nhịp (Chronotropic âm): Làm chậm nhịp xoang do kích thích trực tiếp trung khu dây thần kinh phế vị (X) và làm tăng tính nhạy cảm của thụ thể xoang cảnh với huyết áp. Tâm trương kéo dài giúp cơ tim được tưới máu mạch vành tốt hơn.
+ - Giảm dẫn truyền (Dromotropic âm): Kéo dài thời gian trơ và làm chậm tốc độ dẫn truyền xung động qua nút nhĩ thất (AV) &rarr; kéo dài khoảng PR trên ECG, bảo vệ thất khỏi đáp ứng tần số quá nhanh trong rung nhĩ/cuồng nhĩ.
+ - Tăng tính kích thích (Bathmotropic dương): Ở liều cao hoặc ngộ độc, thuốc làm giảm điện thế nghỉ màng tế bào sợi Purkinje và cơ thất về gần ngưỡng kích thích &rarr; tăng tính tự động dị vị, dễ xuất hiện ngoại tâm thu thất, nhịp đôi, xoắn đỉnh và rung thất.
+ 3. So Sánh Dược Động Học Digoxin vs Digitoxin
+ Đặc điểm dược động học
+ Digoxin (Phân cực / Tan trong nước)
+ Digitoxin (Kém phân cực / Tan trong lipid)
+ | Hấp thu đường uống
+ | 60 - 80% (thức ăn làm chậm hấp thu)
+ | 90 - 100% (hấp thu hoàn toàn)
+ | Gắn protein huyết tương
+ | Thấp (20 - 25%)
+ | Rất cao (90 - 97%)
+ | Chuyển hóa & Thải trừ
+ | Thải trừ qua thận nguyên vẹn (80%) theo tốc độ lọc cầu thận
+ | Chuyển hóa qua gan (90%), có chu kỳ gan - ruột kéo dài
+ | Thời gian bán thải (T1/2)
+ | 36 - 40 giờ (uống duy trì 1 lần/ngày)
+ | 5 - 7 ngày (tích lũy kéo dài, rất khó chỉnh liều)
+ | Hiệu chỉnh liều khi bệnh lý
+ | Bắt buộc giảm liều khi suy giảm chức năng thận
+ | Không cần chỉnh liều khi suy thận (dùng được khi suy thận nặng)
+ 4. Ngộ Độc Digoxin & Xử Trí Cấp Cứu
+ ⚠️ Yếu tố thuận lợi bùng phát ngộ độc & Triệu chứng
+ - Khoảng điều trị cực hẹp: Nồng độ điều trị huyết tương chỉ từ 0.5 - 0.9 ng/mL (trong suy tim) hoặc 0.8 - 2.0 ng/mL (trong rung nhĩ). Ngưỡng ngộ độc > 2.0 ng/mL.
+ - Yếu tố thuận lợi: Hạ K⁺ máu (quan trọng nhất), hạ Mg²⁺ máu, tăng Ca²⁺ máu, nhiễm toan, giảm chức năng thận, người cao tuổi.
+ - Triệu chứng lâm sàng sớm:
+&bull; Tiêu hóa (sớm nhất): Chán ăn, buồn nôn, nôn mửa, đau bụng, tiêu chảy.
+&bull; Thị giác đặc trưng: Nhìn mờ, thấy quầng sáng màu vàng hoặc xanh lá cây xung quanh bóng đèn (Xanthopsia).
+&bull; Thần kinh: Đau đầu, chóng mặt, lú lẫn, ác mộng, ảo giác ở người cao tuổi.
+&bull; Tim mạch (nguy hiểm nhất): Ngoại tâm thu thất nhịp đôi (Bigeminy), nhịp ba, nhịp nhanh thất, rung thất; Block nhĩ thất độ 2-3, nhịp chậm xoang.
+ - Dấu hiệu điện tâm đồ (ECG): Đoạn ST chênh lõm hình đáy chén ("Salvador Dali mustache"), sóng T dẹt hoặc đảo ngược, xuất hiện sóng U nổi rõ, khoảng PR kéo dài, QT ngắn lại.
+ 🎯 ĐIỂM CHÚ Ý ĐẶC BIỆT & BẪY THI BÀI 1:
+ - Bẫy ion K⁺ cạnh tranh: Ion K⁺ ngoại bào cạnh tranh trực tiếp với Digoxin tại vị trí gắn enzym Na⁺/K⁺-ATPase. Do đó, khi hạ Kali máu (do dùng Furosemid, Thiazid không bù kali), Digoxin gắn chặt và nhiều hơn vào enzym &rarr; bùng phát ngộ độc cấp đe dọa tính mạng dù nồng độ Digoxin trong máu hoàn toàn ở mức bình thường!
+ - Bẫy Calci tiêm tĩnh mạch: Tuyệt đối cấm tiêm Calci tĩnh mạch cho bệnh nhân đang điều trị bằng Glycosid tim vì Ca²⁺ hiệp đồng làm tăng co cứng cơ tim cực độ, dẫn đến ngừng tim thì tâm thu lập tức.
+ - Tương tác Quinidin đẩy Digoxin: Quinidin đẩy Digoxin ra khỏi vị trí gắn ở cơ vân và ức chế P-glycoprotein tại ống thận, làm nồng độ Digoxin trong máu tăng vọt gấp đôi &rarr; phải giảm 50% liều Digoxin khi bắt đầu phối hợp.
+ - Thuốc giải độc đặc hiệu số 1: Kháng thể kháng Digoxin Fab (Digibind / DigiFab). Với loạn nhịp thất do digitalis, thuốc chống loạn nhịp được ưu tiên lựa chọn là Lidocain hoặc Phenytoin (không dùng Quinidin hay Calci).
+ ${dl2LearnedLessons['dl2_ch1'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 1: Thuốc Trợ Tim
+ ${dl2LearnedLessons['dl2_ch2'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch2'] ? 'Đã học' : 'Chưa học'}
+ 🔥 2 Tiết • 4 Câu
+ Bài 2: Thuốc Điều Trị Tăng Huyết Áp (ACEI, ARB, CCB, Thiazid, Chẹn Beta)
+ ▼
+ <div class="chapter-accordion-body"

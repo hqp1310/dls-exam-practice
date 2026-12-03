@@ -1,0 +1,431 @@
+
+===== [PDF trang 227 ≈ sách trang 229] =====
+Chương 13
+THUỐC KHÁNG VIRUS
+1. ĐẠI CƯƠNG
+1.1. V ài n é t về v iru s
+Virus chưa có cấu tạo tế bào nên mỗi virus được gọi là các h ạ t virus hay
+virion, gồm 2 phần:
+Lóp vỏ: được cấu tạo là lớp protein gọi là capsid. Một sô" vừus còn có lốp vỏ
+lipoprotein bao bọc bên ngoài capsid. Lốp vỏ có tác dụng bảo vệ nhân acid nucleic
+và chứa các kháng nguyên gây khó khăn cho phản ứng bảo vệ của cơ thể.
+N hân acid nucleic: mỗi loại virus chỉ có một loại acid nucleic là ADN hoặc
+ARN. Dựa vào đặc điểm này mà có thể chia virus th à n h 2 loại là virus có cấu
+trúc ADN và virus có cấu trúc AKN (bảng 13.1).
+B ả n g 13.1. Một số loại virus gây bệnh
+Lo aỉ v iru s G ây bệnh
+Các v iru s ADN
+Các virus Herpes Viêm da bọng nước, herpes sinh dục,
+thuỷ dậu, zona.
+Các Adenovirus Viêm đường hô hấp
+Các Poxvirus Bênh đâu mùa
+Virus Hepatitis B Viêm gan B
+Các v iru s ARN
+Rubellavirus Bệnh Rubella (sởi Đức)
+Các Enterovirus Bệnh đường ruột
+Các O rthom yxovirus (influenza) Bênh cúm
+Các Param yxovirus (meales) Bệnh sởi, quai bị
+Các Rabdovirus (rabies) Bênh dai
+Virus Hepatitis A Bệnh viêm gan A
+Các Retrovirus (HIV) Bênh AIDS
+Các Poliovirus Bênh bai liêt
+This is triai version
+
+
+===== [PDF trang 228 ≈ sách trang 230] =====
+1.2. Chu kỳ sao ch ép củ a virus
+Globulin miễn dịch
+(không đặc hiệu)
+k
+Rifampin
+Hình 13.1. Chu kỳ sao c h é p của virus và vị trí tác d ụ n g của th u ố c k h á n g v iru s
+Virus là ký sinh vật bắt buộc trong tế bào vật chủ. Sự nhân lên của virus
+được thực hiện trong tế bào và phụ thuộc vào sự sao chép của chính tế bào vật
+chủ đó theo các bưóc sau:
+- Xâm nhập vào tế bào: virus xâm nhập vào tế bào vật chủ thông qua các
+receptor chuyên biệt trên m àng tế bào.
+- Thoát vỏ để phóng thích ADN (hoặc ARN): sau khi vào bên trong tế bào,
+lớp vỏ protein của virus ta n ra nhờ đó ADN (hoặc ARN) của virus được
+phóng thích vào tế bào vật chủ.
+- Sao mã (tổng hợp protein giai đoạn sớm): ADN của virus vào nhân tế bào
+vật chủ thực hiện sao chép từ ADN th à n h ARNm nhò ARN polymerase
+của tế bào vật chủ. Các virus ARN không vào nhân tế bào mà trực tiếp
+sao mã từ ARN th à n h ARNm nhò các enzym của virus.
+This is triaỉ version
+
+
+===== [PDF trang 229 ≈ sách trang 231] =====
+- Dịch mã (tổng hợp acid nucleic và protein giai đoạn muộn): ARNm vừa
+tạo thành ở giai đoạn trên sẽ truyền thông tin đế tạo ra các protein đặc
+hiệu của virus. Một số protein này là các enzym sau đó tham gia tổng
+hợp ADN cũng như lớp vỏ protein hoặc lipoprotein.
+- Tập hợp thành virus: từ các th àn h phần đã được tổng hợp, lắp ráp thành
+một virus hoàn chỉnh ỏ bào tương tế bào.
+- Virus giải phóng khỏi tế bào: sau khi tạo thành, các h ạ t virus gần màng
+sinh chất bị dẩy qua màng này ra ngoài (được gọi là nảy chồi) để tiếp tục
+xâm nhập và gây nhiễm cho các tế bào khác.
+Sự phóng thích virus ra khỏi tế bào thường làm tiêu huỷ tế bào và gây •
+nên các triệu chứng lâm sàng của bệnh. Hầu hết các thuốc kháng virus muốn •
+diệt virus phải xâm nhập được vào trong tế bào và tác dụng thường không
+chọn lọc, chính vì th ế các thuốc kháng virus thường là chất gây độc tế bào.
+1.3. P h â n lo ạ i th u ố c k h á n g v iru s
+1.3.1. P h â n lọ a i theo cơ c h ế tá c d ụ n g
+Thuốc kháng virus có khả năng tác động vào hầu hết các khâu trong chu
+kỳ sao chép của virus. Tuy nhiên, các thuốc kháng virus đang dùng hiện nay
+chủ yếu tác dụng theo các cơ chê sau:
+• ức chế thoát vỏ
+Protein M2 là thành phần cơ bản của màng virus, có vai trò hoà tan
+màng virus để phóng thích ADN hoặc ARN vào tế bào vật chủ. Một sô" thuốc có
+khả năng ức chế protein M2 vì vậy ức chế sự thoát vỏ của virus: am antadin,
+rim antadin...
+• ức chếA D N polymerase và A R N polymerase
+Một số thuốc có tác dụng ức chế ADN polymerase, vì vậy ức chê sự nhân
+đôi ADN của virus: acyclovir, valacyclovir, faciclovir, foscarnet...
+Một số thuốc có tác dụng ức chế ARN polymerase, vì vậy ức chê tông hợp
+ARNm của virus: ribavirin...
+• ức chế giải phóng virus ra khỏi tế bào
+Một sô" virus (virus influenza A và B) có enzym neuram inidase có vai trò
+đối vói sự nảy chồi và phóng thích virus ra khỏi tế bào. Thuốc ức chế enzym
+neuram inidase nên ức chế sự nhân lên của virus: zanamivir...
+• Điều hoà miễn dịch
+Globulin miễn dịch (y - globulin) có chứa các kháng th ể có tác dụng trực
+tiếp lên lớp vỏ envelop, làm bất hoạt một số virus (virus sởi, viêm gan, sỏi đức,
+dại hoặc bại liệt).
+This is triaỉ version
+
+
+===== [PDF trang 230 ≈ sách trang 232] =====
+Interferon gắn đặc hiệu vào receptor trên màng tế bào, ức các enzym
+tham gia quá trìn h dịch mã của ARNm virus th à n h các protein và vì vậy chấm
+dứt sự nhân lên của virus.
+1.3.2. P h ả n lo ạ i th eo tá c n h â n g à y b ện h
+• Thuốc kháng virus herpes: acyclovir, valacyclovir, faciclovir.
+• Thuốc kháng virus hô hấp: am antadin, rim antadin, ribavirin, zanamivir,
+interferon...
+• Thuốc kháng H IV
+- Thuốc ức chế reverse transcriptase nucleosid (NRTI): zidovudin,
+didanosin, lamivudin, stavudin, zalcitabin, abacavir.
+- Thuốc ức chế reverse transcriptase không nucleosid (NNRTI): nevịrapin,
+delavirdin, efavirenz...
+- Thuốc ức chế protease: saquinavir, ritonavir, indinavir, nelfinavir...
+• Thuốc kháng virus viêm gan: interferon.
+2 . THUỐC KHÁNG H E R P E S
+Virus Herpes là virus thường gây bệnh da bọng nưốc, gồm có một số loại
+chính sau:
+Loại v iru s V iế t tắ t Gây bệnh
+Herpes sim plex virus 1 HSV1 Gây bệnh ở đường sinh dục, trực tràng
+Herpes sim plex virus 2 HSV2 Gây bệnh ở da và niêm mạc, miệng, thực quản
+hoặc thẩn kinh
+Varicella zoster virus vzv Gây bệnh thuỷ đậu và bệnh zona
+Epsteinbarr virus EBV Gây bệnh tăng bạch cầu đơn nhân
+Cytom egalovirus CMV Gây bệnh viêm võng mạc ở bệnh nhân AIDS
+Ngoài ra còn có một số loại virus H erpes khác như: H um an herpes 6
+(HH6 ), H um an herpes 7, H um an herpes 8 .
+2.1. A cy clo v ir
+Dược đ ộ n g hoc
+Acyclovir có thể dùng đưòng uống, tiêm hoặc dùng tại chỗ. Sinh khả
+dụng đường uống từ 15 - 30%, thức ăn không ảnh hưởng tới hấp th u thuốc.
+Sau khi uống 1 - 2 giờ, đạt nồng độ tối đa trong máu, phân bố rộng rãi vào
+dịch cơ thể và các cơ quan như não, thận, phổi, gan. Nồng độ thuốc ở dịch não
+tủy xấp xỉ 50% nồng độ trong huyết thanh. Liên kết với protein huyết tương
+thấp (khoảng 20%). Thải trừ qua thận, thòi gian bán th ải 3 - 4 giờ.
+
+
+===== [PDF trang 231 ≈ sách trang 233] =====
+Phổ tác dụng: acyclovir có tác dụng đặc hiệu trên các virus Herpes, như
+HSV1 , HSV2, VZV và EBV.
+Cơ chế: acyclovir là dẫn xuất guanosin, vào cơ thể dưới tác dụng của
+thym idin kinase và một sô" enzym khác tạo th àn h acyclovir triphosphat là
+dạng có hoạt tính (sơ đồ 13.1). Acyclovir triphosphat ức chế cạnh tra n h với
+ADN polymerase của virus ức chê sự nhân đôi của ADN. Ngoài ra, acyclovir
+triphosphat gắn vào cuối chuỗi ADN và đóng vai trò là chất kết thúc của chuỗi
+ADN. Vì vậy, acyclovir ức chế sự phát triển của virus.
+Do nồng độ acyclovir triphosphat trong tế bào nhiễm virus cao gấp 5 0 -1 0 0
+lần so với tế bào lành và ADN polymerase của virus nhậy cảm vối acyclovir
+triphosphat hơn tế bào vật chủ nên độc tính của acyclovir triphosphat với tế bào
+lành ít hdn tế bào bị nhiễm virus.
+Thym idinkinase GM Pkinase Phosphotransferase
+A c v c Ịo v ịr ________ ^ A cyclovir ________ > A cyclovir ________ ^ A cyclovir
+y m onophosphat ' diphosphat triphosphat
+Sơ đỒ13.1. Chuyển hoá của của acyclovir trong cơ thể
+C hỉ đ ịn h
+- Dự phòng và điều trị các bệnh do nhiễm H SVl và HSV2 ở da, niêm mạc,
+th ầ n kinh và sinh dục.
+- Điều trị bệnh zona cấp do VZV, như zona mắt, phổi, th ầ n kinh.
+- Dự phòng và điều trị nhiễm virus ỏ’ người suy giảm miễn dịch, cấy ghcp
+cơ quan, bệnh thuỷ đậu.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Đường uống: buồn nôn, nôn, tiêu chảy, đau bụng, nhức đầu, ban da.
+Đường tiêm: đau và viêm tĩnh mạch nơi tiêm, rối loạn chức năng thận. ít
+gặp là các rối loạn về th ần kinh, tâm th ầ n như ảo giác, ngủ lịm, động kinh.
+Dùng ngoài, gây kích ứng, nóng rát, đau nơi bôi thuốc.
+T ư ơ ng tá c th u ố c
+Kết hợp với zidovudin gây tăng trạng thái ngủ lơ mơ
+Probenecid làm tăng thải trừ, giảm tác dụng của acyclovir.
+Ketoconazol, am photericin B tăng tác dụng của acyclovir.
+C h ế p h ẩ m và liề u d ù n g
+Acyclovir (Zovirax, Avirax), viên 200 - 800mg. Bột pha tiêm 250 - lOOOmg.
+Hỗn dịch uống 5g/125 mL, 4g/50mL. Các dạng kem, thuốc mỡ 3% và 5%.
+Tác d ụ n g và cơ chê
+
+
+===== [PDF trang 232 ≈ sách trang 234] =====
+Người lón: 200 - 800mg/lần X 5 lần/ngày, đợt điều trị 5 - 7ngày.
+Trẻ em: 20mg/kg (tổi đa 800mg) X 4 lần/ngày.
+Các thuốc tương tự acyclovir: ganciclovir, famociclovir, valacyclovir.
+2.2. F o sc a rn e t
+Dươc dông hoc
+Foscarnet hấp thu kém qua đường tiêu hoá, nên phải dùng tiêm tĩnh
+mạgji, khuếch tán rộng rãi trong cơ thể, vào được tuỷ xương, thải trừ chủ yếu
+qua nước tiểu, thời gian bán thải 4 - 8 giờ.
+Tác d ụ n g và cơ c h ế
+Foscarnet là dẫn xuất pyrophosphat, có tác dụng ức chế các loại virus
+Herpes kể cả chủng kháng acyclovir và HIV.
+Cơ chế: thuốc ức chế ADN polymerase của virus Herpes hoặc reverse
+transcriptase (enzym sao chép ngược) của HIV.
+Chỉ đ ịn h
+Chủ yếu điều trị viêm võng mạc do CMV ở người suy giảm miễn dịch và
+các bệnh do HSV đã kháng acyclovir.
+(Thuốc thường dùng phối hợp vối zidovudin để điều trị nhiễm HIV hoặc
+CMV ở bệnh nhân AIDS)!
+Tác d u n g kh ô n g m ong m uốn
+- Liều thấp độc vối thận, hạ calci huyết, tăng creatinin huyết.
+- Liều cao, truyền tĩnh mạch nhanh, người mất nước, suy thận cóthể bị
+hoại tử ống thận cấp, viêm thận kẽ, sỏi thận.
+- Tác dụng không mong muốn khác: sốt, buồn nôn, nôn, thiếu máu, giảm
+bạch cầu, viêm loét đường tiết niệu, sinh dục.
+2.3. Các th u ố c k h á n g v iru s H erp es k h ác
+V id arab in
+Vidarabin là dẫn xuất adenosin có tác dụng kháng virus Herpes,
+Poxvirus, Rhabdovirus, Hepadenavirus và các virus gây u ARN, tác dụng trên
+cả các chủng đã kháng acyclovir. Thuốc dùng điều trị viêm não, viêm loét da,
+giác mạc và kết mạc do Herpes, nhưng không có tác dụng với Herpes sinh dục.
+Id o x u rid in
+Idoxuridin là dẫn xuất thymidin có tác dụng trên virus Herpes và
+Poxvirus. Thuốc chủ yếu dùng điều trị viêm giác mạc, miệng, sinh dục do HSV
+và bệnh zona. Thuốc có độc tính cao nên không dùng đường toàn thân.
+This is triaỉ version
+
+
+===== [PDF trang 233 ≈ sách trang 235] =====
+S o riv u d in
+Là dẫn xuất pyrim idin có tác dụng trên các HSVl, EBV, VZV. Tác dụng
+của sorivudin m ạnh hơn acyclovir nhưng không có tác dụng trên HSV2 và
+CMV Thuốc dùng uống, tiêm và dùng tại chỗ.
+T r iflu r id in
+Dẫn xuất pyrim idin có tác dụng chống HSV1, HSV2, CMV, vaccinia và
+adenovirus. Thuốc chủ yếu dùng điều trị viêm giác mạc, kết mạc do Herpes.
+3. THUỐC KHÁNG VIRU S HÔ HẤP
+Gồm các thuốc: am antadin, rim antadin, zanam ivừ, oseltamivir,
+ribavirin, palivizumab, các interferon...
+3.1. A m a n ta d in v à r im a n ta d in
+Dược đ ộ n g học
+Cả hai thuốc đều hấp thu tốt qua đưòng tiêu hoá. A m antadin phân bố
+rộng khắp cơ thể và xâm nhập nhanh vào hệ th ầ n kinh. Trong khi đó
+rim antadin lại không qua được hàng rào máu não. A m antadin ít chuyển hoá,
+còn rim antadin được chuyển hoá ở gan. Các thuốc đều th ải trừ qua thận, thòi
+gian bán thải của rim antadin là 24 - 36 giờ, của am antadin là 12 - 18 giờ.
+Tác d ụ n g và cơ c h ế
+A m antadin có tác dụng ức chế đặc hiệu sự sao chép của virus Influenza A
+và Rubella. Nồng độ ức chế từ 0,03 - ljig/mL.
+Rim antadin là dẫn xuất alpha methyl của am antadin, có tác dụng tương
+tự am antadin nhưng hoạt tính m ạnh hơn từ 4 - 10 lần.
+Cơ chế: ức chế thoát vỏ của virus làm cho virus không truyền được các
+vật liệu di truyền ADN, ARN vào tế bào vật chủ để thực hiện sao chép.
+C hỉ đ ịn h
+Phòng và điều trị bệnh cúm do Influenza A.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Gây kích ứng tiêu hoá, rối loạn thần kinh như chóng mặt, ảo giác, động
+kinh... vì vậy th ận trọng ở bệnh nhân có rối loạn tâm thần. R im antadin do
+không qua hàng rào máu não nên ít gây tác động trên th ần kinh hơn
+am antadin. Cả hai thuốc đều gây độc vối bào th ai và có thể gây quái thai.
+L iề u d ù n g
+Am antadin: lOOmg X 2 lần/24h X 5 - 7 ngày.
+Rim antadin: 200mg/24h. Người già, suy th ậ n dùng lOOmg/ngày.
+This is triaỉ version
+
+
+===== [PDF trang 234 ≈ sách trang 236] =====
+3.2. R ib a v irin
+Dươc đ ộ n g hoc
+Ribavirin có thể dùng qua đường uống, tiêm tĩnh mạch và phun mù.
+Phân bố tốt vào các mô trừ não. Chuyển hoá ở gan và th ả i trừ chủ yếu qua
+nước tiểu. Thòi gian bán thải 1 8 - 3 6 giò.
+P h ô tá c d ụ n g và cơ c h ế
+Ribavirin là dẫn xuất guanosin tổng hợp, có tác dụng trên các virus hợp
+bào đường hô hấp, Influenza, Herpes simplex, sốt Lissa và viêm gan cấp.
+Cơ chế tác dụng (chủ yếu nghiên cứu trên Influenza)'.
+Thuốc ức chế tạo thành guanosin triphosphat, dẫn đến gián tiếp ức chế tổng
+hợp ARNm của virus và ức chế ARN polymerase nên có tác dụng kháng virus.
+Các virus không tổng hợp ARNm trong tê bào vật chủ như Rhinovirus,
+Enterovirus thường kháng ribavirin.
+C hỉ đ ịn h
+Nhiễm virus hợp bào hô hấp.
+Bệnh cúm do virus Influenza typ A, B.
+Trị sốt Lissa, sốt xuất huyết do virus.
+Giai đoạn mới nhiễm HIV.
+Viêm gan A, B cấp
+Nhiễm Herpes.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Có thể gặp là thiếu máu, tăng bilirubin, tăng acid uric. Khi dùng kéo dài
+theo đường uống có thể gây các ròi loạn tiêu hoá, th ầ n kinh. Đường phun mù
+có thể gây kích ứng tại chỗ.
+C hống c h ỉ đ ịn h
+Không dùng cho người mang thai.
+C h ế p h ẩ m và liề u d ù n g
+Ribavirin (Riuazole), viên 200mg, siro 1 0 0 mg/mL. Thuôc tiêm lọ 200mg
+và ống tiêm 1 0 0 mg/mL.
+Uống: 15 - 20mg/kg/24h, chia 3 - 4 lần.
+Tiêm: 2 0 - 35mg/kg/24h, tiêm tĩnh mạch.
+
+
+===== [PDF trang 235 ≈ sách trang 237] =====
+4. THUỐC KHÁNG HIV
+HIV (Human Immunodeficiency Virus) thuộc họ retrovirus là virus gây
+hội chứng suy giảm miễn dịch mắc phải ở người (Acquired Immuno Deficiency
+Syndrom - AIDS). AIDS xảy ra do sự tấn công của HIV vào tê bào hệ miễn
+dịch đặc biệt là tế bào T - CD4. Dựa theo typ huyết th a n h chia 2 loại HIV - 1
+và HIV - 2, nhưng triệu chứng lâm sàng và đưòng lây nhiễm của 2 loại HĨV
+hoàn toàn giống nhau.
+Chu kỳ sao chép của HIV cũng tương tự như các virus khác. Tuy nhiên
+khác với các virus khác, ở chu kỳ sao chép của HIV có sự phiên mã ngược từ
+ARN th à n h ADN nhờ enzym reverse transciptase (RT) là enzym ADN
+polymerase phụ thuộc ARN, (các virus nói chung phiên mã từ ADN th à n h
+ADN hoặc ARN dưới sự xúc tác của ADN polymerase hoặc ARN polymerase)
+(xem hình 13.2). Virus xâm nhập
+và thoát vỏ
+Thuốc ức chế
+XàớữớQÓXY; AON virus
+Intergras ^
+y&ì&àơì&xxỵ ADN vật chủ
+Thuốc ức chế
+Nảy chồi và giải phóng	Nả
+******
+Hình 13.2. Chu kỳ sao chép của HIV và vị trí tác dụng của thuốc
+HIV xâm nhập vào th ế bào vật chủ thông qua các receptor chuyên biệt
+trên màng tê bào là CD4 của lympho bào T hỗ trợ hoặc một số tế bào khác
+như bạch cầu đơn nhân lốn, đại thực bào và một số dòng lympho B. Sau khi
+vào bên trong tế bào, lớp vỏ protein của virus ta n ra nhờ đó ARN của HIV được
+phóng thích vào tế bào vật chủ thực hiện quá trìn h sao chép ngược từ ARN
+th à n h ADN nhờ enzym RT. ADN vừa tạo th à n h chui vào n h ân tế bào vật chủ
+rồi tích hợp vào ADN của tế bào vật chủ nhờ enzym intergrase đế điều khiên
+tế bào chủ tổng hợp đầy đủ các th à n h phần của virus như ARNt, ARNm và các
+protein cần thiết. Sau đó, lắp ráp các th à n h phần lại tạo th à n h một virus hoàn
+This is triaỉ version
+
+
+===== [PDF trang 236 ≈ sách trang 238] =====
+chỉnh ở bào tương tế bào. Các HIV rồi bị đẩy ra ngoài để tiếp tục xâm nhập và
+gây nhiễm cho các tế bào khác.
+Thuốc kháng HIV: về m ặt lý thuyết, thuốc có thể kháng được virus HIV
+nếu ngăn cản được bất kỳ giai đoạn nào của chu kỳ sao chép, nhưng hiện nay
+chủ yếu có 2 nhóm thuốc chính là:
+• Thuốc ức c h ế R T
+- Thuốc ức chế RT loại nucleotid (NRTI): zidovudin, didanosin, lamuvidin,
+stavudin, zalcitabin, abacavir.
+- Thuốc ức chế RT loại không nucleotid (NNRTI): nevirapin, delavirdin,
+efavirenz...
+• Thuốc ức chế protease: saquinavir, ritonavir, indinavir, nelfinavir...
+4.1. T h u ố c ức c h ế re v e rs e tr a n s c r i p ta s e n u c le o s id
+4.1.1. Z id o v u d in
+Dược đ ộ n g hoc
+Zidovudin hấp th u được qua đường tiêu hoá, sinh khả dụng 60 - 70%, bị
+giảm khi uống cùng thức ăn có nhiều chất béo. Sau khi uống 30 - 90 phút
+thuốc đạt nồng độ tối đa trong máu. Liên kết với protein huyết tương khoảng
+35%, phân bố rộng rãi trong cơ thể. Chuyển hoá ỏ gan th àn h chất không có
+hoạt tính. Thải trừ phần lốn qua nước tiểu, thòi gian bán th ải khoảng lgiò và
+kéo dài hơn ở bệnh nhân suy gan, suy thận.
+P h ổ tá c d ụ n g và cơ c h ế
+Zidovudin là dẫn xuất thym idin, có tác dụng ức chế sự sao chép của các
+Retrovirus, n h ất là HIV.
+Cơ chế: zidovudin và các thuốc tương tự khi vào cơ thể được phosphoryl
+hoá 3 lần để tạo th àn h dạng có hoạt tính là triphosphat. Zidovudin
+triphosphat gắn cạnh tra n h vối thym idin triphosphat của RT, nhưng vì trong
+cấu trúc của zidovudin triphosphat thiếu nhóm - OH ở vị trí 3 nên dây nối
+phosphodiester ở vị trí 3’, 5’ không được tạo thành. Vì vậy quá trìn h tông hợp
+ADN bị kết thúc sớm.
+C hỉ đ ịn h
+Nhiễm HIV/AIDS (chủ yếu kéo dài cuộc sống, giảm nhiễm khuẩn cơ hội,
+cải thiện được triệu chứng bệnh và giảm tốc độ p h át triển th àn h bệnh AIDS).
+Phòng lây truyền HIV từ mẹ sang con khi m ang thai.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Suy tuỷ: thiếu máu, giảm bạch cầu tru n g tính.
+Da: nổi ban, nhiễm sắc tô" móng tay, rụng lông, tóc và hoại tử da.
+This is triai version
+
+
+===== [PDF trang 237 ≈ sách trang 239] =====
+Gan: viêm gan ứ mật, thoái hoá mỡ.
+Ngoài ra, rối loạn tiêu hoá (đau bụng, buồn nôn, nôn, tiêu chảy), rối loạn
+thần kinh (nhức đầu, m ất ngủ, chóng mặt, lú lẫn, hưng cảm, co giật).
+C hống c h ỉ đ ịn h
+Bạch cầu trung tính thấp dưới 0,75 X 109/lít, hoặc hemoglobin thấp dưới
+75g/lít. Người mẫn cảm thuốc.
+Tương tá c th u ố c
+Các thuốc sau làm tảng độc tính của zidovudin khi dùng đồng thòi:
+- Thuốc làm giảm chuyến hoá của zidovudin: methadon, probenecid, acid
+valproic, paracetam ol.
+- Các thuốc làm giảm bài xuất của zidovudin qua thận: dapson,
+pentam idin, am photericin B.
+- Thuốc gây độc với tế bào, suy tuỷ, độc vối th ận như: pyrim etham in,
+ganciclovir, flucitosin, ribavirin, vincristin, vinblastin, doxorubicin...
+Chê p h â m và liề u d ù n g
+Zidovudin (Azidothym idin, AZT)\ viên 100 - 300mg. Siro 50mg/mL. Dung
+dịch tiêm truyền lOmg/mL.
+Liều dùng: 100 - 200mg X 3 - 4 lần/24h.
+C ác th u ố c tư ơ n g tự n h ư z id o v u d in
+Didanosin, stavudin, zalcitabin, lamivudin.
+4.1.2. T h u ố c ức c h ế reverse tr a n s c r ip ta s e k h ô n g n u c le o tid
+Các thuốc nhóm này gắn trực tiếp vào vị trí của enzym RT nhưng khác
+với các thuốc nucleosid, các thuốc này không cần quá trìn h phosphoryl hoá để
+tạo thành dạng hoạt tính vì bản th ân nó đã có hoạt tính. Khi gắn vào vị trí đặc
+hiệu trên enzym RT làm m ất hoạt tính enzym. Các thuốc này thưòng có tác
+dụng đặc hiệu trên HĨV - 1 . Tuy nhiên các thuốc nhóm này thường không sử
+dụng đơn độc mà phải phối hợp vối các thuốc khác để trá n h kháng thuốc. Khi
+phối hợp với nhóm nucleosid hiệu lực của các thuốc tăng.
+N e v ira p in
+Nevirapin hấp thu tốt qua đường tiêu hoá (sinh khả dụng đường uống
+>90%) và không bị ảnh hưỏng bởi thức ăn. Thuốc liên kết vói protein huyết
+tương khoảng 60%, qua được dịch não tuỷ với nồng độ khoảng 45% so vối
+huyết tương, chuyển hoá bởi cyt P450 và thải trừ chủ yếu qua nước tiểu.
+Thuốc thường dùng phối hợp trong các phác đồ điều trị nhiễm retrovirus.
+Ngoài ra, còn dùng ức chế sự lan truyền HIV từ mẹ sang con khi dùng cho bà
+mẹ lúc trở dạ và dùng cho trẻ trong vòng 3 ngày sau khi sinh.
+
+
+===== [PDF trang 238 ≈ sách trang 240] =====
+Tác dụng không mong muốn thường gặp là các phản ứng dị ứng da như
+phát ban, hoại tử biểu bì, hội chứng Stevens - Johnson...
+Các thuốc tương tự nevirapin: delavirdin và efavirenz.
+Liều dùng:
+- Nevirapin: khỏi đầu 200mg/lần/24h, sau 14 ngày tăng lên 200mg/lần X 2
+lần/24h.
+- Delavirdin: 400mg X 3 lần/24h.
+- Efavirenz: 600mg/lần/24h.
+4.2. C ác th u ô c ức c h ế p ro te a s e
+I n d in a v ir
+Dược đ ộ n g hoc
+Hấp th u nhanh qua đường tiêu hoá, đạt nồng độ tối đa trong huyết tương
+sau khoảng 1 giò, sinh khả dụng khoảng 65%, hấp th u giảm khi thức ăn có
+nhiều chất béo, liên kết vổi protein huyết tương khoảng 60%. Chuyển hóa ở
+gan, thải trừ chủ yếu qua phân, thòi gian bán th ải khoảng 2 giờ.
+Tác d u n g
+Indinavir và các chất ức chê protease của HIV khác có tác dụng bằng
+cách gắn th u ận nghịch với protease của virus. Kết quả là các virus không
+trưởng th à n h và không lan truyền sang các tế bào lành khác.
+Thuốc thường được phối hợp vối các thuốc kháng RT.
+Tác d ụ n g k h ô n g m o n g m u ố n
+Thường gặp: buồn nôn, nôn, tiêu chảy.
+Ngoài ra: rối loạn thị giác, mệt mỏi, nhức đầu, chóng mặt, dị cảm, suy thận,
+rốì loạn phân bố mỡ, tăng đường huyết. Các phản ứng dị ứng như ban da, ngứa.
+T ư ơng tá c th u ố c
+Indinavir làm tăng nồng độ trong huyết tương của nhiều thuốc: giảm đau
+gây ngủ, chống loạn nhịp (amiodazon, flecainid), kháng histamin, benzodiazepin,
+rifampicin.
+Thuốc làm tă n g nồng độ in d in av ir tro n g h u y ết tương là các azol
+chông nấm .
+L iề u d ù n g
+Người lốn: 800mg X 3 lần/24h. Uống cách xa bữa ăn.
+Các th u ố c ức c h ế p ro te a s e k h á c
+Saquinavir, ritonavir, nelfinavir.
+

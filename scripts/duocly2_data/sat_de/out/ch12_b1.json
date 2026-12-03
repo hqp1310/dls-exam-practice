@@ -1,0 +1,602 @@
+[
+  {
+    "chapter": "KTGHP",
+    "level": "Nhận biết",
+    "question": "Theo giáo trình, kháng sinh kìm khuẩn đặc trưng bởi tỷ lệ MBC/MIC:",
+    "options": [
+      "Xấp xỉ bằng 1",
+      "Lớn hơn 4",
+      "Nhỏ hơn 0,5",
+      "Từ 1 đến 2"
+    ],
+    "correct": 1,
+    "explanation": "Kháng sinh kìm khuẩn (tetracyclin, cloramphenicol, macrolid) có nồng độ diệt khuẩn tối thiểu (MBC) cao hơn nhiều so với nồng độ ức chế tối thiểu (MIC), cụ thể tỷ lệ MBC/MIC > 4 và khó đạt được nồng độ MBC trong huyết tương ở liều điều trị. Do đó chúng chỉ ức chế sự sinh sản vi khuẩn để hệ miễn dịch cơ thể tự tiêu diệt nốt, phù hợp cho nhiễm khuẩn nhẹ. Mẹo nhớ: diệt khuẩn MBC/MIC ≈ 1; kìm khuẩn MBC/MIC > 4.",
+    "distractorExplanations": [
+      "Tỷ lệ MBC/MIC xấp xỉ bằng 1 là đặc trưng của nhóm kháng sinh diệt khuẩn (penicilin, cephalosporin, aminosid, polymyxin), dễ đạt MBC trong huyết tương.",
+      "Kháng sinh kìm khuẩn (tetracyclin, cloramphenicol, macrolid) có nồng độ diệt khuẩn tối thiểu (MBC) cao hơn nhiều so với nồng độ ức chế tối thiểu (MIC), cụ thể tỷ lệ MBC/MIC > 4 và khó đạt được nồng độ MBC trong huyết tương ở liều điều trị. Do đó chúng chỉ ức chế sự sinh sản vi khuẩn để hệ miễn dịch cơ thể tự tiêu diệt nốt, phù hợp cho nhiễm khuẩn nhẹ. Mẹo nhớ: diệt khuẩn MBC/MIC ≈ 1; kìm khuẩn MBC/MIC > 4.",
+      "Về bản chất vi sinh, nồng độ diệt được 99,9% vi khuẩn (MBC) không thể nhỏ hơn nồng độ chỉ đủ ức chế phát triển (MIC), nên tỷ lệ MBC/MIC luôn ≥ 1.",
+      "Tỷ lệ MBC/MIC từ 1 đến 2 vẫn nằm gần mức MBC tương đương MIC, đặc trưng cho tác dụng diệt khuẩn chứ không phải kháng sinh kìm khuẩn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, phân loại theo tính nhạy cảm"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Nhận biết",
+    "question": "Kháng sinh thuộc nhóm diệt khuẩn theo phân loại dựa vào tỷ lệ MBC/MIC:",
+    "options": [
+      "Polymyxin",
+      "Tetracyclin",
+      "Cloramphenicol",
+      "Erythromycin"
+    ],
+    "correct": 0,
+    "explanation": "Polymyxin là kháng sinh diệt khuẩn (tỷ lệ MBC/MIC ≈ 1), hoạt động như một cation gắn vào lớp phospholipid màng tế bào vi khuẩn, phá vỡ cấu trúc màng làm thoát các ion Mg2+, Ca2+, K+ và thành phần nội bào ra ngoài khiến vi khuẩn chết trực tiếp. Các nhóm diệt khuẩn điển hình trong giáo trình gồm penicilin, cephalosporin, aminosid và polymyxin. Mẹo nhớ: phá vách, phá màng hoặc gây đọc sai mã (aminosid) đều diệt khuẩn.",
+    "distractorExplanations": [
+      "Polymyxin là kháng sinh diệt khuẩn (tỷ lệ MBC/MIC ≈ 1), hoạt động như một cation gắn vào lớp phospholipid màng tế bào vi khuẩn, phá vỡ cấu trúc màng làm thoát các ion Mg2+, Ca2+, K+ và thành phần nội bào ra ngoài khiến vi khuẩn chết trực tiếp. Các nhóm diệt khuẩn điển hình trong giáo trình gồm penicilin, cephalosporin, aminosid và polymyxin. Mẹo nhớ: phá vách, phá màng hoặc gây đọc sai mã (aminosid) đều diệt khuẩn.",
+      "Tetracyclin gắn thuận nghịch vào tiểu đơn vị 30S làm gián đoạn tổng hợp protein, có tỷ lệ MBC/MIC > 4 nên thuộc nhóm kháng sinh kìm khuẩn.",
+      "Cloramphenicol gắn tiểu đơn vị 50S ức chế phản ứng chuyển peptid, có tỷ lệ MBC/MIC > 4 nên được xếp vào nhóm kháng sinh kìm khuẩn.",
+      "Erythromycin thuộc nhóm macrolid, gắn 50S ngăn chuyển vị peptidyl-ARNt, là kháng sinh kìm khuẩn điển hình với tỷ lệ MBC/MIC > 4."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, phân loại và cơ chế tác dụng"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Vận dụng",
+    "question": "BN giảm bạch cầu nặng kèm nhiễm khuẩn huyết, cần ưu tiên kháng sinh:",
+    "options": [
+      "Doxycyclin",
+      "Erythromycin",
+      "Cefotaxim",
+      "Cloramphenicol"
+    ],
+    "correct": 2,
+    "explanation": "Ở bệnh nhân nhiễm khuẩn nặng (nhiễm khuẩn huyết) hoặc suy giảm sức đề kháng (giảm bạch cầu nặng), hệ miễn dịch không đủ khả năng dọn sạch vi khuẩn chỉ bị ức chế sinh sản; nếu dùng thuốc kìm khuẩn sẽ dễ dẫn đến thất bại điều trị (kháng thuốc giả). Do đó bắt buộc phải ưu tiên kháng sinh diệt khuẩn như cefotaxim (cephalosporin) để tiêu diệt trực tiếp vi khuẩn nhờ ức chế tổng hợp vách tế bào. Mẹo nhớ: miễn dịch yếu hoặc nhiễm khuẩn nặng → chọn diệt khuẩn.",
+    "distractorExplanations": [
+      "Doxycyclin thuộc nhóm tetracyclin có tác dụng kìm khuẩn, cần hệ miễn dịch bệnh nhân hỗ trợ tiêu diệt vi khuẩn nên không ưu tiên trong nhiễm khuẩn huyết ở người giảm bạch cầu.",
+      "Erythromycin là kháng sinh macrolid kìm khuẩn, không đảm bảo tiêu diệt trực tiếp vi khuẩn trong nhiễm khuẩn huyết nặng trên nền suy giảm miễn dịch.",
+      "Ở bệnh nhân nhiễm khuẩn nặng (nhiễm khuẩn huyết) hoặc suy giảm sức đề kháng (giảm bạch cầu nặng), hệ miễn dịch không đủ khả năng dọn sạch vi khuẩn chỉ bị ức chế sinh sản; nếu dùng thuốc kìm khuẩn sẽ dễ dẫn đến thất bại điều trị (kháng thuốc giả). Do đó bắt buộc phải ưu tiên kháng sinh diệt khuẩn như cefotaxim (cephalosporin) để tiêu diệt trực tiếp vi khuẩn nhờ ức chế tổng hợp vách tế bào. Mẹo nhớ: miễn dịch yếu hoặc nhiễm khuẩn nặng → chọn diệt khuẩn.",
+      "Cloramphenicol là kháng sinh kìm khuẩn và còn gây độc nặng trên hệ tạo máu (suy tủy, giảm bạch cầu), tuyệt đối không phù hợp cho bệnh nhân đang giảm bạch cầu nặng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, ý nghĩa phân loại diệt khuẩn và kìm khuẩn"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Thông hiểu",
+    "question": "Kháng sinh có cấu trúc tương tự phosphoenolpyruvat, ức chế sớm tổng hợp vách:",
+    "options": [
+      "Cycloserin",
+      "Bacitracin",
+      "Vancomycin",
+      "Fosfomycin"
+    ],
+    "correct": 3,
+    "explanation": "Fosfomycin ức chế giai đoạn 1 (giai đoạn sớm nhất) của quá trình tổng hợp peptidoglycan vách tế bào vi khuẩn. Nhờ cấu trúc tương tự phosphoenolpyruvat, thuốc ngăn cản gắn phosphoenolpyruvat vào UDP-N-acetylglucosamin — bước đầu tiên để tạo acid UDP-N-acetylmuramic, tiền thân của acid N-acetylmuramic. Không tạo được đơn phân mở đầu nên toàn bộ quá trình tổng hợp vách bị chặn từ gốc. Mẹo nhớ: Fosfo-mycin ~ Phospho-enolpyruvat.",
+    "distractorExplanations": [
+      "Cycloserin cũng ức chế giai đoạn 1 tổng hợp vách nhưng có cấu trúc tương tự D-alanin (không phải phosphoenolpyruvat), nên ngăn gắn D-alanin lập pentapeptid.",
+      "Bacitracin tác động ở giai đoạn 2 tổng hợp vách bằng cách ức chế khử phosphoryl hóa lipid mang, làm gián đoạn vận chuyển UDP-acetylmuramin-pentapeptid.",
+      "Vancomycin tác động ở giai đoạn 3 tổng hợp vách bằng cách gắn trực tiếp vào đầu tận D-ala – D-ala của pentapeptid mới hình thành, ức chế transglycosylase.",
+      "Fosfomycin ức chế giai đoạn 1 (giai đoạn sớm nhất) của quá trình tổng hợp peptidoglycan vách tế bào vi khuẩn. Nhờ cấu trúc tương tự phosphoenolpyruvat, thuốc ngăn cản gắn phosphoenolpyruvat vào UDP-N-acetylglucosamin — bước đầu tiên để tạo acid UDP-N-acetylmuramic, tiền thân của acid N-acetylmuramic. Không tạo được đơn phân mở đầu nên toàn bộ quá trình tổng hợp vách bị chặn từ gốc. Mẹo nhớ: Fosfo-mycin ~ Phospho-enolpyruvat."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, ức chế tổng hợp vách tế bào"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Thông hiểu",
+    "question": "Thuốc có cấu trúc tương tự D-alanin, cản trở lập pentapeptid vách vi khuẩn:",
+    "options": [
+      "Cycloserin",
+      "Fosfomycin",
+      "Bacitracin",
+      "Oxacilin"
+    ],
+    "correct": 0,
+    "explanation": "Trong giai đoạn 1 tổng hợp vách tế bào vi khuẩn, phản ứng cuối cùng là gắn dipeptid D-alanyl-D-alanin vào tận cùng để hoàn thiện UDP-acetylmuramin-pentapeptid. Cycloserin có cấu trúc tương tự D-alanin nên ức chế cạnh tranh quá trình gắn D-alanin để tạo thành pentapeptid của chuỗi peptidoglycan, khiến vi khuẩn không tổng hợp được vách tế bào vững chắc và bị tiêu diệt. Mẹo nhớ: Giai đoạn 1 có 2 thuốc: Fosfomycin (PEP) và Cycloserin (D-ala).",
+    "distractorExplanations": [
+      "Trong giai đoạn 1 tổng hợp vách tế bào vi khuẩn, phản ứng cuối cùng là gắn dipeptid D-alanyl-D-alanin vào tận cùng để hoàn thiện UDP-acetylmuramin-pentapeptid. Cycloserin có cấu trúc tương tự D-alanin nên ức chế cạnh tranh quá trình gắn D-alanin để tạo thành pentapeptid của chuỗi peptidoglycan, khiến vi khuẩn không tổng hợp được vách tế bào vững chắc và bị tiêu diệt. Mẹo nhớ: Giai đoạn 1 có 2 thuốc: Fosfomycin (PEP) và Cycloserin (D-ala).",
+      "Fosfomycin có cấu trúc tương tự phosphoenolpyruvat, ngăn tạo acid UDP-N-acetylmuramic chứ không cạnh tranh với D-alanin.",
+      "Bacitracin ức chế gián tiếp giai đoạn 2 tổng hợp vách do cản trở quá trình dephosphoryl hóa của lipid mang, không có cấu trúc tương tự D-alanin.",
+      "Oxacilin là penicilin nhóm beta-lactam, tác động ở giai đoạn 3 bằng cách acyl hóa enzym D-alanin transpeptidase để ngăn tạo liên kết ngang."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, ức chế tổng hợp vách tế bào"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Thông hiểu",
+    "question": "Kháng sinh cản trở khử phosphoryl hóa lipid mang ở giai đoạn 2 tổng hợp vách:",
+    "options": [
+      "Vancomycin",
+      "Bacitracin",
+      "Polymyxin",
+      "Fosfomycin"
+    ],
+    "correct": 1,
+    "explanation": "Giai đoạn 2 tổng hợp peptidoglycan là phản ứng kết hợp UDP-acetylmuramin-pentapeptid với UDP-acetylglucosamin thành chuỗi dài nhờ sự vận chuyển của lipid mang qua màng bào tương. Bacitracin can thiệp vào quá trình dephosphoryl hóa (khử phosphoryl) của lipid mang, làm gián đoạn vòng tái sử dụng chất mang và ngăn cản sự kết hợp hai tiền chất, từ đó ức chế gián tiếp giai đoạn 2 tổng hợp vách. Mẹo nhớ: GĐ1 Fosfo/Cyclo – GĐ2 Bacitracin – GĐ3 Vanco/Beta-lactam.",
+    "distractorExplanations": [
+      "Vancomycin tác động ở giai đoạn 3 tổng hợp vách bằng cách gắn vào tận cùng D-ala – D-ala của pentapeptid, ức chế phản ứng transglycosylase.",
+      "Giai đoạn 2 tổng hợp peptidoglycan là phản ứng kết hợp UDP-acetylmuramin-pentapeptid với UDP-acetylglucosamin thành chuỗi dài nhờ sự vận chuyển của lipid mang qua màng bào tương. Bacitracin can thiệp vào quá trình dephosphoryl hóa (khử phosphoryl) của lipid mang, làm gián đoạn vòng tái sử dụng chất mang và ngăn cản sự kết hợp hai tiền chất, từ đó ức chế gián tiếp giai đoạn 2 tổng hợp vách. Mẹo nhớ: GĐ1 Fosfo/Cyclo – GĐ2 Bacitracin – GĐ3 Vanco/Beta-lactam.",
+      "Polymyxin không ức chế tổng hợp vách tế bào mà gắn trực tiếp vào lớp phospholipid màng tế bào vi khuẩn làm thay đổi tính thấm màng.",
+      "Fosfomycin ức chế giai đoạn 1 tổng hợp vách nhờ cấu trúc tương tự phosphoenolpyruvat, ngăn tạo acid UDP-N-acetylmuramic."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, ức chế tổng hợp vách tế bào"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Thông hiểu",
+    "question": "Kháng sinh gắn tiểu đơn vị 50S, ức chế phản ứng chuyển peptid (transpeptidation):",
+    "options": [
+      "Erythromycin",
+      "Clindamycin",
+      "Cloramphenicol",
+      "Tetracyclin"
+    ],
+    "correct": 2,
+    "explanation": "Cả cloramphenicol, macrolid và lincosamid đều gắn vào tiểu đơn vị 50S của ribosom vi khuẩn nhưng chặn hai bước khác nhau: cloramphenicol ức chế trực tiếp phản ứng chuyển peptid (transpeptidation), ngăn tạo liên kết peptid để gắn thêm acid amin mới vào chuỗi peptid đang thành lập. Do gián đoạn quá trình tổng hợp protein mà không gây đọc sai mã, cloramphenicol có tác dụng kìm khuẩn. Mẹo nhớ: Cloramphenicol chặn nối peptid; Macrolid/Lincosamid chặn chuyển vị.",
+    "distractorExplanations": [
+      "Erythromycin (nhóm macrolid) gắn tiểu đơn vị 50S nhưng cơ chế là ngăn cản sự chuyển vị (translocation) peptidyl-ARNt từ vị trí tiếp nhận sang vị trí cho.",
+      "Clindamycin (nhóm lincosamid) cùng đích 50S và cùng cơ chế với macrolid: ngăn chuyển vị peptidyl-ARNt chứ không ức chế phản ứng chuyển peptid.",
+      "Cả cloramphenicol, macrolid và lincosamid đều gắn vào tiểu đơn vị 50S của ribosom vi khuẩn nhưng chặn hai bước khác nhau: cloramphenicol ức chế trực tiếp phản ứng chuyển peptid (transpeptidation), ngăn tạo liên kết peptid để gắn thêm acid amin mới vào chuỗi peptid đang thành lập. Do gián đoạn quá trình tổng hợp protein mà không gây đọc sai mã, cloramphenicol có tác dụng kìm khuẩn. Mẹo nhớ: Cloramphenicol chặn nối peptid; Macrolid/Lincosamid chặn chuyển vị.",
+      "Tetracyclin gắn vào tiểu đơn vị 30S (không phải 50S), ngăn cản aminoacyl-ARNt mới gắn vào vị trí tiếp nhận trên phức hợp ARNm – ribosom."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, tác động lên tổng hợp protein"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Thông hiểu",
+    "question": "Aminoglycosid gắn tiểu đơn vị 30S gây diệt khuẩn qua các cơ chế sau, TRỪ:",
+    "options": [
+      "Cản trở tạo phức hợp khởi đầu",
+      "Gây đọc sai mã di truyền",
+      "Chuyển polysom thành monosom",
+      "Ức chế chuyển vị peptidyl-ARNt"
+    ],
+    "correct": 3,
+    "explanation": "Các aminoglycosid (và spectinomycin) gắn vào tiểu đơn vị 30S làm biến dạng ribosom và tác động lên tổng hợp protein theo đúng 3 cách: cản trở tạo phức hợp khởi đầu, gây đọc sai mã tạo protein bất hoạt giết chết vi khuẩn, và chuyển polysom thành monosom khiến ribosom không trượt dọc ARNm được. Riêng cơ chế ức chế chuyển vị peptidyl-ARNt từ vị trí tiếp nhận sang vị trí cho thuộc về macrolid và lincosamid trên tiểu đơn vị 50S.",
+    "distractorExplanations": [
+      "Cản trở tạo thành phức hợp khởi đầu là 1 trong 3 cơ chế tác động kinh điển trên tiểu đơn vị 30S của nhóm aminoglycosid.",
+      "Gây đọc sai mã di truyền tại 30S làm sắp xếp sai trình tự acid amin, tạo protein không có hoạt tính là nguyên nhân cốt lõi khiến aminoglycosid diệt khuẩn.",
+      "Chuyển các polysom thành monosom khiến chỉ một ribosom tiếp cận ARNm và không trượt dọc được để tổng hợp chuỗi peptid mới là cơ chế thứ 3 của aminoglycosid.",
+      "Các aminoglycosid (và spectinomycin) gắn vào tiểu đơn vị 30S làm biến dạng ribosom và tác động lên tổng hợp protein theo đúng 3 cách: cản trở tạo phức hợp khởi đầu, gây đọc sai mã tạo protein bất hoạt giết chết vi khuẩn, và chuyển polysom thành monosom khiến ribosom không trượt dọc ARNm được. Riêng cơ chế ức chế chuyển vị peptidyl-ARNt từ vị trí tiếp nhận sang vị trí cho thuộc về macrolid và lincosamid trên tiểu đơn vị 50S."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, cơ chế tác dụng của aminoglycosid"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Nhận biết",
+    "question": "Kháng sinh gắn tiểu đơn vị beta của ARN polymerase phụ thuộc ADN, ức chế phiên mã:",
+    "options": [
+      "Rifampicin",
+      "Ciprofloxacin",
+      "Acid nalidixic",
+      "Trimethoprim"
+    ],
+    "correct": 0,
+    "explanation": "Quá trình tổng hợp acid nhân gồm hai giai đoạn: sao chép (nhờ ADN polymerase và ADN-gyrase) và phiên mã chuyển thông tin từ ADN sang ARNm (nhờ ARN polymerase phụ thuộc ADN). Rifampicin gắn chọn lọc vào tiểu đơn vị beta của ARN polymerase phụ thuộc ADN ở vi khuẩn, làm ngừng tổng hợp ARN nên có tác dụng diệt khuẩn mạnh. Mẹo nhớ: Rifampicin chặn phiên mã (ARN); Quinolon chặn sao chép (ADN-gyrase).",
+    "distractorExplanations": [
+      "Quá trình tổng hợp acid nhân gồm hai giai đoạn: sao chép (nhờ ADN polymerase và ADN-gyrase) và phiên mã chuyển thông tin từ ADN sang ARNm (nhờ ARN polymerase phụ thuộc ADN). Rifampicin gắn chọn lọc vào tiểu đơn vị beta của ARN polymerase phụ thuộc ADN ở vi khuẩn, làm ngừng tổng hợp ARN nên có tác dụng diệt khuẩn mạnh. Mẹo nhớ: Rifampicin chặn phiên mã (ARN); Quinolon chặn sao chép (ADN-gyrase).",
+      "Ciprofloxacin là fluoroquinolon, gắn với topoisomerase II (ADN-gyrase) làm mất khả năng đóng mở vòng xoắn ADN để sao chép, không ức chế ARN polymerase.",
+      "Acid nalidixic là quinolon thế hệ 1, tác động lên ADN-gyrase để ức chế giai đoạn sao chép ADN của vi khuẩn chứ không ức chế phiên mã.",
+      "Trimethoprim là thuốc kháng chuyển hóa, ức chế cạnh tranh enzym dihydrofolat reductase (DHFR) ở giai đoạn II của tổng hợp acid folic."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, ức chế tổng hợp acid nhân"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Vận dụng cao",
+    "question": "Vi khuẩn đề kháng vancomycin thường thay D-alanin tận cùng của pentapeptid bằng:",
+    "options": [
+      "L-alanin",
+      "D-lactat",
+      "D-glutamat",
+      "L-lysin"
+    ],
+    "correct": 1,
+    "explanation": "Nhánh pentapeptid bình thường trên acid N-acetylmuramic có trình tự L-ala – D-glu – L-lys – D-ala – D-ala. Vancomycin phát huy tác dụng diệt khuẩn bằng cách gắn chặt vào cặp D-ala – D-ala tận cùng này để ức chế phản ứng transglycosylase, ngăn tạo lưới peptidoglycan. Khi đề kháng, vi khuẩn biến đổi đích tác dụng bằng cách thay thế D-alanin tận cùng bằng D-lactat (tạo D-ala – D-lactat), làm mất liên kết hydro thiết yếu khiến vancomycin không gắn được nữa.",
+    "distractorExplanations": [
+      "L-alanin là acid amin đứng ở vị trí thứ nhất gắn trực tiếp vào acid N-acetylmuramic trong nhánh pentapeptid, không phải chất thay thế D-alanin tận cùng.",
+      "Nhánh pentapeptid bình thường trên acid N-acetylmuramic có trình tự L-ala – D-glu – L-lys – D-ala – D-ala. Vancomycin phát huy tác dụng diệt khuẩn bằng cách gắn chặt vào cặp D-ala – D-ala tận cùng này để ức chế phản ứng transglycosylase, ngăn tạo lưới peptidoglycan. Khi đề kháng, vi khuẩn biến đổi đích tác dụng bằng cách thay thế D-alanin tận cùng bằng D-lactat (tạo D-ala – D-lactat), làm mất liên kết hydro thiết yếu khiến vancomycin không gắn được nữa.",
+      "D-glutamat (acid D-glutamic) là thành phần bình thường ở vị trí thứ hai của nhánh pentapeptid peptidoglycan, không phải vị trí đột biến kháng vancomycin.",
+      "L-lysin là acid amin thứ ba trong trình tự bình thường của nhánh pentapeptid, nơi gắn cầu pentaglycin, không phải chất thay cho D-alanin thứ năm."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, ức chế tổng hợp vách tế bào"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Thông hiểu",
+    "question": "Các nguyên nhân sau thuộc kiểu kháng thuốc giả (không di truyền), TRỪ:",
+    "options": [
+      "Hệ miễn dịch người bệnh suy giảm",
+      "Trực khuẩn lao ẩn sâu, ngừng phân chia",
+      "Vi khuẩn nhận plasmid qua tiếp hợp",
+      "Ổ viêm có vật cản, tuần hoàn ứ trệ"
+    ],
+    "correct": 2,
+    "explanation": "Kháng thuốc giả (kháng không do di truyền) xảy ra khi vi khuẩn thực chất không mang gen đề kháng, mà thất bại điều trị xuất phát từ 3 nguyên nhân: miễn dịch người bệnh suy giảm (già yếu, dùng corticoid, thuốc ung thư), vi khuẩn chui sâu tạo vỏ bọc ngừng sinh sản (trực khuẩn lao, KST sốt rét, amip), hoặc ổ viêm có vật cản/ứ trệ tuần hoàn làm thuốc không thấm tới. Ngược lại, nhận plasmid mang gen đề kháng qua tiếp hợp là kháng thuốc thật thu được do biến đổi di truyền.",
+    "distractorExplanations": [
+      "Hệ miễn dịch suy giảm không đủ sức tiêu diệt vi khuẩn đã bị kháng sinh ức chế là nguyên nhân thứ nhất của kháng thuốc giả trong giáo trình.",
+      "Vi khuẩn chui sâu vào tế bào, tạo vỏ bọc, ngừng phân chia (gặp ở trực khuẩn lao) khiến thuốc không tác động được là kháng thuốc giả; khi phân chia lại thuốc vẫn có tác dụng.",
+      "Kháng thuốc giả (kháng không do di truyền) xảy ra khi vi khuẩn thực chất không mang gen đề kháng, mà thất bại điều trị xuất phát từ 3 nguyên nhân: miễn dịch người bệnh suy giảm (già yếu, dùng corticoid, thuốc ung thư), vi khuẩn chui sâu tạo vỏ bọc ngừng sinh sản (trực khuẩn lao, KST sốt rét, amip), hoặc ổ viêm có vật cản/ứ trệ tuần hoàn làm thuốc không thấm tới. Ngược lại, nhận plasmid mang gen đề kháng qua tiếp hợp là kháng thuốc thật thu được do biến đổi di truyền.",
+      "Vật cản cơ học hoặc tuần hoàn ứ trệ ngăn kháng sinh khuếch tán vào ổ viêm là nguyên nhân thứ ba của kháng thuốc giả; khi loại bỏ vật cản, kháng sinh lại phát huy tác dụng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, các kiểu kháng kháng sinh"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Nhận biết",
+    "question": "Hình thức truyền gen kháng kháng sinh giữa các vi khuẩn nhờ thể thực khuẩn:",
+    "options": [
+      "Tiếp hợp",
+      "Biến nạp",
+      "Đột biến điểm",
+      "Tải nạp"
+    ],
+    "correct": 3,
+    "explanation": "Kháng thuốc thu được qua plasmid có thể lan truyền ngang giữa các vi khuẩn theo 3 hình thức vận chuyển chất liệu di truyền: tiếp hợp (tiếp xúc trực tiếp), biến nạp (nhận đoạn ADN tự do từ vi khuẩn bị phân giải) và tải nạp (chuyển gen kháng thuốc nhờ thể thực khuẩn/bacteriophage làm trung gian). Hiểu rõ các cơ chế truyền plasmid giúp giải thích vì sao tình trạng kháng đa thuốc lan rộng rất nhanh trong môi trường bệnh viện. Mẹo nhớ: Tải nạp = Phage tải gen.",
+    "distractorExplanations": [
+      "Tiếp hợp là hình thức hai vi khuẩn tiếp xúc trực tiếp với nhau và truyền đoạn ADN mang gen đề kháng, không cần thể thực khuẩn trung gian.",
+      "Biến nạp xảy ra khi vi khuẩn mang gen kháng thuốc bị phân giải phóng thích đoạn ADN tự do và đoạn ADN này tự xâm nhập vào tế bào vi khuẩn khác.",
+      "Đột biến điểm xảy ra tự phát trên nhiễm sắc thể của chính vi khuẩn đó và truyền dọc cho tế bào con, không phải truyền gen ngang qua thể thực khuẩn.",
+      "Kháng thuốc thu được qua plasmid có thể lan truyền ngang giữa các vi khuẩn theo 3 hình thức vận chuyển chất liệu di truyền: tiếp hợp (tiếp xúc trực tiếp), biến nạp (nhận đoạn ADN tự do từ vi khuẩn bị phân giải) và tải nạp (chuyển gen kháng thuốc nhờ thể thực khuẩn/bacteriophage làm trung gian). Hiểu rõ các cơ chế truyền plasmid giúp giải thích vì sao tình trạng kháng đa thuốc lan rộng rất nhanh trong môi trường bệnh viện. Mẹo nhớ: Tải nạp = Phage tải gen."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, kháng thuốc qua plasmid"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Vận dụng",
+    "question": "Cặp vi khuẩn – kháng sinh thể hiện tính kháng thuốc tự nhiên, TRỪ:",
+    "options": [
+      "Tụ cầu vàng – benzylpenicilin",
+      "Mycoplasma – cephalosporin",
+      "Vi khuẩn Gram âm – vancomycin",
+      "Escherichia coli – erythromycin"
+    ],
+    "correct": 0,
+    "explanation": "Kháng thuốc tự nhiên là tính kháng vốn có do cấu trúc sinh học đặc thù của loài vi khuẩn (không do đột biến hay nhận plasmid). Tụ cầu vàng vốn nhạy cảm với benzylpenicilin, nhưng kháng thuốc do thu nhận gen mã hóa enzym penicilinase (beta-lactamase) phá vòng beta-lactam — đây là kháng thuốc thu được. Ba cặp còn lại đều là ví dụ điển hình về kháng tự nhiên nêu rõ trong giáo trình: Mycoplasma không có vách, Gram âm kháng vancomycin, E. coli kháng erythromycin.",
+    "distractorExplanations": [
+      "Kháng thuốc tự nhiên là tính kháng vốn có do cấu trúc sinh học đặc thù của loài vi khuẩn (không do đột biến hay nhận plasmid). Tụ cầu vàng vốn nhạy cảm với benzylpenicilin, nhưng kháng thuốc do thu nhận gen mã hóa enzym penicilinase (beta-lactamase) phá vòng beta-lactam — đây là kháng thuốc thu được. Ba cặp còn lại đều là ví dụ điển hình về kháng tự nhiên nêu rõ trong giáo trình: Mycoplasma không có vách, Gram âm kháng vancomycin, E. coli kháng erythromycin.",
+      "Mycoplasma vốn không có vách tế bào nên không có đích tác dụng cho các kháng sinh ức chế tổng hợp vách (penicilin, cephalosporin, vancomycin) — đây là kháng thuốc tự nhiên.",
+      "Các vi khuẩn Gram âm có màng ngoài cản trở phân tử lớn như vancomycin thấm qua, nên luôn kháng tự nhiên với vancomycin.",
+      "Escherichia coli không chịu tác dụng của erythromycin là một ví dụ kháng thuốc tự nhiên được trích dẫn trực tiếp trong giáo trình Bộ Y tế."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, kháng thuốc tự nhiên"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Vận dụng",
+    "question": "Kháng sinh mất hiệu lực với vi khuẩn kỵ khí do cần vận chuyển phụ thuộc oxy:",
+    "options": [
+      "Metronidazol",
+      "Gentamicin",
+      "Clindamycin",
+      "Cefoxitin"
+    ],
+    "correct": 1,
+    "explanation": "Để gắn vào tiểu đơn vị 30S của ribosom bên trong bào tương, các kháng sinh nhóm aminoglycosid (như gentamicin, streptomycin, tobramycin, amikacin) phải xâm nhập qua màng bào tương vi khuẩn nhờ hệ vận chuyển chủ động phụ thuộc oxy. Các vi khuẩn kỵ khí thiếu hệ thống vận chuyển phụ thuộc oxy này nên không đưa được thuốc vào tế bào và kháng tự nhiên với toàn bộ nhóm aminoglycosid. Mẹo nhớ: Aminosid cần oxy để vào tế bào → vô tác dụng trên kỵ khí.",
+    "distractorExplanations": [
+      "Metronidazol là thuốc đặc trị vi khuẩn kỵ khí, chính môi trường kỵ khí mới khử nhóm nitro của thuốc thành chất trung gian phá hủy ADN vi khuẩn.",
+      "Để gắn vào tiểu đơn vị 30S của ribosom bên trong bào tương, các kháng sinh nhóm aminoglycosid (như gentamicin, streptomycin, tobramycin, amikacin) phải xâm nhập qua màng bào tương vi khuẩn nhờ hệ vận chuyển chủ động phụ thuộc oxy. Các vi khuẩn kỵ khí thiếu hệ thống vận chuyển phụ thuộc oxy này nên không đưa được thuốc vào tế bào và kháng tự nhiên với toàn bộ nhóm aminoglycosid. Mẹo nhớ: Aminosid cần oxy để vào tế bào → vô tác dụng trên kỵ khí.",
+      "Clindamycin thuộc nhóm lincosamid, có phổ tác dụng mạnh trên nhiều vi khuẩn kỵ khí, không phụ thuộc hệ vận chuyển cần oxy.",
+      "Cefoxitin là cephalosporin thế hệ 2 tác động lên PBP ở vách tế bào và có phổ hoạt lực tốt trên vi khuẩn kỵ khí (kể cả Bacteroides fragilis)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, cơ chế kháng thuốc do thay đổi tính thấm"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Vận dụng",
+    "question": "BN truyền tĩnh mạch vancomycin nhanh bị đỏ bừng nửa thân trên, ngứa. Xử trí đúng:",
+    "options": [
+      "Đẩy nhanh tốc độ truyền để sớm hết thuốc",
+      "Chống chỉ định tuyệt đối vancomycin về sau",
+      "Truyền chậm ≥ 60 phút, dùng kháng histamin",
+      "Chuyển sang tiêm bắp sâu để tránh phản ứng"
+    ],
+    "correct": 2,
+    "explanation": "Đây là Hội chứng Người đỏ (Red Man Syndrome) điển hình của vancomycin. Phản ứng này KHÔNG phải dị ứng qua kháng thể IgE mà do truyền tĩnh mạch quá nhanh kích thích trực tiếp dưỡng bào (tế bào mast) giải phóng histamin ồ ạt gây bừng đỏ nửa thân trên, ngứa và tụt huyết áp. Vì vậy không cần cấm dùng vĩnh viễn mà chỉ cần giảm tốc độ, kéo dài thời gian truyền tĩnh mạch tối thiểu trên 60 phút và phối hợp thuốc kháng histamin. Mẹo nhớ: Red Man = truyền nhanh → kéo dài ≥ 60 phút + kháng H1.",
+    "distractorExplanations": [
+      "Đẩy nhanh tốc độ truyền càng kích thích dưỡng bào phóng thích histamin dữ dội hơn, làm nặng thêm tình trạng đỏ bừng và tụt huyết áp nguy hiểm.",
+      "Hội chứng Người đỏ là phản ứng giả dị ứng phụ thuộc tốc độ truyền (không qua IgE), nên không chống chỉ định tuyệt đối vancomycin cho các lần dùng sau nếu truyền chậm đúng cách.",
+      "Đây là Hội chứng Người đỏ (Red Man Syndrome) điển hình của vancomycin. Phản ứng này KHÔNG phải dị ứng qua kháng thể IgE mà do truyền tĩnh mạch quá nhanh kích thích trực tiếp dưỡng bào (tế bào mast) giải phóng histamin ồ ạt gây bừng đỏ nửa thân trên, ngứa và tụt huyết áp. Vì vậy không cần cấm dùng vĩnh viễn mà chỉ cần giảm tốc độ, kéo dài thời gian truyền tĩnh mạch tối thiểu trên 60 phút và phối hợp thuốc kháng histamin. Mẹo nhớ: Red Man = truyền nhanh → kéo dài ≥ 60 phút + kháng H1.",
+      "Vancomycin kích ứng mô cực mạnh, gây đau dữ dội và hoại tử tổ chức nên không được dùng đường tiêm bắp, chỉ truyền tĩnh mạch chậm."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Kháng sinh glycopeptid và trọng tâm Bài 12 (Hội chứng Người đỏ)"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Vận dụng cao",
+    "question": "Trẻ sơ sinh dùng cloramphenicol xuất hiện hội chứng xám chủ yếu do thiếu hụt:",
+    "options": [
+      "Albumin huyết tương gắn kết thuốc",
+      "Kênh vận chuyển chủ động ở ruột",
+      "Enzym acetyl transferase phân hủy",
+      "Enzym glucuronyl transferase ở gan"
+    ],
+    "correct": 3,
+    "explanation": "Ở người lớn, cloramphenicol được bất hoạt chủ yếu tại gan nhờ liên hợp với acid glucuronic dưới xúc tác của enzym glucuronyl transferase rồi thải trừ qua thận. Gan trẻ sơ sinh (nhất là trẻ đẻ non) chưa hoàn thiện, thiếu hụt enzym glucuronyl transferase kết hợp chức năng bài tiết thận còn kém làm nồng độ cloramphenicol tự do tích lũy cao trong máu, gây ngộ độc nặng: Hội chứng xám (trụy mạch, tím tái màu xám, hạ thân nhiệt, tử vong). Do đó cấm dùng cloramphenicol cho trẻ sơ sinh.",
+    "distractorExplanations": [
+      "Giảm gắn albumin huyết tương là cơ chế gây tăng bilirubin tự do dẫn đến vàng da nhân não khi dùng sulfamid cuối thai kỳ, không phải nguyên nhân chính của hội chứng xám.",
+      "Hội chứng xám bắt nguồn từ sự tích lũy thuốc do giảm chuyển hóa ở gan và giảm thải trừ qua thận, không liên quan đến kênh vận chuyển hấp thu ở ruột.",
+      "Acetyl transferase là enzym do vi khuẩn tiết ra để bất hoạt cloramphenicol tạo tính kháng thuốc, không phải enzym chuyển hóa thuốc sinh lý tại gan người.",
+      "Ở người lớn, cloramphenicol được bất hoạt chủ yếu tại gan nhờ liên hợp với acid glucuronic dưới xúc tác của enzym glucuronyl transferase rồi thải trừ qua thận. Gan trẻ sơ sinh (nhất là trẻ đẻ non) chưa hoàn thiện, thiếu hụt enzym glucuronyl transferase kết hợp chức năng bài tiết thận còn kém làm nồng độ cloramphenicol tự do tích lũy cao trong máu, gây ngộ độc nặng: Hội chứng xám (trụy mạch, tím tái màu xám, hạ thân nhiệt, tử vong). Do đó cấm dùng cloramphenicol cho trẻ sơ sinh."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Kháng sinh phenicol và trọng tâm Bài 12 (Hội chứng xám)"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Vận dụng cao",
+    "question": "Thai phụ tuần 38 dùng sulfamethoxazol có nguy cơ gây biến chứng nào cho trẻ?",
+    "options": [
+      "Vàng da nhân não",
+      "Hội chứng xám sơ sinh",
+      "Thoái hóa sụn khớp",
+      "Vàng răng vĩnh viễn"
+    ],
+    "correct": 0,
+    "explanation": "Sulfamethoxazol (nhóm sulfamid) có ái lực gắn rất mạnh với albumin huyết tương và đi qua được hàng rào nhau thai. Khi dùng vào cuối thai kỳ (hoặc cho trẻ sơ sinh), thuốc đẩy bilirubin tự do ra khỏi vị trí gắn trên albumin huyết tương, làm nồng độ bilirubin tự do tăng vọt, thấm qua hàng rào máu não chưa hoàn thiện của thai nhi và lắng đọng ở nhân xám đáy não gây Vàng da nhân não (Kernicterus), dẫn đến tổn thương thần kinh vĩnh viễn hoặc tử vong.",
+    "distractorExplanations": [
+      "Sulfamethoxazol (nhóm sulfamid) có ái lực gắn rất mạnh với albumin huyết tương và đi qua được hàng rào nhau thai. Khi dùng vào cuối thai kỳ (hoặc cho trẻ sơ sinh), thuốc đẩy bilirubin tự do ra khỏi vị trí gắn trên albumin huyết tương, làm nồng độ bilirubin tự do tăng vọt, thấm qua hàng rào máu não chưa hoàn thiện của thai nhi và lắng đọng ở nhân xám đáy não gây Vàng da nhân não (Kernicterus), dẫn đến tổn thương thần kinh vĩnh viễn hoặc tử vong.",
+      "Hội chứng xám trẻ sơ sinh (Gray Baby Syndrome) là tai biến đặc trưng của cloramphenicol do thiếu enzym glucuronyl transferase ở gan trẻ sơ sinh.",
+      "Tổn thương thoái hóa sụn khớp (và tăng nguy cơ đứt gân gót Achilles) là độc tính đặc trưng khiến nhóm fluoroquinolon bị chống chỉ định ở phụ nữ mang thai và trẻ nhỏ.",
+      "Tạo phức chelat với calci lắng đọng gây biến đổi màu răng vĩnh viễn và kìm hãm phát triển xương là độc tính điển hình của nhóm tetracyclin/doxycyclin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Sulfamid kháng khuẩn và trọng tâm Bài 12 (Kháng sinh cấm cho PNMT)"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Vận dụng",
+    "question": "BN dùng kháng sinh kéo dài bị viêm ruột kết màng giả. Thuốc điển hình nhất:",
+    "options": [
+      "Streptomycin",
+      "Clindamycin",
+      "Erythromycin",
+      "Polymyxin B"
+    ],
+    "correct": 1,
+    "explanation": "Bội nhiễm xảy ra khi dùng kháng sinh phổ rộng hoặc thải trừ nhiều qua mật/phân tiêu diệt hệ vi sinh vật có ích ở đường ruột, tạo điều kiện cho các chủng gây bệnh (như Clostridium difficile) bùng phát. Theo giáo trình Bộ Y tế, nhóm lincosamid (lincomycin, clindamycin) dùng lâu ngày là nguyên nhân điển hình nhất gây viêm ruột kết màng giả nặng. Mẹo nhớ: Lincosamid → viêm ruột kết màng giả; Tetracyclin lâu ngày → bội nhiễm nấm âm đạo.",
+    "distractorExplanations": [
+      "Streptomycin là aminoglycosid tiêm bắp, tác dụng không mong muốn đặc trưng là độc với thận và thính giác (dây thần kinh số VIII), không điển hình gây viêm ruột kết màng giả.",
+      "Bội nhiễm xảy ra khi dùng kháng sinh phổ rộng hoặc thải trừ nhiều qua mật/phân tiêu diệt hệ vi sinh vật có ích ở đường ruột, tạo điều kiện cho các chủng gây bệnh (như Clostridium difficile) bùng phát. Theo giáo trình Bộ Y tế, nhóm lincosamid (lincomycin, clindamycin) dùng lâu ngày là nguyên nhân điển hình nhất gây viêm ruột kết màng giả nặng. Mẹo nhớ: Lincosamid → viêm ruột kết màng giả; Tetracyclin lâu ngày → bội nhiễm nấm âm đạo.",
+      "Erythromycin hay gây rối loạn tiêu hóa (buồn nôn, đau bụng do kích thích nhu động ruột qua thụ thể motilin), không phải thuốc điển hình nhất gây viêm ruột kết màng giả.",
+      "Polymyxin B tác dụng chủ yếu trên trực khuẩn Gram âm và độc tính nổi bật là trên thận và thần kinh, không phải ví dụ kinh điển gây viêm ruột kết màng giả."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, tác dụng không mong muốn (bội nhiễm)"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Nhận biết",
+    "question": "Nguyên tắc sử dụng kháng sinh hợp lý theo giáo trình gồm các ý sau, TRỪ:",
+    "options": [
+      "Dùng ngay liều điều trị, không ngắt quãng",
+      "Nhiễm khuẩn nhẹ thường điều trị 7 – 10 ngày",
+      "Tăng liều từ từ rồi giảm liều dần khi ngừng",
+      "Nhiễm khuẩn màng não, tủy xương cần 4 – 6 tuần"
+    ],
+    "correct": 2,
+    "explanation": "Để đạt nồng độ ức chế/diệt khuẩn hiệu quả ngay từ đầu và ngăn chặn vi khuẩn chọn lọc chủng đột biến kháng thuốc, nguyên tắc dùng kháng sinh là phải dùng ngay liều điều trị (KHÔNG tăng dần liều), điều trị liên tục không ngắt quãng và KHÔNG giảm liều từ từ khi ngừng. Thời gian điều trị chuẩn là 7–10 ngày với nhiễm khuẩn nhẹ, 4–6 tuần với nhiễm khuẩn nặng hoặc mô khó thấm (màng não, tủy xương), và trên 6 tháng với lao, phong.",
+    "distractorExplanations": [
+      "Dùng ngay liều điều trị và duy trì liên tục không ngắt quãng là nguyên tắc cốt lõi giúp đạt nồng độ diệt khuẩn ổn định, tránh tạo chủng kháng thuốc.",
+      "Đợt điều trị 7 – 10 ngày là thời gian tiêu chuẩn theo giáo trình cho các trường hợp nhiễm khuẩn nhẹ thông thường.",
+      "Để đạt nồng độ ức chế/diệt khuẩn hiệu quả ngay từ đầu và ngăn chặn vi khuẩn chọn lọc chủng đột biến kháng thuốc, nguyên tắc dùng kháng sinh là phải dùng ngay liều điều trị (KHÔNG tăng dần liều), điều trị liên tục không ngắt quãng và KHÔNG giảm liều từ từ khi ngừng. Thời gian điều trị chuẩn là 7–10 ngày với nhiễm khuẩn nhẹ, 4–6 tuần với nhiễm khuẩn nặng hoặc mô khó thấm (màng não, tủy xương), và trên 6 tháng với lao, phong.",
+      "Các nhiễm khuẩn nặng (nhiễm khuẩn huyết) hoặc ở vị trí kháng sinh khó xâm nhập (màng não, tủy xương) đòi hỏi thời gian điều trị kéo dài 4 – 6 tuần theo giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, nguyên tắc sử dụng kháng sinh"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Thông hiểu",
+    "question": "Các phối hợp kháng sinh sau tạo tác dụng hiệp đồng, TRỪ:",
+    "options": [
+      "Ampicilin + sulbactam",
+      "Penicilin G + gentamicin",
+      "Sulfamethoxazol + trimethoprim",
+      "Erythromycin + clindamycin"
+    ],
+    "correct": 3,
+    "explanation": "Phối hợp kháng sinh hợp lý phải tạo tác dụng hiệp đồng và tránh đối kháng. Erythromycin (macrolid) và clindamycin (lincosamid) đều gắn cùng một vị trí trên tiểu đơn vị 50S của ribosom vi khuẩn nên khi dùng đồng thời chúng cạnh tranh đích tác dụng, đẩy nhau ra khỏi receptor và gây đối kháng (tương tự erythromycin + cloramphenicol). Ba cặp còn lại đều là các phối hợp hiệp đồng kinh điển trong giáo trình.",
+    "distractorExplanations": [
+      "Ampicilin + sulbactam tạo hiệp đồng bảo vệ: sulbactam gắn không hồi phục vào beta-lactamase giúp bảo toàn vòng beta-lactam của ampicilin.",
+      "Penicilin G + gentamicin tạo hiệp đồng diệt khuẩn mạnh: penicilin phá vỡ vách tế bào giúp phân tử gentamicin phân cực dễ xâm nhập vào bào tương gắn 30S.",
+      "Sulfamethoxazol + trimethoprim (Co-trimoxazol) ức chế hai khâu liên tiếp tổng hợp acid folic, biến hai thuốc kìm khuẩn thành phối hợp diệt khuẩn hiệp đồng.",
+      "Phối hợp kháng sinh hợp lý phải tạo tác dụng hiệp đồng và tránh đối kháng. Erythromycin (macrolid) và clindamycin (lincosamid) đều gắn cùng một vị trí trên tiểu đơn vị 50S của ribosom vi khuẩn nên khi dùng đồng thời chúng cạnh tranh đích tác dụng, đẩy nhau ra khỏi receptor và gây đối kháng (tương tự erythromycin + cloramphenicol). Ba cặp còn lại đều là các phối hợp hiệp đồng kinh điển trong giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, phối hợp kháng sinh hợp lý"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Vận dụng",
+    "question": "BN viêm nội tâm mạc dùng penicilin G và gentamicin tĩnh mạch. Lưu ý đúng:",
+    "options": [
+      "Truyền riêng đường truyền vì hai thuốc tương kỵ",
+      "Pha chung một chai dịch truyền để tăng hiệp đồng",
+      "Ngừng gentamicin vì hai thuốc gây đối kháng nhau",
+      "Đổi penicilin G sang doxycyclin để diệt khuẩn"
+    ],
+    "correct": 0,
+    "explanation": "Cần phân biệt rạch ròi giữa hiệp đồng dược lý trong cơ thể (in vivo) và tương kỵ hóa lý bên ngoài (in vitro). Penicilin G + gentamicin tạo hiệp đồng diệt khuẩn cực mạnh trong cơ thể (điều trị viêm nội tâm mạc do Enterococcus), nhưng hai thuốc này tương kỵ hóa học trực tiếp với nhau: nếu trộn chung trong cùng bơm tiêm hoặc chai dịch truyền, vòng beta-lactam sẽ phản ứng làm bất hoạt aminoglycosid. Do đó phải tiêm/truyền riêng hai đường hoặc tách thời điểm.",
+    "distractorExplanations": [
+      "Cần phân biệt rạch ròi giữa hiệp đồng dược lý trong cơ thể (in vivo) và tương kỵ hóa lý bên ngoài (in vitro). Penicilin G + gentamicin tạo hiệp đồng diệt khuẩn cực mạnh trong cơ thể (điều trị viêm nội tâm mạc do Enterococcus), nhưng hai thuốc này tương kỵ hóa học trực tiếp với nhau: nếu trộn chung trong cùng bơm tiêm hoặc chai dịch truyền, vòng beta-lactam sẽ phản ứng làm bất hoạt aminoglycosid. Do đó phải tiêm/truyền riêng hai đường hoặc tách thời điểm.",
+      "Pha chung penicilin G và gentamicin trong cùng một chai dịch truyền gây phản ứng tương kỵ làm mất hoạt tính kháng sinh ngay trước khi vào cơ thể.",
+      "Penicilin G và gentamicin không đối kháng mà hiệp đồng diệt khuẩn rất mạnh trong điều trị viêm nội tâm mạc nhiễm khuẩn.",
+      "Doxycyclin là kháng sinh kìm khuẩn, không thay thế được penicilin G trong phác đồ diệt khuẩn trị viêm nội tâm mạc nhiễm khuẩn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, phối hợp kháng sinh và tương kỵ"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Nhận biết",
+    "question": "Chất \"ức chế tự sát\" beta-lactamase thường phối hợp với piperacilin:",
+    "options": [
+      "Acid clavulanic",
+      "Tazobactam",
+      "Sulbactam",
+      "Probenecid"
+    ],
+    "correct": 1,
+    "explanation": "Các chất ức chế beta-lactamase (acid clavulanic, sulbactam, tazobactam, avibactam) hầu như không có hoạt tính kháng khuẩn mạnh khi dùng đơn độc nhưng đóng vai trò chất \"ức chế tự sát\", gắn không hồi phục vào enzym beta-lactamase của vi khuẩn để bảo vệ kháng sinh beta-lactam chính. Trong thực hành lâm sàng, tazobactam được bào chế phối hợp kinh điển với piperacilin (Piperacilin/Tazobactam) để mở rộng phổ mạnh, bao gồm cả Pseudomonas aeruginosa.",
+    "distractorExplanations": [
+      "Acid clavulanic là chất ức chế beta-lactamase kinh điển thường phối hợp với amoxicilin (hoặc ticarcilin), không phải cặp chuẩn với piperacilin.",
+      "Các chất ức chế beta-lactamase (acid clavulanic, sulbactam, tazobactam, avibactam) hầu như không có hoạt tính kháng khuẩn mạnh khi dùng đơn độc nhưng đóng vai trò chất \"ức chế tự sát\", gắn không hồi phục vào enzym beta-lactamase của vi khuẩn để bảo vệ kháng sinh beta-lactam chính. Trong thực hành lâm sàng, tazobactam được bào chế phối hợp kinh điển với piperacilin (Piperacilin/Tazobactam) để mở rộng phổ mạnh, bao gồm cả Pseudomonas aeruginosa.",
+      "Sulbactam là chất ức chế beta-lactamase thường được phối hợp chuẩn với ampicilin (hoặc cefoperazon), không phải với piperacilin.",
+      "Probenecid không ức chế beta-lactamase mà ức chế bài tiết chủ động qua ống thận để kéo dài thời gian bán thải của các penicilin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Kháng sinh beta-lactam và trọng tâm Bài 12 (Phối hợp hiệp đồng)"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Vận dụng cao",
+    "question": "Viên Co-trimoxazol bào chế tỷ lệ 5:1 nhưng nồng độ máu đạt 20:1 (SMX:TMP) vì:",
+    "options": [
+      "Sulfamethoxazol gắn protein máu thấp hơn",
+      "Trimethoprim hấp thu qua ruột kém hơn hẳn",
+      "Trimethoprim thân dầu phân bố mô rộng hơn",
+      "Sulfamethoxazol thải trừ qua thận nhanh hơn"
+    ],
+    "correct": 2,
+    "explanation": "Viên Co-trimoxazol được bào chế theo tỷ lệ liều 5:1 (400 mg sulfamethoxazol + 80 mg trimethoprim), nhưng tỷ lệ nồng độ huyết tương tối ưu để đạt hiệp đồng diệt khuẩn cao nhất lại là 20:1 (SMX:TMP). Sự chênh lệch gấp 4 lần này là do trimethoprim có tính thân dầu cao hơn nên phân bố rộng vào các mô (thể tích phân bố Vd lớn hơn nhiều), khiến nồng độ TMP tự do trong huyết tương thấp hơn tương đối so với SMX, tự động tạo tỷ lệ 20:1 trong máu.",
+    "distractorExplanations": [
+      "Thực tế sulfamethoxazol gắn protein huyết tương cao hơn trimethoprim (khoảng 66% so với 44%), không phải thấp hơn.",
+      "Cả sulfamethoxazol và trimethoprim đều hấp thu nhanh và gần như hoàn toàn qua đường tiêu hóa, không có sự chênh lệch hấp thu kém ở trimethoprim.",
+      "Viên Co-trimoxazol được bào chế theo tỷ lệ liều 5:1 (400 mg sulfamethoxazol + 80 mg trimethoprim), nhưng tỷ lệ nồng độ huyết tương tối ưu để đạt hiệp đồng diệt khuẩn cao nhất lại là 20:1 (SMX:TMP). Sự chênh lệch gấp 4 lần này là do trimethoprim có tính thân dầu cao hơn nên phân bố rộng vào các mô (thể tích phân bố Vd lớn hơn nhiều), khiến nồng độ TMP tự do trong huyết tương thấp hơn tương đối so với SMX, tự động tạo tỷ lệ 20:1 trong máu.",
+      "Hai thuốc được chọn phối hợp vì có thời gian bán thải tương đương nhau (~10–11 giờ); hơn nữa nếu SMX thải nhanh hơn thì nồng độ SMX trong máu phải giảm chứ không tăng thành 20:1."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Co-trimoxazol và trọng tâm Bài 12 (Tỷ lệ bào chế vs nồng độ máu)"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Thông hiểu",
+    "question": "Dùng kháng sinh ngăn tái phát đợt thấp tim ở BN có tiền sử thấp tim gọi là:",
+    "options": [
+      "Dự phòng cấp I",
+      "Dự phòng ngoại khoa",
+      "Điều trị bao vây",
+      "Dự phòng cấp II"
+    ],
+    "correct": 3,
+    "explanation": "Vì lạm dụng kháng sinh dự phòng dễ tạo chủng kháng thuốc, giáo trình chỉ cho phép dự phòng kháng sinh trong một số chỉ định nghiêm ngặt gồm ngoại khoa và dự phòng thấp tim do liên cầu. Trong thấp tim: \"dự phòng cấp I\" là dùng kháng sinh trong đợt thấp khớp cấp nhằm ngăn biến chứng vào tim; còn \"dự phòng cấp II\" là dùng kháng sinh kéo dài để ngăn chặn các đợt thấp tim tái phát ở bệnh nhân đã từng mắc thấp tim. Mẹo nhớ: Cấp I = ngăn biến chứng lần đầu; Cấp II = ngăn tái phát.",
+    "distractorExplanations": [
+      "Dự phòng cấp I là dùng kháng sinh nhằm mục đích dự phòng biến chứng vào tim ngay trong đợt thấp khớp, không phải ngăn chặn tái phát về sau.",
+      "Dự phòng ngoại khoa là dùng kháng sinh trước/quanh phẫu thuật nhằm tránh nhiễm khuẩn từ dụng cụ, môi trường và hạn chế nhiễm khuẩn vết mổ.",
+      "Điều trị bao vây là phác đồ phối hợp kháng sinh phổ rộng cho nhiễm khuẩn nặng chưa rõ căn nguyên, không phải thuật ngữ dự phòng thấp tim.",
+      "Vì lạm dụng kháng sinh dự phòng dễ tạo chủng kháng thuốc, giáo trình chỉ cho phép dự phòng kháng sinh trong một số chỉ định nghiêm ngặt gồm ngoại khoa và dự phòng thấp tim do liên cầu. Trong thấp tim: \"dự phòng cấp I\" là dùng kháng sinh trong đợt thấp khớp cấp nhằm ngăn biến chứng vào tim; còn \"dự phòng cấp II\" là dùng kháng sinh kéo dài để ngăn chặn các đợt thấp tim tái phát ở bệnh nhân đã từng mắc thấp tim. Mẹo nhớ: Cấp I = ngăn biến chứng lần đầu; Cấp II = ngăn tái phát."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương về kháng sinh, dự phòng kháng sinh hợp lý"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Vận dụng cao",
+    "question": "BN nữ 68 tuổi, nặng 60 kg, creatinin máu 1,5 mg/dL. ClCr theo Cockcroft-Gault:",
+    "options": [
+      "34 mL/phút",
+      "40 mL/phút",
+      "47 mL/phút",
+      "28 mL/phút"
+    ],
+    "correct": 0,
+    "explanation": "Áp dụng công thức Cockcroft-Gault: ClCr = [(140 − Tuổi) × Cân nặng (kg)] / [72 × Creatinin huyết thanh (mg/dL)] × 0,85 (vì bệnh nhân là nữ). Thay số: [(140 − 68) × 60] / (72 × 1,5) × 0,85 = (72 × 60) / (72 × 1,5) × 0,85 = 40 × 0,85 = 34 mL/phút. Giá trị ClCr này cho thấy bệnh nhân suy thận mức độ trung bình, bắt buộc phải hiệu chỉnh liều các kháng sinh thải trừ chủ yếu qua thận. Mẹo nhớ: Với nữ luôn nhớ nhân 0,85!",
+    "distractorExplanations": [
+      "Áp dụng công thức Cockcroft-Gault: ClCr = [(140 − Tuổi) × Cân nặng (kg)] / [72 × Creatinin huyết thanh (mg/dL)] × 0,85 (vì bệnh nhân là nữ). Thay số: [(140 − 68) × 60] / (72 × 1,5) × 0,85 = (72 × 60) / (72 × 1,5) × 0,85 = 40 × 0,85 = 34 mL/phút. Giá trị ClCr này cho thấy bệnh nhân suy thận mức độ trung bình, bắt buộc phải hiệu chỉnh liều các kháng sinh thải trừ chủ yếu qua thận. Mẹo nhớ: Với nữ luôn nhớ nhân 0,85!",
+      "40 mL/phút là kết quả tính theo công thức cho nam giới (quên nhân hệ số hiệu chỉnh 0,85 do khối lượng cơ của nữ thấp hơn nam).",
+      "47 mL/phút là sai sót phổ biến do đem chia cho 0,85 (40 / 0,85 ≈ 47) thay vì nhân với 0,85 ở bệnh nhân nữ.",
+      "28 mL/phút là kết quả sai lệch do nhầm hệ số hoặc tính sai mẫu số trong công thức Cockcroft-Gault."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hiệu chỉnh liều kháng sinh trong suy thận (Công thức Cockcroft-Gault)"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Vận dụng",
+    "question": "Các kháng sinh sau KHÔNG cần hiệu chỉnh liều ở BN suy thận nặng, TRỪ:",
+    "options": [
+      "Moxifloxacin",
+      "Levofloxacin",
+      "Azithromycin",
+      "Linezolid"
+    ],
+    "correct": 1,
+    "explanation": "Hầu hết các fluoroquinolon (như ciprofloxacin, ofloxacin, levofloxacin) thải trừ chủ yếu qua thận ở dạng còn hoạt tính nên BẮT BUỘC phải giảm liều hoặc kéo dài khoảng đưa liều khi bệnh nhân suy thận để tránh tích lũy gây độc thần kinh/gân khớp. Ngược lại, moxifloxacin (chuyển hóa qua gan), azithromycin (thải qua đường mật), linezolid (chuyển hóa không enzym qua gan), ceftriaxon và doxycyclin là các kháng sinh không cần hiệu chỉnh liều trong suy thận. Mẹo nhớ: 5 thuốc \"thoát thận\": Ceftriaxon, Doxycyclin, Azithromycin, Moxifloxacin, Linezolid.",
+    "distractorExplanations": [
+      "Moxifloxacin là ngoại lệ quan trọng trong nhóm fluoroquinolon vì chuyển hóa chủ yếu qua gan, không phụ thuộc thận nên không cần chỉnh liều suy thận.",
+      "Hầu hết các fluoroquinolon (như ciprofloxacin, ofloxacin, levofloxacin) thải trừ chủ yếu qua thận ở dạng còn hoạt tính nên BẮT BUỘC phải giảm liều hoặc kéo dài khoảng đưa liều khi bệnh nhân suy thận để tránh tích lũy gây độc thần kinh/gân khớp. Ngược lại, moxifloxacin (chuyển hóa qua gan), azithromycin (thải qua đường mật), linezolid (chuyển hóa không enzym qua gan), ceftriaxon và doxycyclin là các kháng sinh không cần hiệu chỉnh liều trong suy thận. Mẹo nhớ: 5 thuốc \"thoát thận\": Ceftriaxon, Doxycyclin, Azithromycin, Moxifloxacin, Linezolid.",
+      "Azithromycin thải trừ chủ yếu qua đường mật (gan mật) nên không cần hiệu chỉnh liều ở bệnh nhân suy giảm chức năng thận.",
+      "Linezolid chuyển hóa theo con đường không enzym qua gan, không phụ thuộc mức lọc cầu thận nên không cần hiệu chỉnh liều khi suy thận."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Trọng tâm Bài 12 (Kháng sinh thải trừ qua gan mật, hiệu chỉnh liều suy thận)"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Thông hiểu",
+    "question": "Cephalosporin thải cân bằng qua gan mật và thận, không cần chỉnh liều suy thận:",
+    "options": [
+      "Cefotaxim",
+      "Ceftazidim",
+      "Ceftriaxon",
+      "Cefepim"
+    ],
+    "correct": 2,
+    "explanation": "Khác với đa số cephalosporin thải trừ chủ yếu qua thận, ceftriaxon (cephalosporin thế hệ 3) có đặc điểm dược động học nổi bật là thải trừ kép cân bằng: khoảng 50% qua đường gan mật và 50% qua thận. Khi bệnh nhân bị suy thận, con đường bài tiết qua mật sẽ tăng cường bù trừ, nên không cần hiệu chỉnh liều ceftriaxon (trừ khi suy đồng thời cả gan và thận nặng). Đặc điểm này khiến ceftriaxon rất thuận tiện trên lâm sàng ở người cao tuổi hoặc suy thận.",
+    "distractorExplanations": [
+      "Cefotaxim và chất chuyển hóa còn hoạt tính desacetylcefotaxim thải trừ chủ yếu qua thận nên cần hiệu chỉnh liều khi độ thanh thải creatinin giảm mạnh.",
+      "Ceftazidim gần như thải trừ hoàn toàn ở dạng nguyên vẹn qua lọc cầu thận (~80–90%), bắt buộc phải hiệu chỉnh liều trong suy thận.",
+      "Khác với đa số cephalosporin thải trừ chủ yếu qua thận, ceftriaxon (cephalosporin thế hệ 3) có đặc điểm dược động học nổi bật là thải trừ kép cân bằng: khoảng 50% qua đường gan mật và 50% qua thận. Khi bệnh nhân bị suy thận, con đường bài tiết qua mật sẽ tăng cường bù trừ, nên không cần hiệu chỉnh liều ceftriaxon (trừ khi suy đồng thời cả gan và thận nặng). Đặc điểm này khiến ceftriaxon rất thuận tiện trên lâm sàng ở người cao tuổi hoặc suy thận.",
+      "Cefepim (cephalosporin thế hệ 4) thải trừ chủ yếu qua thận; nếu không chỉnh liều ở người suy thận dễ tích lũy gây độc tính thần kinh (bệnh não, co giật)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Trọng tâm Bài 12 (Kháng sinh thải trừ qua gan mật)"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Vận dụng",
+    "question": "BN viêm phổi bệnh viện do MRSA nặng truyền vancomycin, nồng độ đáy mục tiêu:",
+    "options": [
+      "5 – 10 µg/mL",
+      "25 – 35 µg/mL",
+      "1 – 2 µg/mL",
+      "15 – 20 µg/mL"
+    ],
+    "correct": 3,
+    "explanation": "Vancomycin có phạm vi điều trị hẹp và độc tính cao trên thận (hoại tử ống thận) và ốc tai nên bắt buộc giám sát nồng độ thuốc trong máu (TDM). Trong các nhiễm khuẩn nặng do MRSA như viêm phổi bệnh viện, nhiễm khuẩn huyết hoặc viêm màng não, đích nồng độ đáy (trough level) cần duy trì trong khoảng 15 – 20 µg/mL để đảm bảo chỉ số PK/PD AUC/MIC ≥ 400 cho hiệu quả diệt khuẩn tối ưu mà vẫn hạn chế vượt ngưỡng gây độc thận.",
+    "distractorExplanations": [
+      "Mức đáy 5 – 10 µg/mL là quá thấp đối với nhiễm khuẩn MRSA nặng, dễ dẫn đến không đạt AUC/MIC ≥ 400, thất bại điều trị và chọn lọc chủng kháng vancomycin.",
+      "Nồng độ đáy 25 – 35 µg/mL vượt xa ngưỡng an toàn, làm tăng vọt nguy cơ hoại tử ống thận cấp và độc tính ốc tai không hồi phục.",
+      "Mức 1 – 2 µg/mL là ngưỡng nồng độ đáy mục tiêu an toàn của gentamicin/tobramycin, không phải của vancomycin.",
+      "Vancomycin có phạm vi điều trị hẹp và độc tính cao trên thận (hoại tử ống thận) và ốc tai nên bắt buộc giám sát nồng độ thuốc trong máu (TDM). Trong các nhiễm khuẩn nặng do MRSA như viêm phổi bệnh viện, nhiễm khuẩn huyết hoặc viêm màng não, đích nồng độ đáy (trough level) cần duy trì trong khoảng 15 – 20 µg/mL để đảm bảo chỉ số PK/PD AUC/MIC ≥ 400 cho hiệu quả diệt khuẩn tối ưu mà vẫn hạn chế vượt ngưỡng gây độc thận."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Trọng tâm Bài 12 (Giám sát nồng độ thuốc TDM – Vancomycin)"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Vận dụng cao",
+    "question": "Về phác đồ aminoglycosid một liều duy nhất trong ngày, nhận định nào SAI?",
+    "options": [
+      "Giữ nồng độ đáy cao trên MIC suốt ngày",
+      "Đạt nồng độ đỉnh Cmax diệt khuẩn tối đa",
+      "Để nồng độ đáy hạ dưới ngưỡng gây độc",
+      "Giảm nguy cơ độc thận và độc ốc tai"
+    ],
+    "correct": 0,
+    "explanation": "Aminoglycosid (gentamicin, tobramycin, amikacin) là kháng sinh diệt khuẩn phụ thuộc nồng độ (Cmax/MIC) kèm hiệu ứng hậu kháng sinh (PAE) kéo dài, trong khi độc tính thận và ốc tai lại phụ thuộc vào sự tích lũy nồng độ đáy kéo dài. Do đó, phác đồ dùng 1 liều duy nhất trong ngày (once-daily dosing) nhằm dồn liều để đạt Cmax thật cao tối ưu hóa diệt khuẩn, đồng thời tạo khoảng trống cho nồng độ đáy hạ xuống dưới ngưỡng gây độc trước liều kế tiếp — tuyệt đối KHÔNG giữ đáy cao suốt ngày.",
+    "distractorExplanations": [
+      "Aminoglycosid (gentamicin, tobramycin, amikacin) là kháng sinh diệt khuẩn phụ thuộc nồng độ (Cmax/MIC) kèm hiệu ứng hậu kháng sinh (PAE) kéo dài, trong khi độc tính thận và ốc tai lại phụ thuộc vào sự tích lũy nồng độ đáy kéo dài. Do đó, phác đồ dùng 1 liều duy nhất trong ngày (once-daily dosing) nhằm dồn liều để đạt Cmax thật cao tối ưu hóa diệt khuẩn, đồng thời tạo khoảng trống cho nồng độ đáy hạ xuống dưới ngưỡng gây độc trước liều kế tiếp — tuyệt đối KHÔNG giữ đáy cao suốt ngày.",
+      "Dồn tổng liều ngày vào một lần truyền giúp đẩy nồng độ đỉnh Cmax lên rất cao, phát huy tối đa cơ chế diệt khuẩn phụ thuộc nồng độ của aminoglycosid.",
+      "Khoảng đưa liều 24 giờ cho phép nồng độ đáy hạ thấp xuống dưới ngưỡng bão hòa tái hấp thu ở vỏ thận và nội dịch tai trong, hạn chế tích lũy gây độc.",
+      "Nhờ nồng độ đáy hạ thấp giữa các liều, phác đồ một liều duy nhất trong ngày làm giảm rõ rệt nguy cơ hoại tử ống thận và điếc không hồi phục."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Trọng tâm Bài 12 (TDM và phác đồ once-daily dosing Aminoglycosid)"
+  },
+  {
+    "chapter": "KTGHP",
+    "level": "Vận dụng",
+    "question": "Kháng sinh ức chế 30S thải chủ yếu qua phân, không cần chỉnh liều suy thận:",
+    "options": [
+      "Tetracyclin",
+      "Doxycyclin",
+      "Gentamicin",
+      "Amikacin"
+    ],
+    "correct": 1,
+    "explanation": "Trong các kháng sinh gắn tiểu đơn vị 30S của ribosom (nhóm tetracyclin và nhóm aminoglycosid), đa số thải trừ chủ yếu qua thận nên tích lũy gây độc nặng khi suy thận. Riêng doxycyclin có ưu điểm dược động học vượt trội là thải trừ chủ yếu qua đường tiêu hóa (phân) dưới dạng phức hợp không còn hoạt tính, nên không bị tích lũy và không cần hiệu chỉnh liều ở bệnh nhân suy thận. Mẹo nhớ: 30S an toàn cho suy thận chỉ có Doxycyclin.",
+    "distractorExplanations": [
+      "Tetracyclin (khác với doxycyclin) thải trừ chủ yếu qua lọc cầu thận, dễ tích lũy ở bệnh nhân suy thận làm nặng thêm tình trạng tăng ure máu.",
+      "Trong các kháng sinh gắn tiểu đơn vị 30S của ribosom (nhóm tetracyclin và nhóm aminoglycosid), đa số thải trừ chủ yếu qua thận nên tích lũy gây độc nặng khi suy thận. Riêng doxycyclin có ưu điểm dược động học vượt trội là thải trừ chủ yếu qua đường tiêu hóa (phân) dưới dạng phức hợp không còn hoạt tính, nên không bị tích lũy và không cần hiệu chỉnh liều ở bệnh nhân suy thận. Mẹo nhớ: 30S an toàn cho suy thận chỉ có Doxycyclin.",
+      "Gentamicin thuộc nhóm aminoglycosid thải trừ gần như hoàn toàn qua thận, bắt buộc hiệu chỉnh liều và giám sát nồng độ máu (TDM) ở người suy thận.",
+      "Amikacin thải trừ chủ yếu qua lọc cầu thận ở dạng còn hoạt tính, tích lũy mạnh khi suy thận gây hoại tử ống thận và độc ốc tai không hồi phục."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Trọng tâm Bài 12 (Kháng sinh thải trừ qua gan mật/phân – Doxycyclin)"
+  }
+]

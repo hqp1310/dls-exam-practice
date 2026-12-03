@@ -1,0 +1,525 @@
+
+===== [PDF trang 128 ≈ sách trang 130] =====
+Chương 7
+KHÁNG SINH
+■0cấu trúc hóa học.
+ĐẠI CƯƠNG VỀ KHÁNG SINH
+1. ĐỊNH NGHĨA
+T huật ngữ kháng sinh theo quan niệm truyền thống được định nghĩa là
+những chất do các vi sinh vật (vi khuẩn, nấm, xạ khuẩn...) tạo ra có khả năng
+ức chê sự phát triển hoặc tiêu diệt vi khuẩn khác.
+Ngày nay, kháng sinh không chỉ được tạo ra bởi các vi sinh vật mà còn được
+tạo ra bằng quá trình bán tổng hợp hoặc tổng hợp hoá học, do đó định nghĩa về
+kháng sinh cũng thay đôi, hiện nay kháng sinh được định nghĩa như sau:
+Kháng sinh là những chất có nguồn gốc vi sinh vật, được bán tổng hợp
+hoặc tổng hợp hoá học. Với liêu thấp có tác dụng kìm hãm hoặc tiêu diệt vi
+sinh vật gây bệnh.
+2. PHÂN LOẠI
+2.1. D ựa v ào tín h n h ạ y cảm c ủ a vi k h u ẩ n với k h á n g sin h
+Tính nhạy cảm của kháng sinh được xác định dựa vào nồng độ ức chế tối
+thiểu (MIC) và nồng độ diệt khuẩn tối thiểu (MBC).
+This is triai version
+
+
+===== [PDF trang 129 ≈ sách trang 131] =====
+Nồng độ ức ch ế tối thiểu (MIC - M inim al Inhibitory Concentration) của
+một kháng sinh là nồng độ thấp nhất mà kháng sinh có khả năng ức chê sự
+phát triển của vi khuân sau khoảng 24 giờ nuôi cấy. Nồng độ diệt khuân tối
+thiểu (MBC - M inim al Bactericidal Concentration) là nồng độ thấp nhất làm
+giảm 99,9% lượng vi khuẩn.
+Dựa vào tính nhạy cảm của vi khuẩn với kháng sinh, người ta chia kháng
+sinh thành 2 nhóm chính: kháng sinh diệt khuẩn và kháng sinh kìm khuẩn.
+• K háng sinh diệt khuẩn
+Là kháng sinh có MBC tương đương vối MIC (tỉ lệ MBC/MIC xấp x ỉ bằng
+1 ) và dễ dàng đạt được MBC trong huyết tương. Nhóm này bao gồm: penicilin,
+cephalosporin, aminosid, polymyxin.
+• K háng sinh kìm khuẩn
+Là kháng sinh có MBC lớn hơn MIC (tỉ lệ MBC/MIC > 4) và khó đạt được
+nồng độ bàng MBC trong huyết tương. Nhóm này gồm: tetracyclin,
+cloramphenicol, macrolid.
+Cách phân loại này có ý nghĩa trong lâm sàng, giúp thày thuốc sử dụng
+kháng sinh có hiệu quả hơn. Cụ thê là:
+Các nhiễm khuẩn nhẹ có thể dùng kháng sinh kìm khuẩn đê hạn chế sự
+sinh sản và ức chế sự phát triến của vi khuẩn tạo điều kiện cho cơ thê tiêu
+diệt vi khuẩn.
+Các nhiễm khuẩn nặng hoặc những người có sức đề kháng kém, nên sử
+dụng kháng sinh diệt khuẩn.
+ửc chà tòng hợp vếch
+ừc chả tông h«p acid nhàn
+( Quinoion
+Riíampicin
+Kháng chuyên hoà
+Co-trimoxa2oi | t -
+Thay đỗi tinh th ím
+Polymycin 1
+AmphotGricm
+Khang anh I
+chống nám J
+iíc chà tông hợp protain
+(ức chố 50S)
+Môcrolid
+Lincosamid
+Phemcol
+ừc chè tồng h ợp protán
+(tre chẻ 30S)
+Títracyclm
+i Aminoiid
+Hỉnh 7.1. Cơ chế và vị trí tác dụng của kháng sinh
+
+
+===== [PDF trang 130 ≈ sách trang 132] =====
+2. 2. D ựa v ào cơ c h ế tá c d ụ n g c ủ a k h á n g s in h
+Dựa vào cơ chế tác dụng, chia thành các nhóm:
+- Thuốc ức chế tổng hợp vách tế bào vi khuẩn: Ị3- lactam , vancomycin,
+bacitracin, fosfomycin.
+- Thuốc ức chế hoặc thay đổi tổng hợp protein của vi khuẩn:
+cloramphenicol, tetracyclin, macrolid, lincosamid và aminoglycosid.
+- Thuốc ức chế tổng hợp acid nhân: quinolon, rifampicin.
+- Thuốc ức chế chuyển hoá: co - trimoxazol.
+- Thuốc làm thay đổi tính thấm của màng tế bào: polymyxin,amphotericin.
+2.3. D ựa v ào c ấ u tr ú c h o á học
+Chia kháng sinh thành các nhóm chính sau:
+• Nhóm beta lactam
+- Penicilin: benzylpenicilin, oxacilin, ampicilin...
+- Cephalosporin: cephalexin, cefaclor, cefotaxim...
+- Các betalactam khác: carbapenem, monobactam, chất ức chế beta
+lactam ase.
+• Nhóm aminogỉycosừỉ (aminosid): streptomycin, gentamicin, tobramycin...
+• Nhóm macrolid: erythromycin, clarithrom ycin, spiram ycin...
+• Nhóm lincosamid: lincomycin, clindamycin.
+• Nhóm phenicol: cloramphenicol, thiamphenicoi.
+• Nhóm tetracyclin: tetracyclin, doxycyclin...
+• Nhỏm peptid
+- Glucopeptid: vancomycin.
+- Polypeptid: polymyxin, bacitracin.
+• N hóm quinolon: acid nalidixic, ciprofloxacin, ofloxacin...
+• Nhóm CO • trimoxazol: CO - trim oxazol.
+3. C ơ CHÊ TÁC DỤNG CỦA KHÁNG SIN H
+3.1. ứ c c h ế tổ n g h ợ p v á c h t ế b ào vi k h u ẩ n
+Vách tế bào vi khuẩn chủ yếu được cấu tạo từ peptidoglycan, là thành phần
+quan trọng đảm bảo tính vững chắc của tế bào, vì vậy rất cần cho sự tồn tại và
+phát triển của tế bào vi khuẩn. Các kháng sinh diệt khuẩn ức chê quá trình tổng
+hợp vách tế bào vi khuẩn. Vi khuẩn không có vách che chở sẽ bị tiêu diệt.
+
+
+===== [PDF trang 131 ≈ sách trang 133] =====
+I Peptidoglycan là những polysaccharid mạch thẳng gồm các chuỗi
+disaccharid lặp lại, đan chéo nhau bởi các dây peptid tạo thành một cơ cấu
+giống như mạng lưới. Các polysaccharid gồm có N - acetylglucosamin xen kẽ
+Ị với acid acetylmuramic, trên acid acetylm uramic có nhánh pentapeptid với
+trình tự thông thường là L - aỉanin (L - ala), D - glutam ic (D - glu), L - lysin
+(L - lys), D - alanin (D - ala), D - alanin (D - ala). Các kháng sinh can thiệp
+vào sự th àn h lập peptidoglycan thông qua các giai đoạn sau (Hình 7.2):
+• G iai đ o a n 1: hình thành uridin diphosphat (UDP)
+acetylm uram in- pentapeptid. Phản ứng cuối cùng của giai đoạn này là
+sự thêm dipeptid D - alanyl - D - alanin vào tận cùng để tạo thành
+pentapeptid.
+Fosfomycin ức chế giai đoạn sớm của quá trìn h tổng hợp vách tế bào vi
+khuẩn. Do có cấu trúc tương tự phosphoenolpyruvat nên thuốc ngăn cản gắn
+phosphoenolpyruvat vào UDP - N - acetyl glucosamin. Phản ứng này là bưỏc
+đầu tiên để tạo thành acid ƯDP - N - acetylm uramic, tiền th ân của acid N -
+acetylmuramic.
+Cycloserin có cấu trúc tương tự D - alanin nên ức chế gắn D - alanin để
+thành lập pentapeptid của chuỗi peptidoglycan.
+• G iai đ o a n 2: phản ứng kết hợp UDP - acetylm uram in - pentapeptid và
+ƯDP - acetylglucosamin thành chuỗi dài.
+Bacitracin ức chế gián tiếp giai đoạn này bằng cách can thiệp vào quá
+trình dephosphoryl của lipid mang. Do đó, sự vận chuyển UDP
+- acetylm uram in - pentapeptid bị gián đoạn, không kết hợp được với UDP
+- acetylglucosamin.
+• G ia i đ o a n 3: hoàn tấ t dây nối ngang vối sự có m ặt của
+tran sp ep tid ase. Glycin (Gl) tậ n cùng trong cầu pentaglycin của
+pen tap ep tid thứ n h ấ t liên kết với D - alan in th ứ 4 của pentapeptid
+th ứ hai và giải phóng ra D - alan in th ứ 5.
+Vancomycin gắn vào D - ala - D - ala tậ n cùng của pentapeptid mới
+hình thành trong chuỗi peptidoglycan do đó ức chế phản ứng transglycosylase,
+ngăn cản tạo lưới peptidoglycan của vách tế bào vi khuẩn. Vi khuẩn kháng
+vancomycin thường bằng cách thay đổi vị trí gắn D - ala - D - ala. D - ala tận
+2Ùng được thay bằng D - lactat.
+Các p - lactam có khả năng acyl hoá các D - alanin transpeptidase, ức
+:hế giai đoạn cuối của quá trìn h tổng hợp vách tế bào vi khuẩn (giai đoạn tạo
+liên kết ngang giữa các peptidoglycan). Quá trìn h sinh tổng hợp vách tế bào bị
+Igừng lại, vi khuẩn không có vách che chở sẽ bị tiêu diệt.
+
+
+===== [PDF trang 132 ≈ sách trang 134] =====
+©
+ị <D
+©
+ị
+Acid N - acetyl N -acetyl -
+muramic glucosam in
+Acid N - acetyl
+m uram ic
+L -ala
+D -glu
+-Ịys
+D -ala
+D -ala
+D -ala
+L -ala
+D -glu
+L -lys
+0 -ala
+D -ala
+N -acetyl -
+glucosam in
+GI GI H GI H G! H GI
+Transpeptidase ©
+Acid N - acetyl
+muramic
+L -ala
+D -glu
+L -ỉys
+D -ala
+N -acetyl -
+glucosam in
+GI H GI GI GI H GI
+Acid N - acetyl
+m uram ic
+L -ala
+D -glu
+L -lys
+D -ala
+N -acetyl -
+glucosam in
+GI H GI X GI
+Hình 7.2. Sự hình thành peptidoglycan và vị trí tác động của các kháng sinh
+ức chế tổng hợp vách tế bào vi khuẩn:
+© Fosfomycin; © Cycloserin; <D Bacitracin; © Vancomycin; (D Các (3 - lactam.
+3.2. T ác đ ộ n g lê n q u á t r ì n h tổ n g hợ p p ro te in c ủ a vi k h u ẩ n
+• Gắn ưào các tiểu đơn vị 30S hoặc 50S, làm gián đoạn quá trình tổng hợp
+protein của vi khuẩn nên có tác dụng kìm khuẩn: cloramphenicol,
+tetracyclin, macrolid và lincosamid (Hình 7.3).
+- Cloramphenicol ức chế tổng hợp protein của vi khuẩn do gắn vào phần
+50S của ribosom, ức chế phản ứng chuyến peptid (transpeptidation
+reaction), ức chế tạo th àn h liên kết peptid. Vì vậy, cloramphenicol ngăn
+cản việc gắn thêm acid amin vào chuỗi peptid đang được th àn h lập.
+
+
+===== [PDF trang 133 ≈ sách trang 135] =====
+Ị
+^ - Macrolid và lincosamid ức chế tổng hợp protein của tế bào vi khuẩn do
+gắn vào tiểu đơn vị 50S của ribosom, ngăn cản sự chuyển vị peptidyl -
+ARNt từ vị trí tiếp nhận sang vị trí cho nên các aminoacyl - ARNt mối
+không thể vào vị trí tiếp nhận, làm cho các acid am in không gắn vào
+chuỗi peptid đang thành lập.
+- Tetracyclin ức chế sự tổng hợp protein của tế bào vi khuẩn bằng cách gắn
+vào phần 30S của ribosom nên ức chế gắn aminoacyl - ARNt mới vào vị
+trí tiếp nhận trên phức hợp ARNm - ribosom. Vì vậy, việc gắn thêm các
+acid am in vào chuỗi peptid đang được tổng hợp sẽ bị gián đoạn. Chính vì
+vậy, tetracyclin có tác dụng kìm khuẩn.
+ARNt
+Hình 7.3. Các bước của quá trình tổng hợp protein của vi khuẩn và vị trí tác động của:
+© Cloramphenicol; © Macrolid và lincosamid; (D Tetracyclin
+• Gắn vào tiểu đơn vị 30S của ribosom làm sai lệch quá trình tổng hợp
+protein cần thiết của vi khuẩn nên có khả nấng tiêu diệt vi khuẩn.
+Các aminoglycosid và spectinomycin gắn vào tiểu đơn vị 30S của
+ribosom, gây biến dạng ribosom và tác động đến quá trìn h tổng hợp protein
+:ủa vi khuẩn theo 3 cách sau (xem H ình 7.4):
+- Cản trỏ việc tạo th àn h phức hợp khởi đầu.
+- Gây đọc sai mã ở tiểu đơn vị 30S nên trìn h tự sắp xếp các acid am in
+không đúng. Kết quả là tạo ra các protein cụa tế bào vi khuẩn không có
+hoạt tính, làm vi khuẩn bị tiêu diệt.
+- C huyến các polysom th à n h m onosom n ên chỉ m ột ribosom tiế p cận vói
+sợi ARNm và không th ể trư ợt dọc theo sợi ARNm để tổng hợp chuỗi
+peptid mới.
+This is triai version
+
+
+===== [PDF trang 134 ≈ sách trang 136] =====
+Tế bào vi khuẩn bình thường
+Tế bào vi khuẩn dưới sự tác động của am inoglycosid
+Hình 7.4. Cơ chế tác dụng của aminoglycosid
+3.3. ứ c c h ế tổ n g h ợ p ac id n h â n
+• Quá trình tổng hợp acid nhân: được thực hiện qua 2 giai đoạn sao chép
+(replication), phiên mã (transcription).
+Sao chép: phân tử ADN tự nhân đôi để tạo ra các ADN mới giông hệt
+ADN mẹ nhờ ADN polymerase. Sau đó các ADN này liên kết lại vối nhau tạo
+th àn h vòng xoắn. Quá trìn h đóng mở vòng xoắn ADN để sao chép được thực
+hiện nhò ADN - gyrase.
+Phiên mã: là quá trìn h chuyển thông tin từ ADN cho ARNm nhờ ARN
+polymerase phụ thuộc ADN.
+• Quá trình ức chế tổng hợp acid nhân : Quinolon gắn vối topoisomerase II
+của vi khuẩn (ADN - gyrase) làm m ất hoạt tính enzym. Do không có khả
+n ăn g mở vòng xoắn để thực h iện việc sao chép m ã di tru y ề n được n ên vi
+khuẩn bị tiêu diệt.
+Rifampicin gắn vào tiểu đơn vị p của ARN polym erase phụ thuộc AND
+nên ức chế tổng hợp ARN.
+This is triai version
+
+
+===== [PDF trang 135 ≈ sách trang 137] =====
+3.4. T h ay đ ổ i tín h th ấ m c ủ a m à n g
+Màng tế bào vi khuẩn là nơi trao đổi chất giữa tế bào vi khuẩn với môi
+trường bên ngoài. Màng có tính thấm chọn lọc đối với các ion để duy trì sự ôn
+định cho các th àn h phần bên trong màng. Các kháng sinh tác động lên màng,
+làm thay đổi tín h thấm của màng (các ion Mg++, Ca++, K+ thoát ra ngoài tế bào
+nhiều), gây rối loạn quá trìn h trao đổi chất giữa tế bào vi khuẩn vối môi
+trưòng làm vi khuẩn bị tiêu diệt.
+Polymyxin là một cation, thuốc gắn vào lớp phospholipid của màng tế bào
+vi khuẩn, phá võ cấu trúc của màng, các th à n h phần trong tế bào thoát ra
+ngoài làm vi khuẩn bị tiêu diệt. Polymyxin cũng có khả năng gắn và bất hoạt
+nội độc tô" vi khuẩn.
+3.5. K h á n g c h u y ể n h o á (ức c h ế tổ n g h ợ p a c id folic)
+Acid folic cần cho sự tồn tại và p h át triển của vi khuẩn. Quá trìn h tổng
+hợp và chuyển hóa acid folic được thực hiện nhò 2 enzym là dihydrofolat
+synthetase và dihydrofolat reductase.
+Các kháng sinh kháng chuyển hoá như Co - trimoxazol (gồm
+sulfamethoxazol và trim ethoprim ) có khả năng ức chê cạnh tra n h với các
+enzym này. Kết quả là quá trìn h tổng hợp và chuyển hoá acid folic bị ngừng
+lại làm cho vi khuẩn bị tiêu diệt.
+Sulfamethoxazol có cấu trúc tương tự acid para aminobenzoic (PABA).
+Nó cạnh tra n h với PABA nhờ có ái lực cao vối dihydrofolat synthetase
+(dihydropteroat synthetase), thuốc ức chê giai đoạn I của quá trìn h tổng hợp
+acid folic của vi khuẩn.
+Trim ethoprim gắn cạnh tra n h và ức chế dihydrofolat reductase, là enzym
+xúc tác cho phản ứng chuyển acid dihydrofolic th àn h acid tetrahydrofolic,
+thuốc ức chê giai đoạn II của quá trìn h tổng hợp acid folic của vi khuẩn.
+Hình 7. 5. Cơ chế tác dụng của sulfamethoxazol và trimethoprim
+This is triai version
+
+
+===== [PDF trang 136 ≈ sách trang 138] =====
+Như vậy, nếu dùng riêng rẽ thì sulfamethoxazol và trim ethoprim là
+những chất kìm khuân, nhưng khi phối hợp với nhau sẽ tạo tác dụng diệt
+khuẩn do đồng thời tác dụng vào 2 khâu trong quá trìn h tổng hợp và chuyển
+hóa acid folic. Hơn nữa, sulfamethoxazol tăng cường tác dụng của
+trim ethoprim bằng cách làm giảm lượng acid dihydrofolic cạnh tran h vối
+trim ethoprim trong việc gắn dihydrofolat reductase. (Xem Hình 7.5).
+4. S ự KHÁNG KHÁNG SIN H CỦA VI KHUAN
+Kháng sinh muốn phát huy được tác dụng thì phải xâm nhập được vào ổ
+viêm và gắn được vào receptor ở tế bào vi khuẩn gây tác dụng ức chế hoặc diệt
+khuẩn. Trong thực tế, nhiều khi sử dụng kháng sinh th ấ t bại, đó chính là do vi
+khuẩn kháng lại kháng sinh.
+4.1. T h ế n à o là vi k h u ẩ n k h á n g k h á n g sin h
+Vi khuẩn được coi là kháng một kháng sinh nào đó nếu sự phát triển của
+nó không bị ngừng lại khi kháng sinh đó đã được dùng ỏ nồng độ tối đa mà
+bệnh nhân còn dung nạp thuốc.
+4.2. C ác k iể u k h á n g k h á n g s in h c ủ a vi k h u ẩ n
+K h á n g th u ố c g iả (kháng không do di truyền)
+Có 3 nguyên nhân chính gây kháng thuốc giả.
+- Hệ thống miễn dịch của bệnh nhân bị suy giảm, không đủ khả năng tiêu
+diệt các vi khuẩn đã bị kháng sinh ức chế. Kiểu kháng này chủ yếu gặp ở
+ngưòi già yếu hoặc người dùng thuốc ức chế miễn dịch (corticoid, thuốc
+điểu trị ung thư...).
+- Vi khuẩn chui sâu vào tế bào, tạo vỏ bọc, không sinh sản và phát triển,
+do đó không chịu tác động của kháng sinh (tuy nhiên, khi phân chia sẽ
+lại chịu tác động của kháng sinh). Cách này thường gặp ở trực khuẩn lao
+và một số ký sinh vật như ký sinh trùng sốt rét, amip.
+- Khi có vật cản, tu ần hoàn ứ trệ... kháng sinh không thấm được vào ổ
+viêm nên không tác động vào vi khuẩn được. Khi loại bỏ vật cản, kháng
+sinh lại phát huy tác dụng.
+K h á n g th u ố c th ậ t
+- Kháng thuốc tự nhiên: là tính kháng thuốc vốn có của một sô" vi khuẩn
+đối với một sô" kháng sinh.
+Ví dụ: các vi khuẩn gram âm luôn kháng vancomycin và penicilin. Các vi
+khuẩn không có vách tê bào như Mycoplasma không chịu tác dụng của các
+kháng sinh ức chê tổng hợp vách tế bào như các penicilin, cephalosporin,
+vancomycin. Escherichia coll không chịu tác dụng của erythrom ycin.
+This is triai version
+
+
+===== [PDF trang 137 ≈ sách trang 139] =====
+- Kháng thuốc thu được: là kháng thuốc do biến đổi di truyền. Vi khuẩn từ
+chỗ không có trở th àn h có gen kháng thuốc. Nghĩa là, ADN của vi khuẩn
+có khả năng đột biến gen hoặc nhận gen đề kháng từ vi khuẩn khác
+truyền cho.
++ Đột biến gen: là đột biến tự phát trên một điểm của nhiễm sắc thể
+kiểm soát sự nhạy cảm với kháng sinh (làm thay đối cấu trúc receptor
+gắn với thuốc ỏ vi khuẩn). Những tế bào mang gen đột biến sống sót
+sau đột biến sẽ truyền các đặc tính đột biến cho tế bào con.
++ Nhận gen kháng thuốc (kháng thuốc qua plasmid): các gen kháng
+thuốc có thể truyền từ vi khuẩn này sang vi khuẩn khác qua các hình
+thức vận chuyên chất liệu di truyền sau:
+Tiếp hợp: là 2 vi khuẩn tiếp xúc trực tiếp vối nhau và truyền cho nhau
+đoạn ADN mang gen đề kháng.
+Biến nạp: khi vi khuẩn mang gen kháng thuốc bị phân giải, sẽ giải phóng ra
+đoạn ADN tự do, những đoạn ADN này sẽ xâm nhập vào tế bào vi khuẩn khác.
+Tải nạp: là cách chuyển gen kháng thuốc từ vi khuẩn này sang vi khuẩn
+khác thông qua thể thực khuẩn.
+4.3. Cơ c h ế k h á n g th u ố c
+Tạo en zym p h ả n h u ỷ hoặc biến đôi k h á n g s in h
+Các vi khuẩn có khả năng tạo ra các enzym phân huỷ hoặc biến đối do đó
+làm m ất tác dụng của kháng sinh. Ví dụ:
+Các vi khuẩn Streptococcus tạo ra beta lactam ase phá huỷ vòng beta
+lactam nên kháng được các kháng sinh beta lactam.
+Các vi khuẩn kháng cloramphenicol là do nó tạo ra enzym acetyl
+transferase làm mất hoạt tính của cloramphenicol.
+T h a y d ổ i tín h th ấ m c ủ a m à n g t ế bào
+Tính thấm của màng tế bào vi khuẩn thay đổi làm cho thuốc không xâm
+nhập được vào tế bào vi khuẩn. Ví dụ:
+Các kháng sinh thân nước (tetracyclin, beta lactam) vận chuyển tích cực
+vào tế bào vi khuẩn qua các lỗ lọc (porin) rồi tập tru n g thuốc gắn lên các
+receptor tại tế bào vi k h u ẩn . Các vi k h u ẩ n không có k ên h porin sẽ k h án g lại
+kháng sinh này.
+Aminoglycosid vào tế bào vi khuẩn nhò hệ vận chuyển phụ thuộc oxy, các
+vi khuẩn kỵ khí thiếu hệ vận chuyển này sẽ kháng lại aminoglycosid.
+T h a y dổi đ íc h tá c d ụ n g
+Các vi khuẩn kháng thuốc có thế do thay đổi các receptor gắn thuốc. Ví dụ:
+các vi khuẩn kháng aminosid do nó thay đổi các receptor trên tiêu đơn vị 30S.
+Các vi khuẩn kháng macrolid do thay đổi các receptor trên tiểu đơn vị 50S.
+This is triai version
+
+
+===== [PDF trang 138 ≈ sách trang 140] =====
+Các vi khuẩn kháng thuốc có thể do thay đổi vị trí receptor gắn vối
+thuốc, ví dụ: một số vi khuẩn kháng beta lactam do thay đổi receptor PBP
+(Penicilin Binding Protein), penicilin không gắn được vào receptor trên vi
+khuẩn nên không có tác dụng diệt khuẩn.
+5. TÁC DỤNG KHÔNG MONG M U ốN CỦA KHÁNG SIN H
+Phần lốn các kháng sinh an toàn khi được sử dụng đúng. Tuy nhiên dù ít
+hay nhiều chúng đều cô thể gấy ra các tác dụng không mong muốn và tai biến.
+5.1. P h ả n ứ n g d ị ứ n g
+- Sốc phản vệ: là một trong những phản ứng dị ứng nguy hiểm n h ất có thê
+xảy ra khi sử dụng kháng sinh, đặc biệt là các kháng sinh penicilin.
+Hội chứng Stevens - Johnson và Lyell: cũng là những hội chứng dị ứng
+rấ t nguy hiểm gây tỉ lệ tử vong cao.
+- Các phản ứng dị ứng khác: nổi ban, mày đay, viêm mạch hoại tử, viêm đa
+khớp, giảm bạch cầu...
+- Cách xử trí (xin đọc thêm “Dược lâm sàng đại cương”).
+Trước khi dùng thuốc phải khai thác tiền sử của bệnh nhân và làm test.
+Các te st thông dụng hiện nay có te st nội bì, te st hoa thị và te st kích thích.
+Khi gặp phản ứng dị ứng: các trường hợp nhẹ chỉ cần ngừng thuốc và điều
+trị bằng các kháng histamin. Trường hợp nặng, ví dụ sốc phản vệ thì phải có
+biện pháp xử trí khẩn cấp bằng các thuốc kháng histam in, các glucocorticoid,
+thuốíc trợ tuần hoàn, trợ hô hấp...
+5.2. B ội n h iể m
+Bội nhiễm là hiện tượng nhiễm khuẩn trong hoặc sau khi dùng kháng
+sinh, đặc biệt là các kháng sinh phổ rộng hoặc khi phối hợp nhiều loại kháng
+sinh mà các kháng sinh này thải nhiều qua phân. Các kháng sinh này tiêu
+diệt hệ vi sinh vật có ích nên tạo điều kiện th u ậ n lợi cho các chủng vi khuẩn
+gây bệnh phát triển. Ví dụ:
+Dùng các lincosamid lâu ngày gây viêm ruột kết màng giả.
+Dùng tetracyclin lâu ngày gây bội nhiễm nấm âm đạo.
+5.3. C ác tá c d ụ n g k h ô n g m o n g m u ố n k h á c
+Rôi loạn tiêu hoá (erythromycin).
+Độc với thận, thính giác (các aminoglycosid, cephalosporin).
+Độc với hệ tạo máu (cloramphenicol).
+Ảnh hưởng tói sự phát triển của răng, xương (tetracyclin)...
+
+
+===== [PDF trang 139 ≈ sách trang 141] =====
+6 . NGUYÊN TẮC s ử DỤNG KHÁNG SIN H
+C hỉ sử d ụ n g k h á n g s in h k h i có n h iễ m k h u ẩ n
+Các kháng sinh thường chỉ có tác dụng với các vi khuẩn (trừ một số ít có
+tác dụng trên cả sinh vật đơn bào, nấm, virus). Chính vì th ế phải xác định
+xem cơ thê có nhiễm vi khuẩn hay không thì mới dùng kháng sinh. Có 2 cách
+xác định: xét nghiệm cận lâm sàng (cấy tìm vi khuẩn trong bệnh phẩm) và
+chẩn đoán lâm sàng (dựa vào dấu hiệu sốt cao trên 39°C).
+L ự a ch o n k h á n g s in h hợp lý
+Đê lựa chọn kháng sinh đúng, hợp lý cần dựa vào phổ tác dụng, tính chất
+dược động học, vị trí nhiễm khuẩn và tình trạn g người bệnh.
+S ử d ụ n g k h á n g s in h đ ú n g liề u , đ ú n g c á c h và đ ủ th ờ i g ia n
+- Đế chọn được liều phù hợp cần phải dựa vào mức độ nhiễm khuẩn, tuổi
+tác và thể trạn g bệnh nhân.
+- Dùng kháng sinh phải dùng ngay liều điều trị mà không tăng dần liều,
+điều trị liên tục, không ngắt quãng và không giảm liều từ từ để trán h
+kháng thuốc.
+Thòi gian điều trị kháng sinh cho các nhiễm khuẩn nhẹ, thông thường là
+7 - 1 0 ngày. Các nhiễm khuẩn nặng (như nhiễm khuẩn huyết) hoặc nhiễm
+khuẩn ở mô mà kháng sinh khó xâm nhập (như màng não, tuỷ xương...) thì
+đợt điều trị thường kéo dài hơn, có khi tới 4 - 6 tuần. Cá biệt vối bệnh lao,
+phong, đợt điều trị kháng sinh thường kéo dài trên 6 tháng.
+P h ố i hơp k h á n g s in h hơp lý
+Mục đích của việc phối hợp kháng sinh là nới rộng phổ tác dụng, tăng
+hiệu quả điều trị và giảm kháng thuốc. Muốn phôi hợp kháng sinh hợp lý, cần
+hiểu rõ đặc tính của kháng sinh sao cho khi phối hợp sẽ tạo ra tác dụng hiệp
+đồng, trán h tác dụng đối kháng và tương kỵ.
+- Các phối hợp tạo tác dụng hiệp đồng là: các penicilin vối các chất ức chế beta
+lactamase, các penicilin với các aminosid, sulfamethoxazol với trimethoprim.
+- Các phối hợp gây tác dụng đốì kháng là: kháng sinh kìm khuẩn vối
+kháng sinh diệt khuẩn (penicilin với tetracyclin). Các kháng sinh có cùng
+đích tác dụng (erythromycin với lincosamid hoặc với cloramphenicol).
+- Các kháng sinh tương kỵ với nhau (như gentam icin với penicilin), không
+nên trộn lẫn với nhau trong cùng một bơm tiêm hoặc dịch truyền để
+trán h làm m ất tác dụng của thuốc.
+D ự p h ò n g k h á n g s in h hợp lý
+Dự phòng kháng sinh là dùng kháng sinh để phòng nhiễm khuẩn hoặc
+ngăn ngừa nhiễm khuẩn tái phát. Tuy nhiên, việc dùng kháng sinh dự phòng
+dễ tạo ra các chủng vi khuẩn kháng kháng sinh nên chỉ dùng kháng sinh dự
+phòng trong một sô" trường hdp sau:
+
+
+===== [PDF trang 140 ≈ sách trang 142] =====
+- Dự phòng trong ngoại khoa: nhằm trán h nhiễm khuẩn từ dụng cụ và môi
+trường và hạn chế nhiễm khuẩn sau phẫu thuật.
+- Dự phòng thấp tim do liên cầu: với mục đích dự phòng biến chứng vào
+tim trong đợt thấp khốp “dự phòng cấp I” hoặc dùng ngăn chặn tái phát
+“dự phòng cap II”.
+BETA LACTAM
+1. CÁC P E N IC IL IN
+1.1. Đ ặc đ iể m c h u n g
+1.1.1. N g u ồ n gốc
+- Tự nhiên: benzyl penicilin (penicilin G), phenoxymethylpenicilin (penicilin
+V) thu được từ môi trường nuôi cấy nấm Penicillium notatum và
+Penicillium chryrogenum.
+- Bán tổng hợp: từ acid 6 aminopenicilanic (6 APA) gắn thêm các gốc R.
+- Tổng hợp toàn phần: hiệu suất thấp, giá th àn h cao.
+1.1.2. C ấu tr ú c hoá hoc
+- Các penicilin đều có cấu trúc cơ bản gồm 2 vòng:
+Vòng A: thiazolidin.
+Vòng B: betalactam .
+- Có 2 vị trí vi khuẩn thường tác động:
+Vị trí 1 : penicilinase tác động vào làm mở vòng beta lactam tạo ra acid
+penicilloic làm m ất tác dụng kháng sinh.
+Vị trí 2: am idase tác động vào tạo 6 APA dùng để bán tổng hợp ra các
+penicilin khác có ưu điểm hơn penicilin tự nhiên.
+- Khi thay thê R bằng các gốic khác nhau, ta có các penicilin có độ bển,
+dược động học và phổ kháng khuẩn khác nhau.
+Ví dụ:
+Gốc R Loại penicilin
+Benzyl Benzylpenicilin (penicilin G)
+Phenoxymethyl P henoxym ethylpenicilin (penlcilin V)
+3 -phenyl, 5 - m ethylisoxazolyl O xacilin
+Alpha am onobenzyl Am picilin
+Alpha carboxybenzyl Carboxycillin
+
+
+===== [PDF trang 141 ≈ sách trang 143] =====
+ff s Ĩ h3
+R - C — N H - C H - H C ^ X C - C H
+2 } I B ' A ' __
+0 = C t N — C H —
+Am idase
+ff
+3
+C O O H
+Penicilin
+R - C H + H 2N - C .H - H
+ỹ H 3
+Penicilinase
+ff
+■CH. R - C -
+0 = c — N c — C O O H
+N H - C ^ - H ^ ỹ ~ C H 3
+0 = ỷ N C H — C O O H
+R + Acid 6 - am inopenicilanic
+1. Vị trí tác dụng của penicilinase
+2. Vị trí tác dụng của amidase
+o H H
+Acid peniciloic
+A. Vòng thiazolidin
+B. Vòng beta - lactam
+Hình 7.6. Công thức của penicilin và vị trí tác động của enzym phân huỷ thuốc
+1.1.3. Cơ c h ế tá c d ụ n g c h u n g
+- Các penicilin có khả năng acyl hoá các D - alanin tranpeptidase, làm cho
+quá trìn h tổng hợp peptidoglycan không được thực hiện. Sinh tổng hợp
+vách tê bào bị ngừng lại (Xem mục 3.1 - Bài “Đại cương về kháng sinh”).
+- M ặt khác, các penicilin còn hoạt hoá enzym tự phân giải m urein
+hydroxylase làm tăng phân huỷ vách tế bào vi khuẩn. Kết quả là vi
+khuẩn bị tiêu diệt.
+- Các vi khuẩn gram âm do vách tế bào ít peptidoglycan nên ít nhạy cảm
+vối penicilin. Hơn nữa các vi khuẩn gram âm có lớp vỏ phospholipid bao
+phủ bên ngoài làm các penicilin khó thấm qua, vì vậy nói chung penicilin
+ít tác dụng trên vi khuẩn gram âm (trừ một sô" ít penicilin phổ rộng như
+amoxicilin ưa nước có thể đi qua các kênh porin trên màng tê bào vi
+khuẩn gram âm) Xem H ình 7.7.
+1.1.4. Cơ c h ế k h á n g th u ố c
+Các vi khuẩn có thể kháng penicilin gồm:
+- Vi khuẩn không có vách tê bào.
+- Vi khuẩn tạo ra beta lactam ase (penicilinase).
+- Vi khuẩn không có receptor của penicilin hoặc cấu tạo vách tế bào ngăn
+không cho penicilin thấm qua hoặc không cho penicilin gắn vào receptor.
+- Enzym tự phân giải (murein hydroxylase) của vi khuẩn không được hoạt hoá.
+

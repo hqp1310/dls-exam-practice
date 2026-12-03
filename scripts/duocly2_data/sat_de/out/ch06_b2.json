@@ -1,0 +1,542 @@
+[
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Nhận biết",
+    "question": "Các yếu tố sau làm tăng nguy cơ loét dạ dày – tá tràng theo giáo trình, TRỪ:",
+    "options": [
+      "Cường thần kinh phó giao cảm",
+      "Tăng tiết hormon corticoid",
+      "Tăng tổng hợp PGE2 tại chỗ",
+      "Nhiễm Helicobacter pylori"
+    ],
+    "correct": 2,
+    "explanation": "Bệnh loét dạ dày – tá tràng xảy ra khi mất cân bằng giữa yếu tố tấn công và yếu tố bảo vệ. Cường phó giao cảm làm tăng tiết HCl, tăng tiết corticoid hoặc dùng NSAID/rượu làm giảm hàng rào bảo vệ, còn H. pylori phá hủy lớp nhầy và gây viêm mạnh niêm mạc. Ngược lại, PGE2 là yếu tố bảo vệ nội sinh giúp ức chế adenylcyclase, giảm tiết gastrin và tăng tiết chất nhầy nên làm giảm nguy cơ loét.",
+    "distractorExplanations": [
+      "Cường thần kinh phó giao cảm (kích thích dây X giải phóng acetylcholin) làm tăng tiết acid dịch vị, là yếu tố thần kinh thúc đẩy loét dạ dày – tá tràng.",
+      "Rối loạn nội tiết gây tăng tiết corticoid làm tăng tiết dịch vị đồng thời suy giảm quá trình bảo vệ niêm mạc, có thể dẫn đến loét.",
+      "Bệnh loét dạ dày – tá tràng xảy ra khi mất cân bằng giữa yếu tố tấn công và yếu tố bảo vệ. Cường phó giao cảm làm tăng tiết HCl, tăng tiết corticoid hoặc dùng NSAID/rượu làm giảm hàng rào bảo vệ, còn H. pylori phá hủy lớp nhầy và gây viêm mạnh niêm mạc. Ngược lại, PGE2 là yếu tố bảo vệ nội sinh giúp ức chế adenylcyclase, giảm tiết gastrin và tăng tiết chất nhầy nên làm giảm nguy cơ loét.",
+      "Nhiễm vi khuẩn Helicobacter pylori là nguyên nhân hàng đầu gây loét dạ dày – tá tràng do sản xuất độc tố và amoniac làm thoái hóa lớp chất nhầy."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Đại cương"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Thông hiểu",
+    "question": "Dùng kéo dài thuốc kháng H2 làm tăng nguy cơ ung thư dạ dày do vi khuẩn tạo chất nào từ thức ăn?",
+    "options": [
+      "Nitrosamin",
+      "Amoniac",
+      "Pepsinogen",
+      "Bicarbonat"
+    ],
+    "correct": 0,
+    "explanation": "Khi dùng kéo dài thuốc ức chế tiết acid mạnh như kháng H2 (hoặc PPI), pH dạ dày tăng cao kéo dài làm suy yếu hàng rào acid diệt khuẩn tự nhiên. Một số vi khuẩn có khả năng phát triển tại dạ dày sẽ chuyển hóa nitrat/nitrit và amin từ thức ăn tạo thành hợp chất nitrosamin có khả năng gây đột biến và ung thư dạ dày.",
+    "distractorExplanations": [
+      "Khi dùng kéo dài thuốc ức chế tiết acid mạnh như kháng H2 (hoặc PPI), pH dạ dày tăng cao kéo dài làm suy yếu hàng rào acid diệt khuẩn tự nhiên. Một số vi khuẩn có khả năng phát triển tại dạ dày sẽ chuyển hóa nitrat/nitrit và amin từ thức ăn tạo thành hợp chất nitrosamin có khả năng gây đột biến và ung thư dạ dày.",
+      "Amoniac là sản phẩm do vi khuẩn H. pylori tạo ra từ ure (nhờ enzym urease) để trung hòa acid quanh vi khuẩn và gây viêm mạnh niêm mạc, không phải chất sinh ung thư từ thức ăn do kháng H2.",
+      "Pepsinogen là tiền enzym do tế bào chính dạ dày bài tiết, được HCl hoạt hóa thành pepsin tiêu hóa protein, không do vi khuẩn tạo ra từ thức ăn.",
+      "Bicarbonat (NaHCO3) do tế bào biểu mô niêm mạc dạ dày – tá tràng tiết ra và giữ trong lớp chất nhầy để trung hòa acid bảo vệ niêm mạc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Thuốc kháng receptor H2"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Thông hiểu",
+    "question": "Thuốc kháng H2 dễ gây lú lẫn, mê sảng trên thần kinh trung ương và ứ mật ở gan:",
+    "options": [
+      "Ranitidin",
+      "Cimetidin",
+      "Famotidin",
+      "Nizatidin"
+    ],
+    "correct": 1,
+    "explanation": "Cimetidin là thuốc kháng H2 thế hệ đầu tiên gây nhiều tác dụng không mong muốn nhất trong nhóm. Do qua được dịch não tủy và ức chế chuyển hóa ở gan, cimetidin thường gây rối loạn ý thức (lú lẫn, mê sảng – đặc biệt ở người cao tuổi hoặc suy thận) và gây tổn thương gan kiểu ứ mật, khác với ranitidin gây viêm gan. Ngoài ra thuốc còn kháng androgen và ức chế mạnh CYP450.",
+    "distractorExplanations": [
+      "Ranitidin ít gây lú lẫn trên thần kinh trung ương hơn cimetidin và tổn thương gan đặc trưng nêu trong giáo trình là viêm gan chứ không phải ứ mật.",
+      "Cimetidin là thuốc kháng H2 thế hệ đầu tiên gây nhiều tác dụng không mong muốn nhất trong nhóm. Do qua được dịch não tủy và ức chế chuyển hóa ở gan, cimetidin thường gây rối loạn ý thức (lú lẫn, mê sảng – đặc biệt ở người cao tuổi hoặc suy thận) và gây tổn thương gan kiểu ứ mật, khác với ranitidin gây viêm gan. Ngoài ra thuốc còn kháng androgen và ức chế mạnh CYP450.",
+      "Famotidin có hiệu lực ức chế acid mạnh nhất nhóm (94%) và dung nạp tốt hơn cimetidin, ít gây lú lẫn và không đặc trưng bởi ứ mật ở gan.",
+      "Nizatidin là thuốc kháng H2 ít gây tác dụng không mong muốn nhất nhóm, không đặc trưng bởi mê sảng hay ứ mật ở gan."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Thuốc kháng receptor H2"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Vận dụng",
+    "question": "BN loét tá tràng ổn định được kê famotidin 40 mg ngày 1 lần; thời điểm uống tối ưu là:",
+    "options": [
+      "Trước ăn sáng 30 phút",
+      "Ngay sau bữa ăn trưa",
+      "Trước bữa ăn chiều 1 giờ",
+      "Buổi tối trước khi đi ngủ"
+    ],
+    "correct": 3,
+    "explanation": "Cơ chế tiết acid ban đêm (khi không có kích thích thức ăn) phụ thuộc chủ yếu vào histamin. Các thuốc kháng thụ thể H2 ức chế rất hiệu quả sự bài tiết acid nền về đêm nên hiện nay có xu hướng dùng một liều duy nhất vào buổi tối trước khi đi ngủ (famotidin 40 mg, ranitidin 300 mg, nizatidin 300 mg, cimetidin 800 mg). Điều này khác hẳn PPI cần uống trước bữa ăn sáng 30–60 phút.",
+    "distractorExplanations": [
+      "Uống trước bữa ăn sáng 30–60 phút là thời điểm vàng của thuốc ức chế bơm proton (PPI) để đón đầu các bơm proton hoạt hóa sau ăn, không phải thời điểm tối ưu của kháng H2 dùng 1 lần/ngày.",
+      "Uống ngay sau bữa ăn là hướng dẫn của misoprostol (lúc no để tránh tiêu chảy), không tối ưu cho hiệu quả ức chế tiết acid ban đêm của famotidin.",
+      "Uống trước bữa ăn là hướng dẫn của sucralfat hoặc proglumid; famotidin dùng liều đơn 40 mg/ngày đạt hiệu quả tối ưu nhất vào buổi tối trước khi ngủ.",
+      "Cơ chế tiết acid ban đêm (khi không có kích thích thức ăn) phụ thuộc chủ yếu vào histamin. Các thuốc kháng thụ thể H2 ức chế rất hiệu quả sự bài tiết acid nền về đêm nên hiện nay có xu hướng dùng một liều duy nhất vào buổi tối trước khi đi ngủ (famotidin 40 mg, ranitidin 300 mg, nizatidin 300 mg, cimetidin 800 mg). Điều này khác hẳn PPI cần uống trước bữa ăn sáng 30–60 phút."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Thuốc kháng receptor H2"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Vận dụng",
+    "question": "BN loét dạ dày dùng ranitidin phối hợp Maalox; để tránh giảm hấp thu ranitidin cần:",
+    "options": [
+      "Uống đồng thời ngay sau ăn",
+      "Uống cách nhau từ 1–2 giờ",
+      "Tăng gấp đôi liều ranitidin",
+      "Nhai kỹ ranitidin cùng Maalox"
+    ],
+    "correct": 1,
+    "explanation": "Các thuốc kháng acid chứa Al(OH)3 và Mg(OH)2 như Maalox có khả năng hấp phụ cơ học và làm tăng pH dạ dày, dẫn đến giảm đáng kể sự hấp thu qua đường tiêu hóa của thuốc kháng thụ thể H2 (cimetidin, ranitidin, famotidin, nizatidin). Do đó giáo trình khuyến cáo phải uống antacid và thuốc kháng H2 cách nhau 1–2 giờ để bảo đảm sinh khả dụng của cả hai thuốc.",
+    "distractorExplanations": [
+      "Uống đồng thời ranitidin với Maalox làm antacid hấp phụ và cản trở hấp thu ranitidin qua niêm mạc tiêu hóa, làm giảm hiệu quả ức chế tiết acid.",
+      "Các thuốc kháng acid chứa Al(OH)3 và Mg(OH)2 như Maalox có khả năng hấp phụ cơ học và làm tăng pH dạ dày, dẫn đến giảm đáng kể sự hấp thu qua đường tiêu hóa của thuốc kháng thụ thể H2 (cimetidin, ranitidin, famotidin, nizatidin). Do đó giáo trình khuyến cáo phải uống antacid và thuốc kháng H2 cách nhau 1–2 giờ để bảo đảm sinh khả dụng của cả hai thuốc.",
+      "Tăng gấp đôi liều ranitidin không phải giải pháp chuẩn vì mức độ giảm hấp thu thất thường và có thể làm tăng nguy cơ tác dụng phụ khi không dùng kèm Maalox.",
+      "Chỉ Maalox mới nên nhai kỹ để tăng diện tích tiếp xúc trung hòa acid; việc nhai chung cùng ranitidin càng làm tăng tương tác hấp phụ tại dạ dày."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Thuốc kháng receptor H2"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Thông hiểu",
+    "question": "Các tác dụng không mong muốn sau có thể gặp khi dùng nhóm thuốc kháng H2, TRỪ:",
+    "options": [
+      "Lú lẫn, mê sảng thần kinh",
+      "Đau khớp, đau cơ, nhức đầu",
+      "Thiếu máu, giảm bạch cầu",
+      "Co thắt tử cung gây sảy thai"
+    ],
+    "correct": 3,
+    "explanation": "Nhóm thuốc kháng thụ thể H2 nhìn chung dung nạp tốt nhưng có thể gây các ADR thường gặp (chóng mặt, nhức đầu, buồn nôn, phân lỏng/táo bón, đau khớp, đau cơ) và ít gặp hơn như lú lẫn, mê sảng (nhất là cimetidin), rối loạn tạo máu có hồi phục (thiếu máu, giảm bạch cầu – suy tủy), rối loạn nội tiết và gan. Thuốc không gây co bóp tử cung mạnh; ADR gây co thắt tử cung và sảy thai là đặc trưng của dẫn xuất prostaglandin (misoprostol).",
+    "distractorExplanations": [
+      "Mê sảng, rối loạn ý thức (lú lẫn) là tác dụng không mong muốn trên thần kinh trung ương ít gặp nhưng điển hình của nhóm kháng H2, nhất là cimetidin.",
+      "Đau khớp, đau cơ, chóng mặt và nhức đầu được giáo trình xếp vào các tác dụng không mong muốn thường gặp của nhóm thuốc kháng H2.",
+      "Thiếu máu, giảm bạch cầu (suy tủy) có hồi phục là rối loạn tạo máu ít gặp nhưng đã được ghi nhận với nhóm kháng H2 trong giáo trình.",
+      "Nhóm thuốc kháng thụ thể H2 nhìn chung dung nạp tốt nhưng có thể gây các ADR thường gặp (chóng mặt, nhức đầu, buồn nôn, phân lỏng/táo bón, đau khớp, đau cơ) và ít gặp hơn như lú lẫn, mê sảng (nhất là cimetidin), rối loạn tạo máu có hồi phục (thiếu máu, giảm bạch cầu – suy tủy), rối loạn nội tiết và gan. Thuốc không gây co bóp tử cung mạnh; ADR gây co thắt tử cung và sảy thai là đặc trưng của dẫn xuất prostaglandin (misoprostol)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Thuốc kháng receptor H2"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Thông hiểu",
+    "question": "Trong môi trường pH < 5 ở tế bào thành, omeprazol bị proton hóa tạo chất hoạt tính nào?",
+    "options": [
+      "Acid sulphenic và sulphenamid",
+      "Acid carbonic và bicarbonat",
+      "Aluminat và anion sulfat",
+      "Prostaglandin và nitrosamin"
+    ],
+    "correct": 0,
+    "explanation": "Omeprazol là một tiền chất (prodrug) base yếu dẫn xuất benzimidazol, không có hoạt tính ở pH máu. Sau khi hấp thu ở ruột và theo tuần hoàn vào vi quản tiết cực acid (pH < 5) của tế bào thành dạ dày, thuốc bị proton hóa chuyển thành acid sulphenic rồi sulphenamid (sulphenamic). Chính hai chất trung gian hoạt tính này gắn vào nhóm sulfhydryl (-SH) của bơm H+/K+-ATPase để khóa hoàn toàn sự tiết H+.",
+    "distractorExplanations": [
+      "Omeprazol là một tiền chất (prodrug) base yếu dẫn xuất benzimidazol, không có hoạt tính ở pH máu. Sau khi hấp thu ở ruột và theo tuần hoàn vào vi quản tiết cực acid (pH < 5) của tế bào thành dạ dày, thuốc bị proton hóa chuyển thành acid sulphenic rồi sulphenamid (sulphenamic). Chính hai chất trung gian hoạt tính này gắn vào nhóm sulfhydryl (-SH) của bơm H+/K+-ATPase để khóa hoàn toàn sự tiết H+.",
+      "Acid carbonic và bicarbonat liên quan đến phản ứng trung hòa của antacid NaHCO3 hoặc hệ đệm sinh lý, không phải chất chuyển hóa hoạt tính của PPI.",
+      "Anion sulfat (polymer hóa thành gel dính) và ion Al3+ là sản phẩm phân ly trong môi trường acid của sucralfat, không phải của omeprazol.",
+      "Prostaglandin là chất trung gian bảo vệ niêm mạc nội sinh còn nitrosamin là chất gây ung thư do vi khuẩn tạo ra khi giảm acid kéo dài."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Thuốc ức chế H+/K+ ATPase"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Vận dụng",
+    "question": "BN lớn tuổi sụt cân, nội soi nghi loét dạ dày ác tính; thuốc nào bị chống chỉ định theo giáo trình?",
+    "options": [
+      "Sucralfat",
+      "Maalox",
+      "Omeprazol",
+      "Proglumid"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình, nhóm thuốc ức chế bơm proton (omeprazol và các PPI khác) có hai chống chỉ định rõ rệt là mẫn cảm với thuốc và loét dạ dày ác tính. Nguyên nhân là PPI ức chế tiết acid quá mạnh nên có thể làm giảm triệu chứng đau và tạm thời làm liền bề mặt niêm mạc ổ loét ung thư, gây che lấp triệu chứng và trì hoãn việc chẩn đoán, phẫu thuật ung thư dạ dày.",
+    "distractorExplanations": [
+      "Sucralfat có chống chỉ định chính trong giáo trình là suy thận nặng do nguy cơ tích lũy nhôm, không được liệt kê chống chỉ định riêng cho loét ác tính.",
+      "Maalox (antacid chứa Al3+, Mg2+) có chống chỉ định chính là suy thận nặng; thuốc chỉ trung hòa acid tại chỗ ngắn hạn, không có chỉ mục chống chỉ định loét ác tính như PPI.",
+      "Theo giáo trình, nhóm thuốc ức chế bơm proton (omeprazol và các PPI khác) có hai chống chỉ định rõ rệt là mẫn cảm với thuốc và loét dạ dày ác tính. Nguyên nhân là PPI ức chế tiết acid quá mạnh nên có thể làm giảm triệu chứng đau và tạm thời làm liền bề mặt niêm mạc ổ loét ung thư, gây che lấp triệu chứng và trì hoãn việc chẩn đoán, phẫu thuật ung thư dạ dày.",
+      "Proglumid là thuốc kháng gastrin tác dụng yếu hơn nhiều so với PPI và không được nêu chống chỉ định trong loét dạ dày ác tính ở giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Thuốc ức chế H+/K+ ATPase"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Vận dụng",
+    "question": "Thuốc ức chế bơm proton có dạng bột pha tiêm 40 mg pha trong 10 mL NaCl 0,9%, dùng không quá 8 tuần:",
+    "options": [
+      "Omeprazol",
+      "Lansoprazol",
+      "Rabeprazol",
+      "Pantoprazol"
+    ],
+    "correct": 3,
+    "explanation": "Trong mục chế phẩm và liều dùng nhóm PPI của giáo trình, pantoprazol (Pantoloc) là thuốc được mô tả rõ có dạng viên bao tan trong ruột 40 mg và lọ bột pha tiêm 40 mg pha trong 10 mL dung dịch NaCl 0,9% tiêm tĩnh mạch chậm, liều uống 40 mg/ngày và lưu ý dùng không quá 8 tuần. Pantoprazol cũng là PPI ít ức chế CYP2C19 nhất nên ưu tiên phối hợp với clopidogrel.",
+    "distractorExplanations": [
+      "Omeprazol (Losec, Mopral) trong giáo trình được nêu dạng viên nén, viên bao tan trong ruột 20 mg, liều 20–40 mg/ngày (hoặc >120 mg/ngày trong Zollinger–Ellison).",
+      "Lansoprazol (Lanzor) trong giáo trình được nêu dạng viên nang 30 mg, uống 1 viên/ngày trong 4 tuần để điều trị loét dạ dày – tá tràng.",
+      "Rabeprazol (Pariet) trong giáo trình được nêu dạng viên bao phim 10 mg, liều uống 20 mg/ngày, không có quy cách bột pha tiêm 40 mg này.",
+      "Trong mục chế phẩm và liều dùng nhóm PPI của giáo trình, pantoprazol (Pantoloc) là thuốc được mô tả rõ có dạng viên bao tan trong ruột 40 mg và lọ bột pha tiêm 40 mg pha trong 10 mL dung dịch NaCl 0,9% tiêm tĩnh mạch chậm, liều uống 40 mg/ngày và lưu ý dùng không quá 8 tuần. Pantoprazol cũng là PPI ít ức chế CYP2C19 nhất nên ưu tiên phối hợp với clopidogrel."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Thuốc ức chế H+/K+ ATPase"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Nhận biết",
+    "question": "Thuốc ức chế bơm proton có dạng viên nang 30 mg, uống 1 viên/ngày trong 4 tuần điều trị loét DDTT:",
+    "options": [
+      "Omeprazol",
+      "Lansoprazol",
+      "Pantoprazol",
+      "Rabeprazol"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình, bốn PPI phổ biến có hàm lượng chuẩn khác nhau rõ rệt: omeprazol 20 mg, lansoprazol (Lanzor) dạng viên nang 30 mg uống 1 viên/ngày trong 4 tuần, pantoprazol 40 mg và rabeprazol (Pariet) viên bao phim 10 mg (uống 20 mg/ngày). Nhớ bộ hàm lượng 20 – 30 – 40 – 10 mg (Omeprazol – Lansoprazol – Pantoprazol – Rabeprazol) rất hữu ích trong thi trắc nghiệm.",
+    "distractorExplanations": [
+      "Omeprazol (Losec, Mopral) có hàm lượng viên chuẩn 20 mg, liều loét DDTT là 20–40 mg/ngày trong 4–6 tuần, không phải viên nang 30 mg.",
+      "Theo giáo trình, bốn PPI phổ biến có hàm lượng chuẩn khác nhau rõ rệt: omeprazol 20 mg, lansoprazol (Lanzor) dạng viên nang 30 mg uống 1 viên/ngày trong 4 tuần, pantoprazol 40 mg và rabeprazol (Pariet) viên bao phim 10 mg (uống 20 mg/ngày). Nhớ bộ hàm lượng 20 – 30 – 40 – 10 mg (Omeprazol – Lansoprazol – Pantoprazol – Rabeprazol) rất hữu ích trong thi trắc nghiệm.",
+      "Pantoprazol (Pantoloc) có hàm lượng chuẩn 40 mg (viên tan trong ruột và bột pha tiêm), uống 40 mg/ngày, không phải viên nang 30 mg.",
+      "Rabeprazol (Pariet) được bào chế dạng viên bao phim 10 mg, liều uống thông thường 20 mg/ngày, không phải viên nang 30 mg."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Thuốc ức chế H+/K+ ATPase"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Thông hiểu",
+    "question": "Sử dụng thuốc ức chế bơm proton kéo dài có thể dẫn đến các nguy cơ sau, TRỪ:",
+    "options": [
+      "Giảm hấp thu vitamin B12 và sắt",
+      "Tăng nguy cơ viêm phổi cộng đồng",
+      "Nhiễm kiềm chuyển hóa tăng Na+",
+      "Tăng nguy cơ gãy cổ xương đùi"
+    ],
+    "correct": 2,
+    "explanation": "Ức chế tiết acid kéo dài bởi PPI làm mất môi trường acid sinh lý của dạ dày, dẫn tới nhiều hệ quả dài hạn: giảm hấp thu calci (tăng PTH gây tiêu xương và gãy cổ xương đùi), giảm hấp thu vitamin B12 và sắt, giảm Mg2+ máu, mất hàng rào diệt khuẩn làm tăng viêm đại tràng giả mạc (C. difficile) và viêm phổi cộng đồng. Ngược lại, nhiễm kiềm chuyển hóa kèm giữ Na+ là tác dụng phụ của antacid hấp thu NaHCO3.",
+    "distractorExplanations": [
+      "Đúng với PPI dài ngày: acid dịch vị cần để tách vitamin B12 khỏi protein thức ăn và khử sắt Fe3+ thành Fe2+, nên dùng PPI lâu dễ thiếu B12 và sắt.",
+      "Đúng với PPI dài ngày: tăng pH dạ dày làm vi khuẩn phát triển quá mức và dễ hít sặc vào đường hô hấp, làm tăng nguy cơ viêm phổi cộng đồng.",
+      "Ức chế tiết acid kéo dài bởi PPI làm mất môi trường acid sinh lý của dạ dày, dẫn tới nhiều hệ quả dài hạn: giảm hấp thu calci (tăng PTH gây tiêu xương và gãy cổ xương đùi), giảm hấp thu vitamin B12 và sắt, giảm Mg2+ máu, mất hàng rào diệt khuẩn làm tăng viêm đại tràng giả mạc (C. difficile) và viêm phổi cộng đồng. Ngược lại, nhiễm kiềm chuyển hóa kèm giữ Na+ là tác dụng phụ của antacid hấp thu NaHCO3.",
+      "Đúng với PPI dài ngày: giảm acid cản trở hòa tan muối calci vô cơ dẫn đến giảm hấp thu calci, cường cận giáp thứ phát và tăng nguy cơ gãy cổ xương đùi ở người già."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Trọng tâm bài 6 – Tác dụng phụ dùng PPI kéo dài"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Vận dụng cao",
+    "question": "BN dùng esomeprazol kéo dài xuất hiện thiếu máu thiếu sắt; nguyên nhân trực tiếp do tăng pH dạ dày làm:",
+    "options": [
+      "Giảm khử sắt hóa trị III thành II",
+      "Tăng kết tủa sắt với dịch mật",
+      "Ức chế tổng hợp yếu tố nội tại",
+      "Tăng đào thải sắt qua nước tiểu"
+    ],
+    "correct": 0,
+    "explanation": "Sắt không hem từ thức ăn chủ yếu tồn tại ở dạng ion hóa trị III (Fe3+) khó hấp thu; môi trường acid HCl của dạ dày giúp hòa tan và khử Fe3+ thành ion sắt hóa trị II (Fe2+) dễ hấp thu tại tá tràng. Khi dùng PPI (esomeprazol) kéo dài làm tăng mạnh pH dạ dày, quá trình chuyển Fe3+ thành Fe2+ bị suy giảm, dẫn đến kém hấp thu sắt và thiếu máu thiếu sắt.",
+    "distractorExplanations": [
+      "Sắt không hem từ thức ăn chủ yếu tồn tại ở dạng ion hóa trị III (Fe3+) khó hấp thu; môi trường acid HCl của dạ dày giúp hòa tan và khử Fe3+ thành ion sắt hóa trị II (Fe2+) dễ hấp thu tại tá tràng. Khi dùng PPI (esomeprazol) kéo dài làm tăng mạnh pH dạ dày, quá trình chuyển Fe3+ thành Fe2+ bị suy giảm, dẫn đến kém hấp thu sắt và thiếu máu thiếu sắt.",
+      "Sự kém hấp thu sắt do PPI xảy ra ngay tại khâu hòa tan và khử ion sắt ở dạ dày – tá tràng, không phải do kết tủa sắt với dịch mật.",
+      "Giáo trình nêu PPI rất ít ảnh hưởng đến bài tiết yếu tố nội tại; hơn nữa yếu tố nội tại liên quan đến hấp thu vitamin B12 (gây thiếu máu hồng cầu to), không phải sắt.",
+      "Sắt hầu như không được điều hòa bằng con đường thải trừ qua nước tiểu; cơ thể điều hòa dự trữ sắt chủ yếu tại khâu hấp thu ở ruột."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Trọng tâm bài 6 – Tác dụng phụ dùng PPI kéo dài"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Vận dụng cao",
+    "question": "Mg(OH)2 không gây nhiễm base máu khi uống vì xuống ruột tạo muối ít tan với thành phần nào?",
+    "options": [
+      "Gốc clorid và phosphat",
+      "Gốc sulfat và carbonat",
+      "Gốc acetat và citrat",
+      "Gốc nitrat và lactat"
+    ],
+    "correct": 1,
+    "explanation": "Khác với NaHCO3 dễ tan và hấp thu toàn thân gây nhiễm kiềm chuyển hóa, Mg(OH)2 rất ít tan trong nước. Khi xuống ruột, lượng Mg(OH)2 dư hoặc ion Mg2+ tác dụng với các anion sulfat (SO4 2-) hoặc carbonat (CO3 2-) tạo thành các muối magnesi ít tan thải theo phân, ngăn cản sự hấp thu base vào tuần hoàn chung nên không gây nhiễm base máu; đồng thời Mg2+ giữ nước trong lòng ruột tạo tác dụng nhuận tràng.",
+    "distractorExplanations": [
+      "Phản ứng với HCl ở dạ dày tạo MgCl2 hòa tan chứ không phải muối ít tan; còn tạo phức với gốc phosphat gây nhuyễn xương là đặc điểm của Al(OH)3.",
+      "Khác với NaHCO3 dễ tan và hấp thu toàn thân gây nhiễm kiềm chuyển hóa, Mg(OH)2 rất ít tan trong nước. Khi xuống ruột, lượng Mg(OH)2 dư hoặc ion Mg2+ tác dụng với các anion sulfat (SO4 2-) hoặc carbonat (CO3 2-) tạo thành các muối magnesi ít tan thải theo phân, ngăn cản sự hấp thu base vào tuần hoàn chung nên không gây nhiễm base máu; đồng thời Mg2+ giữ nước trong lòng ruột tạo tác dụng nhuận tràng.",
+      "Gốc acetat và citrat thường tạo muối tan dễ hấp thu (như magnesi citrat), không phải cơ chế tạo muối ít tan ngăn hấp thu base nêu trong giáo trình.",
+      "Gốc nitrat và lactat không phải các anion nội sinh trong lòng ruột kết hợp với Mg(OH)2 tạo muối ít tan theo giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Thuốc kháng acid"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Nhận biết",
+    "question": "Chế phẩm kháng acid chứa attapulgite hoạt hóa phối hợp gel khô nhôm hydroxyd và magnesi carbonat:",
+    "options": [
+      "Maalox",
+      "Phosphalugel",
+      "Ulcar",
+      "Gastropulgite"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình, Gastropulgite là chế phẩm antacid dạng gói bột uống gồm 2,5 g attapulgite hoạt hóa (một silicat nhôm-magnesi có tác dụng bao phủ niêm mạc, hấp phụ độc tố và khí) kết hợp với 0,5 g gel khô nhôm hydroxyd và magnesi carbonat để trung hòa acid dịch vị, liều dùng 2–4 g/ngày.",
+    "distractorExplanations": [
+      "Maalox là viên nén phối hợp 0,4 g Al(OH)3 và 0,4 g Mg(OH)2, không chứa attapulgite hoạt hóa.",
+      "Phosphalugel là gói chứa 13 g nhôm phosphat ở dạng keo (trong gói 100 g), không chứa attapulgite hay magnesi carbonat.",
+      "Ulcar là biệt dược của sucralfat (aluminium sucrose sulfat) viên 1 g, thuộc nhóm bảo vệ niêm mạc dạ dày.",
+      "Theo giáo trình, Gastropulgite là chế phẩm antacid dạng gói bột uống gồm 2,5 g attapulgite hoạt hóa (một silicat nhôm-magnesi có tác dụng bao phủ niêm mạc, hấp phụ độc tố và khí) kết hợp với 0,5 g gel khô nhôm hydroxyd và magnesi carbonat để trung hòa acid dịch vị, liều dùng 2–4 g/ngày."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Thuốc kháng acid"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Vận dụng",
+    "question": "BN tự ý uống antacid liều cao quá mạnh và kéo dài có nguy cơ gặp biến chứng nào tại dạ dày?",
+    "options": [
+      "Viêm dạ dày do base hóa",
+      "Thủng dạ dày do giảm pH",
+      "Hẹp môn vị do co thắt cơ",
+      "Loét do tăng hoạt pepsin"
+    ],
+    "correct": 0,
+    "explanation": "Mục tiêu của antacid chỉ là trung hòa một phần acid dịch vị, nâng pH dạ dày lên xấp xỉ 4 để giảm hoạt tính pepsin và cắt đau. Giáo trình cảnh báo không nên dùng thuốc kháng acid quá mạnh và kéo dài vì kiềm hóa quá mức niêm mạc dạ dày dễ gây viêm dạ dày do base hóa (đồng thời kích thích tiết gastrin phản xạ làm tăng tiết acid hồi ứng).",
+    "distractorExplanations": [
+      "Mục tiêu của antacid chỉ là trung hòa một phần acid dịch vị, nâng pH dạ dày lên xấp xỉ 4 để giảm hoạt tính pepsin và cắt đau. Giáo trình cảnh báo không nên dùng thuốc kháng acid quá mạnh và kéo dài vì kiềm hóa quá mức niêm mạc dạ dày dễ gây viêm dạ dày do base hóa (đồng thời kích thích tiết gastrin phản xạ làm tăng tiết acid hồi ứng).",
+      "Antacid làm tăng pH (giảm độ acid) chứ không làm giảm pH dạ dày.",
+      "Hẹp môn vị là biến chứng xơ sẹo mạn tính của ổ loét tá tràng – môn vị tái phát, không phải do antacid gây co thắt cơ môn vị.",
+      "Khi pH dạ dày tăng cao (trên 4), hoạt tính phân giải protein của pepsin bị ức chế mạnh chứ không tăng lên."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Thuốc kháng acid"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Nhận biết",
+    "question": "Chế phẩm kháng acid phối hợp 0,4 g Al(OH)3 và 0,4 g Mg(OH)2, ngậm hoặc nhai 1 giờ sau ăn:",
+    "options": [
+      "Phosphalugel",
+      "Gastropulgite",
+      "Maalox",
+      "Sucralfat"
+    ],
+    "correct": 2,
+    "explanation": "Maalox là chế phẩm kháng acid phối hợp kinh điển giữa 0,4 g nhôm hydroxyd (gây táo bón) và 0,4 g magnesi hydroxyd (gây tiêu chảy thẩm thấu) nhằm triệt tiêu tác dụng phụ đối lập trên nhu động ruột, đồng thời kết hợp khởi phát nhanh của Mg(OH)2 với tác dụng kéo dài hơn của Al(OH)3. Viên thuốc cần được ngậm hoặc nhai kỹ 1–2 viên vào 1 giờ sau bữa ăn hoặc khi đau.",
+    "distractorExplanations": [
+      "Phosphalugel là dạng gói chứa 13 g nhôm phosphat ở dạng keo, không phối hợp Al(OH)3 với Mg(OH)2 dạng viên nhai.",
+      "Gastropulgite là dạng gói bột chứa 2,5 g attapulgite hoạt hóa và 0,5 g gel khô nhôm hydroxyd – magnesi carbonat.",
+      "Maalox là chế phẩm kháng acid phối hợp kinh điển giữa 0,4 g nhôm hydroxyd (gây táo bón) và 0,4 g magnesi hydroxyd (gây tiêu chảy thẩm thấu) nhằm triệt tiêu tác dụng phụ đối lập trên nhu động ruột, đồng thời kết hợp khởi phát nhanh của Mg(OH)2 với tác dụng kéo dài hơn của Al(OH)3. Viên thuốc cần được ngậm hoặc nhai kỹ 1–2 viên vào 1 giờ sau bữa ăn hoặc khi đau.",
+      "Sucralfat là viên 1 g aluminium sucrose sulfat uống trước bữa ăn để tạo gel bảo vệ ổ loét, không phải chế phẩm antacid phối hợp Al(OH)3 và Mg(OH)2."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Thuốc kháng acid"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Nhận biết",
+    "question": "Thuốc kháng chọn lọc receptor M1-muscarinic cùng nhóm với pirenzepin, ít độc hơn atropin:",
+    "options": [
+      "Proglumid",
+      "Enprostil",
+      "Telenzepin",
+      "Rabeprazol"
+    ],
+    "correct": 2,
+    "explanation": "Nhóm thuốc kháng cholinergic ức chế tác dụng kích thích tiết HCl của acetylcholin, làm giảm tiết dịch vị 40–50% và có thể phối hợp với thuốc kháng H2. Hai thuốc chọn lọc trên thụ thể M1-muscarinic (RM1) đang được dùng trong giáo trình là pirenzepin và telenzepin, giúp hạn chế bớt các tác dụng phụ kiểu atropin trên tim, mắt và bàng quang.",
+    "distractorExplanations": [
+      "Proglumid là thuốc đối kháng đặc hiệu thụ thể gastrin (Milid, Promit), không phải thuốc kháng thụ thể M1-muscarinic.",
+      "Enprostil là dẫn xuất tổng hợp của prostaglandin (tác dụng kéo dài hơn misoprostol), thuộc nhóm tăng cường yếu tố bảo vệ niêm mạc.",
+      "Nhóm thuốc kháng cholinergic ức chế tác dụng kích thích tiết HCl của acetylcholin, làm giảm tiết dịch vị 40–50% và có thể phối hợp với thuốc kháng H2. Hai thuốc chọn lọc trên thụ thể M1-muscarinic (RM1) đang được dùng trong giáo trình là pirenzepin và telenzepin, giúp hạn chế bớt các tác dụng phụ kiểu atropin trên tim, mắt và bàng quang.",
+      "Rabeprazol là thuốc ức chế bơm proton H+/K+-ATPase, không tác động trên hệ cholinergic."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Thuốc kháng cholinergic"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Vận dụng cao",
+    "question": "BN nam 68 tuổi loét tá tràng kèm phì đại tiền liệt tuyến và glôcôm góc đóng, cần tránh nhóm thuốc nào?",
+    "options": [
+      "Ức chế bơm proton",
+      "Thuốc kháng acid",
+      "Thuốc kháng H2",
+      "Kháng cholinergic"
+    ],
+    "correct": 3,
+    "explanation": "Các thuốc kháng cholinergic (ức chế hệ phó giao cảm) gây giãn đồng tử làm cản trở thoát thủy dịch dẫn đến cơn tăng nhãn áp cấp ở bệnh nhân glôcôm góc đóng, đồng thời làm giãn cơ thành bàng quang và co cơ thắt cổ bàng quang gây bí tiểu cấp ở nam giới phì đại tiền liệt tuyến. Giáo trình nêu rõ các ADR này gồm khô miệng, táo bón, bí tiểu tiện, tăng nhãn áp và tim đập nhanh.",
+    "distractorExplanations": [
+      "Nhóm ức chế bơm proton (PPI) tác động chọn lọc lên H+/K+-ATPase ở tế bào thành dạ dày, không gây giãn đồng tử hay bí tiểu.",
+      "Thuốc kháng acid tác dụng trung hòa HCl tại chỗ trong lòng dạ dày, không gây tăng nhãn áp hay bí tiểu do phì đại tiền liệt tuyến.",
+      "Thuốc kháng H2 chỉ đối kháng thụ thể H2-histamin ở dạ dày, không có hoạt tính hủy phó giao cảm gây glôcôm hay bí tiểu.",
+      "Các thuốc kháng cholinergic (ức chế hệ phó giao cảm) gây giãn đồng tử làm cản trở thoát thủy dịch dẫn đến cơn tăng nhãn áp cấp ở bệnh nhân glôcôm góc đóng, đồng thời làm giãn cơ thành bàng quang và co cơ thắt cổ bàng quang gây bí tiểu cấp ở nam giới phì đại tiền liệt tuyến. Giáo trình nêu rõ các ADR này gồm khô miệng, táo bón, bí tiểu tiện, tăng nhãn áp và tim đập nhanh."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Thuốc kháng cholinergic"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Thông hiểu",
+    "question": "Thuốc bảo vệ niêm mạc là disaccarid sulfat hóa, khi gặp acid sẽ polymer hóa tạo lớp gel dính bao ổ loét:",
+    "options": [
+      "Sucralfat",
+      "Misoprostol",
+      "Proglumid",
+      "Bismuth subcitrat"
+    ],
+    "correct": 0,
+    "explanation": "Sucralfat (aluminium sucrose sulfat) là một disaccarid được sulfat hóa. Trong môi trường acid dịch vị (pH < 4), thuốc tan ra giải phóng Al3+, còn phần anion sulfat sẽ polymer hóa (trùng hợp) tạo thành một lớp gel nhầy, dính mang điện tích âm gắn chọn lọc lên protein mang điện tích dương tại đáy ổ loét. Nhờ đó thuốc tạo hàng rào cơ học bền vững kéo dài khoảng 6 giờ và kích thích tạo prostaglandin tại chỗ.",
+    "distractorExplanations": [
+      "Sucralfat (aluminium sucrose sulfat) là một disaccarid được sulfat hóa. Trong môi trường acid dịch vị (pH < 4), thuốc tan ra giải phóng Al3+, còn phần anion sulfat sẽ polymer hóa (trùng hợp) tạo thành một lớp gel nhầy, dính mang điện tích âm gắn chọn lọc lên protein mang điện tích dương tại đáy ổ loét. Nhờ đó thuốc tạo hàng rào cơ học bền vững kéo dài khoảng 6 giờ và kích thích tạo prostaglandin tại chỗ.",
+      "Misoprostol là dẫn xuất tổng hợp của prostaglandin E1 (acid béo vòng), không phải disaccarid sulfat hóa và không tạo gel polymer bao ổ loét.",
+      "Proglumid là dẫn xuất acid glutaramic có tác dụng đối kháng thụ thể gastrin, không thuộc nhóm tạo gel bảo vệ niêm mạc.",
+      "Bismuth subcitrat là muối phức kim loại nặng (tripotassium dicitrato bismuthat) tạo kết tủa che phủ ổ loét và diệt H. pylori, không phải disaccarid sulfat hóa."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Sucralfat"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Vận dụng",
+    "question": "Các đặc điểm sau đúng với sucralfat (Ulcar), TRỪ:",
+    "options": [
+      "Kích thích sản xuất prostaglandin",
+      "Gây tác dụng phụ chủ yếu là tiêu chảy",
+      "Làm giảm hấp thu digoxin, phenytoin",
+      "Cần dùng cách xa tetracyclin 2 giờ"
+    ],
+    "correct": 1,
+    "explanation": "Sucralfat chứa ion nhôm Al3+ nên tác dụng không mong muốn thường gặp nhất trên tiêu hóa là táo bón (tương tự Al(OH)3), không phải tiêu chảy (tiêu chảy là ADR điển hình của Mg(OH)2 và misoprostol). Ngoài tạo hàng rào gel bao ổ loét, sucralfat còn kích thích tổng hợp prostaglandin tại chỗ, nâng pH dịch vị và làm giảm hấp thu digoxin, tetracyclin, phenytoin, sulpirid nên phải uống cách xa 2 giờ.",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: ngoài tạo hàng rào gel bảo vệ cơ học, sucralfat còn kích thích sản xuất prostaglandin tại chỗ giúp tăng tiết nhầy và bicarbonat.",
+      "Sucralfat chứa ion nhôm Al3+ nên tác dụng không mong muốn thường gặp nhất trên tiêu hóa là táo bón (tương tự Al(OH)3), không phải tiêu chảy (tiêu chảy là ADR điển hình của Mg(OH)2 và misoprostol). Ngoài tạo hàng rào gel bao ổ loét, sucralfat còn kích thích tổng hợp prostaglandin tại chỗ, nâng pH dịch vị và làm giảm hấp thu digoxin, tetracyclin, phenytoin, sulpirid nên phải uống cách xa 2 giờ.",
+      "Đúng theo giáo trình: sucralfat hấp phụ và tạo phức cản trở hấp thu nhiều thuốc dùng cùng như digoxin, phenytoin, sulpirid, tetracyclin.",
+      "Đúng theo giáo trình: do ion Al3+ trong sucralfat tạo phức chelat với tetracyclin làm giảm hấp thu kháng sinh, cần uống cách xa nhau khoảng 2 giờ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Sucralfat"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Vận dụng cao",
+    "question": "BN dị ứng aspirin và có tiền sử hội chứng Reye cần tránh chế phẩm bảo vệ niêm mạc nào?",
+    "options": [
+      "Bismuth subsalicylat",
+      "Bismuth subcitrat",
+      "Sucralfat",
+      "Phosphalugel"
+    ],
+    "correct": 0,
+    "explanation": "Bismuth subsalicylat (Pepto-Bismol) chứa 151 mg bismuth kết hợp với 102 mg gốc salicylat trong thành phần. Sau khi uống, phần salicylat được hấp thu gần như hoàn toàn vào máu nên có thể khởi phát phản ứng quá mẫn chéo ở người dị ứng aspirin và làm tăng nguy cơ hội chứng Reye ở trẻ em, thanh thiếu niên (đây cũng là lý do hợp chất bismuth chống chỉ định cho trẻ dưới 16 tuổi).",
+    "distractorExplanations": [
+      "Bismuth subsalicylat (Pepto-Bismol) chứa 151 mg bismuth kết hợp với 102 mg gốc salicylat trong thành phần. Sau khi uống, phần salicylat được hấp thu gần như hoàn toàn vào máu nên có thể khởi phát phản ứng quá mẫn chéo ở người dị ứng aspirin và làm tăng nguy cơ hội chứng Reye ở trẻ em, thanh thiếu niên (đây cũng là lý do hợp chất bismuth chống chỉ định cho trẻ dưới 16 tuổi).",
+      "Bismuth subcitrat (tripotassium dicitrato bismuthat) chứa gốc citrat chứ không chứa salicylat và hầu như không hấp thu, không gây dị ứng chéo với aspirin.",
+      "Sucralfat là aluminium sucrose sulfat, hoàn toàn không chứa gốc salicylat nên không gây quá mẫn chéo aspirin hay hội chứng Reye.",
+      "Phosphalugel chứa nhôm phosphat dạng keo, không chứa salicylat nên không liên quan tới dị ứng aspirin hay hội chứng Reye."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Hợp chất bismuth"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Vận dụng",
+    "question": "Dùng hợp chất bismuth kéo dài (đặc biệt khi suy thận) có thể gây các tác dụng phụ sau, TRỪ:",
+    "options": [
+      "Suy nhược thần kinh trung ương",
+      "Loạn dưỡng xương",
+      "Đen vòm miệng và lưỡi",
+      "Vú to ở nam và chảy sữa"
+    ],
+    "correct": 3,
+    "explanation": "Khi dùng hợp chất bismuth kéo dài hoặc dùng trên bệnh nhân suy thận (làm giảm đào thải bismuth qua thận), kim loại nặng này có thể tích lũy gây suy nhược thần kinh trung ương (bệnh lý não), loạn dưỡng xương; đồng thời tại đường tiêu hóa bismuth phản ứng tạo muối bismuth sulfid làm đen vòm miệng, lưỡi và phân. Còn chứng vú to ở nam và chảy sữa là ADR nội tiết đặc trưng của cimetidin.",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: dùng hợp chất bismuth lâu ngày (hoặc tích lũy do suy thận) có thể gây độc tính suy nhược thần kinh trung ương.",
+      "Đúng theo giáo trình: loạn dưỡng xương là một trong các tác dụng không mong muốn khi dùng hợp chất bismuth kéo dài.",
+      "Đúng theo giáo trình: bismuth tạo muối sulfid có màu đen gây đen vòm miệng, đen lưỡi và phân đen sẫm (cần phân biệt với xuất huyết tiêu hóa).",
+      "Khi dùng hợp chất bismuth kéo dài hoặc dùng trên bệnh nhân suy thận (làm giảm đào thải bismuth qua thận), kim loại nặng này có thể tích lũy gây suy nhược thần kinh trung ương (bệnh lý não), loạn dưỡng xương; đồng thời tại đường tiêu hóa bismuth phản ứng tạo muối bismuth sulfid làm đen vòm miệng, lưỡi và phân. Còn chứng vú to ở nam và chảy sữa là ADR nội tiết đặc trưng của cimetidin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Hợp chất bismuth"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Vận dụng",
+    "question": "Chế phẩm bismuth dạng viên nén 1 g hoặc gói bột 10 g, chỉ định điều trị cả đau loét dạ dày tăng tiết lẫn tiêu chảy:",
+    "options": [
+      "Bismuth subcitrat",
+      "Bismuth aluminat",
+      "Bismuth carbonat",
+      "Bismuth gallat"
+    ],
+    "correct": 1,
+    "explanation": "Trong ba chế phẩm bismuth được trình bày ở giáo trình, bismuth aluminat (biệt dược Ultin, Almuth I) có quy cách viên nén 1 g và gói bột 10 g, kết hợp tác dụng bao bọc – bảo vệ niêm mạc của bismuth và trung hòa acid của nhôm. Thuốc được chỉ định cụ thể cho hai mục đích: điều trị đau – loét dạ dày do tăng tiết dịch vị (1 gói/lần x 2 lần/ngày) và điều trị tiêu chảy (2 viên/lần x 3 lần/ngày).",
+    "distractorExplanations": [
+      "Bismuth subcitrat (Trymo, Bimex) có dạng viên nén 120 mg hoặc dung dịch 120 mg/5 mL, dùng nửa giờ trước ăn trong đợt 28 ngày trị loét dạ dày và H. pylori.",
+      "Trong ba chế phẩm bismuth được trình bày ở giáo trình, bismuth aluminat (biệt dược Ultin, Almuth I) có quy cách viên nén 1 g và gói bột 10 g, kết hợp tác dụng bao bọc – bảo vệ niêm mạc của bismuth và trung hòa acid của nhôm. Thuốc được chỉ định cụ thể cho hai mục đích: điều trị đau – loét dạ dày do tăng tiết dịch vị (1 gói/lần x 2 lần/ngày) và điều trị tiêu chảy (2 viên/lần x 3 lần/ngày).",
+      "Bismuth carbonat không phải chế phẩm có quy cách viên 1 g / gói 10 g và hai chỉ định loét tăng tiết – tiêu chảy nêu trong giáo trình.",
+      "Bismuth subgallat chủ yếu dùng bôi ngoài da làm se vết thương hoặc đặt trực tràng trị trĩ, không phải chế phẩm uống trị loét dạ dày trong giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Hợp chất bismuth"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Thông hiểu",
+    "question": "Prostaglandin (PGE1, PGI2) bảo vệ niêm mạc dạ dày – tá tràng nhờ các cơ chế sau, TRỪ:",
+    "options": [
+      "Kích thích tiết dịch nhày dạ dày",
+      "Tăng tiết bicarbonat dạ dày – tá tràng",
+      "Kết tủa trực tiếp men pepsin",
+      "Duy trì lưu lượng máu đến niêm mạc"
+    ],
+    "correct": 2,
+    "explanation": "Các prostaglandin nhóm PGE1 và PGI2 phát huy khả năng chống loét mạnh nhờ hàng loạt cơ chế tăng cường hàng rào bảo vệ: kích thích tiết dịch nhầy dạ dày, kích thích tiết bicarbonat ở cả dạ dày và tá tràng, duy trì lưu lượng máu nuôi dưỡng niêm mạc và kích thích tăng sinh tái tạo tế bào niêm mạc. Chúng không kết tủa trực tiếp pepsin (đó là đặc điểm của antacid Al(OH)3).",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: PGE1 và PGI2 kích thích tế bào biểu mô tăng bài tiết lớp dịch nhầy mucin bảo vệ niêm mạc dạ dày.",
+      "Đúng theo giáo trình: PGE1 và PGI2 kích thích tiết bicarbonat ở cả dạ dày và tá tràng để tạo lớp đệm trung hòa acid ngay sát bề mặt tế bào.",
+      "Các prostaglandin nhóm PGE1 và PGI2 phát huy khả năng chống loét mạnh nhờ hàng loạt cơ chế tăng cường hàng rào bảo vệ: kích thích tiết dịch nhầy dạ dày, kích thích tiết bicarbonat ở cả dạ dày và tá tràng, duy trì lưu lượng máu nuôi dưỡng niêm mạc và kích thích tăng sinh tái tạo tế bào niêm mạc. Chúng không kết tủa trực tiếp pepsin (đó là đặc điểm của antacid Al(OH)3).",
+      "Đúng theo giáo trình: prostaglandin giãn mạch tại chỗ giúp duy trì lưu lượng máu đến niêm mạc dạ dày và thúc đẩy tăng sinh tế bào niêm mạc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Các dẫn xuất của prostaglandin"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Nhận biết",
+    "question": "Vi khuẩn hình xoắn Gram âm cư trú ở ổ loét dạ dày, sản xuất độc tố và amoniac gây viêm niêm mạc là:",
+    "options": [
+      "Helicobacter pylori",
+      "Clostridium difficile",
+      "Escherichia coli",
+      "Staphylococcus aureus"
+    ],
+    "correct": 0,
+    "explanation": "Helicobacter pylori (trước đây gọi là Campylobacter pylori) là trực khuẩn hình xoắn, Gram âm cư trú dưới lớp chất nhầy tại ổ loét dạ dày – tá tràng. Vi khuẩn tiết enzym urease phân hủy ure tạo amoniac giúp tồn tại trong môi trường acid, nhưng chính amoniac cùng các độc tố do nó sinh ra làm tổn thương tế bào niêm mạc, thoái hóa lớp dịch nhầy bảo vệ và gây viêm loét mạn tính.",
+    "distractorExplanations": [
+      "Helicobacter pylori (trước đây gọi là Campylobacter pylori) là trực khuẩn hình xoắn, Gram âm cư trú dưới lớp chất nhầy tại ổ loét dạ dày – tá tràng. Vi khuẩn tiết enzym urease phân hủy ure tạo amoniac giúp tồn tại trong môi trường acid, nhưng chính amoniac cùng các độc tố do nó sinh ra làm tổn thương tế bào niêm mạc, thoái hóa lớp dịch nhầy bảo vệ và gây viêm loét mạn tính.",
+      "Clostridium difficile là trực khuẩn Gram dương kỵ khí tạo bào tử gây viêm đại tràng giả mạc (có nguy cơ bùng phát khi dùng PPI hoặc kháng sinh dài ngày), không phải tác nhân loét dạ dày.",
+      "Escherichia coli là trực khuẩn Gram âm đường ruột thường gây tiêu chảy hoặc nhiễm khuẩn tiết niệu, không phải xoắn khuẩn cư trú ổ loét dạ dày.",
+      "Staphylococcus aureus là cầu khuẩn Gram dương thường gây nhiễm khuẩn da, mô mềm hoặc ngộ độc thức ăn do ngoại độc tố ruột."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Nhóm thuốc trị nhiễm H. pylori"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Thông hiểu",
+    "question": "Các thuốc sau có tác dụng diệt trực tiếp vi khuẩn Helicobacter pylori theo giáo trình, TRỪ:",
+    "options": [
+      "Clarithromycin",
+      "Tinidazol",
+      "Tetracyclin",
+      "Pirenzepin"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình, các thuốc có tác dụng diệt vi khuẩn H. pylori gồm 3 nhóm: hợp chất bismuth, kháng sinh (amoxicilin, tetracyclin, clarithromycin) và nhóm dẫn xuất imidazol (metronidazol, tinidazol). Phác đồ thường phối hợp 2 thuốc diệt HP với 1 thuốc ức chế tiết acid đạt hiệu quả 85–90%. Pirenzepin chỉ là thuốc kháng M1-muscarinic giảm tiết dịch vị, không có hoạt tính diệt khuẩn.",
+    "distractorExplanations": [
+      "Clarithromycin là kháng sinh nhóm macrolid có hoạt tính diệt H. pylori mạnh, thường nằm trong phác đồ 3 thuốc chuẩn và bộ chế phẩm Pylokit.",
+      "Tinidazol thuộc nhóm dẫn xuất imidazol (cùng metronidazol) có tác dụng diệt H. pylori trực tiếp và là thành phần của bộ Pylokit (Dorokit).",
+      "Tetracyclin là kháng sinh diệt H. pylori kinh điển trong giáo trình, thường dùng trong phác đồ 4 thuốc có bismuth khi vi khuẩn kháng thuốc.",
+      "Theo giáo trình, các thuốc có tác dụng diệt vi khuẩn H. pylori gồm 3 nhóm: hợp chất bismuth, kháng sinh (amoxicilin, tetracyclin, clarithromycin) và nhóm dẫn xuất imidazol (metronidazol, tinidazol). Phác đồ thường phối hợp 2 thuốc diệt HP với 1 thuốc ức chế tiết acid đạt hiệu quả 85–90%. Pirenzepin chỉ là thuốc kháng M1-muscarinic giảm tiết dịch vị, không có hoạt tính diệt khuẩn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị viêm, loét dạ dày - tá tràng, Nhóm thuốc trị nhiễm H. pylori"
+  },
+  {
+    "chapter": "Thuốc điều trị DDTT",
+    "level": "Vận dụng cao",
+    "question": "BN vừa kết thúc đợt kháng sinh và bismuth muốn làm test hơi thở Ure tìm H. pylori; cần ngừng thuốc tối thiểu:",
+    "options": [
+      "1 tuần để tránh dương tính giả",
+      "4 tuần để tránh âm tính giả",
+      "2 ngày để tránh âm tính giả",
+      "2 tuần để tránh dương tính giả"
+    ],
+    "correct": 1,
+    "explanation": "Test hơi thở Ure (UBT) dựa trên hoạt tính enzym urease của vi khuẩn H. pylori. Các thuốc diệt khuẩn (kháng sinh, hợp chất bismuth) làm giảm mật độ vi khuẩn và ức chế tạm thời hoạt tính urease trong thời gian dài, dễ cho kết quả âm tính giả dù vi khuẩn chưa bị tiệt trừ hoàn toàn. Quy tắc bắt buộc là ngừng kháng sinh/bismuth tối thiểu 4 tuần (và ngừng PPI tối thiểu 2 tuần) trước khi làm xét nghiệm.",
+    "distractorExplanations": [
+      "1 tuần là quá ngắn để H. pylori phục hồi hoạt tính urease sau kháng sinh/bismuth, hơn nữa sai số gây ra là âm tính giả chứ không phải dương tính giả.",
+      "Test hơi thở Ure (UBT) dựa trên hoạt tính enzym urease của vi khuẩn H. pylori. Các thuốc diệt khuẩn (kháng sinh, hợp chất bismuth) làm giảm mật độ vi khuẩn và ức chế tạm thời hoạt tính urease trong thời gian dài, dễ cho kết quả âm tính giả dù vi khuẩn chưa bị tiệt trừ hoàn toàn. Quy tắc bắt buộc là ngừng kháng sinh/bismuth tối thiểu 4 tuần (và ngừng PPI tối thiểu 2 tuần) trước khi làm xét nghiệm.",
+      "Ngừng 2 ngày hoàn toàn không đủ thời gian thải trừ tác dụng ức chế vi khuẩn của kháng sinh và bismuth nên nguy cơ âm tính giả vẫn rất cao.",
+      "Mốc tối thiểu 2 tuần chỉ áp dụng cho nhóm PPI (không đủ cho kháng sinh/bismuth), và hậu quả khi không ngừng đủ thời gian là âm tính giả chứ không phải dương tính giả."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Trọng tâm bài 6 – Quy tắc làm Test hơi thở Ure (UBT)"
+  }
+]

@@ -1,0 +1,57 @@
+id="dl2-body-dl2_ch4" style="display: ${dl2OpenAccordions['dl2_ch4'] ? 'block' : 'none'};">
+ 💊 Dược Lý Học Trọng Tâm: Bài 4
+ 1. Điện Sinh Lý Tế Bào Cơ Tim & Phân Loại Vaughan Williams
+ ⚡ 5 Pha Điện Thế Hoạt Động Của Cơ Thất
+ - Pha 0 (Khử cực nhanh): Dòng Na⁺ ùa vào ồ ạt qua kênh Na⁺ nhanh phụ thuộc điện thế (Đích ức chế của Thuốc Nhóm I).
+ - Pha 1 (Tái cực sớm): Kênh Na⁺ bất hoạt, dòng K⁺ thoáng qua (I_to) đi ra.
+ - Pha 2 (Cao nguyên - Plateau): Dòng Ca²⁺ đi vào qua kênh L-type cân bằng với dòng K⁺ đi ra (Đích tác động của Thuốc Nhóm IV).
+ - Pha 3 (Tái cực nhanh): Kênh Ca²⁺ đóng, dòng K⁺ (I_Kr, I_Ks) đi ra ồ ạt đưa điện thế màng về âm (Đích ức chế của Thuốc Nhóm III).
+ - Pha 4 (Nghỉ và tự khử cực chậm): Tại nút xoang và nút AV, dòng tạo nhịp I_f (Na⁺/K⁺) và Ca²⁺ typ T tự khử cực chậm (Chịu ức chế của Thuốc Nhóm II - chẹn beta và Ivabradine).
+ 2. Chi Tiết 4 Phân Nhóm Vaughan Williams
+ Nhóm
+ Hoạt chất chính
+ Cơ chế điện sinh lý
+ Ảnh hưởng ECG & Lâm sàng
+ | IA
+ | Quinidin, Procainamid, Disopyramid
+ | Chẹn kênh Na⁺ mức độ vừa, đồng thời chẹn kênh K⁺ pha 3 &rarr; kéo dài thời gian điện thế hoạt động (APD) và thời kỳ trơ (ERP).
+ | Kéo dài QRS và kéo dài khoảng QT &rarr; nguy cơ Xoắn đỉnh (Torsades de Pointes). Procainamid gây Lupus ban đỏ do thuốc; Disopyramid kháng cholinergic mạnh (bí tiểu, khô miệng).
+ | IB
+ | Lidocain, Mexiletin
+ | Chẹn kênh Na⁺ yếu, rút ngắn pha 3 &rarr; rút ngắn APD. Gắn ưu thế trên mô cơ tim bị thiếu máu cục bộ hoặc khử cực nhanh.
+ | Không đổi khoảng QT. Lựa chọn số 1 cho loạn nhịp thất sau nhồi máu cơ tim cấp hoặc do ngộ độc Digoxin. Lidocain chỉ tiêm tĩnh mạch; Mexiletin dùng đường uống.
+ | IC
+ | Flecainid, Propafenon
+ | Chẹn kênh Na⁺ rất mạnh, phân ly cực chậm &rarr; làm chậm dẫn truyền rất mạnh, không thay đổi APD hay QT.
+ | QRS giãn rộng. Thử nghiệm CAST: Tăng gấp 2.5 lần tỷ lệ tử vong sau nhồi máu cơ tim &rarr; Chống chỉ định trên bệnh nhân có bệnh tim thực thể/suy tim. Propafenon có thêm tính chẹn beta nhẹ.
+ | II
+ | Propranolol, Metoprolol, Bisoprolol, Esmolol
+ | Chẹn thụ thể β-adrenergic &rarr; giảm nồng độ cAMP, giảm tính tự động nút xoang (Pha 4) và làm chậm dẫn truyền nút AV.
+ | Kéo dài khoảng PR. Nhóm duy nhất được chứng minh làm giảm tỷ lệ đột tử và kéo dài sống còn sau nhồi máu cơ tim. Esmolol tiêm TM bán thải cực ngắn 9 phút (chuyển hóa bởi esterase hồng cầu).
+ | III
+ | Amiodaron, Sotalol, Ibutilide, Dofetilide, Dronedaron
+ | Chẹn chọn lọc kênh K⁺ pha 3 &rarr; kéo dài thời gian điện thế hoạt động và khoảng QT rất mạnh.
+ | Kéo dài QT. Amiodaron phổ chống loạn nhịp rộng nhất, dùng được cả rung nhĩ và loạn nhịp thất suy tim. Ibutilide/Dofetilide chuyên chuyển nhịp rung nhĩ cấp.
+ | IV
+ | Verapamil, Diltiazem
+ | Chẹn kênh Calci typ L tại nút xoang và nút nhĩ thất &rarr; chậm dẫn truyền AV và kéo dài thời kỳ trơ nút AV.
+ | Kéo dài PR. Cắt cơn và kiểm soát nhịp nhĩ trong nhịp nhanh trên thất (PSVT), rung nhĩ. Chống chỉ định suy tim EF giảm.
+ 3. Thuốc Chống Loạn Nhịp Đặc Biệt Ngoài Phân Loại
+ ⚡ Adenosin & Magnesi Sulfat
+ - Adenosin (Thuốc cắt cơn nhịp nhanh trên thất số 1): Gắn vào thụ thể purinergic A₁ trên nút AV, mở kênh K⁺ nhạy cảm acetylcholin và ức chế kênh Ca²⁺ &rarr; làm ưu phân cực màng và phong bế hoàn toàn dẫn truyền nhĩ thất trong vài giây. Đặc điểm dược động học: Bị bắt giữ vào hồng cầu và thoái giáng bởi enzym adenosin deaminase cực nhanh (T1/2 Magnesi sulfat (MgSO₄ tiêm tĩnh mạch): Thuốc lựa chọn cấp cứu hàng đầu để cắt cơn nhịp nhanh thất Xoắn đỉnh (Torsades de Pointes) bằng cách ức chế dòng calci nội bào làm triệt tiêu điện thế hậu khử cực sớm (EADs).
+ 🎯 ĐIỂM CHÚ Ý ĐẶC BIỆT & BẪY THI BÀI 4:
+ - Độc tính đa cơ quan của Amiodaron: Phân tử chứa 37% Iod theo trọng lượng và có cấu trúc tương tự hormon giáp. Tích lũy cực kỳ lâu trong mô mỡ (T1/2 = 40-60 ngày). Gây độc:
+&bull; Phổi: Viêm phổi kẽ và xơ phổi tiến triển (biến chứng nguy hiểm nhất, tử vong).
+&bull; Tuyến giáp: Suy giáp (hiệu ứng Wolff-Chaikoff do quá tải iod) hoặc Cường giáp (hiệu ứng Jod-Basedow).
+&bull; Mắt: Lắng đọng vi thể ở giác mạc (Corneal microdeposits) thấy ở hầu hết người dùng trên 6 tháng.
+&bull; Da: Nhạy cảm ánh sáng và đổi màu da xanh xám đá phiến (Blue-gray skin discoloration).
+ - Thảm họa CAST với Flecainid/Encainid: Thuốc chống loạn nhịp có thể tự nó gây loạn nhịp tim (Proarrhythmia). Thử nghiệm CAST chứng minh Flecainid làm tăng tử vong ở bệnh nhân sau nhồi máu cơ tim có ngoại tâm thu thất.
+ - Cấm thuốc chậm nút AV trong Hội chứng WPW kèm rung nhĩ: Rung nhĩ có đường dẫn truyền phụ (cầu Kent) tuyệt đối cấm dùng Digoxin, Verapamil, Diltiazem, Adenosin vì chặn nút AV sẽ đẩy toàn bộ xung động qua cầu Kent dẫn tới rung thất tử vong tức khắc!
+ ${dl2LearnedLessons['dl2_ch4'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 4: Thuốc Chống Loạn Nhịp
+ ${dl2LearnedLessons['dl2_ch5'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch5'] ? 'Đã học' : 'Chưa học'}
+ 🔥 2 Tiết • 4 Câu
+ Bài 5: Thuốc Lợi Niệu (Quai Henle, Thiazid, Giữ Kali, Thẩm Thấu)
+ ▼
+ <div class="chapter-accordion-body"

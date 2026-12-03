@@ -1,0 +1,91 @@
+id="dl2-body-dl2_ch14" style="display: ${dl2OpenAccordions['dl2_ch14'] ? 'block' : 'none'};">
+ 🩸 1. PHÂN LOẠI & CƠ CHẾ CÁC NHÓM THUỐC HẠ GLUCOSE ĐƯỜNG UỐNG / TIÊM KHÔNG PHẢI INSULIN
+ Nhóm thuốc
+ Hoạt chất đại diện
+ Cơ chế tác động phân tử
+ Ưu điểm & Tác động cân nặng
+ Nguy cơ chính & Chống chỉ định
+ | Biguanid
+ | Metformin (Glucophage)
+ | Kích hoạt enzym AMPK gan -> ức chế tân tạo glucose ở gan, tăng nhạy cảm insulin ngoại vi mô cơ/mỡ, giảm hấp thu glucose ở ruột.
+ | Lựa chọn đầu tay ĐTĐ tuýp 2; Không gây hạ đường huyết đơn độc; trung tính hoặc giảm nhẹ cân nặng; rẻ tiền.
+ | Nhiễm toan acid lactic (nguy cơ tử vong cao); chống chỉ định eGFR < 30 mL/phút/1.73m2, suy gan, nghiện rượu, sốc giảm oxy mô.
+ | Sulfonylureas (SU)
+ | Gliclazid (Diamicron MR), Glimepirid, Glibenclamid
+ | Gắn thụ thể SUR1 làm đóng kênh K_ATP tại màng tế bào beta tụy -> khử cực màng, mở kênh Ca2+ nhạy cảm điện thế -> kích thích bài tiết insulin.
+ | Hiệu quả hạ HbA1c nhanh và mạnh (giảm 1.0 - 1.5%); Gliclazid MR chuyển hóa gan thành chất bất hoạt nên an toàn hơn trên thận.
+ | Nguy cơ cao hạ đường huyết kéo dài (đặc biệt Glibenclamid ở người già); tăng cân; kiệt quệ tế bào beta sau nhiều năm.
+ | Meglitinides (Glinides)
+ | Repaglinide, Nateglinide
+ | Cơ chế tương tự SU (đóng kênh K_ATP) nhưng gắn vào vị trí khác trên SUR1; khởi đầu tác dụng cực nhanh, thời gian bán thải rất ngắn.
+ | Kiểm soát đường huyết sau bữa ăn; uống ngay trước bữa ăn (15 phút); an toàn cho bệnh nhân suy giảm chức năng thận.
+ | Vẫn có nguy cơ hạ đường huyết và tăng cân nhẹ; phải uống nhiều lần trong ngày theo bữa ăn.
+ | Thiazolidinediones (TZDs)
+ | Pioglitazone, Rosiglitazone
+ | Đồng vận thụ thể hạt nhân PPAR-gamma -> tăng phiên mã gen nhạy cảm insulin tại mô mỡ, cơ và gan; giảm đề kháng insulin sâu sắc.
+ | Hạ HbA1c bền vững; cải thiện lipid máu (tăng HDL-C, giảm TG); không gây hạ đường huyết đơn độc.
+ | Giữ muối nước gây phù, suy tim sung huyết (chống chỉ định NYHA III-IV); tăng cân; tăng nguy cơ gãy xương ở phụ nữ; Pioglitazone cảnh báo K bàng quang.
+ | Ức chế Alpha-glucosidase
+ | Acarbose, Miglitol
+ | Ức chế cạnh tranh men alpha-glucosidase tại diềm bàn chải ruột non -> làm chậm phân giải disaccharide, oligosaccharide thành monosaccharide.
+ | Hạ đỉnh đường huyết sau ăn; không hấp thu vào máu (tác dụng tại lòng ruột); không gây hạ đường huyết đơn độc.
+ | Đầy hơi, chướng bụng, sôi bụng, tiêu chảy (do vi khuẩn lên men đường chưa hấp thu). QUY TẮC CỨU CẤP: Dùng Glucose đơn phân (Dextrose), KHÔNG dùng đường mía (sucrose)!
+ | Ức chế DPP-4 (Gliptin)
+ | Sitagliptin, Vildagliptin, Saxagliptin, Linagliptin
+ | Ức chế enzym Dipeptidyl Peptidase-4 -> kéo dài thời gian bán hủy của incretin nội sinh (GLP-1, GIP) -> tăng tiết insulin phụ thuộc glucose.
+ | Uống tiện lợi; trung tính cân nặng; không gây hạ đường huyết đơn độc. Linagliptin thải 95% qua phân/mật, không cần chỉnh liều ở mọi mức độ suy thận!
+ | Viêm tụy cấp; Saxagliptin làm tăng nguy cơ nhập viện do suy tim; đau khớp nặng.
+ | Đồng vận thụ thể GLP-1 (GLP-1 RA)
+ | Liraglutide, Dulaglutide, Semaglutide (Ozempic)
+ | Kích hoạt trực tiếp thụ thể GLP-1 -> tăng tiết insulin và giảm tiết glucagon phụ thuộc nồng độ glucose; làm chậm vơi dạ dày; tạo cảm giác no ở TKTW.
+ | Giảm cân mạnh mẽ; giảm biến cố tim mạch xơ vữa lớn (MACE); bảo vệ thận; tiêm dưới da 1 lần/tuần (hoặc viên uống Semaglutide).
+ | Buồn nôn, nôn; viêm tụy cấp; Chống chỉ định tiền sử bản thân/gia đình ung thư biểu mô tuyến giáp thể tủy (MTC) hoặc MEN 2.
+ | Ức chế SGLT2 (Gliflozin)
+ | Dapagliflozin (Forxiga), Empagliflozin (Jardiance)
+ | Ức chế kênh đồng vận chuyển Natri-Glucose 2 tại ống lượn gần -> ngăn tái hấp thu glucose, tăng đào thải glucose và natri qua nước tiểu (~70-80g glucose/ngày).
+ | Bảo vệ tim mạch vượt trội (giảm tử vong tim mạch, giảm nhập viện do suy tim phân suất tống máu giảm và bảo tồn); làm chậm tiến triển bệnh thận mạn; giảm HA và giảm cân.
+ | Nhiễm nấm sinh dục - tiết niệu; viêm mô hoại tử vùng đáy chậu (Fournier gangrene); mất nước tụt HA; Nhiễm toan ceton với đường huyết bình thường hoặc tăng nhẹ (Euglycemic DKA).
+ 💉 2. INSULIN & CÁC PHÁC ĐỒ ĐIỀU TRỊ
+ Loại Insulin
+ Chế phẩm đại diện
+ Khởi đầu tác dụng
+ Đỉnh tác dụng
+ Thời gian tác dụng
+ Thời điểm tiêm tối ưu
+ | Tác dụng cực nhanh (Rapid-acting)
+ | Insulin Lispro, Aspart, Glulisine
+ | 10 - 20 phút
+ | 1 - 2 giờ
+ | 3 - 5 giờ
+ | Tiêm ngay trước bữa ăn (0 - 15 phút) hoặc ngay sau khi ăn.
+ | Tác dụng ngắn (Short-acting / Regular)
+ | Actrapid, Humulin R (Insulin người kết tinh)
+ | 30 - 60 phút
+ | 2 - 4 giờ
+ | 6 - 8 giờ
+ | Tiêm trước bữa ăn 30 phút. Là loại DUY NHẤT tiêm truyền tĩnh mạch cấp cứu toan ceton.
+ | Tác dụng bán chậm (Intermediate)
+ | NPH (Neutral Protamine Hagedorn / Insulatard)
+ | 1 - 2 giờ
+ | 4 - 8 giờ
+ | 12 - 18 giờ
+ | Hỗn dịch đục do gắn Protamin; tiêm dưới da 1 - 2 lần/ngày để kiểm soát nền.
+ | Tác dụng kéo dài (Long-acting / Basal)
+ | Insulin Glargine (Lantus), Detemir (Levemir), Degludec
+ | 1 - 2 giờ
+ | Không có đỉnh nhọn (đường cong nồng độ phẳng)
+ | 24 - 42 giờ
+ | Tiêm vào một giờ cố định mỗi ngày (thường buổi tối); kiểm soát đường huyết nền ổn định suốt 24h.
+ ⭐ BẢNG VÀNG ĐIỂM CHÚ Ý ĐẶC BIỆT - BÀI 14: THUỐC HẠ GLUCOSE MÁU
+ - Quy tắc giải cứu hạ đường huyết khi dùng Acarbose: Nếu bệnh nhân phối hợp Acarbose với Sulfonylurea hoặc Insulin mà bị hạ đường huyết cấp, TUYỆT ĐỐI KHÔNG cho uống nước đường mía (sucrose/đường cát) vì men alpha-glucosidase bị khóa nên ruột không phân giải được! BẮT BUỘC phải dùng GLUCOSE ĐƠN PHÂN (Dextrose) dạng viên nhai, siro glucose hoặc tiêm TM!
+ - Nhiễm toan ceton đường huyết bình thường (euDKA) của SGLT2i: Bệnh nhân dùng Gliflozin có thể rơi vào tình trạng toan ceton nặng nguy kịch nhưng glucose máu chỉ tăng nhẹ (< 250 mg/dL hoặc thậm chí bình thường), khiến rất dễ bị bỏ sót chẩn đoán nếu chỉ xét nghiệm mao mạch!
+ - Phân biệt hiện tượng Somogyi và Hiệu ứng Bình minh (Dawn phenomenon): Đều biểu hiện tăng đường huyết lúc sáng sớm đói. Cần đo glucose lúc 3h sáng: Nếu đường huyết 3h sáng THẤP (< 70 mg/dL) là do hiệu ứng Somogyi (phản ứng bù trừ hormon đối vận sau hạ đường huyết đêm) -> Xử trí GIẢM liều insulin tối; nếu đường huyết 3h sáng BÌNH THƯỜNG hoặc CAO là do Hiện tượng bình minh (tăng tiết GH, cortisol sinh lý rạng sáng) -> Xử trí TĂNG liều insulin tối.
+ - An toàn tuyệt đối trên suy thận của Linagliptin: Duy nhất Linagliptin trong nhóm DPP-4i đào thải qua hệ gan - mật phân (95%), cho phép dùng cùng một mức liều 5mg duy nhất mà không cần xét đến eGFR của người bệnh.
+ ${dl2LearnedLessons['dl2_ch14'] ? '✓ Đã hoàn thành bài học này (Nhấn để hủy)' : '✅ Đánh dấu đã học xong bài này'}
+ 🎯 Luyện đề trắc nghiệm Bài 14: Thuốc Hạ Glucose Máu
+ ${dl2LearnedLessons['dl2_ch15'] ? '✅' : '⬜'}
+ ${dl2LearnedLessons['dl2_ch15'] ? 'Đã học' : 'Chưa học'}
+ 🔥 2 Tiết • 4 Câu
+ Bài 15: Thuốc Tác Dụng Lên Quá Trình Đông Cầm Máu
+ ▼
+ <div class="chapter-accordion-body"
