@@ -1,0 +1,462 @@
+[
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "question": "Loại ung thư xuất phát từ tế bào mô liên kết và thường di căn theo đường máu:",
+    "options": [
+      "Sarcom",
+      "Carcinom",
+      "U lympho",
+      "U nguyên bào"
+    ],
+    "correct": 0,
+    "explanation": "Hai nhóm ung thư thường gặp khác nhau về nguồn gốc mô học và đường di căn chính: sarcom xuất phát từ các tế bào của tổ chức liên kết (xương, sụn, cơ, mỡ, mạch máu) và thường di căn sớm theo đường máu; trong khi carcinom xuất phát từ tế bào biểu mô của các tạng, cơ quan và thường di căn chủ yếu theo đường bạch huyết.",
+    "distractorExplanations": [
+      "Hai nhóm ung thư thường gặp khác nhau về nguồn gốc mô học và đường di căn chính: sarcom xuất phát từ các tế bào của tổ chức liên kết (xương, sụn, cơ, mỡ, mạch máu) và thường di căn sớm theo đường máu; trong khi carcinom xuất phát từ tế bào biểu mô của các tạng, cơ quan và thường di căn chủ yếu theo đường bạch huyết.",
+      "Carcinom (ung thư biểu mô) xuất phát từ các tế bào biểu mô của tạng và cơ quan, thường di căn ưu thế theo hệ bạch huyết chứ không phải từ mô liên kết.",
+      "U lympho là bệnh lý ác tính của tế bào hệ bạch huyết (hạch và mô lympho), không phải tên gọi chung cho ung thư tổ chức liên kết di căn đường máu.",
+      "U nguyên bào (blastom) là khối u xuất phát từ tế bào tiền thân phôi thai chưa trưởng thành, không đại diện cho phân nhóm ung thư mô liên kết nói chung."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Đại cương về bệnh ung thư"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "question": "Theo giả thuyết diệt tế bào theo tỉ lệ (log kill), hóa chất chống ung thư tác động theo:",
+    "options": [
+      "Động học bậc 1",
+      "Động học bậc 0",
+      "Bão hòa thụ thể",
+      "Ngưỡng cố định"
+    ],
+    "correct": 0,
+    "explanation": "Các thuốc trị ung thư tác dụng theo động học bậc 1 (hàm số logarit), nghĩa là cùng một liều thuốc chỉ tiêu diệt được một tỉ lệ phần trăm hằng định số tế bào u (chẳng hạn 3 log = 99,9%) chứ không diệt một số lượng tế bào tuyệt đối. Do đó luôn còn một tỉ lệ tế bào sống sót dù hết triệu chứng lâm sàng, đòi hỏi phải hóa trị lặp lại nhiều đợt để tránh tái phát.",
+    "distractorExplanations": [
+      "Các thuốc trị ung thư tác dụng theo động học bậc 1 (hàm số logarit), nghĩa là cùng một liều thuốc chỉ tiêu diệt được một tỉ lệ phần trăm hằng định số tế bào u (chẳng hạn 3 log = 99,9%) chứ không diệt một số lượng tế bào tuyệt đối. Do đó luôn còn một tỉ lệ tế bào sống sót dù hết triệu chứng lâm sàng, đòi hỏi phải hóa trị lặp lại nhiều đợt để tránh tái phát.",
+      "Động học bậc 0 nghĩa là diệt một số lượng tế bào hằng định theo thời gian bất kể kích thước khối u, trái với nguyên lý diệt theo tỉ lệ của giả thuyết log kill.",
+      "Bão hòa thụ thể là hiện tượng dược lực học ở mức gắn kết receptor, không mô tả quy luật động học tiêu diệt tế bào khối u theo hàm logarit.",
+      "Ngưỡng cố định mô tả tác dụng theo lượng tuyệt đối, không giải thích được vì sao cùng liều thuốc lại diệt nhiều tế bào hơn ở khối u kích thước lớn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Giả thuyết diệt tế bào theo tỉ lệ"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "question": "Các cơ chế sau gây kháng thuốc ở tế bào ung thư, TRỪ:",
+    "options": [
+      "Tăng tốc độ phân bào ở pha log",
+      "Tăng cường sửa chữa ADN tổn thương",
+      "Giảm tích lũy thuốc trong tế bào",
+      "Thay đổi đích hoặc enzym chuyển hóa"
+    ],
+    "correct": 0,
+    "explanation": "Tế bào ung thư kháng hóa trị qua 4 cơ chế chính: tăng cường sửa chữa ADN bị tổn thương, tạo các bẫy gắn thuốc làm mất hoạt tính, giảm tích lũy thuốc nội bào (do giảm nhập hoặc tăng bơm đẩy thuốc) và thay đổi đích enzym hay hoạt tính enzym hoạt hóa thuốc. Ngược lại, tăng tốc độ phân bào ở pha log làm tế bào nhạy cảm hơn với thuốc chứ không gây kháng thuốc.",
+    "distractorExplanations": [
+      "Tế bào ung thư kháng hóa trị qua 4 cơ chế chính: tăng cường sửa chữa ADN bị tổn thương, tạo các bẫy gắn thuốc làm mất hoạt tính, giảm tích lũy thuốc nội bào (do giảm nhập hoặc tăng bơm đẩy thuốc) và thay đổi đích enzym hay hoạt tính enzym hoạt hóa thuốc. Ngược lại, tăng tốc độ phân bào ở pha log làm tế bào nhạy cảm hơn với thuốc chứ không gây kháng thuốc.",
+      "Đúng cơ chế kháng thuốc: tế bào u tăng biểu hiện các enzym sửa chữa chuỗi ADN để khắc phục tổn thương do nhóm alkyl hóa hoặc platin gây ra.",
+      "Đúng cơ chế kháng thuốc: tế bào giảm vận chuyển thuốc vào trong hoặc tăng tống thuốc ra ngoài khiến nồng độ nội bào không đủ ngưỡng gây độc.",
+      "Đúng cơ chế kháng thuốc: đột biến enzym đích (như DHFR, thymidylat synthase) hoặc giảm enzym hoạt hóa tiền thuốc làm mất tác dụng điều trị."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Sự kháng thuốc của tế bào ung thư"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "question": "BN ung thư dạ dày truyền tĩnh mạch 5-fluorouracil xuất hiện đau thắt ngực và biến đổi điện tim, xử trí ưu tiên:",
+    "options": [
+      "Ngừng ngay 5-FU và theo dõi tim mạch",
+      "Tiêm giải cứu ngay bằng leucovorin",
+      "Truyền thêm mesna bảo vệ cơ tim",
+      "Giảm tốc độ truyền rồi tiếp tục"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình, 5-fluorouracil có thể gây tác dụng không mong muốn trên tim mạch là đau ngực và thay đổi điện tim (do co thắt mạch vành hoặc thiếu máu cơ tim cấp). Khi xuất hiện triệu chứng này, phải ngừng ngay 5-FU và theo dõi, xử trí tim mạch kịp thời. Lưu ý leucovorin không giải cứu độc tính của 5-FU mà ngược lại còn làm tăng độc tính của thuốc.",
+    "distractorExplanations": [
+      "Theo giáo trình, 5-fluorouracil có thể gây tác dụng không mong muốn trên tim mạch là đau ngực và thay đổi điện tim (do co thắt mạch vành hoặc thiếu máu cơ tim cấp). Khi xuất hiện triệu chứng này, phải ngừng ngay 5-FU và theo dõi, xử trí tim mạch kịp thời. Lưu ý leucovorin không giải cứu độc tính của 5-FU mà ngược lại còn làm tăng độc tính của thuốc.",
+      "Leucovorin chỉ giải cứu độc tính do methotrexat; khi dùng với 5-FU sẽ ổn định phức hợp 5-FdUMP với thymidylat synthase làm tăng thêm độc tính của 5-FU.",
+      "Mesna chỉ có tác dụng trung hòa chất chuyển hóa acrolein tại bàng quang khi dùng cyclophosphamid hoặc ifosfamid, không bảo vệ cơ tim.",
+      "Tiếp tục truyền 5-FU dù chỉ giảm tốc độ khi đã có đau thắt ngực và biến đổi điện tim có thể dẫn đến nhồi máu cơ tim hoặc loạn nhịp nguy hiểm."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Fluorouracil"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "question": "Đường thải trừ chủ yếu (khoảng 60%) của 5-fluorouracil sau khi chuyển hóa ở gan là:",
+    "options": [
+      "Đường hô hấp",
+      "Nước tiểu",
+      "Đường mật",
+      "Tuyến mồ hôi"
+    ],
+    "correct": 0,
+    "explanation": "Khác với đa số thuốc chống ung thư thải trừ qua thận hoặc mật, 5-fluorouracil sau khi khuếch tán nhanh vào mô u và chuyển hóa ở gan (qua con đường dị hóa pyrimidin tạo CO2) lại được thải trừ chủ yếu qua đường hô hấp tới khoảng 60% dưới dạng khí carbonic, và chỉ một phần nhỏ được bài xuất qua thận theo nước tiểu.",
+    "distractorExplanations": [
+      "Khác với đa số thuốc chống ung thư thải trừ qua thận hoặc mật, 5-fluorouracil sau khi khuếch tán nhanh vào mô u và chuyển hóa ở gan (qua con đường dị hóa pyrimidin tạo CO2) lại được thải trừ chủ yếu qua đường hô hấp tới khoảng 60% dưới dạng khí carbonic, và chỉ một phần nhỏ được bài xuất qua thận theo nước tiểu.",
+      "Thận chỉ là đường thải trừ phụ của một phần nhỏ 5-fluorouracil và chất chuyển hóa tan trong nước, không chiếm tỉ lệ chủ yếu 60%.",
+      "Thải trừ chủ yếu qua mật là đặc điểm của nhóm alcaloid dừa cạn và taxan, không phải con đường thải trừ chính của 5-fluorouracil.",
+      "Tuyến mồ hôi chỉ là đường bài tiết không đáng kể, hoàn toàn không phải con đường thải trừ chính của 5-fluorouracil."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Fluorouracil (Dược động học)"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "question": "Dẫn xuất của mercaptopurin có tác dụng ức chế miễn dịch mạnh nên chủ yếu dùng chống thải ghép:",
+    "options": [
+      "Azathioprin",
+      "Thioguanin",
+      "Cytarabin",
+      "Floxuridin"
+    ],
+    "correct": 0,
+    "explanation": "Azathioprin là tiền chất dẫn xuất của 6-mercaptopurin thuộc nhóm kháng chuyển hóa purin. Dù có cấu trúc gần gũi, azathioprin thể hiện tác dụng ức chế miễn dịch (cả dịch thể và tế bào) rất nổi trội so với tác dụng diệt tế bào u, nên trên lâm sàng chủ yếu được dùng làm thuốc ức chế miễn dịch trong cấy ghép cơ quan và bệnh tự miễn.",
+    "distractorExplanations": [
+      "Azathioprin là tiền chất dẫn xuất của 6-mercaptopurin thuộc nhóm kháng chuyển hóa purin. Dù có cấu trúc gần gũi, azathioprin thể hiện tác dụng ức chế miễn dịch (cả dịch thể và tế bào) rất nổi trội so với tác dụng diệt tế bào u, nên trên lâm sàng chủ yếu được dùng làm thuốc ức chế miễn dịch trong cấy ghép cơ quan và bệnh tự miễn.",
+      "Thioguanin là dẫn xuất của mercaptopurin có tác dụng và chỉ định tương tự mercaptopurin để điều trị bệnh bạch cầu cấp, không dùng chủ yếu làm thuốc chống thải ghép.",
+      "Cytarabin là thuốc kháng pyrimidin tác dụng chủ yếu trên bệnh bạch cầu cấp và u lympho không Hodgkin, không phải dẫn xuất mercaptopurin.",
+      "Floxuridin là chất kháng pyrimidin tương tự 5-fluorouracil, chủ yếu tiêm động mạch trị ung thư đại tràng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các thuốc tương tự mercaptopurin"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "question": "BN lupus ban đỏ nặng có chỉ định cyclophosphamid, cần CHỐNG CHỈ ĐỊNH nếu bệnh nhân đang bị:",
+    "options": [
+      "Viêm bàng quang cấp",
+      "Tăng acid uric máu nhẹ",
+      "Loét dạ dày tá tràng",
+      "Tăng huyết áp độ 1"
+    ],
+    "correct": 0,
+    "explanation": "Ngoài chỉ định ung thư, cyclophosphamid còn được dùng trong bệnh tự miễn (lupus ban đỏ, viêm đa khớp dạng thấp) và ghép tạng nhờ tác dụng ức chế miễn dịch. Tuy nhiên thuốc chuyển hóa tạo acrolein gây kích ứng niêm mạc bàng quang rất mạnh, nên chống chỉ định tuyệt đối ở người đang viêm bàng quang hoặc viêm đường niệu cấp (cùng suy tủy, suy thận nặng, có thai).",
+    "distractorExplanations": [
+      "Ngoài chỉ định ung thư, cyclophosphamid còn được dùng trong bệnh tự miễn (lupus ban đỏ, viêm đa khớp dạng thấp) và ghép tạng nhờ tác dụng ức chế miễn dịch. Tuy nhiên thuốc chuyển hóa tạo acrolein gây kích ứng niêm mạc bàng quang rất mạnh, nên chống chỉ định tuyệt đối ở người đang viêm bàng quang hoặc viêm đường niệu cấp (cùng suy tủy, suy thận nặng, có thai).",
+      "Tăng acid uric máu nhẹ không phải chống chỉ định của cyclophosphamid; cần bù đủ dịch và theo dõi chức năng thận khi điều trị.",
+      "Loét dạ dày tá tràng cần lưu ý khi dùng corticosteroid kèm theo, nhưng không phải chống chỉ định đặc thù của cyclophosphamid như viêm đường niệu cấp.",
+      "Tăng huyết áp độ 1 không nằm trong danh mục chống chỉ định của cyclophosphamid (thuốc không gây cơn tăng huyết áp cấp ở liều thường quy)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Cyclophosphamid và ifosfamid"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "question": "Thuốc nhóm nitrogen mustard kích ứng mạnh chỉ tiêm tĩnh mạch, khởi phát tác dụng nhanh nhất nhóm:",
+    "options": [
+      "Mechlorethamin",
+      "Clorambucil",
+      "Melphalan",
+      "Ifosfamid"
+    ],
+    "correct": 0,
+    "explanation": "Mechlorethamin là dẫn xuất nitrogen mustard có hoạt tính hóa học rất mạnh và gây kích ứng mô dữ dội nên đường dùng toàn thân duy nhất là tiêm tĩnh mạch (tránh thoát mạch gây hoại tử), đồng thời có thời gian xuất hiện tác dụng nhanh nhất nhóm. Thuốc dùng điều trị u lympho, bạch cầu và còn bôi ngoài trị vẩy nến, một số bệnh nấm.",
+    "distractorExplanations": [
+      "Mechlorethamin là dẫn xuất nitrogen mustard có hoạt tính hóa học rất mạnh và gây kích ứng mô dữ dội nên đường dùng toàn thân duy nhất là tiêm tĩnh mạch (tránh thoát mạch gây hoại tử), đồng thời có thời gian xuất hiện tác dụng nhanh nhất nhóm. Thuốc dùng điều trị u lympho, bạch cầu và còn bôi ngoài trị vẩy nến, một số bệnh nấm.",
+      "Clorambucil dùng đường uống, hấp thu ổn định và khởi phát tác dụng chậm, êm dịu hơn nhiều để điều trị u lympho Hodgkin và không Hodgkin.",
+      "Melphalan hấp thu qua đường uống (hoặc tiêm), chủ yếu dùng trị đa u tủy xương và ung thư vú/buồng trứng, không phải thuốc tác dụng nhanh nhất và kích ứng nhất.",
+      "Ifosfamid là tiền thuốc cần chuyển hóa ở gan thành dạng có hoạt tính nên không có tác dụng trực tiếp nhanh nhất như mechlorethamin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các nitrogen mustard khác"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "question": "BN được chẩn đoán đa u tủy xương, phác đồ alkyl hóa đường uống kinh điển thường kết hợp với prednisolon là:",
+    "options": [
+      "Melphalan",
+      "Busulfan",
+      "Carmustin",
+      "Dacarbazin"
+    ],
+    "correct": 0,
+    "explanation": "Melphalan là dẫn xuất nitrogen mustard (L-phenylalanin mustard) được chỉ định kinh điển trong điều trị bệnh đa u tủy xương (cùng ung thư vú và buồng trứng). Trên lâm sàng, phác đồ kinh điển thường dùng melphalan đường uống (6 mg/m2/ngày) kết hợp với prednisolon 40 mg theo đợt 4 ngày để tăng hiệu quả tiêu diệt tương bào ác tính.",
+    "distractorExplanations": [
+      "Melphalan là dẫn xuất nitrogen mustard (L-phenylalanin mustard) được chỉ định kinh điển trong điều trị bệnh đa u tủy xương (cùng ung thư vú và buồng trứng). Trên lâm sàng, phác đồ kinh điển thường dùng melphalan đường uống (6 mg/m2/ngày) kết hợp với prednisolon 40 mg theo đợt 4 ngày để tăng hiệu quả tiêu diệt tương bào ác tính.",
+      "Busulfan thuộc nhóm alkylsulfonat, ức chế chọn lọc dòng bạch cầu hạt để trị hội chứng tăng sinh tủy (bạch cầu mạn dòng tủy), không phải phác đồ chuẩn đa u tủy với prednisolon.",
+      "Carmustin là dẫn xuất nitroure không bền trong nước, dùng đường tiêm tĩnh mạch và ưu tiên cho các khối u ở thần kinh trung ương.",
+      "Dacarbazin thuộc nhóm triazen, dùng đường tiêm tĩnh mạch để điều trị u hắc tố ác tính và u lympho, không dùng đường uống trị đa u tủy."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Melphalan"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "question": "Dẫn xuất alkyl hóa qua hàng rào máu não tốt để điều trị u não nhưng không bền trong nước:",
+    "options": [
+      "Carmustin",
+      "Lomustin",
+      "Streptozocin",
+      "Busulfan"
+    ],
+    "correct": 0,
+    "explanation": "Các dẫn xuất nitroure tan mạnh trong lipid nên dễ dàng vượt qua hàng rào máu – não để điều trị u não và các khối u thần kinh trung ương. Trong đó, carmustin (BCNU) có đặc điểm không bền trong nước và dịch cơ thể, chuyển hóa rất nhanh tạo chất có hoạt tính với t1/2 chỉ khoảng 15–90 phút (khác với lomustin uống bền hơn, t1/2 ~6 giờ).",
+    "distractorExplanations": [
+      "Các dẫn xuất nitroure tan mạnh trong lipid nên dễ dàng vượt qua hàng rào máu – não để điều trị u não và các khối u thần kinh trung ương. Trong đó, carmustin (BCNU) có đặc điểm không bền trong nước và dịch cơ thể, chuyển hóa rất nhanh tạo chất có hoạt tính với t1/2 chỉ khoảng 15–90 phút (khác với lomustin uống bền hơn, t1/2 ~6 giờ).",
+      "Lomustin cũng là nitroure qua hàng rào máu não trị u não nhưng hấp thu tốt qua đường tiêu hóa (uống) và có t1/2 dài hơn (~6 giờ).",
+      "Streptozocin là nitroure thiên nhiên có ái lực cao với tế bào beta tụy để điều trị ung thư đảo tụy, không chuyên biệt cho u não.",
+      "Busulfan là alkylsulfonat dùng đường uống trị bạch cầu mạn dòng tủy, không phải nitroure qua hàng rào máu não đặc hiệu trị u não."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất nitroure"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "question": "Thuốc triazen vừa ức chế tổng hợp ADN vừa alkyl hóa ADN, trị u hắc tố ác tính:",
+    "options": [
+      "Dacarbazin",
+      "Procarbazin",
+      "Mitoxantron",
+      "Clorambucil"
+    ],
+    "correct": 0,
+    "explanation": "Dacarbazin là đại diện của nhóm dẫn xuất triazen tác động trên nhiều pha của chu kỳ tế bào với cơ chế kép: vừa ức chế tổng hợp ADN tương tự nhóm kháng chuyển hóa, vừa tạo liên kết cộng hóa trị với ADN giống thuốc alkyl hóa. Thuốc được chỉ định chính trong điều trị u hắc tố ác tính và u lympho Hodgkin, không Hodgkin.",
+    "distractorExplanations": [
+      "Dacarbazin là đại diện của nhóm dẫn xuất triazen tác động trên nhiều pha của chu kỳ tế bào với cơ chế kép: vừa ức chế tổng hợp ADN tương tự nhóm kháng chuyển hóa, vừa tạo liên kết cộng hóa trị với ADN giống thuốc alkyl hóa. Thuốc được chỉ định chính trong điều trị u hắc tố ác tính và u lympho Hodgkin, không Hodgkin.",
+      "Procarbazin tự oxy hóa thành azoprocarbazin sinh gốc tự do làm đứt gãy ADN, chủ yếu trị bệnh Hodgkin tiến triển hoặc u não, không thuộc dẫn xuất triazen.",
+      "Mitoxantron là dẫn xuất anthraquinon tổng hợp có cơ chế giống anthracyclin (xen ADN, ức chế topoisomerase II), trị bạch cầu cấp dòng tủy và ung thư vú.",
+      "Clorambucil là dẫn xuất nitrogen mustard đơn thuần alkyl hóa ADN, chỉ định cho u lympho chứ không phải dẫn xuất triazen."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất triazen"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "question": "Sử dụng busulfan kéo dài có thể gây các tác dụng không mong muốn sau, TRỪ:",
+    "options": [
+      "Viêm bàng quang xuất huyết",
+      "Xơ hóa tủy xương thứ phát",
+      "Nhiễm sắc tố da và ban đỏ",
+      "Đục thể thủy tinh và suy thận"
+    ],
+    "correct": 0,
+    "explanation": "Busulfan ức chế chọn lọc tủy xương (gây giảm bạch cầu đa nhân trung tính, giảm tiểu cầu) và khi dùng kéo dài có thể dẫn đến xơ hóa tủy thứ phát, tăng nhiễm sắc tố da, ban đỏ, rối loạn nội tiết, đục thể thủy tinh và suy thận. Ngược lại, viêm bàng quang xuất huyết là độc tính đặc thù do chất chuyển hóa acrolein của cyclophosphamid và ifosfamid.",
+    "distractorExplanations": [
+      "Busulfan ức chế chọn lọc tủy xương (gây giảm bạch cầu đa nhân trung tính, giảm tiểu cầu) và khi dùng kéo dài có thể dẫn đến xơ hóa tủy thứ phát, tăng nhiễm sắc tố da, ban đỏ, rối loạn nội tiết, đục thể thủy tinh và suy thận. Ngược lại, viêm bàng quang xuất huyết là độc tính đặc thù do chất chuyển hóa acrolein của cyclophosphamid và ifosfamid.",
+      "Đúng ADR của busulfan: ức chế kéo dài tế bào gốc tạo máu làm giảm bạch cầu hạt, giảm tiểu cầu và có thể dẫn tới xơ hóa tủy thứ phát.",
+      "Đúng ADR của busulfan: dùng lâu ngày thường gây sạm da (nhiễm sắc tố da) và ban đỏ đặc trưng.",
+      "Đúng ADR của busulfan: dùng kéo dài có thể gây đục thể thủy tinh ở mắt, rối loạn nội tiết và suy thận."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Busulfan"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "question": "BN ung thư tinh hoàn đang điều trị lao bằng streptomycin (gây độc tai), KHÔNG phối hợp với:",
+    "options": [
+      "Cisplatin",
+      "Bleomycin",
+      "Etoposid",
+      "Vincristin"
+    ],
+    "correct": 0,
+    "explanation": "Cisplatin là thuốc nền tảng điều trị ung thư tinh hoàn nhưng gây độc tính nặng lên cơ quan thính giác (tổn thương tế bào lông ốc tai gây điếc thần kinh giác quan không hồi phục). Theo giáo trình, chống chỉ định phối hợp cisplatin với các thuốc gây độc thính giác khác như aminoglycosid (streptomycin) hay thuốc lợi tiểu quai vì sẽ cộng hưởng độc tính gây điếc vĩnh viễn.",
+    "distractorExplanations": [
+      "Cisplatin là thuốc nền tảng điều trị ung thư tinh hoàn nhưng gây độc tính nặng lên cơ quan thính giác (tổn thương tế bào lông ốc tai gây điếc thần kinh giác quan không hồi phục). Theo giáo trình, chống chỉ định phối hợp cisplatin với các thuốc gây độc thính giác khác như aminoglycosid (streptomycin) hay thuốc lợi tiểu quai vì sẽ cộng hưởng độc tính gây điếc vĩnh viễn.",
+      "Bleomycin gây độc tính nổi bật là xơ phổi tiến triển, không gây độc thính giác nên không cộng hưởng gây điếc với streptomycin.",
+      "Etoposid gây ức chế tủy xương và nguy cơ bạch cầu cấp thứ phát nhưng không phải thuốc gây độc ốc tai chống chỉ định cùng aminoglycosid.",
+      "Vincristin gây độc thần kinh ngoại biên (dị cảm, táo bón, liệt ruột) chứ không chống chỉ định tuyệt đối do cộng hưởng độc thính giác như cisplatin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Cisplatin và carboplatin"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "question": "Alcaloid dừa cạn có thể sử dụng qua đường uống thay vì chỉ tiêm tĩnh mạch:",
+    "options": [
+      "Vinorelbin",
+      "Vincristin",
+      "Vinblastin",
+      "Vindesin"
+    ],
+    "correct": 0,
+    "explanation": "Trong nhóm các alcaloid dừa cạn (vincristin, vinblastin, vinorelbin, vindesin), hầu hết đều gây kích ứng mô rất mạnh nên bắt buộc chỉ dùng đường tiêm tĩnh mạch (tuyệt đối tránh thoát mạch và cấm tiêm tủy sống). Riêng vinorelbin có dẫn xuất bán tổng hợp ổn định sinh khả dụng hơn nên có thể dùng được cả đường uống.",
+    "distractorExplanations": [
+      "Trong nhóm các alcaloid dừa cạn (vincristin, vinblastin, vinorelbin, vindesin), hầu hết đều gây kích ứng mô rất mạnh nên bắt buộc chỉ dùng đường tiêm tĩnh mạch (tuyệt đối tránh thoát mạch và cấm tiêm tủy sống). Riêng vinorelbin có dẫn xuất bán tổng hợp ổn định sinh khả dụng hơn nên có thể dùng được cả đường uống.",
+      "Vincristin hấp thu đường tiêu hóa kém và không ổn định, trên lâm sàng chỉ được phép dùng đường tiêm tĩnh mạch (cấm tiêm tủy sống).",
+      "Vinblastin cũng chỉ dùng đường tiêm tĩnh mạch do sinh khả dụng đường uống kém và kích ứng mô mạnh.",
+      "Vindesin là dẫn xuất alcaloid dừa cạn chỉ dùng đường tiêm tĩnh mạch như vincristin và vinblastin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các alcaloid dừa cạn"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "question": "BN động kinh đang kiểm soát bằng phenytoin, khi truyền vincristin có nguy cơ xảy ra biến cố nào?",
+    "options": [
+      "Khởi phát cơn động kinh",
+      "Suy hô hấp cấp do co thắt",
+      "Xuất huyết bàng quang nặng",
+      "Xơ phổi mô kẽ tiến triển"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình Bộ Y tế, không nên dùng đồng thời các alcaloid dừa cạn (như vincristin) với thuốc chống động kinh phenytoin vì tương tác dược động học làm giảm hấp thu hoặc tăng chuyển hóa, khiến nồng độ phenytoin huyết tương tụt xuống dưới ngưỡng điều trị và gây khởi phát cơn động kinh trở lại trên bệnh nhân.",
+    "distractorExplanations": [
+      "Theo giáo trình Bộ Y tế, không nên dùng đồng thời các alcaloid dừa cạn (như vincristin) với thuốc chống động kinh phenytoin vì tương tác dược động học làm giảm hấp thu hoặc tăng chuyển hóa, khiến nồng độ phenytoin huyết tương tụt xuống dưới ngưỡng điều trị và gây khởi phát cơn động kinh trở lại trên bệnh nhân.",
+      "Suy hô hấp nặng do co thắt phế quản cấp xảy ra khi phối hợp alcaloid dừa cạn với kháng sinh mitomycin, không phải với phenytoin.",
+      "Xuất huyết bàng quang nặng là biến chứng do chất chuyển hóa acrolein của cyclophosphamid và ifosfamid, không liên quan tương tác vincristin – phenytoin.",
+      "Xơ phổi mô kẽ tiến triển là độc tính tích lũy đặc hiệu của bleomycin, không phải hậu quả tương tác giữa vincristin và phenytoin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các alcaloid dừa cạn"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "question": "Các phát biểu sau đúng với nhóm dẫn xuất taxan (paclitaxel, docetaxel), TRỪ:",
+    "options": [
+      "Thải trừ chủ yếu qua nước tiểu",
+      "Gắn vào tiểu đơn vị beta tubulin",
+      "Ức chế tháo rời vi ống thành monomer",
+      "Gây huyết khối tĩnh mạch đầu chi"
+    ],
+    "correct": 0,
+    "explanation": "Các dẫn xuất taxan (paclitaxel, docetaxel) đều dùng đường tiêm truyền tĩnh mạch, phân bố tốt vào mô, chuyển hóa ở gan và thải trừ chủ yếu qua mật (phân), chứ không thải trừ chủ yếu qua nước tiểu. Thuốc gắn vào tiểu đơn vị beta của tubulin, ức chế tháo rời vi ống làm đông cứng thoi phân bào, và có thể gây huyết khối tĩnh mạch đầu chi.",
+    "distractorExplanations": [
+      "Các dẫn xuất taxan (paclitaxel, docetaxel) đều dùng đường tiêm truyền tĩnh mạch, phân bố tốt vào mô, chuyển hóa ở gan và thải trừ chủ yếu qua mật (phân), chứ không thải trừ chủ yếu qua nước tiểu. Thuốc gắn vào tiểu đơn vị beta của tubulin, ức chế tháo rời vi ống làm đông cứng thoi phân bào, và có thể gây huyết khối tĩnh mạch đầu chi.",
+      "Đúng với nhóm taxan: thuốc gắn đặc hiệu vào tiểu đơn vị beta của tubulin trên cấu trúc vi ống đã hình thành.",
+      "Đúng cơ chế của taxan: ngược với alcaloid dừa cạn, taxan ức chế quá trình tháo rời vi ống thành dạng monomer khiến thoi phân bào không hoạt động được.",
+      "Đúng ADR của taxan: ngoài viêm dây thần kinh ngoại vi, suy tủy và quá mẫn, thuốc gây rối loạn tuần hoàn và huyết khối tĩnh mạch đầu chi."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất taxan"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "question": "Để phòng ngừa biến chứng xơ phổi không hồi phục, tổng liều tích lũy tối đa của bleomycin không vượt quá:",
+    "options": [
+      "400 IU",
+      "150 IU",
+      "600 IU",
+      "900 IU"
+    ],
+    "correct": 0,
+    "explanation": "Bleomycin gây độc tính nghiêm trọng và tích lũy đặc thù trên mô phổi (viêm phổi kẽ, xơ phổi tiến triển dẫn tới suy hô hấp tử vong) do phổi thiếu enzym thủy phân bất hoạt thuốc. Để hạn chế biến chứng này, tổng liều tích lũy tối đa suốt đời của bleomycin theo giáo trình Bộ Y tế được giới hạn không quá 400 IU.",
+    "distractorExplanations": [
+      "Bleomycin gây độc tính nghiêm trọng và tích lũy đặc thù trên mô phổi (viêm phổi kẽ, xơ phổi tiến triển dẫn tới suy hô hấp tử vong) do phổi thiếu enzym thủy phân bất hoạt thuốc. Để hạn chế biến chứng này, tổng liều tích lũy tối đa suốt đời của bleomycin theo giáo trình Bộ Y tế được giới hạn không quá 400 IU.",
+      "150 IU là mức liều tích lũy quá thấp so với ngưỡng giới hạn tối đa 400 IU được quy định trong giáo trình (một đợt truyền có thể đã dùng 60–100 IU/m2).",
+      "600 IU đã vượt xa tổng liều giới hạn tối đa 400 IU, làm tăng vọt tỷ lệ xơ phổi nặng đe dọa tính mạng.",
+      "900 IU vượt hơn gấp đôi ngưỡng an toàn tích lũy tối đa 400 IU của bleomycin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Kháng sinh trị ung thư (Liều dùng bleomycin)"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "question": "Chống chỉ định của các kháng sinh trị ung thư (doxorubicin, bleomycin, dactinomycin) gồm các tình trạng sau, TRỪ:",
+    "options": [
+      "Nhiễm tụ cầu vàng ngoài da",
+      "Nhiễm virus Herpes tiến triển",
+      "Giảm bạch cầu và tiểu cầu nặng",
+      "Bệnh lý gan hoặc thận nặng"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình Bộ Y tế, nhóm kháng sinh trị ung thư chống chỉ định trong các trường hợp: nhiễm virus Herpes, giảm bạch cầu và giảm tiểu cầu nặng, bệnh gan và bệnh thận nặng, phụ nữ mang thai và mẫn cảm với thuốc. Nhiễm tụ cầu vàng ngoài da khu trú cần điều trị kháng sinh phù hợp chứ không phải chống chỉ định đặc hiệu được nêu của nhóm thuốc này.",
+    "distractorExplanations": [
+      "Theo giáo trình Bộ Y tế, nhóm kháng sinh trị ung thư chống chỉ định trong các trường hợp: nhiễm virus Herpes, giảm bạch cầu và giảm tiểu cầu nặng, bệnh gan và bệnh thận nặng, phụ nữ mang thai và mẫn cảm với thuốc. Nhiễm tụ cầu vàng ngoài da khu trú cần điều trị kháng sinh phù hợp chứ không phải chống chỉ định đặc hiệu được nêu của nhóm thuốc này.",
+      "Đúng chống chỉ định theo giáo trình: nhiễm virus Herpes dễ bùng phát lan tỏa nặng khi dùng kháng sinh trị ung thư có tính ức chế miễn dịch.",
+      "Đúng chống chỉ định: các anthracyclin và dactinomycin gây ức chế tủy xương mạnh nên chống chỉ định khi đã giảm bạch cầu, tiểu cầu nặng.",
+      "Đúng chống chỉ định: bệnh gan, thận nặng làm giảm chuyển hóa và thải trừ thuốc, gây tích lũy độc tính nghiêm trọng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Kháng sinh trị ung thư (Chống chỉ định)"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "question": "Thuốc hormon nào dùng trị ung thư tuyến tiền liệt nhờ ức chế tiết LH làm giảm androgen tinh hoàn?",
+    "options": [
+      "Diethylstilbestrol",
+      "Tamoxifen",
+      "Medroxyprogesteron",
+      "Fluoxymesteron"
+    ],
+    "correct": 0,
+    "explanation": "Các estrogen tổng hợp (ethinylestradiol, diethylstilbestrol) tạo cơ chế điều hòa ngược âm tính lên vùng dưới đồi – tuyến yên, ức chế sản xuất hormon LH nên làm giảm mạnh tổng hợp testosteron/androgen ở tế bào Leydig tinh hoàn. Nhờ đó thuốc ức chế sự phát triển phụ thuộc hormon của tuyến tiền liệt và được chỉ định trị ung thư tuyến tiền liệt.",
+    "distractorExplanations": [
+      "Các estrogen tổng hợp (ethinylestradiol, diethylstilbestrol) tạo cơ chế điều hòa ngược âm tính lên vùng dưới đồi – tuyến yên, ức chế sản xuất hormon LH nên làm giảm mạnh tổng hợp testosteron/androgen ở tế bào Leydig tinh hoàn. Nhờ đó thuốc ức chế sự phát triển phụ thuộc hormon của tuyến tiền liệt và được chỉ định trị ung thư tuyến tiền liệt.",
+      "Tamoxifen là thuốc kháng estrogen cạnh tranh trên receptor estrogen, được chỉ định trong điều trị ung thư vú phụ thuộc hormon chứ không trị ung thư tiền liệt tuyến.",
+      "Medroxyprogesteron là progesteron dùng làm lựa chọn hàng thứ hai trong điều trị ung thư vú và ung thư nội mạc tử cung phụ thuộc hormon.",
+      "Fluoxymesteron là dẫn xuất androgen có tác dụng kháng estrogen, dùng trị ung thư vú phụ thuộc hormon, không dùng trị ung thư tuyến tiền liệt (sẽ làm khối u phát triển thêm)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các estrogen"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "question": "Bệnh nhân ung thư vú dùng tamoxifen có thể gặp các tác dụng không mong muốn sau, TRỪ:",
+    "options": [
+      "Suy tủy giảm ba dòng nặng",
+      "Rối loạn thị giác và nhức đầu",
+      "Xuất huyết âm đạo bất thường",
+      "Rối loạn kinh nguyệt và phù"
+    ],
+    "correct": 0,
+    "explanation": "Tamoxifen là chất điều biến/kháng chọn lọc thụ thể estrogen, không phải thuốc gây độc tế bào nên không gây suy tủy giảm ba dòng tế bào máu nặng. Các tác dụng không mong muốn hay gặp của tamoxifen gồm nhức đầu, chóng mặt, rối loạn thị giác (bệnh võng mạc, đục thủy tinh thể), buồn nôn, rối loạn kinh nguyệt, xuất huyết âm đạo và giữ nước gây phù.",
+    "distractorExplanations": [
+      "Tamoxifen là chất điều biến/kháng chọn lọc thụ thể estrogen, không phải thuốc gây độc tế bào nên không gây suy tủy giảm ba dòng tế bào máu nặng. Các tác dụng không mong muốn hay gặp của tamoxifen gồm nhức đầu, chóng mặt, rối loạn thị giác (bệnh võng mạc, đục thủy tinh thể), buồn nôn, rối loạn kinh nguyệt, xuất huyết âm đạo và giữ nước gây phù.",
+      "Đúng ADR của tamoxifen: thuốc thường gây nhức đầu, chóng mặt và có thể gây rối loạn thị giác khi dùng kéo dài.",
+      "Đúng ADR của tamoxifen: do tác động chủ vận một phần lên nội mạc tử cung, thuốc có thể gây xuất huyết âm đạo bất thường.",
+      "Đúng ADR của tamoxifen: thuốc làm thay đổi trục nội tiết sinh dục nữ gây rối loạn kinh nguyệt, bốc hỏa và phù."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Tamoxifen"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "question": "Các đặc điểm sau đúng với interleukin II trong điều trị ung thư, TRỪ:",
+    "options": [
+      "Chống chỉ định bệnh bạch cầu tủy",
+      "Trị ung thư tuyến ở thận di căn",
+      "Có thể gây phù phổi và khó thở",
+      "Gây hạ huyết áp và loạn nhịp tim"
+    ],
+    "correct": 0,
+    "explanation": "Interleukin II (sản xuất bằng công nghệ tái tổ hợp gen) kích thích đáp ứng miễn dịch chống khối u và được chỉ định chính trong điều trị bệnh bạch cầu cấp dòng tủy cũng như ung thư tuyến ở thận có di căn (không phải chống chỉ định). Các ADR nghiêm trọng hay gặp gồm hạ huyết áp, loạn nhịp, đau thắt ngực trên tim mạch và khó thở, ho, phù phổi trên hô hấp.",
+    "distractorExplanations": [
+      "Interleukin II (sản xuất bằng công nghệ tái tổ hợp gen) kích thích đáp ứng miễn dịch chống khối u và được chỉ định chính trong điều trị bệnh bạch cầu cấp dòng tủy cũng như ung thư tuyến ở thận có di căn (không phải chống chỉ định). Các ADR nghiêm trọng hay gặp gồm hạ huyết áp, loạn nhịp, đau thắt ngực trên tim mạch và khó thở, ho, phù phổi trên hô hấp.",
+      "Đúng chỉ định của interleukin II: thuốc giúp kích thích miễn dịch làm giảm tăng trưởng và lan truyền khối u ở bệnh nhân ung thư tuyến thận di căn.",
+      "Đúng ADR hô hấp của interleukin II: hội chứng rò rỉ mao mạch làm tăng tính thấm thành mạch dẫn tới phù phổi, ho và khó thở.",
+      "Đúng ADR tim mạch của interleukin II: giãn mạch và tăng tính thấm gây hạ huyết áp, nhịp tim nhanh, loạn nhịp và đau thắt ngực."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Interleukin II"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "question": "BN bạch cầu mạn dòng tủy kèm lách to do tăng sinh tiểu cầu, thuốc uống đặc hiệu pha S ức chế ribonucleic reductase:",
+    "options": [
+      "Hydroxyure",
+      "Procarbazin",
+      "Mitoxantron",
+      "Mitotan"
+    ],
+    "correct": 0,
+    "explanation": "Hydroxyure (hydroxycarbamid) tác động đặc hiệu lên pha S của chu kỳ tế bào nhờ ức chế enzym ribonucleic reductase, ngăn chuyển ribonucleotid thành deoxyribonucleotid để tổng hợp ADN. Thuốc dùng đường uống để điều trị các hội chứng tăng sinh tủy xương như bạch cầu mạn dòng tủy, lách to do tăng sinh tiểu cầu và tăng hồng cầu nguyên phát.",
+    "distractorExplanations": [
+      "Hydroxyure (hydroxycarbamid) tác động đặc hiệu lên pha S của chu kỳ tế bào nhờ ức chế enzym ribonucleic reductase, ngăn chuyển ribonucleotid thành deoxyribonucleotid để tổng hợp ADN. Thuốc dùng đường uống để điều trị các hội chứng tăng sinh tủy xương như bạch cầu mạn dòng tủy, lách to do tăng sinh tiểu cầu và tăng hồng cầu nguyên phát.",
+      "Procarbazin tự oxy hóa thành azoprocarbazin sinh gốc tự do làm gãy ADN, dùng trong bệnh Hodgkin tiến triển hoặc u não, không ức chế ribonucleic reductase.",
+      "Mitoxantron là dẫn xuất anthraquinon tổng hợp tiêm tĩnh mạch có cơ chế tương tự anthracyclin, trị bạch cầu cấp dòng tủy và ung thư vú.",
+      "Mitotan ức chế vỏ thượng thận làm giảm hormon adrenocorticosteroid, chỉ định chuyên biệt cho ung thư tuyến thượng thận."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Hydroxyure"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "question": "BN u lympho không Hodgkin CD20+ chuẩn bị dùng rituximab, bắt buộc tầm soát nhiễm trùng tiềm ẩn nào trước điều trị?",
+    "options": [
+      "Viêm gan virus B (HBV)",
+      "Virus hợp bào hô hấp RSV",
+      "Vi khuẩn Helicobacter pylori",
+      "Nấm men Malassezia furfur"
+    ],
+    "correct": 0,
+    "explanation": "Rituximab là kháng thể đơn dòng gắn đặc hiệu kháng nguyên CD20 gây tiêu diệt tế bào lympho B trong vài tháng, làm suy giảm mạnh miễn dịch dịch thể. Biến chứng nhiễm trùng nguy hiểm nhất cần cảnh giác là bùng phát viêm gan virus B (HBV) tái hoạt gây suy gan tối cấp (nên bắt buộc sàng lọc HBsAg/anti-HBc trước truyền) và tái hoạt virus JC gây bệnh não chất trắng đa ổ tiến triển (PML).",
+    "distractorExplanations": [
+      "Rituximab là kháng thể đơn dòng gắn đặc hiệu kháng nguyên CD20 gây tiêu diệt tế bào lympho B trong vài tháng, làm suy giảm mạnh miễn dịch dịch thể. Biến chứng nhiễm trùng nguy hiểm nhất cần cảnh giác là bùng phát viêm gan virus B (HBV) tái hoạt gây suy gan tối cấp (nên bắt buộc sàng lọc HBsAg/anti-HBc trước truyền) và tái hoạt virus JC gây bệnh não chất trắng đa ổ tiến triển (PML).",
+      "Virus hợp bào hô hấp RSV không có cảnh báo tầm soát tiềm ẩn bắt buộc trước truyền rituximab như tái hoạt HBV và virus JC.",
+      "Helicobacter pylori liên quan tới loét dạ dày hoặc u lympho MALT dạ dày, không phải tác nhân virus tái hoạt toàn thân đặc thù do tiêu hủy lympho B của rituximab.",
+      "Malassezia furfur là nấm men gây lang ben ngoài da, không thuộc diện sàng lọc nhiễm trùng tiềm ẩn đe dọa tính mạng trước điều trị rituximab."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Liệu pháp nhắm trúng đích (Rituximab)"
+  }
+]

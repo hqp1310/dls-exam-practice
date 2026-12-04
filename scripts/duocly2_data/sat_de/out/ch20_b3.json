@@ -1,0 +1,462 @@
+[
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "question": "Hoạt chất trừ sâu nào sau đây thuộc nhóm dẫn chất phospho hữu cơ?",
+    "options": [
+      "Diazinon",
+      "Physostigmin",
+      "Neostigmin",
+      "Carbachol"
+    ],
+    "correct": 0,
+    "explanation": "Diazinon (cùng với dichlorvos, leptophos, malathion, trichlorfon) là các thuốc trừ sâu thuộc nhóm dẫn chất phospho hữu cơ. Trong cơ thể chúng thực hiện quá trình phosphoryl hóa ở vị trí este làm ức chế bền vững enzym cholinesterase, gây tích tụ acetylcholin dẫn tới hội chứng muscarin, hội chứng nicotin và ức chế thần kinh trung ương.",
+    "distractorExplanations": [
+      "Diazinon (cùng với dichlorvos, leptophos, malathion, trichlorfon) là các thuốc trừ sâu thuộc nhóm dẫn chất phospho hữu cơ. Trong cơ thể chúng thực hiện quá trình phosphoryl hóa ở vị trí este làm ức chế bền vững enzym cholinesterase, gây tích tụ acetylcholin dẫn tới hội chứng muscarin, hội chứng nicotin và ức chế thần kinh trung ương.",
+      "Physostigmin là alcaloid nhóm carbamat có amin bậc ba dùng làm thuốc ức chế cholinesterase thuận nghịch (và giải độc kháng cholinergic), không phải phospho hữu cơ.",
+      "Neostigmin là dẫn chất carbamat có nhóm amonium bậc bốn dùng trong nhược cơ và giải giãn cơ, không thuộc nhóm phospho hữu cơ.",
+      "Carbachol là este của acid carbamic với cholin có tác dụng chủ vận trực tiếp lên thụ thể cholinergic, không phải dẫn chất phospho hữu cơ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.1.1 Phospho hữu cơ)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "question": "Chất tạo chelat giải độc sắt được phân lập từ chủng xạ khuẩn Streptomyces pilosus:",
+    "options": [
+      "Dimercaprol",
+      "Deferoxamin",
+      "Penicillamin",
+      "Succimer"
+    ],
+    "correct": 1,
+    "explanation": "Deferoxamin là chất tạo phức chelat đặc hiệu với sắt tự do và sắt liên kết lỏng lẻo (ferritin, hemosiderin), được phân lập từ xạ khuẩn Streptomyces pilosus. Khi tạo phức ferioxamin tan trong nước và ít độc, thuốc đào thải chủ yếu qua thận làm nước tiểu có màu đỏ thẫm; vì hấp thu uống kém nên phải dùng đường tiêm bắp hoặc truyền tĩnh mạch.",
+    "distractorExplanations": [
+      "Dimercaprol (BAL) là hợp chất tổng hợp dithiol được người Anh phát triển trong Thế chiến II để chống hơi độc chứa asen/thủy ngân, không phân lập từ Streptomyces pilosus.",
+      "Deferoxamin là chất tạo phức chelat đặc hiệu với sắt tự do và sắt liên kết lỏng lẻo (ferritin, hemosiderin), được phân lập từ xạ khuẩn Streptomyces pilosus. Khi tạo phức ferioxamin tan trong nước và ít độc, thuốc đào thải chủ yếu qua thận làm nước tiểu có màu đỏ thẫm; vì hấp thu uống kém nên phải dùng đường tiêm bắp hoặc truyền tĩnh mạch.",
+      "Penicillamin là sản phẩm thoái biến của penicillin (từ nấm Penicillium) dùng để tạo chelat giải độc đồng trong bệnh Wilson, không dùng giải độc sắt.",
+      "Succimer (DMSA) là dẫn xuất tổng hợp tan trong nước của dimercaprol, dùng đường uống để giải độc chì ở trẻ em chứ không phân lập từ Streptomyces pilosus."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.4 Deferoxamin)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "question": "Dung dịch thuốc cổ điển (dung dịch Fowler) trước thời kỳ penicillin từng được dùng trị giang mai có chứa thành phần độc chất:",
+    "options": [
+      "Muối chì",
+      "Thủy ngân",
+      "Arsen",
+      "Muối vàng"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình, từ thời La Mã và Hy Lạp cổ đại đến tận trước khi phát hiện ra penicillin, arsen vừa được dùng làm chất độc vừa được sử dụng trong y học để điều trị giang mai và làm thuốc bổ dưới dạng dung dịch Fowler. Ngày nay các dẫn chất arsen không còn dùng trong điều trị mà chỉ còn gặp trong thuốc trừ sâu, diệt cỏ, bảo vệ gỗ và công nghệ hợp kim, bán dẫn.",
+    "distractorExplanations": [
+      "Chì là nguyên tố kim loại nặng gây bệnh nghề nghiệp đầu tiên được phát hiện, không phải thành phần của dung dịch Fowler trị giang mai.",
+      "Thủy ngân cũng từng xuất hiện trong lịch sử y học nhưng dung dịch Fowler kinh điển nêu trong giáo trình chứa thành phần arsen.",
+      "Theo giáo trình, từ thời La Mã và Hy Lạp cổ đại đến tận trước khi phát hiện ra penicillin, arsen vừa được dùng làm chất độc vừa được sử dụng trong y học để điều trị giang mai và làm thuốc bổ dưới dạng dung dịch Fowler. Ngày nay các dẫn chất arsen không còn dùng trong điều trị mà chỉ còn gặp trong thuốc trừ sâu, diệt cỏ, bảo vệ gỗ và công nghệ hợp kim, bán dẫn.",
+      "Muối vàng là hợp chất kim loại đôi khi dùng trong viêm khớp dạng thấp và có thể giải độc bằng dimercaprol, không phải thành phần của dung dịch Fowler."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.2 Arsen)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "question": "Chất chuyển hóa độc trực tiếp gây mù mắt và toan chuyển hóa nặng trong ngộ độc cấp methanol:",
+    "options": [
+      "Acid oxalic",
+      "Acid acetic",
+      "Acid lactic",
+      "Acid formic"
+    ],
+    "correct": 3,
+    "explanation": "Bản thân methanol chỉ gây say nhẹ, nhưng khi qua gan bị enzym alcohol dehydrogenase (ADH) và aldehyd dehydrogenase oxy hóa thành formaldehyd rồi thành acid formic. Acid formic gây toan chuyển hóa nặng có khoảng trống anion tăng và ức chế hô hấp ty thể tại dây thần kinh thị giác dẫn tới mù lòa vĩnh viễn. Do đó dùng fomepizol hoặc ethanol để ức chế cạnh tranh ADH là chìa khóa ngăn tạo acid formic.",
+    "distractorExplanations": [
+      "Acid oxalic là chất chuyển hóa độc của ethylen glycol (chất chống đông) gây kết tinh oxalat calci dẫn đến hoại tử ống thận cấp, không phải sản phẩm chính của methanol.",
+      "Acid acetic là sản phẩm chuyển hóa bình thường của ethanol (rượu uống), ít độc hơn nhiều và không gây mù mắt như acid formic.",
+      "Acid lactic là sản phẩm chuyển hóa kỵ khí khi thiếu oxy mô hoặc ngộ độc metformin/cyanid, không phải chất chuyển hóa trực tiếp của methanol.",
+      "Bản thân methanol chỉ gây say nhẹ, nhưng khi qua gan bị enzym alcohol dehydrogenase (ADH) và aldehyd dehydrogenase oxy hóa thành formaldehyd rồi thành acid formic. Acid formic gây toan chuyển hóa nặng có khoảng trống anion tăng và ức chế hô hấp ty thể tại dây thần kinh thị giác dẫn tới mù lòa vĩnh viễn. Do đó dùng fomepizol hoặc ethanol để ức chế cạnh tranh ADH là chìa khóa ngăn tạo acid formic."
+    ],
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Methanol & Ethylene Glycol)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "question": "Thuốc giải độc kim loại nặng hoạt hóa lại các enzym chứa nhóm sulfhydryl (-SH) theo đường tiêm bắp:",
+    "options": [
+      "Dimercaprol",
+      "Deferoxamin",
+      "EDTA calci dinatri",
+      "Hydroxocobalamin"
+    ],
+    "correct": 0,
+    "explanation": "Dimercaprol (BAL) là chất lỏng sánh mùi trứng thối hấp thu qua đường tiêm bắp sâu. Trong máu và dịch mô, hai nhóm -SH tự do của dimercaprol cạnh tranh gắn vào kim loại nặng (asen, thủy ngân, muối vàng, phối hợp với EDTA giải độc chì), qua đó giải phóng và hoạt hóa trở lại các enzym sinh học chứa nhóm sulfhydryl đang bị bất hoạt.",
+    "distractorExplanations": [
+      "Dimercaprol (BAL) là chất lỏng sánh mùi trứng thối hấp thu qua đường tiêm bắp sâu. Trong máu và dịch mô, hai nhóm -SH tự do của dimercaprol cạnh tranh gắn vào kim loại nặng (asen, thủy ngân, muối vàng, phối hợp với EDTA giải độc chì), qua đó giải phóng và hoạt hóa trở lại các enzym sinh học chứa nhóm sulfhydryl đang bị bất hoạt.",
+      "Deferoxamin chỉ tạo phức chelat chọn lọc với Fe3+ tự do và ferritin/hemosiderin chứ không dùng cơ chế dithiol hoạt hóa enzym -SH của nhiều kim loại nặng.",
+      "EDTA calci dinatri gắn ion kim loại ở dịch ngoại bào thông qua các nhóm carboxyl và amin (không phải phân tử dithiol phục hồi enzym -SH) và chủ yếu truyền tĩnh mạch chậm.",
+      "Hydroxocobalamin gắn trực tiếp ion CN- bằng nguyên tử cobalt tạo vitamin B12 để giải độc cyanid, không dùng gắp kim loại nặng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.5 Dimercaprol)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "question": "Thuốc giải độc được sử dụng trong lâm sàng để chẩn đoán loại trừ hôn mê không phải do ngộ độc opiat:",
+    "options": [
+      "Flumazenil",
+      "Naloxon",
+      "Physostigmin",
+      "Atropin"
+    ],
+    "correct": 1,
+    "explanation": "Naloxon đối kháng cạnh tranh thuần túy trên thụ thể opiat mà không có hoạt tính chủ vận, nên an toàn khi dùng thử ở bệnh nhân hôn mê chưa rõ nguyên nhân. Nếu tiêm chậm tĩnh mạch 0,4–2 mg naloxon mà bệnh nhân không cải thiện tri giác và hô hấp thì có thể loại trừ nguyên nhân hôn mê đơn thuần do opiat, ngược lại nếu tỉnh lại giúp xác định nhanh chẩn đoán.",
+    "distractorExplanations": [
+      "Flumazenil bị cảnh báo tuyệt đối không dùng làm test chẩn đoán ở bệnh nhân hôn mê chưa rõ nguyên nhân vì dễ khởi phát cơn co giật kháng trị tử vong nếu có ngộ độc TCA hoặc lệ thuộc benzodiazepin.",
+      "Naloxon đối kháng cạnh tranh thuần túy trên thụ thể opiat mà không có hoạt tính chủ vận, nên an toàn khi dùng thử ở bệnh nhân hôn mê chưa rõ nguyên nhân. Nếu tiêm chậm tĩnh mạch 0,4–2 mg naloxon mà bệnh nhân không cải thiện tri giác và hô hấp thì có thể loại trừ nguyên nhân hôn mê đơn thuần do opiat, ngược lại nếu tỉnh lại giúp xác định nhanh chẩn đoán.",
+      "Physostigmin có cửa sổ an toàn rất hẹp và dễ gây co giật, nhịp chậm nên chỉ dùng khi đã xác định rõ hội chứng kháng cholinergic chứ không dùng sàng lọc hôn mê.",
+      "Atropin chỉ dùng giải độc cường muscarinic (phospho hữu cơ, carbamat), không có giá trị chẩn đoán loại trừ hôn mê do opiat."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.1 Naloxon)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "question": "Kim loại nặng mà EDTA calci dinatri tạo phức chelat kém hiệu quả hơn nên ít được ưu tiên giải độc đơn độc:",
+    "options": [
+      "Chì vô cơ",
+      "Sắt tự do",
+      "Thủy ngân",
+      "Đồng (Cu)"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình, EDTA calci dinatri tạo phức chelat bền vững với chì và nhiều kim loại nặng như sắt, coban, đồng ở khoang ngoài tế bào, nhưng lại tạo chelat kém đối với thủy ngân (vì thủy ngân gắn ái lực cực mạnh vào nhóm -SH nội bào mà EDTA phân cực kém thấm vào tế bào). Do đó trong ngộ độc thủy ngân, người ta ưu tiên dimercaprol hơn EDTA calci dinatri.",
+    "distractorExplanations": [
+      "Chì vô cơ là chỉ định hàng đầu của EDTA calci dinatri do thuốc tạo phức chelat rất tốt với ion chì.",
+      "Giáo trình xếp sắt cùng với chì, coban, đồng vào nhóm kim loại được EDTA calci dinatri tạo chelat tốt (dù lâm sàng dùng deferoxamin đặc hiệu hơn cho sắt).",
+      "Theo giáo trình, EDTA calci dinatri tạo phức chelat bền vững với chì và nhiều kim loại nặng như sắt, coban, đồng ở khoang ngoài tế bào, nhưng lại tạo chelat kém đối với thủy ngân (vì thủy ngân gắn ái lực cực mạnh vào nhóm -SH nội bào mà EDTA phân cực kém thấm vào tế bào). Do đó trong ngộ độc thủy ngân, người ta ưu tiên dimercaprol hơn EDTA calci dinatri.",
+      "Đồng (Cu) nằm trong nhóm kim loại nặng có thể tạo chelat tốt với EDTA calci dinatri theo phân loại của giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.3 EDTA calci dinatri)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "question": "Kim loại duy nhất tồn tại ở thể lỏng trong điều kiện thường, ngộ độc mạn gây rối loạn tiểu não, run chi và lắng đọng thủy tinh thể:",
+    "options": [
+      "Chì",
+      "Arsen",
+      "Đồng",
+      "Thủy ngân"
+    ],
+    "correct": 3,
+    "explanation": "Thủy ngân là kim loại duy nhất ở thể lỏng trong điều kiện bình thường, có hơi độc dễ xâm nhập qua đường hô hấp. Ngộ độc mạn tính thủy ngân gây tổn thương đặc trưng tại miệng (viêm lợi, rụng răng), thận (suy thận) và hệ thần kinh – giác quan gồm run ngón tay/cánh tay/cẳng chân, rối loạn tiểu não, rối loạn tâm thần và lắng đọng thủy ngân ở thủy tinh thể.",
+    "distractorExplanations": [
+      "Chì ở thể rắn và ngộ độc mạn đặc trưng bởi đau bụng tái diễn, nhược cơ duỗi không mất cảm giác chứ không gây lắng đọng thủy tinh thể hay rối loạn tiểu não kiểu thủy ngân.",
+      "Arsen là á kim thể rắn, ngộ độc mạn gây thủng vách ngăn mũi, tăng sừng hóa lòng bàn tay chân và bệnh thần kinh cảm giác.",
+      "Đồng là kim loại rắn tích lũy ở gan, não và giác mạc (vòng Kayser-Fleischer trong bệnh Wilson), không tồn tại thể lỏng ở điều kiện thường.",
+      "Thủy ngân là kim loại duy nhất ở thể lỏng trong điều kiện bình thường, có hơi độc dễ xâm nhập qua đường hô hấp. Ngộ độc mạn tính thủy ngân gây tổn thương đặc trưng tại miệng (viêm lợi, rụng răng), thận (suy thận) và hệ thần kinh – giác quan gồm run ngón tay/cánh tay/cẳng chân, rối loạn tiểu não, rối loạn tâm thần và lắng đọng thủy ngân ở thủy tinh thể."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.3 Thủy ngân)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "question": "Chất độc có bản chất base yếu (cùng nhóm với amphetamin) tăng thải trừ qua thận khi acid hóa nước tiểu bằng NH4Cl:",
+    "options": [
+      "Strychnin",
+      "Phenobarbital",
+      "Salicylat",
+      "Methotrexat"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc bẫy ion, để đẩy nhanh thải trừ chất độc qua ống thận phải làm tăng dạng ion hóa không tái hấp thu được. Strychnin và amphetamin là các base yếu nên khi acid hóa nước tiểu bằng NH4Cl (75 mg/kg/ngày) xuống pH 4,5–5,5, chúng bị proton hóa mạnh thành dạng ion dương và đào thải nhanh theo nước tiểu.",
+    "distractorExplanations": [
+      "Theo nguyên tắc bẫy ion, để đẩy nhanh thải trừ chất độc qua ống thận phải làm tăng dạng ion hóa không tái hấp thu được. Strychnin và amphetamin là các base yếu nên khi acid hóa nước tiểu bằng NH4Cl (75 mg/kg/ngày) xuống pH 4,5–5,5, chúng bị proton hóa mạnh thành dạng ion dương và đào thải nhanh theo nước tiểu.",
+      "Phenobarbital có bản chất acid yếu nên phải kiềm hóa nước tiểu bằng NaHCO3 1,4% (không acid hóa) để tăng thải trừ.",
+      "Các salicylat (aspirin) là acid yếu, việc acid hóa nước tiểu sẽ làm tăng dạng không ion hóa và tăng tái hấp thu độc chất vào máu.",
+      "Methotrexat là acid yếu cần kiềm hóa nước tiểu để tăng hòa tan và thải trừ qua thận, tránh kết tủa tại ống thận."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.2 Thay đổi pH nước tiểu)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "question": "Trong xử trí triệu chứng co giật khi ngộ độc cấp theo giáo trình, các biện pháp sau được áp dụng, TRỪ:",
+    "options": [
+      "Dùng thuốc mềm cơ phòng thương tổn",
+      "Tiêm tĩnh mạch ngay flumazenil",
+      "Tiêm chậm tĩnh mạch diazepam",
+      "Truyền glucose nếu do hạ đường huyết"
+    ],
+    "correct": 1,
+    "explanation": "Co giật khi ngộ độc cấp có thể do tác nhân kích thích TKTW trực tiếp hoặc gián tiếp do hạ đường huyết, thiếu oxy máu. Giáo trình hướng dẫn phòng ngừa chấn thương bằng thuốc mềm cơ, truyền dung dịch glucose nếu nguyên nhân hạ đường huyết và tiêm chậm tĩnh mạch diazepam hoặc barbiturat để cắt cơn. Tuyệt đối không dùng flumazenil vì đối kháng GABA-A sẽ làm cơn co giật bùng phát dữ dội hơn.",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: xử trí đầu tiên khi bệnh nhân co giật là dùng thuốc mềm cơ để phòng tránh các thương tổn cơ học (gãy xương, cắn lưỡi).",
+      "Co giật khi ngộ độc cấp có thể do tác nhân kích thích TKTW trực tiếp hoặc gián tiếp do hạ đường huyết, thiếu oxy máu. Giáo trình hướng dẫn phòng ngừa chấn thương bằng thuốc mềm cơ, truyền dung dịch glucose nếu nguyên nhân hạ đường huyết và tiêm chậm tĩnh mạch diazepam hoặc barbiturat để cắt cơn. Tuyệt đối không dùng flumazenil vì đối kháng GABA-A sẽ làm cơn co giật bùng phát dữ dội hơn.",
+      "Đúng theo giáo trình: tiêm chậm tĩnh mạch diazepam hoặc dung dịch barbiturat giúp tăng cường ức chế GABA-A để cắt cơn co giật.",
+      "Đúng theo giáo trình: nếu xác định co giật gián tiếp do hạ đường huyết thì phải tiêm truyền ngay dung dịch glucose."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.1.2 Co giật)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "question": "Các chất sau khi tiếp xúc da hoặc niêm mạc vừa gây tổn thương tại chỗ vừa dễ hấp thu gây độc toàn thân, TRỪ:",
+    "options": [
+      "Dẫn chất phospho hữu cơ",
+      "Thuốc trừ sâu carbamat",
+      "Acid sulfuric đậm đặc",
+      "Dẫn chất halogen carbon"
+    ],
+    "correct": 2,
+    "explanation": "Theo mục nhiễm độc tại chỗ của giáo trình, các dẫn chất phospho hữu cơ, các carbamat và các dẫn chất halogen của carbon không chỉ gây kích ứng tại chỗ mà còn thấm tốt qua da, niêm mạc vào tuần hoàn gây độc toàn thân nặng nên bắt buộc điều trị đồng thời tại chỗ và toàn thân. Ngược lại, acid sulfuric đậm đặc chủ yếu gây bỏng hoại tử ăn mòn tại chỗ chứ không hấp thu qua da gây độc hệ thống theo cơ chế trên.",
+    "distractorExplanations": [
+      "Dẫn chất phospho hữu cơ thân dầu thấm nhanh qua da nguyên vẹn vào máu gây hội chứng cường cholinergic toàn thân, cần xử trí cả tại chỗ và toàn thân.",
+      "Thuốc trừ sâu carbamat (nhất là dạng amin bậc ba thân dầu) khi dính da niêm mạc có thể hấp thu gây ngộ độc toàn thân.",
+      "Theo mục nhiễm độc tại chỗ của giáo trình, các dẫn chất phospho hữu cơ, các carbamat và các dẫn chất halogen của carbon không chỉ gây kích ứng tại chỗ mà còn thấm tốt qua da, niêm mạc vào tuần hoàn gây độc toàn thân nặng nên bắt buộc điều trị đồng thời tại chỗ và toàn thân. Ngược lại, acid sulfuric đậm đặc chủ yếu gây bỏng hoại tử ăn mòn tại chỗ chứ không hấp thu qua da gây độc hệ thống theo cơ chế trên.",
+      "Dẫn chất halogen của carbon được giáo trình liệt kê cùng nhóm với phospho hữu cơ và carbamat do dễ hấp thu qua da gây độc nội tạng toàn thân."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.1.5 Nhiễm độc tại chỗ)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "question": "Phát biểu nào sau đây SAI khi nói về thuốc giải độc naloxon?",
+    "options": [
+      "Đối kháng được cả opiat tổng hợp",
+      "Tác dụng ngắn hơn methadon nhiều",
+      "Có thể tiêm nhắc lại khi tái hôn mê",
+      "Có hoạt tính chủ vận nhẹ trên thụ thể"
+    ],
+    "correct": 3,
+    "explanation": "Naloxon là thuốc đối kháng opiat thuần túy, hoàn toàn KHÔNG có hoạt tính chủ vận trên thụ thể opiat (đây chính là ưu điểm lớn hơn nalorphin và levalorphan). Thuốc đảo ngược được cả opiat tự nhiên lẫn opiat tổng hợp (heroin, meperidin, propoxyphen), nhưng thời gian tác dụng ngắn hơn methadon hay diphenoxylat nên cần theo dõi sát và tiêm nhắc lại khi tái suy hô hấp.",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: naloxon đối kháng cạnh tranh hiệu quả với cả opiat tự nhiên (morphin) và opiat tổng hợp (heroin, meperidin, propoxyphen).",
+      "Đúng theo giáo trình: thời gian tác dụng đối kháng của naloxon ngắn hơn các chất gây độc tác dụng dài như methadon hoặc diphenoxylat.",
+      "Đúng theo giáo trình: do thời gian bán thải ngắn, bệnh nhân dễ tái ngộ độc nên cần theo dõi sát để tiêm nhắc lại naloxon hoặc tăng liều phù hợp.",
+      "Naloxon là thuốc đối kháng opiat thuần túy, hoàn toàn KHÔNG có hoạt tính chủ vận trên thụ thể opiat (đây chính là ưu điểm lớn hơn nalorphin và levalorphan). Thuốc đảo ngược được cả opiat tự nhiên lẫn opiat tổng hợp (heroin, meperidin, propoxyphen), nhưng thời gian tác dụng ngắn hơn methadon hay diphenoxylat nên cần theo dõi sát và tiêm nhắc lại khi tái suy hô hấp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.1 Naloxon)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "question": "Biện pháp gây lợi tiểu bằng mannitol hoặc furosemid thường được chỉ định đẩy nhanh thải trừ các chất độc sau, TRỪ:",
+    "options": [
+      "Khí arsin",
+      "Phenobarbital",
+      "Các salicylat",
+      "Isoniazid"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình, gây lợi tiểu bằng mannitol hoặc furosemid làm tăng lưu lượng nước tiểu và giảm tái hấp thu ở ống thận, thường chỉ định trong ngộ độc alcol, phenobarbital, bromua, amphetamin, isoniazid, các salicylat và strychnin. Ngộ độc khí arsin gây tan máu ồ ạt làm tắc và tổn thương ống thận dẫn tới suy thận cấp, nên biện pháp thải trừ bắt buộc là thẩm phân máu chứ không phải gây lợi tiểu.",
+    "distractorExplanations": [
+      "Theo giáo trình, gây lợi tiểu bằng mannitol hoặc furosemid làm tăng lưu lượng nước tiểu và giảm tái hấp thu ở ống thận, thường chỉ định trong ngộ độc alcol, phenobarbital, bromua, amphetamin, isoniazid, các salicylat và strychnin. Ngộ độc khí arsin gây tan máu ồ ạt làm tắc và tổn thương ống thận dẫn tới suy thận cấp, nên biện pháp thải trừ bắt buộc là thẩm phân máu chứ không phải gây lợi tiểu.",
+      "Phenobarbital nằm trong nhóm thuốc có thể đẩy nhanh thải trừ qua thận bằng biện pháp gây lợi tiểu (kết hợp kiềm hóa nước tiểu).",
+      "Các salicylat được chỉ định gây lợi tiểu kết hợp kiềm hóa nước tiểu để giảm tái hấp thu ở ống thận.",
+      "Isoniazid thải trừ chủ yếu qua thận nên gây lợi tiểu nằm trong danh mục chỉ định của giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.2 Gây lợi tiểu & 1.2.2 Arsen)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "question": "Công nhân hít phải hơi độc nhập viện vì đau bụng dữ dội, nước tiểu vàng sẫm do tan máu và suy thận cấp. Ngoài hồi sức, biện pháp cần tiến hành:",
+    "options": [
+      "Truyền kiềm hóa nước tiểu",
+      "Thẩm phân máu cấp cứu",
+      "Uống than hoạt đa liều",
+      "Tiêm truyền mannitol lợi tiểu"
+    ],
+    "correct": 1,
+    "explanation": "Bệnh cảnh tan máu ồ ạt, tiểu hemoglobin (nước tiểu vàng sẫm), đau bụng dữ dội và suy thận cấp sau hít hơi độc rất điển hình cho ngộ độc cấp khí arsin (AsH3). Khi hồng cầu vỡ hàng loạt làm tổn thương ống thận và dày màng đáy cầu thận, thận mất khả năng tự thải độc; do đó giáo trình chỉ định bên cạnh hồi sức chức năng sống bắt buộc phải tiến hành thẩm phân máu.",
+    "distractorExplanations": [
+      "Truyền NaHCO3 để kiềm hóa nước tiểu không áp dụng hiệu quả khi bệnh nhân đã suy thận cấp vô niệu/thiểu niệu và không loại bỏ được phức hợp hemoglobin – độc chất đang lưu hành.",
+      "Bệnh cảnh tan máu ồ ạt, tiểu hemoglobin (nước tiểu vàng sẫm), đau bụng dữ dội và suy thận cấp sau hít hơi độc rất điển hình cho ngộ độc cấp khí arsin (AsH3). Khi hồng cầu vỡ hàng loạt làm tổn thương ống thận và dày màng đáy cầu thận, thận mất khả năng tự thải độc; do đó giáo trình chỉ định bên cạnh hồi sức chức năng sống bắt buộc phải tiến hành thẩm phân máu.",
+      "Khí arsin hấp thu qua đường hô hấp vào thẳng máu gây tan máu chứ không nằm trong ống tiêu hóa nên uống than hoạt đa liều không có tác dụng.",
+      "Tiêm truyền mannitol lợi tiểu không giải quyết được tình trạng suy thận cấp do hoại tử ống thận nặng và thậm chí có nguy cơ quá tải tuần hoàn khi thận không đáp ứng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.2 Ngộ độc khí arsin)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "question": "BN hít hơi kim loại nặng nồng độ cao bị đau ngực, nôn và tổn thương thận; sau 3–4 ngày xuất hiện viêm lợi nặng. Thuốc giải độc cần dùng:",
+    "options": [
+      "Deferoxamin tiêm bắp",
+      "Atropin tiêm tĩnh mạch",
+      "Dimercaprol tiêm bắp",
+      "Xanh methylen tĩnh mạch"
+    ],
+    "correct": 2,
+    "explanation": "Triệu chứng đau ngực, nôn, tổn thương thận cấp sau hít hơi kim loại kèm viêm lợi nặng và viêm đường tiêu hóa sau 3–4 ngày là biểu hiện kinh điển của ngộ độc cấp thủy ngân. Vì EDTA calci dinatri tạo chelat kém với thủy ngân, phác đồ điều trị đặc hiệu theo giáo trình là tiêm bắp dimercaprol (BAL) 3–5 mg/kg mỗi 4 giờ trong 48 giờ đầu, sau đó mỗi 12 giờ trong 10 ngày.",
+    "distractorExplanations": [
+      "Deferoxamin là thuốc tạo chelat đặc hiệu cho ngộ độc sắt tự do (ferritin, hemosiderin), không có tác dụng giải độc thủy ngân.",
+      "Atropin đối kháng thụ thể muscarinic để điều trị ngộ độc phospho hữu cơ và carbamat, không gắn và thải trừ kim loại nặng thủy ngân.",
+      "Triệu chứng đau ngực, nôn, tổn thương thận cấp sau hít hơi kim loại kèm viêm lợi nặng và viêm đường tiêu hóa sau 3–4 ngày là biểu hiện kinh điển của ngộ độc cấp thủy ngân. Vì EDTA calci dinatri tạo chelat kém với thủy ngân, phác đồ điều trị đặc hiệu theo giáo trình là tiêm bắp dimercaprol (BAL) 3–5 mg/kg mỗi 4 giờ trong 48 giờ đầu, sau đó mỗi 12 giờ trong 10 ngày.",
+      "Xanh methylen chỉ định đặc hiệu để khử Fe3+ thành Fe2+ trong methemoglobin máu, hoàn toàn không giải độc hơi thủy ngân."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.3 Thủy ngân)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "question": "BN ngộ độc methadon tỉnh lại sau tiêm 0,8 mg naloxon tĩnh mạch nhưng 60 phút sau lơ mơ, thở chậm trở lại. Xử trí đúng lúc này:",
+    "options": [
+      "Chuyển sang tiêm flumazenil tĩnh mạch",
+      "Tiêm atropin để kích thích hô hấp",
+      "Ngừng naloxon vì đã quá liều tối đa",
+      "Tiêm nhắc lại naloxon và theo dõi sát"
+    ],
+    "correct": 3,
+    "explanation": "Methadon (cũng như diphenoxylat) là opiat có thời gian tác dụng kéo dài nhiều giờ, trong khi thời gian bán thải và tác dụng đối kháng của naloxon rất ngắn (chỉ khoảng 30–90 phút). Do đó sau 60 phút, nồng độ naloxon giảm khiến methadon gắn lại thụ thể gây tái ức chế hô hấp. Liều naloxon thường dùng 0,4–2 mg TM và cần tiêm nhắc lại hoặc truyền duy trì kèm theo dõi sát.",
+    "distractorExplanations": [
+      "Flumazenil chỉ đối kháng thụ thể benzodiazepin (GABA-A), không có tác dụng trên thụ thể opioid và có thể gây co giật nếu bệnh nhân có ngộ độc phối hợp.",
+      "Atropin chỉ đối kháng thụ thể muscarinic làm tăng nhịp tim và giảm tiết dịch, không đảo ngược được tình trạng ức chế trung tâm hô hấp do opiat.",
+      "Liều 0,8 mg vẫn nằm trong khoảng khởi đầu thông thường (0,4–2 mg) và hoàn toàn có thể tiêm nhắc lại hoặc tăng liều khi bệnh nhân tái suy hô hấp.",
+      "Methadon (cũng như diphenoxylat) là opiat có thời gian tác dụng kéo dài nhiều giờ, trong khi thời gian bán thải và tác dụng đối kháng của naloxon rất ngắn (chỉ khoảng 30–90 phút). Do đó sau 60 phút, nồng độ naloxon giảm khiến methadon gắn lại thụ thể gây tái ức chế hô hấp. Liều naloxon thường dùng 0,4–2 mg TM và cần tiêm nhắc lại hoặc truyền duy trì kèm theo dõi sát."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.1 Naloxon)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "question": "BN mê sảng do quá liều scopolamin hết kích động sau tiêm 0,5 mg physostigmin, nhưng 45 phút sau triệu chứng tái phát. Lý do và xử trí:",
+    "options": [
+      "Tác dụng ngắn 30–60 phút, có thể tiêm nhắc lại",
+      "Kháng thuốc cấp tính, phải đổi sang neostigmin",
+      "Quá liều physostigmin, tiêm ngay 1 mg atropin",
+      "Đã hết thời gian giải độc, ngừng thuốc theo dõi"
+    ],
+    "correct": 0,
+    "explanation": "Physostigmin (0,5–1 mg tiêm chậm tĩnh mạch) dễ dàng vượt hàng rào máu – não để đảo ngược triệu chứng mê sảng trung ương của các chất kháng cholinergic như scopolamin, nhưng bị thủy phân nhanh nên thời gian tác dụng chỉ kéo dài 30–60 phút. Trong khi đó scopolamin có thời gian tác dụng dài hơn nhiều, nên khi dấu hiệu kháng cholinergic tái hiện có thể tiêm nhắc lại physostigmin cẩn thận.",
+    "distractorExplanations": [
+      "Physostigmin (0,5–1 mg tiêm chậm tĩnh mạch) dễ dàng vượt hàng rào máu – não để đảo ngược triệu chứng mê sảng trung ương của các chất kháng cholinergic như scopolamin, nhưng bị thủy phân nhanh nên thời gian tác dụng chỉ kéo dài 30–60 phút. Trong khi đó scopolamin có thời gian tác dụng dài hơn nhiều, nên khi dấu hiệu kháng cholinergic tái hiện có thể tiêm nhắc lại physostigmin cẩn thận.",
+      "Neostigmin mang amonium bậc bốn phân cực mạnh nên không qua được hàng rào máu – não để điều trị mê sảng, ảo giác trung ương do scopolamin.",
+      "Sự tái phát mê sảng, kích động của scopolamin chứng tỏ hết tác dụng physostigmin chứ không phải quá liều physostigmin; tiêm thêm atropin sẽ làm nặng thêm hội chứng kháng cholinergic.",
+      "Ngừng thuốc trong khi bệnh nhân tái phát mê sảng nặng sẽ bỏ sót điều trị triệu chứng thần kinh trung ương nguy hiểm."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.2 Physostigmin)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "question": "BN ngộ độc thuốc xuất hiện biến chứng loạn nhịp tim cần dùng thuốc chống loạn nhịp. Theo giáo trình, hai thuốc thường được lựa chọn:",
+    "options": [
+      "Digoxin hoặc verapamil",
+      "Lidocain hoặc propranolol",
+      "Atropin hoặc isoproterenol",
+      "Dopamin hoặc noradrenalin"
+    ],
+    "correct": 1,
+    "explanation": "Loạn nhịp tim khi ngộ độc thuốc có thể do độc chất tác động trực tiếp lên cơ tim hoặc gián tiếp do rối loạn kiềm – toan, thiếu oxy máu. Bên cạnh điều chỉnh rối loạn nền và đặt máy tạo nhịp nếu cần, giáo trình nêu rõ hai thuốc chống loạn nhịp thường được dùng để xử trí là lidocain (nhóm Ib, ổn định màng tế bào cơ tim) hoặc propranolol (chẹn beta giảm tính tự động và nhịp nhanh).",
+    "distractorExplanations": [
+      "Digoxin có khoảng điều trị rất hẹp dễ gây loạn nhịp nặng thêm, còn verapamil có thể gây tụt huyết áp và ức chế dẫn truyền nguy hiểm khi bệnh nhân ngộ độc thuốc chưa ổn định.",
+      "Loạn nhịp tim khi ngộ độc thuốc có thể do độc chất tác động trực tiếp lên cơ tim hoặc gián tiếp do rối loạn kiềm – toan, thiếu oxy máu. Bên cạnh điều chỉnh rối loạn nền và đặt máy tạo nhịp nếu cần, giáo trình nêu rõ hai thuốc chống loạn nhịp thường được dùng để xử trí là lidocain (nhóm Ib, ổn định màng tế bào cơ tim) hoặc propranolol (chẹn beta giảm tính tự động và nhịp nhanh).",
+      "Atropin và isoproterenol làm tăng nhịp tim, chỉ dùng trong nhịp chậm có triệu chứng hoặc block dẫn truyền chứ không phải cặp thuốc chống loạn nhịp nhanh chuẩn mực được nêu.",
+      "Dopamin và noradrenalin là thuốc co mạch dùng để xử trí hạ huyết áp có giảm tưới máu mô trong ngộ độc, thậm chí có thể làm nặng thêm loạn nhịp nhanh."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.1.3 Biến chứng tim mạch)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "question": "Trong cấp cứu ngộ độc nặng thuốc chẹn kênh canxi (CCB), các nguyên tắc xử trí sau đều đúng, TRỪ:",
+    "options": [
+      "Canxi clorid chứa Ca nguyên tố gấp 3 gluconat",
+      "Phối hợp liệu pháp insulin liều cao – glucose",
+      "Ưu tiên truyền canxi clorid qua TM ngoại biên",
+      "Tạo gradient Ca2+ vượt sự phong bế kênh canxi"
+    ],
+    "correct": 2,
+    "explanation": "Ngộ độc thuốc chẹn kênh canxi gây giãn mạch tụt huyết áp và nhịp chậm nặng. Bù canxi ngoại bào tạo gradient nồng độ vượt qua sự phong bế kênh Ca2+ (kết hợp liệu pháp insulin liều cao kèm glucose – HIET để tăng chuyển hóa cơ tim). Mặc dù canxi clorid chứa nồng độ Ca nguyên tố gấp 3 lần canxi gluconat, nó kích ứng tĩnh mạch cực mạnh và dễ gây hoại tử nếu thoát mạch nên phải ưu tiên truyền qua catheter tĩnh mạch trung tâm, tránh đường ngoại biên.",
+    "distractorExplanations": [
+      "Đúng theo dược lâm sàng: dung dịch canxi clorid 10% cung cấp lượng ion Ca2+ nguyên tố cao gấp khoảng 3 lần so với cùng thể tích canxi gluconat 10%.",
+      "Đúng vì phối hợp liệu pháp insulin liều cao đẳng đường (HIET) giúp cải thiện thu nhận glucose và co bóp cơ tim đang suy kiệt do ngộ độc CCB.",
+      "Ngộ độc thuốc chẹn kênh canxi gây giãn mạch tụt huyết áp và nhịp chậm nặng. Bù canxi ngoại bào tạo gradient nồng độ vượt qua sự phong bế kênh Ca2+ (kết hợp liệu pháp insulin liều cao kèm glucose – HIET để tăng chuyển hóa cơ tim). Mặc dù canxi clorid chứa nồng độ Ca nguyên tố gấp 3 lần canxi gluconat, nó kích ứng tĩnh mạch cực mạnh và dễ gây hoại tử nếu thoát mạch nên phải ưu tiên truyền qua catheter tĩnh mạch trung tâm, tránh đường ngoại biên.",
+      "Đúng về cơ chế: tăng nồng độ Ca2+ ngoại bào tạo chênh lệch gradient để đẩy dòng canxi đi vào tế bào cơ tim và cơ trơn mạch máu vượt qua sự ức chế của CCB."
+    ],
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Thuốc chẹn kênh Canxi)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "question": "Thai phụ 24 tuần ngạt khói than tổ ong, còn tỉnh táo, xét nghiệm nồng độ HbCO máu 18%. Chỉ định điều trị tối ưu nhất là:",
+    "options": [
+      "Chỉ theo dõi và thở khí trời",
+      "Truyền tĩnh mạch xanh methylen",
+      "Truyền tĩnh mạch hydroxocobalamin",
+      "Thở oxy cao áp ngay lập tức"
+    ],
+    "correct": 3,
+    "explanation": "Ở người lớn không mang thai, ngưỡng HbCO chỉ định oxy cao áp (HBO) thường là > 25% hoặc khi có rối loạn ý thức, toan chuyển hóa, thiếu máu cơ tim. Tuy nhiên ở phụ nữ có thai, hemoglobin bào thai (HbF) có ái lực với CO cao hơn HbA của mẹ và thải CO chậm hơn nhiều, khiến thai nhi thiếu oxy nghiêm trọng ngay cả khi mẹ còn tỉnh. Do đó ngưỡng chỉ định oxy cao áp ở thai phụ hạ xuống chỉ cần HbCO > 15%.",
+    "distractorExplanations": [
+      "Nếu chỉ thở khí trời, t1/2 của HbCO kéo dài tới 320 phút và thai nhi càng chịu tình trạng thiếu oxy kéo dài dẫn đến tổn thương não hoặc thai lưu.",
+      "Xanh methylen dùng điều trị methemoglobin máu (Fe3+), hoàn toàn không có tác dụng đẩy CO ra khỏi carboxyhemoglobin.",
+      "Hydroxocobalamin là thuốc giải độc cyanid (nếu nghi hít khói đám cháy nhựa/len), không giải phóng được CO đang gắn trên hemoglobin bằng cách hiệu quả như oxy cao áp.",
+      "Ở người lớn không mang thai, ngưỡng HbCO chỉ định oxy cao áp (HBO) thường là > 25% hoặc khi có rối loạn ý thức, toan chuyển hóa, thiếu máu cơ tim. Tuy nhiên ở phụ nữ có thai, hemoglobin bào thai (HbF) có ái lực với CO cao hơn HbA của mẹ và thải CO chậm hơn nhiều, khiến thai nhi thiếu oxy nghiêm trọng ngay cả khi mẹ còn tỉnh. Do đó ngưỡng chỉ định oxy cao áp ở thai phụ hạ xuống chỉ cần HbCO > 15%."
+    ],
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Khí Carbon Monoxid)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "question": "BN nhập viện vì kích động, ảo giác, nhịp nhanh 130 lần/phút, tăng huyết áp, sốt 39°C, giãn đồng tử và vã mồ hôi ướt đẫm áo. Nhóm tác nhân phù hợp nhất:",
+    "options": [
+      "Thuốc kích thích TKTW",
+      "Chất kháng muscarinic",
+      "Chất giống cholinergic",
+      "Thuốc nhóm opioid"
+    ],
+    "correct": 0,
+    "explanation": "Cả thuốc kích thích TKTW và chất kháng muscarinic đều gây kích động, ảo giác, nhịp tim nhanh, tăng huyết áp, sốt cao và giãn đồng tử. Điểm phân biệt bản chất ở lâm sàng là tuyến mồ hôi chi phối bởi sợi hậu hạch giao cảm cholinergic (thụ thể muscarinic): chất kháng muscarinic ức chế tiết mồ hôi gây DA KHÔ NÓNG và bí tiểu, trong khi thuốc kích thích TKTW gây DA NÓNG ĐỔ MỒ HÔI ướt đẫm kèm tăng trương lực cơ.",
+    "distractorExplanations": [
+      "Cả thuốc kích thích TKTW và chất kháng muscarinic đều gây kích động, ảo giác, nhịp tim nhanh, tăng huyết áp, sốt cao và giãn đồng tử. Điểm phân biệt bản chất ở lâm sàng là tuyến mồ hôi chi phối bởi sợi hậu hạch giao cảm cholinergic (thụ thể muscarinic): chất kháng muscarinic ức chế tiết mồ hôi gây DA KHÔ NÓNG và bí tiểu, trong khi thuốc kích thích TKTW gây DA NÓNG ĐỔ MỒ HÔI ướt đẫm kèm tăng trương lực cơ.",
+      "Chất kháng muscarinic (atropin, scopolamin, TCA) ức chế tuyến mồ hôi nên đặc trưng là da khô đỏ chứ không vã mồ hôi ướt đẫm áo.",
+      "Chất giống cholinergic gây tăng tiết mồ hôi và nước bọt nhưng đồng tử co nhỏ (không giãn đồng tử), thường kèm đau bụng, tiêu chảy và nhịp chậm hoặc biến đổi chứ không gây tam chứng kích thích giao cảm điển hình này.",
+      "Opioid gây ức chế thần kinh trung ương (ngủ lịm, hôn mê), co đồng tử như đầu đinh, giảm huyết áp và giảm nhịp tim."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.3.1 Triệu chứng các nhóm thuốc)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "question": "Natri bicarbonat cấp cứu ngộ độc thuốc chống trầm cảm ba vòng (TCA) có giãn phức bộ QRS theo cơ chế kép nào sau đây?",
+    "options": [
+      "Tăng thải TCA qua thận và ức chế CYP2D6",
+      "Tăng pH máu và tăng Na+ đẩy TCA khỏi kênh Na+",
+      "Hoạt hóa kênh Ca2+ tim và đối kháng muscarin",
+      "Hạ pH máu và chelat hóa TCA tự do huyết tương"
+    ],
+    "correct": 1,
+    "explanation": "TCA chẹn kênh Na+ nhanh của tế bào cơ tim làm giãn rộng QRS (> 100 ms) dễ dẫn tới rung thất tử vong. Truyền natri bicarbonat (NaHCO3) cứu sống bệnh nhân qua hai cơ chế đồng thời: (1) kiềm hóa máu (nâng pH lên 7,45–7,55) làm tăng tỷ lệ TCA không ion hóa gắn protein và giảm ái lực thuốc với kênh Na+, và (2) cung cấp nồng độ Na+ ngoại bào cao cạnh tranh trực tiếp đẩy TCA ra khỏi kênh Na+, giúp thu hẹp nhanh QRS.",
+    "distractorExplanations": [
+      "TCA có bản chất base yếu tan mạnh trong lipid nên kiềm hóa nước tiểu không giúp đẩy nhanh thải trừ TCA qua thận, và NaHCO3 không ức chế CYP2D6.",
+      "TCA chẹn kênh Na+ nhanh của tế bào cơ tim làm giãn rộng QRS (> 100 ms) dễ dẫn tới rung thất tử vong. Truyền natri bicarbonat (NaHCO3) cứu sống bệnh nhân qua hai cơ chế đồng thời: (1) kiềm hóa máu (nâng pH lên 7,45–7,55) làm tăng tỷ lệ TCA không ion hóa gắn protein và giảm ái lực thuốc với kênh Na+, và (2) cung cấp nồng độ Na+ ngoại bào cao cạnh tranh trực tiếp đẩy TCA ra khỏi kênh Na+, giúp thu hẹp nhanh QRS.",
+      "Natri bicarbonat không phải chất chủ vận kênh Ca2+ hay chất tác động lên thụ thể muscarinic để thu hẹp QRS.",
+      "Natri bicarbonat làm tăng (kiềm hóa) chứ không hạ pH máu, và cũng không tạo phức chelat hóa với phân tử TCA."
+    ],
+    "reference": "Tài liệu Dược lý lâm sàng – Điểm chú ý đặc biệt (Cơ chế NaHCO3 trong ngộ độc TCA)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "question": "Khi không có fomepizol để giải độc cấp methanol, cần dùng ethanol truyền tĩnh mạch hoặc uống duy trì nồng độ cồn máu trong khoảng:",
+    "options": [
+      "20–40 mg/dL",
+      "250–300 mg/dL",
+      "100–150 mg/dL",
+      "400–500 mg/dL"
+    ],
+    "correct": 2,
+    "explanation": "Ethanol có ái lực với enzym alcohol dehydrogenase (ADH) cao hơn methanol, nên cạnh tranh bão hòa enzym này nhằm ngăn chuyển hóa methanol thành formaldehyd và acid formic. Để bão hòa hoàn toàn ADH trong suốt quá trình chờ lọc máu thải trừ methanol nguyên dạng, phải điều chỉnh tốc độ dùng ethanol duy trì nồng độ cồn máu đạt ngưỡng 100–150 mg/dL (khoảng 1–1,5 g/L), đồng thời theo dõi sát nguy cơ hạ đường huyết và ức chế hô hấp.",
+    "distractorExplanations": [
+      "Nồng độ cồn máu 20–40 mg/dL quá thấp, không đủ bão hòa enzym ADH nên methanol vẫn tiếp tục bị oxy hóa thành acid formic gây mù mắt và toan máu.",
+      "Duy trì nồng độ 250–300 mg/dL vượt quá mức cần thiết để bão hòa ADH, làm tăng mạnh nguy cơ say nặng, tụt huyết áp, hạ đường huyết và ức chế hô hấp.",
+      "Ethanol có ái lực với enzym alcohol dehydrogenase (ADH) cao hơn methanol, nên cạnh tranh bão hòa enzym này nhằm ngăn chuyển hóa methanol thành formaldehyd và acid formic. Để bão hòa hoàn toàn ADH trong suốt quá trình chờ lọc máu thải trừ methanol nguyên dạng, phải điều chỉnh tốc độ dùng ethanol duy trì nồng độ cồn máu đạt ngưỡng 100–150 mg/dL (khoảng 1–1,5 g/L), đồng thời theo dõi sát nguy cơ hạ đường huyết và ức chế hô hấp.",
+      "Nồng độ 400–500 mg/dL là ngưỡng gây ngộ độc ethanol cấp tính nghiêm trọng dẫn tới hôn mê sâu và ngừng thở tử vong."
+    ],
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Methanol & Ethylene Glycol)"
+  }
+]

@@ -1,0 +1,462 @@
+[
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "question": "Thứ tự đúng của các pha trong chu kỳ phân chia tế bào ung thư:",
+    "options": [
+      "G1 → S → G2 → M",
+      "S → G1 → G2 → M",
+      "G1 → G2 → S → M",
+      "M → G1 → G2 → S"
+    ],
+    "correct": 0,
+    "explanation": "Chu kỳ phân chia của tế bào ung thư tương tự tế bào bình thường, diễn ra tuần tự qua 4 pha: G1 (tiền tổng hợp ADN, tổng hợp thành phần chuẩn bị), S (tổng hợp ADN nhân đôi vật chất di truyền), G2 (tiền gián phân, sắp xếp lại nhân) và M (gián phân, chia tách thành 2 tế bào con). Hiểu đúng trình tự giúp phối hợp thuốc đặc hiệu pha hợp lý.",
+    "distractorExplanations": [
+      "Chu kỳ phân chia của tế bào ung thư tương tự tế bào bình thường, diễn ra tuần tự qua 4 pha: G1 (tiền tổng hợp ADN, tổng hợp thành phần chuẩn bị), S (tổng hợp ADN nhân đôi vật chất di truyền), G2 (tiền gián phân, sắp xếp lại nhân) và M (gián phân, chia tách thành 2 tế bào con). Hiểu đúng trình tự giúp phối hợp thuốc đặc hiệu pha hợp lý.",
+      "Pha S (tổng hợp ADN) chỉ xảy ra sau khi tế bào đã hoàn tất chuẩn bị tiền chất và enzym ở pha G1, không đứng trước G1.",
+      "Pha G2 là pha tiền gián phân diễn ra sau khi ADN đã được nhân đôi xong ở pha S, không đứng trước pha S.",
+      "Pha M (gián phân) là bước kết thúc một vòng phân chia tế bào để tạo 2 tế bào con bước vào G1 hoặc G0, không đặt trước G1 theo trình tự chu kỳ chuẩn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Chu kỳ tế bào"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "question": "Các nhóm thuốc sau tác động trên nhiều pha của chu kỳ tế bào, TRỪ:",
+    "options": [
+      "Alcaloid dừa cạn",
+      "Nhóm alkyl hóa",
+      "Kháng sinh anthracyclin",
+      "Dẫn xuất nitroure"
+    ],
+    "correct": 0,
+    "explanation": "Theo phân loại dựa vào chu kỳ tế bào, nhóm thuốc tác động trên nhiều pha gồm các chất alkyl hóa, các kháng sinh trị ung thư (anthracyclin, dactinomycin) và dẫn xuất nitroure (tác dụng trên tất cả các pha). Ngược lại, alcaloid dừa cạn (vincristin, vinblastin) gắn vào tubulin ngăn tạo thoi gián phân nên chỉ tác động đặc hiệu trên pha M.",
+    "distractorExplanations": [
+      "Theo phân loại dựa vào chu kỳ tế bào, nhóm thuốc tác động trên nhiều pha gồm các chất alkyl hóa, các kháng sinh trị ung thư (anthracyclin, dactinomycin) và dẫn xuất nitroure (tác dụng trên tất cả các pha). Ngược lại, alcaloid dừa cạn (vincristin, vinblastin) gắn vào tubulin ngăn tạo thoi gián phân nên chỉ tác động đặc hiệu trên pha M.",
+      "Đúng là nhóm tác động trên nhiều pha: các chất alkyl hóa gắn cộng hóa trị vào N7 guanin ở nhiều giai đoạn chu kỳ (nhất là pha S và G2).",
+      "Đúng là nhóm tác động trên nhiều pha: các kháng sinh trị ung thư như anthracyclin xen vào chuỗi xoắn kép ADN nên tác động trên nhiều pha của chu kỳ.",
+      "Đúng là nhóm tác động trên nhiều pha: các dẫn xuất nitroure (carmustin, lomustin, semustin) tác dụng trên tất cả các pha của chu kỳ tế bào."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Phân loại dựa vào vị trí tác động trên chu kỳ tế bào"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "question": "Tỉ lệ thấm vào dịch não tủy của methotrexat sau khi dùng đường toàn thân thông thường là:",
+    "options": [
+      "Dưới 10%",
+      "Khoảng 30–40%",
+      "Khoảng 50–60%",
+      "Trên 80%"
+    ],
+    "correct": 0,
+    "explanation": "Ở liều thông thường (uống, tiêm bắp hoặc tĩnh mạch), methotrexat phân bố tốt vào các mô nhưng thấm rất kém vào dịch não tủy (dưới 10%) do tính phân cực và vận chuyển hạn chế qua hàng rào máu – não. Vì vậy khi cần điều trị hoặc dự phòng xâm lấn thần kinh trung ương (như bạch cầu lympho cấp), phải dùng liều rất cao hoặc tiêm trực tiếp vào tủy sống.",
+    "distractorExplanations": [
+      "Ở liều thông thường (uống, tiêm bắp hoặc tĩnh mạch), methotrexat phân bố tốt vào các mô nhưng thấm rất kém vào dịch não tủy (dưới 10%) do tính phân cực và vận chuyển hạn chế qua hàng rào máu – não. Vì vậy khi cần điều trị hoặc dự phòng xâm lấn thần kinh trung ương (như bạch cầu lympho cấp), phải dùng liều rất cao hoặc tiêm trực tiếp vào tủy sống.",
+      "Tỉ lệ 30–40% cao hơn nhiều so với khả năng khuếch tán thực tế của methotrexat qua hàng rào máu – não ở liều thông thường.",
+      "Con số 50–60% là tỉ lệ gắn kết với protein huyết tương của methotrexat theo giáo trình, dễ bị nhầm với tỉ lệ thấm vào dịch não tủy.",
+      "Thấm trên 80% không đúng với methotrexat toàn thân liều thường; chỉ các chất rất tan trong lipid như nhóm nitroure mới thấm mạnh vào thần kinh trung ương."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Methotrexat (Dược động học)"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "question": "Thuốc kháng acid folic vừa trị ung thư nhau nhưng chống chỉ định tuyệt đối cho phụ nữ mang thai:",
+    "options": [
+      "Methotrexat",
+      "5-Fluorouracil",
+      "Mercaptopurin",
+      "Cytarabin"
+    ],
+    "correct": 0,
+    "explanation": "Methotrexat là thuốc kháng acid folic ức chế enzym dihydrofolat reductase, làm cạn kiệt folat hoạt tính cần cho tổng hợp ADN và protein. Đây là thuốc chủ lực điều trị ung thư nhau (u nguyên bào nuôi) nhờ hiệu quả diệt tế bào tăng sinh mạnh, nhưng chống chỉ định tuyệt đối ở phụ nữ mang thai vì ức chế phân chia phôi thai và gây quái thai nặng.",
+    "distractorExplanations": [
+      "Methotrexat là thuốc kháng acid folic ức chế enzym dihydrofolat reductase, làm cạn kiệt folat hoạt tính cần cho tổng hợp ADN và protein. Đây là thuốc chủ lực điều trị ung thư nhau (u nguyên bào nuôi) nhờ hiệu quả diệt tế bào tăng sinh mạnh, nhưng chống chỉ định tuyệt đối ở phụ nữ mang thai vì ức chế phân chia phôi thai và gây quái thai nặng.",
+      "5-Fluorouracil là thuốc kháng pyrimidin (ức chế thymidylat synthase), không phải thuốc kháng acid folic.",
+      "Mercaptopurin là thuốc kháng purin dùng trị bệnh bạch cầu cấp, không thuộc nhóm kháng acid folic.",
+      "Cytarabin là thuốc kháng pyrimidin dùng trị bạch cầu cấp và u lympho, không thuộc nhóm kháng acid folic."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Methotrexat"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "question": "BN ung thư biểu mô tế bào đáy ở da không phù hợp phẫu thuật, có thể dùng dạng thuốc mỡ 5% của:",
+    "options": [
+      "5-Fluorouracil",
+      "Floxuridin",
+      "Cytarabin",
+      "Methotrexat"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình Bộ Y tế, ngoài đường tiêm tĩnh mạch để điều trị khối u tiêu hóa, vú, buồng trứng, 5-fluorouracil còn được bào chế dạng thuốc mỡ 5% (tuýp 20 gam) để bôi ngoài da trong điều trị ung thư da và tổn thương dày sừng ác tính nhờ thuốc thấm tập trung tại các mô tăng sinh nhanh gấp 6–8 lần mô lành.",
+    "distractorExplanations": [
+      "Theo giáo trình Bộ Y tế, ngoài đường tiêm tĩnh mạch để điều trị khối u tiêu hóa, vú, buồng trứng, 5-fluorouracil còn được bào chế dạng thuốc mỡ 5% (tuýp 20 gam) để bôi ngoài da trong điều trị ung thư da và tổn thương dày sừng ác tính nhờ thuốc thấm tập trung tại các mô tăng sinh nhanh gấp 6–8 lần mô lành.",
+      "Floxuridin tương tự 5-FU nhưng chủ yếu dùng đường tiêm động mạch điều trị ung thư đại tràng, không có dạng thuốc mỡ 5% bôi trị ung thư da.",
+      "Cytarabin hấp thu kém qua tiêu hóa, chủ yếu ở dạng bột pha tiêm để truyền tĩnh mạch hoặc tiêm dưới da trị bệnh bạch cầu cấp.",
+      "Methotrexat có dạng viên nén 2,5 mg và bột pha tiêm 5–50 mg, không dùng dạng thuốc mỡ 5% để bôi tại chỗ trị ung thư da."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Fluorouracil"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "question": "Dẫn xuất của mercaptopurin có cơ chế và chỉ định tương tự trong bệnh bạch cầu cấp:",
+    "options": [
+      "Thioguanin",
+      "Azathioprin",
+      "Floxuridin",
+      "Hydroxyure"
+    ],
+    "correct": 0,
+    "explanation": "Thioguanin (6-thioguanin) là dẫn xuất thuộc nhóm kháng chuyển hóa purin của mercaptopurin, tạo ra các nucleotid giả xen vào acid nucleic để ức chế tổng hợp nucleotid. Thioguanin có đặc điểm tác dụng và chỉ định tương tự mercaptopurin (chủ yếu điều trị bệnh bạch cầu cấp dòng tủy và dòng lympho), với liều dùng 2–3 mg/kg/24 giờ.",
+    "distractorExplanations": [
+      "Thioguanin (6-thioguanin) là dẫn xuất thuộc nhóm kháng chuyển hóa purin của mercaptopurin, tạo ra các nucleotid giả xen vào acid nucleic để ức chế tổng hợp nucleotid. Thioguanin có đặc điểm tác dụng và chỉ định tương tự mercaptopurin (chủ yếu điều trị bệnh bạch cầu cấp dòng tủy và dòng lympho), với liều dùng 2–3 mg/kg/24 giờ.",
+      "Azathioprin cũng là dẫn xuất của mercaptopurin nhưng có tác dụng ức chế miễn dịch rất mạnh nên chủ yếu dùng làm thuốc ức chế miễn dịch chứ không thay thế trong bạch cầu cấp.",
+      "Floxuridin là thuốc kháng pyrimidin tương tự 5-fluorouracil, dùng đường tiêm động mạch trị ung thư đại tràng.",
+      "Hydroxyure ức chế ribonucleic reductase tác dụng pha S, chủ yếu dùng trị hội chứng tăng sinh tủy như bạch cầu mạn dòng tủy."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các thuốc tương tự mercaptopurin"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "question": "Các điểm khác biệt giữa cyclophosphamid và ifosfamid sau đều đúng, TRỪ:",
+    "options": [
+      "Cyclophosphamid chỉ dùng đường tiêm",
+      "Ifosfamid chỉ dùng đường tiêm",
+      "Ifosfamid có t1/2 dài hơn (~15 giờ)",
+      "Đều có thể gây xuất huyết bàng quang"
+    ],
+    "correct": 0,
+    "explanation": "Cyclophosphamid có sinh khả dụng đường uống cao (trên 70%) nên dùng được cả đường uống và đường tiêm (t1/2 khoảng 6–8 giờ), không phải chỉ dùng đường tiêm. Ngược lại, ifosfamid chỉ dùng đường tiêm tĩnh mạch, thời gian bán thải dài hơn (~15 giờ), và cả hai thuốc đều chuyển hóa ở gan tạo acrolein gây xuất huyết bàng quang.",
+    "distractorExplanations": [
+      "Cyclophosphamid có sinh khả dụng đường uống cao (trên 70%) nên dùng được cả đường uống và đường tiêm (t1/2 khoảng 6–8 giờ), không phải chỉ dùng đường tiêm. Ngược lại, ifosfamid chỉ dùng đường tiêm tĩnh mạch, thời gian bán thải dài hơn (~15 giờ), và cả hai thuốc đều chuyển hóa ở gan tạo acrolein gây xuất huyết bàng quang.",
+      "Đúng với ifosfamid: theo giáo trình Bộ Y tế, khác với cyclophosphamid uống được, ifosfamid chỉ dùng đường tiêm.",
+      "Đúng về dược động học: thời gian bán thải của ifosfamid khoảng 15 giờ, dài gấp đôi so với cyclophosphamid (6–8 giờ).",
+      "Đúng về độc tính: cả cyclophosphamid và ifosfamid đều tạo chất chuyển hóa acrolein bài tiết qua nước tiểu gây viêm bàng quang xuất huyết."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Cyclophosphamid và ifosfamid"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "question": "Khi truyền tĩnh mạch ifosfamid liều 2 g/m2, liều mesna dùng kèm để bảo vệ bàng quang theo giáo trình là:",
+    "options": [
+      "400 mg/m2",
+      "100 mg/m2",
+      "1000 mg/m2",
+      "2000 mg/m2"
+    ],
+    "correct": 0,
+    "explanation": "Ifosfamid chuyển hóa ở gan tạo lượng lớn acrolein thải qua nước tiểu gây viêm bàng quang xuất huyết nặng, do đó bắt buộc phải phối hợp chất bảo vệ đặc hiệu mesna (natri 2-mercaptoethanesulfonat). Theo giáo trình Bộ Y tế, liều mesna dùng kèm bằng 20% liều ifosfamid; với liều ifosfamid 2 g/m2 (2000 mg/m2) thì liều mesna tương ứng là 400 mg/m2.",
+    "distractorExplanations": [
+      "Ifosfamid chuyển hóa ở gan tạo lượng lớn acrolein thải qua nước tiểu gây viêm bàng quang xuất huyết nặng, do đó bắt buộc phải phối hợp chất bảo vệ đặc hiệu mesna (natri 2-mercaptoethanesulfonat). Theo giáo trình Bộ Y tế, liều mesna dùng kèm bằng 20% liều ifosfamid; với liều ifosfamid 2 g/m2 (2000 mg/m2) thì liều mesna tương ứng là 400 mg/m2.",
+      "100 mg/m2 chỉ tương ứng 5% liều ifosfamid, không đủ nhóm sulfhydryl để trung hòa lượng acrolein sinh ra trong lòng bàng quang.",
+      "1000 mg/m2 tương ứng 50% liều ifosfamid, cao gấp 2,5 lần mức 20% được nêu trong giáo trình.",
+      "2000 mg/m2 tương ứng 100% liều ifosfamid, không khớp quy chuẩn liều mesna bằng 20% liều ifosfamid theo giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Cyclophosphamid và ifosfamid"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "question": "Dẫn xuất nitrogen mustard dùng đường uống điều trị u lympho Hodgkin và không Hodgkin:",
+    "options": [
+      "Clorambucil",
+      "Mechlorethamin",
+      "Busulfan",
+      "Streptozocin"
+    ],
+    "correct": 0,
+    "explanation": "Clorambucil là dẫn xuất nitrogen mustard có hoạt tính alkyl hóa dịu hơn mechlorethamin, hấp thu tốt qua đường uống (liều 2–10 mg/24 giờ liên tục hoặc 6–10 mg/m2/24 giờ x 5 ngày) và ít gây kích ứng tiêu hóa. Thuốc được chỉ định chính để điều trị u lympho Hodgkin và u lympho không Hodgkin.",
+    "distractorExplanations": [
+      "Clorambucil là dẫn xuất nitrogen mustard có hoạt tính alkyl hóa dịu hơn mechlorethamin, hấp thu tốt qua đường uống (liều 2–10 mg/24 giờ liên tục hoặc 6–10 mg/m2/24 giờ x 5 ngày) và ít gây kích ứng tiêu hóa. Thuốc được chỉ định chính để điều trị u lympho Hodgkin và u lympho không Hodgkin.",
+      "Mechlorethamin là nitrogen mustard kích ứng cực mạnh nên chỉ dùng đường tiêm tĩnh mạch (hoặc bôi ngoài trị vẩy nến), không dùng đường uống.",
+      "Busulfan thuộc nhóm dẫn xuất alkylsulfonat (không phải nitrogen mustard), chỉ định chính trong bệnh bạch cầu mạn dòng tủy.",
+      "Streptozocin thuộc nhóm dẫn xuất nitroure thiên nhiên dùng đường tiêm tĩnh mạch, chỉ định chính trong ung thư đảo tụy."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Clorambucil"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "question": "Hai dẫn xuất nitroure hấp thu tốt qua đường tiêu hóa và thấm mạnh qua hàng rào máu não:",
+    "options": [
+      "Lomustin và semustin",
+      "Carmustin và streptozocin",
+      "Melphalan và clorambucil",
+      "Cisplatin và carboplatin"
+    ],
+    "correct": 0,
+    "explanation": "Trong nhóm dẫn xuất nitroure rất tan trong lipid, lomustin và semustin có ưu thế hấp thu tốt qua đường tiêu hóa (dùng đường uống) và dễ dàng vượt qua hàng rào máu – não để đạt nồng độ điều trị tại hệ thần kinh trung ương, nên được dùng trị u não, đa u tủy và u lympho.",
+    "distractorExplanations": [
+      "Trong nhóm dẫn xuất nitroure rất tan trong lipid, lomustin và semustin có ưu thế hấp thu tốt qua đường tiêu hóa (dùng đường uống) và dễ dàng vượt qua hàng rào máu – não để đạt nồng độ điều trị tại hệ thần kinh trung ương, nên được dùng trị u não, đa u tủy và u lympho.",
+      "Carmustin không bền trong nước và dịch cơ thể nên dùng tiêm tĩnh mạch; còn streptozocin gắn gốc đường ít tan lipid và chủ yếu tiêm trị ung thư đảo tụy.",
+      "Melphalan và clorambucil thuộc nhóm dẫn xuất nitrogen mustard, không phải dẫn xuất nitroure và không ưu tiên qua hàng rào máu não trị u não.",
+      "Cisplatin và carboplatin là hợp chất platin dùng đường tiêm tĩnh mạch, thấm rất kém vào hệ thần kinh trung ương."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất nitroure"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "question": "Các đặc điểm dược động học sau đúng với cisplatin, TRỪ:",
+    "options": [
+      "Thấm rất mạnh vào hệ thần kinh trung ương",
+      "Liên kết protein huyết tương tới 90%",
+      "Phân bố tốt ở gan, thận và ruột",
+      "Thải trừ chủ yếu qua nước tiểu"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình Bộ Y tế, cisplatin dùng đường tiêm tĩnh mạch, gắn protein huyết tương khoảng 90%, phân bố tốt vào nhiều mô nhất là gan, thận, ruột nhưng vào hệ thần kinh trung ương rất ít. Thuốc thải trừ chủ yếu qua nước tiểu nên cần truyền nhiều dịch muối đẳng trương để bảo vệ ống thận khỏi hoại tử cấp.",
+    "distractorExplanations": [
+      "Theo giáo trình Bộ Y tế, cisplatin dùng đường tiêm tĩnh mạch, gắn protein huyết tương khoảng 90%, phân bố tốt vào nhiều mô nhất là gan, thận, ruột nhưng vào hệ thần kinh trung ương rất ít. Thuốc thải trừ chủ yếu qua nước tiểu nên cần truyền nhiều dịch muối đẳng trương để bảo vệ ống thận khỏi hoại tử cấp.",
+      "Đúng dược động học cisplatin: thuốc liên kết mạnh với protein huyết tương khoảng 90%.",
+      "Đúng dược động học cisplatin: sau tiêm tĩnh mạch, thuốc tập trung nồng độ cao ở gan, thận và ruột.",
+      "Đúng dược động học cisplatin: thuốc đào thải chủ yếu qua thận theo nước tiểu, giải thích vì sao ống thận dễ bị tổn thương nặng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất platin"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "question": "BN u lympho có chỉ định chiếu xạ tia X vùng gan và tĩnh mạch cửa, cần tránh dùng thuốc nào vì thải qua mật?",
+    "options": [
+      "Vincristin",
+      "Bleomycin",
+      "Cisplatin",
+      "Methotrexat"
+    ],
+    "correct": 0,
+    "explanation": "Các alcaloid dừa cạn (vincristin, vinblastin) chuyển hóa ở gan, tập trung cao ở gan – mật và thải trừ chủ yếu qua đường mật (40–70%). Theo giáo trình Bộ Y tế, chống chỉ định dùng alcaloid dừa cạn khi bệnh nhân đang chiếu xạ tia X vùng tĩnh mạch cửa và gan vì tổn thương gan mật làm ứ đọng thuốc, tăng vọt độc tính thần kinh và toàn thân.",
+    "distractorExplanations": [
+      "Các alcaloid dừa cạn (vincristin, vinblastin) chuyển hóa ở gan, tập trung cao ở gan – mật và thải trừ chủ yếu qua đường mật (40–70%). Theo giáo trình Bộ Y tế, chống chỉ định dùng alcaloid dừa cạn khi bệnh nhân đang chiếu xạ tia X vùng tĩnh mạch cửa và gan vì tổn thương gan mật làm ứ đọng thuốc, tăng vọt độc tính thần kinh và toàn thân.",
+      "Bleomycin thải trừ chủ yếu qua thận chứ không thải qua mật và không có chống chỉ định đặc thù với chiếu xạ vùng tĩnh mạch cửa.",
+      "Cisplatin thải trừ chủ yếu qua nước tiểu (thận), không phụ thuộc vào con đường bài xuất mật để gây tích lũy khi xạ trị vùng cửa gan.",
+      "Methotrexat thải trừ chủ yếu qua thận dạng còn hoạt tính, không phải thuốc thải qua mật 40–70% chống chỉ định chiếu xạ vùng tĩnh mạch cửa."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các alcaloid dừa cạn"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "question": "Dẫn xuất taxan có thời gian bán thải dài hơn (khoảng 11 giờ so với 3–5 giờ):",
+    "options": [
+      "Docetaxel",
+      "Paclitaxel",
+      "Vincristin",
+      "Etoposid"
+    ],
+    "correct": 0,
+    "explanation": "Nhóm dẫn xuất taxan gồm paclitaxel và docetaxel đều dùng đường tiêm tĩnh mạch, gắn tiểu đơn vị beta tubulin để ức chế tháo rời vi ống, chuyển hóa ở gan và thải trừ chủ yếu qua mật. Về dược động học, docetaxel có thời gian bán thải dài hơn hẳn (khoảng 11 giờ) so với paclitaxel (3–5 giờ).",
+    "distractorExplanations": [
+      "Nhóm dẫn xuất taxan gồm paclitaxel và docetaxel đều dùng đường tiêm tĩnh mạch, gắn tiểu đơn vị beta tubulin để ức chế tháo rời vi ống, chuyển hóa ở gan và thải trừ chủ yếu qua mật. Về dược động học, docetaxel có thời gian bán thải dài hơn hẳn (khoảng 11 giờ) so với paclitaxel (3–5 giờ).",
+      "Paclitaxel là chất taxan thiên nhiên đầu tiên, có thời gian bán thải ngắn hơn docetaxel (chỉ khoảng 3–5 giờ).",
+      "Vincristin thuộc nhóm alcaloid dừa cạn (không phải dẫn xuất taxan), có cơ chế ức chế trùng hợp vi ống.",
+      "Etoposid là dẫn xuất bán tổng hợp của podophyllotoxin, ức chế topoisomerase II ở cuối pha S – đầu pha G2 chứ không thuộc nhóm taxan."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất taxan"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "question": "Các tác dụng không mong muốn sau thường gặp khi truyền paclitaxel, TRỪ:",
+    "options": [
+      "Viêm bàng quang chảy máu",
+      "Viêm dây thần kinh ngoại vi",
+      "Phản ứng quá mẫn và sốc phản vệ",
+      "Hoại tử mô nếu thoát mạch nơi tiêm"
+    ],
+    "correct": 0,
+    "explanation": "Paclitaxel thường gây ức chế tủy xương, viêm dây thần kinh ngoại vi, đau cơ khớp, rối loạn nhịp/huyết áp, kích ứng hoại tử nơi tiêm và đặc biệt phản ứng quá mẫn nặng – sốc phản vệ (do dung môi Cremophor EL nên phải tiền mê corticoid + kháng H1). Viêm bàng quang chảy máu không phải ADR của paclitaxel mà đặc trưng cho cyclophosphamid và ifosfamid.",
+    "distractorExplanations": [
+      "Paclitaxel thường gây ức chế tủy xương, viêm dây thần kinh ngoại vi, đau cơ khớp, rối loạn nhịp/huyết áp, kích ứng hoại tử nơi tiêm và đặc biệt phản ứng quá mẫn nặng – sốc phản vệ (do dung môi Cremophor EL nên phải tiền mê corticoid + kháng H1). Viêm bàng quang chảy máu không phải ADR của paclitaxel mà đặc trưng cho cyclophosphamid và ifosfamid.",
+      "Đúng ADR của paclitaxel: viêm dây thần kinh ngoại vi (tê bì, dị cảm) rất thường gặp khi điều trị.",
+      "Đúng ADR của paclitaxel: thuốc dễ gây phản ứng quá mẫn cấp nặng và sốc phản vệ ngay khi bắt đầu truyền tĩnh mạch.",
+      "Đúng ADR của paclitaxel: thuốc kích ứng mạch máu rất mạnh, có thể gây viêm tĩnh mạch và hoại tử mô nếu thoát mạch nơi tiêm."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất taxan"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "question": "Hai thuốc ức chế cuối pha S – đầu pha G2 được bán tổng hợp từ rễ cây Podophyllum peltatum:",
+    "options": [
+      "Etoposid và teniposid",
+      "Paclitaxel và docetaxel",
+      "Vincristin và vinblastin",
+      "Doxorubicin và daunorubicin"
+    ],
+    "correct": 0,
+    "explanation": "Podophyllotoxin có nguồn gốc tự nhiên được chiết xuất từ rễ cây Podophyllum peltatum (cây táo ma). Hai dẫn xuất bán tổng hợp dùng trên lâm sàng là etoposid và teniposid, tác động vào cuối pha S và đầu pha G2 (ức chế topoisomerase II), chỉ định trong bạch cầu cấp, u lympho, ung thư phổi tế bào nhỏ và tinh hoàn.",
+    "distractorExplanations": [
+      "Podophyllotoxin có nguồn gốc tự nhiên được chiết xuất từ rễ cây Podophyllum peltatum (cây táo ma). Hai dẫn xuất bán tổng hợp dùng trên lâm sàng là etoposid và teniposid, tác động vào cuối pha S và đầu pha G2 (ức chế topoisomerase II), chỉ định trong bạch cầu cấp, u lympho, ung thư phổi tế bào nhỏ và tinh hoàn.",
+      "Paclitaxel (từ vỏ cây thông đỏ Taxus brevifolia) và docetaxel thuộc nhóm taxan, tác động đặc hiệu trên pha M chứ không phải cuối S – đầu G2.",
+      "Vincristin và vinblastin là alcaloid chiết xuất từ cây dừa cạn (Vinca rosea), tác động trên pha M của chu kỳ tế bào.",
+      "Doxorubicin và daunorubicin là kháng sinh nhóm anthracyclin phân lập từ vi khuẩn Streptomyces, tác động trên nhiều pha chu kỳ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất podophyllotoxin"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "question": "Kháng sinh chống ung thư đầu tiên được tìm ra khi phân lập từ chủng Streptomyces:",
+    "options": [
+      "Actinomycin A",
+      "Doxorubicin",
+      "Bleomycin",
+      "Daunorubicin"
+    ],
+    "correct": 0,
+    "explanation": "Các kháng sinh điều trị ung thư chủ yếu được phân lập từ xạ khuẩn Streptomyces, có tác dụng ức chế đặc hiệu quá trình tổng hợp ADN. Trong lịch sử phát triển nhóm thuốc này theo giáo trình Bộ Y tế, chất đầu tiên được tìm ra từ Streptomyces là actinomycin A (tiền đề để phát triển dactinomycin và các anthracyclin sau này).",
+    "distractorExplanations": [
+      "Các kháng sinh điều trị ung thư chủ yếu được phân lập từ xạ khuẩn Streptomyces, có tác dụng ức chế đặc hiệu quá trình tổng hợp ADN. Trong lịch sử phát triển nhóm thuốc này theo giáo trình Bộ Y tế, chất đầu tiên được tìm ra từ Streptomyces là actinomycin A (tiền đề để phát triển dactinomycin và các anthracyclin sau này).",
+      "Doxorubicin thuộc thế hệ kháng sinh anthracyclin tìm ra sau nhóm actinomycin (từ Streptomyces peucetius).",
+      "Bleomycin là kháng sinh glycopeptid phân lập từ Streptomyces verticillus được phát hiện sau actinomycin A.",
+      "Daunorubicin là kháng sinh anthracyclin được tìm ra sau các actinomycin đầu tiên."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Kháng sinh trị ung thư"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "question": "Thuốc tác động pha G2 tạo phức với ADN và Fe2+, oxy hóa thành Fe3+ sinh gốc tự do làm gãy ADN:",
+    "options": [
+      "Bleomycin",
+      "Dactinomycin",
+      "Daunorubicin",
+      "Mitoxantron"
+    ],
+    "correct": 0,
+    "explanation": "Bleomycin tác dụng đặc hiệu trên pha G2 của chu kỳ tế bào theo cơ chế đặc trưng: thuốc tạo phức với ADN và ion Fe2+, sau đó oxy hóa Fe2+ thành Fe3+ đồng thời giải phóng các gốc tự do oxy hóa phản ứng, xen vào giữa hai phân tử ADN làm gãy, đứt chuỗi đơn và chuỗi kép ADN.",
+    "distractorExplanations": [
+      "Bleomycin tác dụng đặc hiệu trên pha G2 của chu kỳ tế bào theo cơ chế đặc trưng: thuốc tạo phức với ADN và ion Fe2+, sau đó oxy hóa Fe2+ thành Fe3+ đồng thời giải phóng các gốc tự do oxy hóa phản ứng, xen vào giữa hai phân tử ADN làm gãy, đứt chuỗi đơn và chuỗi kép ADN.",
+      "Dactinomycin xen vào giữa chuỗi xoắn kép ADN ở cặp base guanin – cytosin để ức chế ARN-polymerase phụ thuộc ADN, không dùng phức Fe2+/Fe3+ ở pha G2.",
+      "Daunorubicin thuộc nhóm anthracyclin, xen giữa các cặp base G-C của ADN, ức chế topoisomerase II và ARN-polymerase trên nhiều pha chu kỳ.",
+      "Mitoxantron là dẫn xuất anthraquinon tổng hợp có cấu trúc và cơ chế tương tự nhóm anthracyclin, không phải glycopeptid tạo phức Fe2+ đặc hiệu pha G2."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Kháng sinh trị ung thư (Tác dụng và cơ chế)"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "question": "BN ung thư vú sau truyền hóa chất thấy nước tiểu màu đỏ cam, xét nghiệm không có hồng cầu niệu, do thuốc nào?",
+    "options": [
+      "Doxorubicin",
+      "Cyclophosphamid",
+      "Paclitaxel",
+      "Methotrexat"
+    ],
+    "correct": 0,
+    "explanation": "Doxorubicin (cùng daunorubicin nhóm anthracyclin) có sắc tố màu đỏ đặc trưng của cấu trúc phân tử; khi bài tiết qua thận, thuốc làm nước tiểu nhuốm màu đỏ cam trong 1–2 ngày đầu sau truyền mà hoàn toàn không có hồng cầu niệu. Cần giải thích trước để bệnh nhân yên tâm và phân biệt với tiểu máu thật sự do viêm bàng quang xuất huyết.",
+    "distractorExplanations": [
+      "Doxorubicin (cùng daunorubicin nhóm anthracyclin) có sắc tố màu đỏ đặc trưng của cấu trúc phân tử; khi bài tiết qua thận, thuốc làm nước tiểu nhuốm màu đỏ cam trong 1–2 ngày đầu sau truyền mà hoàn toàn không có hồng cầu niệu. Cần giải thích trước để bệnh nhân yên tâm và phân biệt với tiểu máu thật sự do viêm bàng quang xuất huyết.",
+      "Cyclophosphamid có thể gây nước tiểu đỏ nhưng là do viêm bàng quang xuất huyết (xét nghiệm có rất nhiều hồng cầu niệu kèm tiểu buốt, tiểu rắt).",
+      "Paclitaxel thải trừ chủ yếu qua mật và không có màu sắc làm nhuộm đỏ cam nước tiểu.",
+      "Methotrexat liều cao có thể làm nước tiểu hơi vàng đậm hoặc kết tinh ống thận nếu không kiềm hóa, nhưng không gây nước tiểu đỏ cam."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Kháng sinh Anthracyclin (Doxorubicin)"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "question": "Glucocorticoid (prednisolon, dexamethason) được phối hợp trong điều trị các tình trạng sau, TRỪ:",
+    "options": [
+      "Ung thư biểu mô tuyến tiền liệt",
+      "Bệnh bạch cầu cấp và u lympho",
+      "Thiếu máu tan máu ác tính",
+      "Chảy máu do giảm tiểu cầu"
+    ],
+    "correct": 0,
+    "explanation": "Glucocorticoid (dexamethason, prednisolon) có tác dụng ức chế phân bào và tiêu diệt trực tiếp tế bào dòng lympho, nên được chỉ định trong bệnh bạch cầu cấp, u lympho, chứng thiếu máu tan máu ác tính và các biến chứng chảy máu do giảm tiểu cầu. Trong ung thư tuyến tiền liệt phụ thuộc hormon, nhóm hormon chính là estrogen, kháng androgen hoặc dẫn xuất GnRH.",
+    "distractorExplanations": [
+      "Glucocorticoid (dexamethason, prednisolon) có tác dụng ức chế phân bào và tiêu diệt trực tiếp tế bào dòng lympho, nên được chỉ định trong bệnh bạch cầu cấp, u lympho, chứng thiếu máu tan máu ác tính và các biến chứng chảy máu do giảm tiểu cầu. Trong ung thư tuyến tiền liệt phụ thuộc hormon, nhóm hormon chính là estrogen, kháng androgen hoặc dẫn xuất GnRH.",
+      "Đúng chỉ định theo giáo trình: glucocorticoid gây tiêu hủy tế bào lympho nên là thành phần cốt lõi trị bạch cầu cấp và u lympho.",
+      "Đúng chỉ định theo giáo trình: glucocorticoid ức chế đáp ứng miễn dịch phá hủy hồng cầu trong thiếu máu tan máu ác tính (tự miễn).",
+      "Đúng chỉ định theo giáo trình: glucocorticoid giúp ổn định thành mạch và giảm phá hủy tiểu cầu trong biến chứng chảy máu do giảm tiểu cầu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các glucocorticoid"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "question": "BN nữ ung thư vú phụ thuộc hormon được chỉ định một androgen có tác dụng kháng estrogen, tương đối an toàn:",
+    "options": [
+      "Fluoxymesteron",
+      "Flutamid",
+      "Finasterid",
+      "Diethylstilbestrol"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình Bộ Y tế, fluoxymesteron là thuốc nhóm androgen thường dùng có tác dụng kháng estrogen, được chỉ định điều trị ung thư vú phụ thuộc hormon và được đánh giá là tương đối an toàn hơn so với nhiều hóa chất gây độc tế bào khác (tuy vẫn lưu ý tác dụng nam hóa).",
+    "distractorExplanations": [
+      "Theo giáo trình Bộ Y tế, fluoxymesteron là thuốc nhóm androgen thường dùng có tác dụng kháng estrogen, được chỉ định điều trị ung thư vú phụ thuộc hormon và được đánh giá là tương đối an toàn hơn so với nhiều hóa chất gây độc tế bào khác (tuy vẫn lưu ý tác dụng nam hóa).",
+      "Flutamid là chất đối kháng cạnh tranh tại receptor androgen, được chỉ định trong ung thư tuyến tiền liệt ở nam giới chứ không trị ung thư vú.",
+      "Finasterid ức chế enzym chuyển testosteron thành dihydrotestosteron, chỉ định trong ung thư tuyến tiền liệt sau cắt tinh hoàn.",
+      "Diethylstilbestrol là estrogen tổng hợp dùng điều trị ung thư tuyến tiền liệt phụ thuộc hormon nhờ ức chế tiết LH."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Androgen"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "question": "BN u mô đệm đường tiêu hóa (GIST) đột biến c-Kit dùng thuốc nhắm trúng đích bị phù quanh hốc mắt và giữ nước do:",
+    "options": [
+      "Imatinib",
+      "Trastuzumab",
+      "Rituximab",
+      "Bevacizumab"
+    ],
+    "correct": 0,
+    "explanation": "Imatinib là thuốc ức chế chọn lọc tyrosin kinase của protein lai Bcr-Abl (trong bệnh bạch cầu tủy mạn CML) và thụ thể c-Kit (trong u mô đệm đường tiêu hóa GIST có đột biến c-Kit). Tác dụng không mong muốn lâm sàng rất đặc trưng của imatinib là gây giữ nước và phù quanh hốc mắt.",
+    "distractorExplanations": [
+      "Imatinib là thuốc ức chế chọn lọc tyrosin kinase của protein lai Bcr-Abl (trong bệnh bạch cầu tủy mạn CML) và thụ thể c-Kit (trong u mô đệm đường tiêu hóa GIST có đột biến c-Kit). Tác dụng không mong muốn lâm sàng rất đặc trưng của imatinib là gây giữ nước và phù quanh hốc mắt.",
+      "Trastuzumab là kháng thể đơn dòng kháng thụ thể HER2/neu dùng trong ung thư vú và dạ dày HER2+, độc tính nổi bật là giảm phân suất tống máu thất trái.",
+      "Rituximab là kháng thể đơn dòng kháng CD20 dùng trong u lympho B và bạch cầu lympho mạn, nổi bật với hội chứng giải phóng cytokine và tái hoạt HBV.",
+      "Bevacizumab là kháng thể đơn dòng trung hòa VEGF-A chống tạo mạch máu nuôi khối u, không ức chế c-Kit trị GIST và không điển hình bởi phù quanh hốc mắt."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Liệu pháp nhắm trúng đích (Imatinib)"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "question": "BN ung thư tuyến tiền liệt sau cắt tinh hoàn cần phối hợp chất kháng androgen cạnh tranh trực tiếp tại receptor:",
+    "options": [
+      "Flutamid",
+      "Finasterid",
+      "Goserelin",
+      "Diethylstilbestrol"
+    ],
+    "correct": 0,
+    "explanation": "Sau khi cắt tinh hoàn, tuyến thượng thận vẫn còn tiết một lượng androgen kích thích khối u tuyến tiền liệt phát triển. Flutamid là thuốc kháng androgen không steroid có cơ chế đối kháng cạnh tranh trực tiếp tại receptor của androgen ở mô đích, giúp phong bế triệt để tác dụng của cả nguồn androgen thượng thận còn sót lại.",
+    "distractorExplanations": [
+      "Sau khi cắt tinh hoàn, tuyến thượng thận vẫn còn tiết một lượng androgen kích thích khối u tuyến tiền liệt phát triển. Flutamid là thuốc kháng androgen không steroid có cơ chế đối kháng cạnh tranh trực tiếp tại receptor của androgen ở mô đích, giúp phong bế triệt để tác dụng của cả nguồn androgen thượng thận còn sót lại.",
+      "Finasterid là thuốc kháng androgen không steroid nhưng tác động bằng cách ức chế enzym chuyển testosteron thành dihydrotestosteron, không cạnh tranh trực tiếp ở receptor androgen.",
+      "Goserelin là dẫn xuất GnRH ức chế tuyến yên giải phóng LH để làm giảm tổng hợp androgen tại tinh hoàn (hiệu quả giảm khi bệnh nhân đã cắt tinh hoàn) và không phong bế receptor.",
+      "Diethylstilbestrol là estrogen tổng hợp ức chế tuyến yên tiết LH giảm sản xuất testosteron ở tinh hoàn, không có cơ chế cạnh tranh tại receptor androgen."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các kháng androgen không phải steroid"
+  },
+  {
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "question": "Các cặp thuốc – cơ chế hoặc độc tính đặc thù sau đây đúng, TRỪ:",
+    "options": [
+      "Mitotan – ức chế tuyến yên tiết LH",
+      "Procarbazin – oxy hóa tạo gốc tự do",
+      "Mitoxantron – tương tự anthracyclin",
+      "Rituximab – giải phóng cytokine lần đầu"
+    ],
+    "correct": 0,
+    "explanation": "Mitotan không ức chế tuyến yên tiết LH (đó là tác dụng của estrogen và dẫn xuất GnRH dùng kéo dài) mà ức chế chọn lọc vỏ tuyến thượng thận làm giảm hormon adrenocorticosteroid và chất chuyển hóa, chủ yếu dùng trị ung thư tuyến thượng thận. Ba cặp còn lại đều chính xác theo giáo trình và tóm tắt trọng tâm.",
+    "distractorExplanations": [
+      "Mitotan không ức chế tuyến yên tiết LH (đó là tác dụng của estrogen và dẫn xuất GnRH dùng kéo dài) mà ức chế chọn lọc vỏ tuyến thượng thận làm giảm hormon adrenocorticosteroid và chất chuyển hóa, chủ yếu dùng trị ung thư tuyến thượng thận. Ba cặp còn lại đều chính xác theo giáo trình và tóm tắt trọng tâm.",
+      "Đúng theo giáo trình: procarbazin tự oxy hóa thành azoprocarbazin, tạo ra các gốc tự do tác động lên chuỗi ADN gây đứt gãy và độc tế bào.",
+      "Đúng theo giáo trình: mitoxantron là dẫn xuất anthraquinon tổng hợp có cấu trúc và cơ chế tác dụng giống nhóm kháng sinh anthracyclin.",
+      "Đúng đặc điểm lâm sàng: rituximab thường gây hội chứng giải phóng cytokine nặng ngay trong lần truyền tĩnh mạch đầu tiên."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các thuốc khác & Nhắm trúng đích"
+  }
+]

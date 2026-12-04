@@ -1,0 +1,462 @@
+[
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Các phát biểu sau đây đúng về vai trò và đặc điểm các vitamin, TRỪ:",
+    "options": [
+      "Vitamin tan trong dầu bền hơn khi nấu nướng",
+      "Vitamin C tương tác với hormon thượng thận",
+      "Thừa vitamin cấp gặp khi ăn gan gấu trắng",
+      "Vitamin nhóm B tích lũy lâu tại mô mỡ"
+    ],
+    "correct": 3,
+    "explanation": "Các vitamin nhóm B thuộc nhóm tan trong nước, hấp thu trực tiếp vào máu và thải trừ nhanh qua cầu thận khi dư thừa nên hầu như không tích lũy tại mô mỡ (trừ B12 tích trữ chủ yếu ở gan). Ngược lại, nhóm tan trong dầu bền hơn với nhiệt khi nấu nướng, dễ gây thừa cấp khi ăn thức ăn giàu dự trữ (gan gấu trắng, gan cá thu), và vitamin C có tương tác qua lại với hormon tuyến thượng thận.",
+    "distractorExplanations": [
+      "Đúng với vitamin tan trong dầu (A, D, E, K): tương đối bền vững với nhiệt, ít bị phá hủy trong quá trình nấu nướng thông thường.",
+      "Đúng với vai trò tương tác hormon của vitamin: vitamin C liên quan mật thiết với hormon tuyến thượng thận (cũng như nhóm B với hormon sinh dục, D với cận giáp).",
+      "Đúng với nguyên nhân thừa vitamin cấp tính hiếm gặp từ thực phẩm: ăn gan gấu trắng hoặc gan cá thu chứa lượng rất lớn vitamin tan trong dầu.",
+      "Các vitamin nhóm B thuộc nhóm tan trong nước, hấp thu trực tiếp vào máu và thải trừ nhanh qua cầu thận khi dư thừa nên hầu như không tích lũy tại mô mỡ (trừ B12 tích trữ chủ yếu ở gan). Ngược lại, nhóm tan trong dầu bền hơn với nhiệt khi nấu nướng, dễ gây thừa cấp khi ăn thức ăn giàu dự trữ (gan gấu trắng, gan cá thu), và vitamin C có tương tác qua lại với hormon tuyến thượng thận."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Đại cương"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "question": "Theo bảng nhu cầu hàng ngày của FDA trong giáo trình, vitamin nào giữ nguyên mức 10 µg (400 IU) cho cả trẻ em, người lớn, phụ nữ mang thai và cho con bú?",
+    "options": [
+      "Vitamin A",
+      "Vitamin D",
+      "Vitamin E",
+      "Acid folic"
+    ],
+    "correct": 1,
+    "explanation": "Theo bảng nhu cầu hàng ngày (FDA) trong giáo trình, vitamin D là chất duy nhất có khuyến cáo ổn định ở mức 10 µg (tương đương 400 IU/ngày) đồng nhất cho cả trẻ em, nam, nữ trưởng thành, phụ nữ có thai và phụ nữ cho con bú. Trong khi đó nhu cầu vitamin A, E, C và các vitamin nhóm B đều thay đổi tăng dần theo lứa tuổi, thai kỳ và giai đoạn tiết sữa.",
+    "distractorExplanations": [
+      "Nhu cầu vitamin A thay đổi rõ rệt theo đối tượng: trẻ em 375–700 µg, nam 1000 µg, nữ và phụ nữ có thai 800 µg, phụ nữ cho con bú 1300 µg.",
+      "Theo bảng nhu cầu hàng ngày (FDA) trong giáo trình, vitamin D là chất duy nhất có khuyến cáo ổn định ở mức 10 µg (tương đương 400 IU/ngày) đồng nhất cho cả trẻ em, nam, nữ trưởng thành, phụ nữ có thai và phụ nữ cho con bú. Trong khi đó nhu cầu vitamin A, E, C và các vitamin nhóm B đều thay đổi tăng dần theo lứa tuổi, thai kỳ và giai đoạn tiết sữa.",
+      "Nhu cầu vitamin E tăng theo từng nhóm: trẻ em 3–7 mg, nữ 8 mg, nam và phụ nữ có thai 10 mg, phụ nữ cho con bú 12 mg.",
+      "Nhu cầu acid folic biến động mạnh theo đối tượng: trẻ em 20–100 µg, người lớn 180–200 µg, phụ nữ mang thai tăng gấp đôi lên 400 µg."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Bảng 17.1 Nhu cầu hàng ngày"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Thiếu hụt vitamin A kéo dài có thể dẫn đến các hậu quả lâm sàng sau, TRỪ:",
+    "options": [
+      "Suy giảm phát triển lách và tuyến ức",
+      "Thiếu máu hồng cầu to và thoái hóa tủy",
+      "Tổn thương biểu mô hô hấp và tiết niệu",
+      "Thiếu máu nhược sắc và trẻ em chậm lớn"
+    ],
+    "correct": 1,
+    "explanation": "Vitamin A tham gia phát triển lách và tuyến ức (tạo lympho bào miễn dịch), bảo vệ tính toàn vẹn biểu mô đường hô hấp, tiết niệu, sinh dục, phối hợp vitamin D giúp phát triển xương; thiếu vitamin A gây khô mắt, còi xương chậm lớn và thiếu máu nhược sắc. Thiếu máu hồng cầu to kèm thoái hóa tủy sống là biểu hiện đặc trưng của thiếu vitamin B12.",
+    "distractorExplanations": [
+      "Đúng với vai trò miễn dịch của vitamin A: giúp phát triển lách và tuyến ức tạo lympho bào, nên khi thiếu cơ thể giảm sức đề kháng và dễ nhiễm khuẩn.",
+      "Vitamin A tham gia phát triển lách và tuyến ức (tạo lympho bào miễn dịch), bảo vệ tính toàn vẹn biểu mô đường hô hấp, tiết niệu, sinh dục, phối hợp vitamin D giúp phát triển xương; thiếu vitamin A gây khô mắt, còi xương chậm lớn và thiếu máu nhược sắc. Thiếu máu hồng cầu to kèm thoái hóa tủy sống là biểu hiện đặc trưng của thiếu vitamin B12.",
+      "Đúng với giáo trình: thiếu vitamin A làm teo và sừng hóa biểu mô nên dễ tổn thương đường hô hấp, tiết niệu và sinh dục.",
+      "Đúng với giáo trình: thiếu vitamin A ảnh hưởng phát triển xương trẻ em gây còi xương chậm lớn và có thể gây thiếu máu nhược sắc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin A (Tác dụng và cơ chế)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "Trong chiến dịch dự phòng thiếu vitamin A liều cao cách quãng mỗi 3–6 tháng, liều uống một lần cho trẻ dưới 1 tuổi theo giáo trình là:",
+    "options": [
+      "50.000 IU",
+      "100.000 IU",
+      "200.000 IU",
+      "300.000 IU"
+    ],
+    "correct": 1,
+    "explanation": "Vì vitamin A tan trong dầu và tích lũy lâu dài tại gan nên có thể bổ sung dự phòng bằng liều cao cách quãng 3–6 tháng một lần. Theo giáo trình, liều uống dự phòng chuẩn mỗi 3–6 tháng là 200.000 IU, còn đối với trẻ dưới 1 tuổi chỉ dùng 1/2 liều trên tức 100.000 IU để đảm bảo hiệu quả dự phòng mà vẫn tránh nguy cơ ngộ độc cấp.",
+    "distractorExplanations": [
+      "50.000 IU là hàm lượng một số viên nang cứng/mềm lưu hành trên thị trường, không phải mức 1/2 liều chuẩn (100.000 IU) cho trẻ dưới 1 tuổi.",
+      "Vì vitamin A tan trong dầu và tích lũy lâu dài tại gan nên có thể bổ sung dự phòng bằng liều cao cách quãng 3–6 tháng một lần. Theo giáo trình, liều uống dự phòng chuẩn mỗi 3–6 tháng là 200.000 IU, còn đối với trẻ dưới 1 tuổi chỉ dùng 1/2 liều trên tức 100.000 IU để đảm bảo hiệu quả dự phòng mà vẫn tránh nguy cơ ngộ độc cấp.",
+      "200.000 IU mỗi 3–6 tháng là liều dự phòng cách quãng áp dụng cho trẻ từ 1 tuổi trở lên (trẻ dưới 1 tuổi chỉ uống một nửa liều này).",
+      "Trên 300.000 IU/ngày là ngưỡng liều gây ngộ độc cấp tính vitamin A ở trẻ em với biểu hiện nôn, phồng thóp và co giật."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin A (Chế phẩm và liều dùng)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "question": "BN uống một loại vitamin liều trên 100.000 IU/ngày liên tục 15 ngày xuất hiện môi nứt nẻ, rụng tóc, gan lách to, tăng calci máu và đau xương khớp; đây là ngộ độc mạn của:",
+    "options": [
+      "Vitamin A",
+      "Vitamin D",
+      "Vitamin E",
+      "Vitamin K"
+    ],
+    "correct": 0,
+    "explanation": "Ngộ độc mạn tính vitamin A xảy ra khi dùng trên 100.000 IU/ngày liên tục 10–15 ngày, gây hội chứng đặc trưng gồm mệt mỏi, chán ăn, môi nứt nẻ, rụng tóc, tóc móng khô giòn, gan to, lách to, tăng calci máu, phù nề và đau nhức xương khớp. Dù vitamin D cũng gây tăng calci máu và đau xương, vitamin D không gây gan lách to, rụng tóc hay nứt nẻ môi.",
+    "distractorExplanations": [
+      "Ngộ độc mạn tính vitamin A xảy ra khi dùng trên 100.000 IU/ngày liên tục 10–15 ngày, gây hội chứng đặc trưng gồm mệt mỏi, chán ăn, môi nứt nẻ, rụng tóc, tóc móng khô giòn, gan to, lách to, tăng calci máu, phù nề và đau nhức xương khớp. Dù vitamin D cũng gây tăng calci máu và đau xương, vitamin D không gây gan lách to, rụng tóc hay nứt nẻ môi.",
+      "Ngộ độc vitamin D chủ yếu gây tăng calci huyết, tăng calci niệu, vôi hóa mô mềm, sỏi thận và đau xương khớp, không gây rụng tóc, môi nứt nẻ hay gan lách to.",
+      "Vitamin E ít độc tính hơn nhiều so với A và D; quá liều chủ yếu gây rối loạn tiêu hóa nhẹ hoặc tăng nguy cơ xuất huyết do kháng vitamin K.",
+      "Vitamin K không có biểu hiện ngộ độc mạn tính với liều tính theo IU như vitamin A; độc tính đáng ngại nhất là tan máu ở trẻ sơ sinh khi dùng menadion."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin A (Tác dụng không mong muốn)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "question": "Vitamin D2 hình thành từ tiền chất trong nấm và men bia dưới tác dụng của tia tử ngoại có tên gọi là:",
+    "options": [
+      "Ergocalciferol",
+      "Cholecalciferol",
+      "Calcifediol",
+      "Calcitriol"
+    ],
+    "correct": 0,
+    "explanation": "Trong nhóm vitamin D (D2–D7), hai dạng có hoạt tính mạnh nhất và tương đương nhau là D2 và D3. Vitamin D2 (ergocalciferol) được tổng hợp từ tiền chất ergosterol có trong nấm và men bia nhờ chiếu tia tử ngoại, dùng phổ biến dưới dạng viên uống hoặc dung dịch dầu tiêm và uống.",
+    "distractorExplanations": [
+      "Trong nhóm vitamin D (D2–D7), hai dạng có hoạt tính mạnh nhất và tương đương nhau là D2 và D3. Vitamin D2 (ergocalciferol) được tổng hợp từ tiền chất ergosterol có trong nấm và men bia nhờ chiếu tia tử ngoại, dùng phổ biến dưới dạng viên uống hoặc dung dịch dầu tiêm và uống.",
+      "Cholecalciferol là tên gọi của vitamin D3, được tổng hợp ở người từ 7-dehydrocholesterol tại các tế bào dưới da nhờ ánh sáng mặt trời.",
+      "Calcifediol (25-hydroxycholecalciferol) là chất chuyển hóa trung gian tại gan của vitamin D3, không phải vitamin D2 từ nấm và men bia.",
+      "Calcitriol (1,25-dihydroxycholecalciferol) là dạng chuyển hóa có hoạt tính sinh học mạnh nhất được tạo thành tại thận."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin D (Nguồn gốc)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "question": "Theo phác đồ trong giáo trình, liều điều trị loãng xương bằng vitamin D đường tiêm cách quãng là:",
+    "options": [
+      "100.000 IU mỗi 3 tháng",
+      "300.000 IU mỗi 12 tháng",
+      "600.000 IU mỗi 6 tháng",
+      "200.000 IU mỗi 1 tháng"
+    ],
+    "correct": 2,
+    "explanation": "Giáo trình Dược lý 2 quy định các phác đồ liều cao cách quãng với vitamin D tan trong dầu tích lũy tốt: để phòng còi xương cho uống hoặc tiêm bắp 1 ống 300.000 IU mỗi 6 tháng, còn để điều trị loãng xương dùng liều 600.000 IU cứ 6 tháng tiêm 1 lần (tương đương 15 mg ergocalciferol).",
+    "distractorExplanations": [
+      "100.000 IU mỗi 3 tháng không phải phác đồ chuẩn cho loãng xương trong giáo trình (dự phòng vitamin A cho trẻ dưới 1 tuổi dùng 100.000 IU mỗi 3–6 tháng).",
+      "Phác đồ dự phòng còi xương cách quãng dùng 300.000 IU mỗi 6 tháng chứ không phải 12 tháng và không dùng cho điều trị loãng xương.",
+      "Giáo trình Dược lý 2 quy định các phác đồ liều cao cách quãng với vitamin D tan trong dầu tích lũy tốt: để phòng còi xương cho uống hoặc tiêm bắp 1 ống 300.000 IU mỗi 6 tháng, còn để điều trị loãng xương dùng liều 600.000 IU cứ 6 tháng tiêm 1 lần (tương đương 15 mg ergocalciferol).",
+      "200.000 IU mỗi tháng dễ gây tích lũy quá liều vitamin D nếu kéo dài và không phải phác đồ điều trị loãng xương trong giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin D (Liều dùng)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "Trẻ sinh non nhập viện có biểu hiện thiếu máu tan máu do dễ vỡ hồng cầu, yếu cơ và rung giật nhãn cầu; tình trạng này liên quan đến thiếu hụt:",
+    "options": [
+      "Vitamin E",
+      "Vitamin K",
+      "Vitamin B1",
+      "Vitamin B2"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin E (tocoferol) là chất chống oxy hóa bảo vệ acid béo không no của màng tế bào khỏi peroxid hóa bởi gốc tự do. Trẻ sinh non dự trữ lipid và vitamin E rất thấp nên khi thiếu hụt dễ bị vỡ hồng cầu (thiếu máu tan máu) kèm rối loạn thần kinh – cơ như thất điều, yếu cơ, rung giật nhãn cầu và giảm nhạy cảm xúc giác.",
+    "distractorExplanations": [
+      "Vitamin E (tocoferol) là chất chống oxy hóa bảo vệ acid béo không no của màng tế bào khỏi peroxid hóa bởi gốc tự do. Trẻ sinh non dự trữ lipid và vitamin E rất thấp nên khi thiếu hụt dễ bị vỡ hồng cầu (thiếu máu tan máu) kèm rối loạn thần kinh – cơ như thất điều, yếu cơ, rung giật nhãn cầu và giảm nhạy cảm xúc giác.",
+      "Thiếu vitamin K ở trẻ sơ sinh biểu hiện bằng hội chứng xuất huyết chảy máu (như xuất huyết não – màng não), không phải thiếu máu tan máu kèm thất điều và rung giật nhãn cầu.",
+      "Thiếu vitamin B1 gây bệnh Beriberi với suy tim, phù hoặc viêm đa dây thần kinh đối xứng, không gây vỡ hồng cầu ở trẻ sinh non.",
+      "Thiếu vitamin B2 biểu hiện chủ yếu qua tổn thương da và niêm mạc như nứt kẽ mép, viêm lưỡi bóng đỏ và viêm kết mạc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin E"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Nhận định nào SAI về vitamin E theo giáo trình?",
+    "options": [
+      "Có nhiều trong dầu cám, dầu bột lúa mì, đậu nành",
+      "Động vật hầu như tự tổng hợp được lượng lớn mỗi ngày",
+      "Có thể dùng ngoài để ngăn tác hại của tia cực tím",
+      "Chưa có bằng chứng chắc chắn về hiệu quả trị vô sinh"
+    ],
+    "correct": 1,
+    "explanation": "Vitamin E có rất nhiều trong dầu thực vật (dầu cám 3,2 mg/g, dầu bột lúa mì 2,55 mg/g, dầu đậu nành 1,18 mg/g) và hạt nảy mầm, còn động vật hầu như không tổng hợp được vitamin E mà chỉ có một lượng nhỏ trong lòng đỏ trứng, gan. Dù hay phối hợp trị vô sinh, dọa sẩy thai nhưng giáo trình lưu ý chưa có bằng chứng chắc chắn chứng minh hiệu quả điều trị trên các bệnh này.",
+    "distractorExplanations": [
+      "Đúng với nguồn gốc vitamin E: dầu thực vật như dầu cám, dầu bột lúa mì, dầu lạc và dầu đậu nành chứa hàm lượng tocoferol cao nhất.",
+      "Vitamin E có rất nhiều trong dầu thực vật (dầu cám 3,2 mg/g, dầu bột lúa mì 2,55 mg/g, dầu đậu nành 1,18 mg/g) và hạt nảy mầm, còn động vật hầu như không tổng hợp được vitamin E mà chỉ có một lượng nhỏ trong lòng đỏ trứng, gan. Dù hay phối hợp trị vô sinh, dọa sẩy thai nhưng giáo trình lưu ý chưa có bằng chứng chắc chắn chứng minh hiệu quả điều trị trên các bệnh này.",
+      "Đúng với chỉ định dùng ngoài của vitamin E: kem hoặc thuốc mỡ chứa vitamin E dùng bôi ngoài giúp ngăn tác hại của tia cực tím.",
+      "Đúng với nhận xét khách quan trong giáo trình: chưa có bằng chứng rõ ràng chứng minh tổn thương sinh dục ở người chỉ do thiếu vitamin E hay chứng minh hiệu quả điều trị vô sinh."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin E"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "question": "Tên gọi của vitamin K1 có nguồn gốc tự nhiên từ thực vật dùng tiêm dự phòng xuất huyết ở trẻ sơ sinh là:",
+    "options": [
+      "Menadion",
+      "Menaquinon",
+      "Phytonadion",
+      "Tocotrienol"
+    ],
+    "correct": 2,
+    "explanation": "Vitamin K tồn tại ở ba dạng chính: vitamin K1 là phytonadion (phylloquinon) có nguồn gốc từ thực vật, vitamin K2 là menaquinon do vi khuẩn đường ruột tổng hợp và vitamin K3 là menadion tổng hợp tan trong nước. Để dự phòng xuất huyết não – màng não ở trẻ sơ sinh, bắt buộc dùng K1 (phytonadion) tiêm bắp vì an toàn và không gây tan máu như K3.",
+    "distractorExplanations": [
+      "Menadion là tên gọi của vitamin K3 tổng hợp tan trong nước, chống chỉ định ở trẻ sơ sinh vì gây tan máu và vàng da nhân.",
+      "Menaquinon là tên gọi của vitamin K2 được tổng hợp bởi hệ vi khuẩn cộng sinh ở ruột già, không phải tên vitamin K1 thực vật.",
+      "Vitamin K tồn tại ở ba dạng chính: vitamin K1 là phytonadion (phylloquinon) có nguồn gốc từ thực vật, vitamin K2 là menaquinon do vi khuẩn đường ruột tổng hợp và vitamin K3 là menadion tổng hợp tan trong nước. Để dự phòng xuất huyết não – màng não ở trẻ sơ sinh, bắt buộc dùng K1 (phytonadion) tiêm bắp vì an toàn và không gây tan máu như K3.",
+      "Tocotrienol là một phân nhóm hợp chất thuộc họ vitamin E chống oxy hóa, không thuộc nhóm vitamin K."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin K"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "BN thiếu máu thiếu sắt uống chế phẩm sắt; nên phối hợp thêm vitamin nào để tăng hấp thu sắt tại tá tràng?",
+    "options": [
+      "Acid ascorbic",
+      "Cyanocobalamin",
+      "Acid folic",
+      "Alpha-tocoferol"
+    ],
+    "correct": 0,
+    "explanation": "Tại tá tràng, niêm mạc ruột chỉ hấp thu được sắt ở dạng hóa trị II (Fe2+). Vitamin C (acid ascorbic) là chất khử mạnh xúc tác quá trình chuyển Fe3+ thành Fe2+, qua đó tăng đáng kể sinh khả dụng của sắt đường uống; ngược lại thiếu vitamin C cũng dẫn tới thiếu máu thiếu sắt.",
+    "distractorExplanations": [
+      "Tại tá tràng, niêm mạc ruột chỉ hấp thu được sắt ở dạng hóa trị II (Fe2+). Vitamin C (acid ascorbic) là chất khử mạnh xúc tác quá trình chuyển Fe3+ thành Fe2+, qua đó tăng đáng kể sinh khả dụng của sắt đường uống; ngược lại thiếu vitamin C cũng dẫn tới thiếu máu thiếu sắt.",
+      "Cyanocobalamin (vitamin B12) cần cho tổng hợp ADN tạo hồng cầu để trị thiếu máu hồng cầu to, không làm tăng hấp thu sắt tại tá tràng.",
+      "Acid folic (vitamin B9) thường phối hợp điều trị thiếu máu hồng cầu to hoặc phụ nữ mang thai, không có vai trò khử Fe3+ thành Fe2+.",
+      "Alpha-tocoferol (vitamin E) là chất chống oxy hóa pha lipid, không xúc tác khử sắt vô cơ ở lòng ruột non."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin C (Tác dụng và cơ chế)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "BN tự ý uống vitamin C liều 3 g/ngày kéo dài có thể gặp các biến chứng sau, TRỪ:",
+    "options": [
+      "Loét dạ dày tá tràng và tiêu chảy",
+      "Viêm bàng quang và sỏi thận oxalat",
+      "Hội chứng bật lại khi ngừng đột ngột",
+      "Vôi hóa mô mềm do tăng calci huyết"
+    ],
+    "correct": 3,
+    "explanation": "Dù vitamin C ít tích lũy, dùng liên tục liều cao (> 1–2 g/ngày) có thể gây kích ứng loét dạ dày tá tràng, tiêu chảy, viêm bàng quang, tăng thải oxalat và urat gây sỏi thận và bệnh gút, đồng thời gây hiện tượng bật lại khi ngừng đột ngột. Vôi hóa mô mềm do tăng calci huyết là độc tính đặc trưng của quá liều vitamin D (hoặc A), không do vitamin C.",
+    "distractorExplanations": [
+      "Đúng là ADR của vitamin C liều cao kéo dài: tính acid và kích ứng tại chỗ dễ gây loét dạ dày tá tràng và tiêu chảy thẩm thấu.",
+      "Đúng là ADR của vitamin C liều cao: tăng thải chất chuyển hóa oxalat làm toan hóa nước tiểu, kích ứng gây viêm bàng quang và tạo sỏi thận oxalat.",
+      "Đúng là ADR của vitamin C liều cao kéo dài: cơ thể tăng tốc độ phá hủy thuốc nên khi ngừng đột ngột dễ xuất hiện thiếu hụt dội ngược.",
+      "Dù vitamin C ít tích lũy, dùng liên tục liều cao (> 1–2 g/ngày) có thể gây kích ứng loét dạ dày tá tràng, tiêu chảy, viêm bàng quang, tăng thải oxalat và urat gây sỏi thận và bệnh gút, đồng thời gây hiện tượng bật lại khi ngừng đột ngột. Vôi hóa mô mềm do tăng calci huyết là độc tính đặc trưng của quá liều vitamin D (hoặc A), không do vitamin C."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin C (Tác dụng không mong muốn)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Trong bệnh cảnh thiếu vitamin B1, biểu hiện đặc trưng của thể Beriberi khô là:",
+    "options": [
+      "Viêm đa dây thần kinh đối xứng",
+      "Suy tim cung lượng cao kèm phù",
+      "Viêm lưỡi bóng đỏ và nứt mép",
+      "Xuất huyết dưới da quanh nang lông"
+    ],
+    "correct": 0,
+    "explanation": "Thiếu vitamin B1 (thiamin) gây bệnh Beriberi với hai thể lâm sàng chính: thể ướt nổi bật bởi giãn mạch ngoại biên, suy tim cung lượng cao và phù to toàn thân; còn thể khô đặc trưng bởi tổn thương hệ thần kinh ngoại biên dạng viêm đa dây thần kinh đối xứng (yếu cơ, teo cơ, mất phản xạ gân xương, dị cảm ngọn chi).",
+    "distractorExplanations": [
+      "Thiếu vitamin B1 (thiamin) gây bệnh Beriberi với hai thể lâm sàng chính: thể ướt nổi bật bởi giãn mạch ngoại biên, suy tim cung lượng cao và phù to toàn thân; còn thể khô đặc trưng bởi tổn thương hệ thần kinh ngoại biên dạng viêm đa dây thần kinh đối xứng (yếu cơ, teo cơ, mất phản xạ gân xương, dị cảm ngọn chi).",
+      "Suy tim cung lượng cao kèm phù to toàn thân là biểu hiện kinh điển của bệnh Beriberi thể ướt, không phải thể khô.",
+      "Viêm lưỡi bóng đỏ và nứt kẽ mép (cheilosis) là triệu chứng đặc trưng khi thiếu vitamin B2 (riboflavin).",
+      "Xuất huyết quanh nang lông kèm chảy máu chân răng là biểu hiện kinh điển của bệnh Scorbut do thiếu vitamin C."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B1"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Cả ba dạng tự nhiên của vitamin B6 khi vào cơ thể đều được hoạt hóa thành coenzym có hoạt tính nhờ enzym nào?",
+    "options": [
+      "Pyridoxal kinase",
+      "Transaminase gan",
+      "DOPA decarboxylase",
+      "Kynureninase"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin B6 tồn tại dưới 3 dạng tự nhiên có thể chuyển đổi qua lại gồm pyridoxin, pyridoxal và pyridoxamin. Khi vào trong cơ thể, cả 3 dạng đều được phosphoryl hóa nhờ enzym pyridoxal kinase để tạo thành pyridoxal phosphat (PLP) — dạng coenzym hoạt động duy nhất tham gia chuyển hóa acid amin.",
+    "distractorExplanations": [
+      "Vitamin B6 tồn tại dưới 3 dạng tự nhiên có thể chuyển đổi qua lại gồm pyridoxin, pyridoxal và pyridoxamin. Khi vào trong cơ thể, cả 3 dạng đều được phosphoryl hóa nhờ enzym pyridoxal kinase để tạo thành pyridoxal phosphat (PLP) — dạng coenzym hoạt động duy nhất tham gia chuyển hóa acid amin.",
+      "Transaminase (ALAT, ASAT) là enzym đích sử dụng pyridoxal phosphat làm coenzym để chuyển nhóm amin, không phải enzym hoạt hóa B6.",
+      "DOPA decarboxylase là enzym sử dụng coenzym PLP để chuyển L-Dopa thành dopamin, không phải enzym phosphoryl hóa hoạt hóa vitamin B6.",
+      "Kynureninase là enzym phụ thuộc PLP tham gia chuyển tryptophan thành acid nicotinic (vitamin PP), không phải enzym hoạt hóa vitamin B6."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B6"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "question": "Thiếu vitamin nào gây rối loạn bước tổng hợp nhân Hem dẫn đến bệnh cảnh thiếu máu nguyên bào sắt?",
+    "options": [
+      "Vitamin B9",
+      "Vitamin B6",
+      "Vitamin B12",
+      "Vitamin C"
+    ],
+    "correct": 1,
+    "explanation": "Vitamin B6 (pyridoxal phosphat) là coenzym thiết yếu cho bước tổng hợp acid delta-aminolevulinic (ALA synthase) và các enzym chuyển hóa acid amin để tổng hợp nhân Hem (giáo trình đề cập tổng hợp Hem cùng acid arachidonic). Khi thiếu B6, sắt không gắn được vào protoporphyrin để tạo hemoglobin mà ứ đọng trong ty thể nguyên hồng cầu, gây thiếu máu nguyên bào sắt.",
+    "distractorExplanations": [
+      "Thiếu vitamin B9 (acid folic) làm giảm tổng hợp thymidylat và ADN gây thiếu máu nguyên hồng cầu khổng lồ (hồng cầu to), không phải thiếu máu nguyên bào sắt.",
+      "Vitamin B6 (pyridoxal phosphat) là coenzym thiết yếu cho bước tổng hợp acid delta-aminolevulinic (ALA synthase) và các enzym chuyển hóa acid amin để tổng hợp nhân Hem (giáo trình đề cập tổng hợp Hem cùng acid arachidonic). Khi thiếu B6, sắt không gắn được vào protoporphyrin để tạo hemoglobin mà ứ đọng trong ty thể nguyên hồng cầu, gây thiếu máu nguyên bào sắt.",
+      "Thiếu vitamin B12 gây bẫy methylfolat làm rối loạn tổng hợp ADN dẫn đến thiếu máu ưu sắc hồng cầu to kèm thoái hóa thần kinh.",
+      "Thiếu vitamin C làm giảm khử Fe3+ thành Fe2+ tại tá tràng nên gây thiếu máu do thiếu sắt thực sự, không gây ứ sắt tạo nguyên bào sắt vòng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B6 (Tác dụng)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "question": "Vitamin nào ở dạng khử hoạt tính xúc tác chuyển deoxyuridylat thành thymidylat tạo ADN và phối hợp với pyridoxin chuyển serin thành glycin?",
+    "options": [
+      "Cyanocobalamin",
+      "Riboflavin",
+      "Acid folic",
+      "Acid pantothenic"
+    ],
+    "correct": 2,
+    "explanation": "Trong cơ thể, acid folic được khử thành tetrahydrofolat (THF) — coenzym vận chuyển mảnh 1 carbon cho hai phản ứng trọng yếu: chuyển serin thành glycin (có sự tham gia của vitamin B6) và chuyển deoxyuridylat (dUMP) thành thymidylat (dTMP) để tổng hợp ADN-thymin cùng các nucleotid purin, pyrimidin. Thiếu folat làm ngừng tổng hợp ADN và gây thiếu máu hồng cầu to.",
+    "distractorExplanations": [
+      "Cyanocobalamin (vitamin B12) giúp tái sinh THF từ 5-methyl-THF, chứ không trực tiếp làm coenzym chuyển dUMP thành dTMP hay chuyển serin thành glycin.",
+      "Riboflavin (vitamin B2) tạo FMN và FAD phục vụ chuỗi hô hấp tế bào, không vận chuyển mảnh 1 carbon tổng hợp thymidylat.",
+      "Trong cơ thể, acid folic được khử thành tetrahydrofolat (THF) — coenzym vận chuyển mảnh 1 carbon cho hai phản ứng trọng yếu: chuyển serin thành glycin (có sự tham gia của vitamin B6) và chuyển deoxyuridylat (dUMP) thành thymidylat (dTMP) để tổng hợp ADN-thymin cùng các nucleotid purin, pyrimidin. Thiếu folat làm ngừng tổng hợp ADN và gây thiếu máu hồng cầu to.",
+      "Acid pantothenic (vitamin B5) cấu tạo coenzym A tham gia chuyển hóa acyl trong chu trình năng lượng, không tham gia tổng hợp dTMP."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic (Tác dụng và cơ chế)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "Người lớn được chẩn đoán thiếu máu hồng cầu to do thiếu folat (đã loại trừ thiếu B12); liều điều trị acid folic đường uống hàng ngày theo giáo trình là:",
+    "options": [
+      "400 µg/24 giờ",
+      "1 mg/24 giờ",
+      "5 mg/24 giờ",
+      "50 mg/24 giờ"
+    ],
+    "correct": 2,
+    "explanation": "Theo mục Chế phẩm và liều dùng trong giáo trình, liều bổ sung dự phòng cho phụ nữ mang thai chỉ là 200–400 µg/24 giờ, nhưng để điều trị bệnh lý thiếu máu hồng cầu to ở người lớn và trẻ em trên 1 tuổi cần dùng liều cao hơn hẳn là 5 mg/24 giờ (trẻ em dưới 1 tuổi dùng 500 µg/kg/24 giờ).",
+    "distractorExplanations": [
+      "400 µg/24 giờ là liều bổ sung dự phòng dị tật ống thần kinh cho phụ nữ mang thai (nhu cầu sinh lý thai kỳ), không đủ cho điều trị thiếu máu hồng cầu to đã biểu hiện.",
+      "1 mg/24 giờ là một hàm lượng viên bào chế thông dụng trên thị trường, chưa đạt mức liều điều trị 5 mg/24 giờ được nêu trong giáo trình.",
+      "Theo mục Chế phẩm và liều dùng trong giáo trình, liều bổ sung dự phòng cho phụ nữ mang thai chỉ là 200–400 µg/24 giờ, nhưng để điều trị bệnh lý thiếu máu hồng cầu to ở người lớn và trẻ em trên 1 tuổi cần dùng liều cao hơn hẳn là 5 mg/24 giờ (trẻ em dưới 1 tuổi dùng 500 µg/kg/24 giờ).",
+      "50 mg/24 giờ vượt xa liều điều trị quy định trong giáo trình và không cần thiết cho thiếu máu hồng cầu to."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic (Liều dùng)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "question": "Trong quá trình hấp thu vitamin B12, protein nào do tế bào niêm mạc dạ dày tiết ra gắn với cobalamin tại tá tràng để đưa xuống hồi tràng?",
+    "options": [
+      "Transcobalamin II",
+      "Haptocorrin",
+      "Yếu tố nội",
+      "Carboxypeptidase"
+    ],
+    "correct": 2,
+    "explanation": "Tại dạ dày, acid và pepsin giải phóng B12 khỏi thức ăn để gắn với haptocorrin. Khi xuống tá tràng, enzym tụy cắt haptocorrin để cobalamin kết hợp với yếu tố nội (một glycoprotein do tế bào viền niêm mạc dạ dày tiết ra); phức hợp này bảo vệ B12 và gắn vào thụ thể hấp thu đặc hiệu ở hồi tràng tận cùng trước khi vào máu gắn transcobalamin II.",
+    "distractorExplanations": [
+      "Transcobalamin II là protein vận chuyển vitamin B12 ở trong MÁU để đưa cobalamin từ hệ tuần hoàn tới gan và các mô, không phải protein tiết từ dạ dày xuống tá tràng.",
+      "Haptocorrin (từ nước bọt và dịch vị) gắn B12 ở dạ dày rồi bị enzym tụy phân hủy tại tá tràng để nhường chỗ cho yếu tố nội, không đưa B12 hấp thu ở hồi tràng.",
+      "Tại dạ dày, acid và pepsin giải phóng B12 khỏi thức ăn để gắn với haptocorrin. Khi xuống tá tràng, enzym tụy cắt haptocorrin để cobalamin kết hợp với yếu tố nội (một glycoprotein do tế bào viền niêm mạc dạ dày tiết ra); phức hợp này bảo vệ B12 và gắn vào thụ thể hấp thu đặc hiệu ở hồi tràng tận cùng trước khi vào máu gắn transcobalamin II.",
+      "Carboxypeptidase là enzym ở ruột thủy phân chuỗi polyglutamat của acid folic tự nhiên, không liên quan đến hấp thu vitamin B12."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12 (Dược động học)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "question": "BN thiếu máu hồng cầu to kèm mất cảm giác rung âm thoa, đi lại mất thăng bằng và dị cảm hai chi dưới; biểu hiện thần kinh này đặc trưng cho thiếu:",
+    "options": [
+      "Vitamin B9",
+      "Vitamin B12",
+      "Vitamin B2",
+      "Vitamin C"
+    ],
+    "correct": 1,
+    "explanation": "Thiếu vitamin B12 gây rối loạn đồng phân hóa L-methylmalonyl-CoA thành succinyl-CoA, tích tụ acid béo bất thường làm hủy bao myelin của cột sau và bó tháp tủy sống (thoái hóa tủy sống kết hợp bán cấp). Hậu quả là bệnh nhân vừa có thiếu máu hồng cầu to vừa mất cảm giác rung âm thoa, mất thăng bằng, dị cảm chi — giúp phân biệt với thiếu vitamin B9 vốn chỉ gây thiếu máu không tổn thương thần kinh.",
+    "distractorExplanations": [
+      "Thiếu vitamin B9 (acid folic) cũng gây thiếu máu nguyên hồng cầu khổng lồ (hồng cầu to) trên huyết đồ nhưng KHÔNG gây thoái hóa tủy sống và triệu chứng thần kinh.",
+      "Thiếu vitamin B12 gây rối loạn đồng phân hóa L-methylmalonyl-CoA thành succinyl-CoA, tích tụ acid béo bất thường làm hủy bao myelin của cột sau và bó tháp tủy sống (thoái hóa tủy sống kết hợp bán cấp). Hậu quả là bệnh nhân vừa có thiếu máu hồng cầu to vừa mất cảm giác rung âm thoa, mất thăng bằng, dị cảm chi — giúp phân biệt với thiếu vitamin B9 vốn chỉ gây thiếu máu không tổn thương thần kinh.",
+      "Thiếu vitamin B2 gây tổn thương da, niêm mạc và giác mạc mắt, không gây thiếu máu hồng cầu to kèm thoái hóa cột sau tủy sống.",
+      "Thiếu vitamin C gây xuất huyết dưới da, chảy máu chân răng (bệnh Scorbut) và thiếu máu thiếu sắt, không gây mất cảm giác rung âm thoa."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12 (Tác dụng và cơ chế)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Phát biểu nào SAI về vitamin B2 (riboflavin)?",
+    "options": [
+      "Thường dùng phối hợp với vitamin PP trong điều trị",
+      "Thiếu thường đi kèm thiếu sắt, vitamin PP và vitamin B1",
+      "Liều cao có thể làm nước tiểu màu vàng huỳnh quang",
+      "Gây cơn bốc hỏa đỏ bừng mặt sau uống khoảng 30 phút"
+    ],
+    "correct": 3,
+    "explanation": "Vitamin B2 (riboflavin) rất an toàn, không gây giãn mạch bốc hỏa; khi dùng liều cao chỉ làm nước tiểu có màu vàng huỳnh quang sáng vô hại. Các triệu chứng thiếu B2 (tổn thương da, niêm mạc, viêm giác mạc) thường không điển hình do hay thiếu đồng thời sắt, vitamin PP và B1, nên trên lâm sàng thường phối hợp với vitamin PP. Cơn bốc hỏa đỏ bừng mặt là ADR của niacin (acid nicotinic).",
+    "distractorExplanations": [
+      "Đúng với giáo trình: vitamin B2 thường được dùng phối hợp với vitamin PP để điều trị loét miệng, viêm da niêm mạc và suy nhược.",
+      "Đúng với giáo trình: biểu hiện thiếu B2 thường không điển hình vì hay xảy ra đồng thời với thiếu sắt, vitamin PP và vitamin B1.",
+      "Đúng với đặc điểm lâm sàng của B2: thuốc rất ít độc tính, liều cao thải qua thận làm nước tiểu vàng huỳnh quang (cần giải thích để bệnh nhân yên tâm).",
+      "Vitamin B2 (riboflavin) rất an toàn, không gây giãn mạch bốc hỏa; khi dùng liều cao chỉ làm nước tiểu có màu vàng huỳnh quang sáng vô hại. Các triệu chứng thiếu B2 (tổn thương da, niêm mạc, viêm giác mạc) thường không điển hình do hay thiếu đồng thời sắt, vitamin PP và B1, nên trên lâm sàng thường phối hợp với vitamin PP. Cơn bốc hỏa đỏ bừng mặt là ADR của niacin (acid nicotinic)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B2"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "question": "Tên gọi PP của vitamin B3 bắt nguồn từ cụm từ nào gắn liền với công dụng phòng ngừa bệnh lý thiếu hụt đặc hiệu của nó?",
+    "options": [
+      "Pyridoxal phosphate",
+      "Pernicious protection",
+      "Prothrombin precursor",
+      "Pellagra prevention"
+    ],
+    "correct": 3,
+    "explanation": "Vitamin PP (vitamin B3) viết tắt của cụm từ Pellagra prevention (phòng ngừa bệnh Pellagra). Khi thiếu hụt trầm trọng vitamin PP sẽ xuất hiện tam chứng kinh điển của bệnh Pellagra gồm viêm da vùng hở (nhạy cảm ánh sáng), tiêu chảy và rối loạn thần kinh – tâm thần (sa sút trí tuệ).",
+    "distractorExplanations": [
+      "Pyridoxal phosphate là tên dạng coenzym hoạt động của vitamin B6 (pyridoxin), không phải nguồn gốc chữ PP của vitamin B3.",
+      "Thuật ngữ pernicious anemia (thiếu máu ác tính) gắn liền với bệnh lý thiếu hụt vitamin B12 do thiếu yếu tố nội, không phải nguồn gốc tên gọi vitamin PP.",
+      "Tổng hợp tiền chất prothrombin (yếu tố II) là vai trò của vitamin K tại gan, không liên quan đến vitamin PP.",
+      "Vitamin PP (vitamin B3) viết tắt của cụm từ Pellagra prevention (phòng ngừa bệnh Pellagra). Khi thiếu hụt trầm trọng vitamin PP sẽ xuất hiện tam chứng kinh điển của bệnh Pellagra gồm viêm da vùng hở (nhạy cảm ánh sáng), tiêu chảy và rối loạn thần kinh – tâm thần (sa sút trí tuệ)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin PP"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "Khi cơ thể thiếu hụt coenzym A (liên quan vitamin B5) có thể gặp các biểu hiện sau, TRỪ:",
+    "options": [
+      "Thoái hóa thần kinh, dị cảm tay chân",
+      "Thiểu năng tuyến thượng thận, mệt mỏi",
+      "Đau bụng, đầy hơi, rối loạn giấc ngủ",
+      "Xuất huyết não – màng não và rụng răng"
+    ],
+    "correct": 3,
+    "explanation": "Acid pantothenic (vitamin B5) cấu tạo coenzym A tham gia tổng hợp hormon steroid, sterol và chuyển hóa năng lượng. Khi thiếu coenzym A sẽ xuất hiện thoái hóa thần kinh, thiểu năng tuyến thượng thận với mệt mỏi, nhức đầu, rối loạn giấc ngủ, đau bụng, đầy hơi, dị cảm tay chân (bàn chân bỏng rát) và co thắt cơ. Xuất huyết não thuộc thiếu vitamin K, còn rụng răng thuộc thiếu vitamin C.",
+    "distractorExplanations": [
+      "Đúng với triệu chứng thiếu CoA trong giáo trình: gây thoái hóa thần kinh, dị cảm tay chân và co thắt cơ.",
+      "Đúng với giáo trình: do CoA cần cho tổng hợp hormon steroid nên thiếu CoA gây thiểu năng tuyến thượng thận kèm mệt mỏi, nhức đầu.",
+      "Đúng với giáo trình: người thiếu coenzym A có thể biểu hiện rối loạn giấc ngủ, đau bụng và đầy hơi.",
+      "Acid pantothenic (vitamin B5) cấu tạo coenzym A tham gia tổng hợp hormon steroid, sterol và chuyển hóa năng lượng. Khi thiếu coenzym A sẽ xuất hiện thoái hóa thần kinh, thiểu năng tuyến thượng thận với mệt mỏi, nhức đầu, rối loạn giấc ngủ, đau bụng, đầy hơi, dị cảm tay chân (bàn chân bỏng rát) và co thắt cơ. Xuất huyết não thuộc thiếu vitamin K, còn rụng răng thuộc thiếu vitamin C."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B5"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Hoạt chất nào vừa thúc đẩy oxy hóa acid béo tại ty thể, vừa làm dễ dàng chuyển hóa kỵ khí glucid và kích thích thải trừ các acid hữu cơ?",
+    "options": [
+      "Vitamin P",
+      "Biotin",
+      "Carnitin",
+      "Riboflavin"
+    ],
+    "correct": 2,
+    "explanation": "Carnitin (được tổng hợp ở gan, thận và có nhiều trong thịt, sữa) giữ vai trò vận chuyển các acid béo qua màng ty thể để oxy hóa tạo năng lượng. Ngoài ra theo giáo trình, carnitin còn làm dễ dàng quá trình chuyển hóa kỵ khí của glucid, tăng khả năng phosphoryl hóa và kích thích thải trừ các acid hữu cơ; thiếu hụt gây rối loạn cơ vân, cơ tim, gan và hạ đường huyết khi đói.",
+    "distractorExplanations": [
+      "Vitamin P là nhóm flavonoid (có nhiều trong hoa hòe, chè xanh) có tác dụng giảm tính thấm và giảm độ giòn mao mạch, không vận chuyển acid béo vào ty thể.",
+      "Biotin (vitamin H) là đồng yếu tố của phản ứng carboxyl hóa tổng hợp acid béo ngoài ty thể, không thúc đẩy thải acid hữu cơ hay vận chuyển acid béo vào ty thể.",
+      "Carnitin (được tổng hợp ở gan, thận và có nhiều trong thịt, sữa) giữ vai trò vận chuyển các acid béo qua màng ty thể để oxy hóa tạo năng lượng. Ngoài ra theo giáo trình, carnitin còn làm dễ dàng quá trình chuyển hóa kỵ khí của glucid, tăng khả năng phosphoryl hóa và kích thích thải trừ các acid hữu cơ; thiếu hụt gây rối loạn cơ vân, cơ tim, gan và hạ đường huyết khi đói.",
+      "Riboflavin (vitamin B2) tạo FMN và FAD tham gia chuỗi hô hấp tế bào, không phải chất mang acid béo qua màng ty thể."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Các vitamin tan trong nước khác (Carnitin)"
+  }
+]

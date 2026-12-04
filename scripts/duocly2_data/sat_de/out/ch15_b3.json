@@ -1,0 +1,562 @@
+[
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Nhận biết",
+    "question": "Khi thành mạch bị tổn thương, các sợi collagen trong máu hoạt hóa trực tiếp yếu tố nào khởi phát đường nội sinh:",
+    "options": [
+      "Yếu tố XII",
+      "Yếu tố VII",
+      "Yếu tố III",
+      "Yếu tố V"
+    ],
+    "correct": 0,
+    "explanation": "Con đường đông máu nội sinh được khởi phát ngay trong lòng mạch khi lớp nội mạc bị tổn thương làm bộc lộ các sợi collagen dưới nội mạc. Collagen trực tiếp hoạt hóa yếu tố XII trong máu, kéo theo chuỗi hoạt hóa yếu tố XI, IX, VIII và X để tạo thrombokinase nội sinh.",
+    "distractorExplanations": [
+      "Con đường đông máu nội sinh được khởi phát ngay trong lòng mạch khi lớp nội mạc bị tổn thương làm bộc lộ các sợi collagen dưới nội mạc. Collagen trực tiếp hoạt hóa yếu tố XII trong máu, kéo theo chuỗi hoạt hóa yếu tố XI, IX, VIII và X để tạo thrombokinase nội sinh.",
+      "Yếu tố VII là mắt xích thuộc con đường đông máu ngoại sinh, được hoạt hóa bởi thromboplastin mô (yếu tố III) và phospholipid mô cùng Ca++.",
+      "Yếu tố III (thromboplastin mô) do mô tổn thương giải phóng để khởi phát con đường đông máu ngoại sinh chứ không phải yếu tố được collagen hoạt hóa ở nhánh nội sinh.",
+      "Yếu tố V tham gia ở giai đoạn cuối của sự tạo thành thrombokinase (cùng yếu tố X và Ca++), không phải yếu tố khởi phát đầu tiên của đường nội sinh."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương cơ chế đông máu"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Thông hiểu",
+    "question": "Các thành phần sau tham gia trực tiếp con đường đông máu nội sinh tạo thrombokinase, TRỪ:",
+    "options": [
+      "Yếu tố XII",
+      "Thromboplastin mô",
+      "Yếu tố XI",
+      "Yếu tố VIII"
+    ],
+    "correct": 1,
+    "explanation": "Theo sơ đồ đông máu trong giáo trình, đường nội sinh gồm collagen hoạt hóa yếu tố XII, IX, VIII và phospholipid tiểu cầu hoạt hóa XI, X, V cùng Ca++. Ngược lại, thromboplastin mô (yếu tố III) chỉ được giải phóng từ mô tổn thương để khởi phát con đường đông máu ngoại sinh.",
+    "distractorExplanations": [
+      "Yếu tố XII được sợi collagen hoạt hóa ngay khi thành mạch tổn thương, là yếu tố khởi đầu con đường đông máu nội sinh.",
+      "Theo sơ đồ đông máu trong giáo trình, đường nội sinh gồm collagen hoạt hóa yếu tố XII, IX, VIII và phospholipid tiểu cầu hoạt hóa XI, X, V cùng Ca++. Ngược lại, thromboplastin mô (yếu tố III) chỉ được giải phóng từ mô tổn thương để khởi phát con đường đông máu ngoại sinh.",
+      "Yếu tố XI được hoạt hóa bởi phospholipid tiểu cầu trong đường nội sinh nhằm tiếp tục hoạt hóa yếu tố IX.",
+      "Yếu tố VIII là đồng yếu tố quan trọng của nhánh nội sinh giúp hoạt hóa yếu tố X để tạo thrombokinase."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương cơ chế đông máu"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Nhận biết",
+    "question": "Chế phẩm vitamin K tổng hợp tan trong nước, dùng linh hoạt cả đường uống, tiêm dưới da, tiêm bắp và tiêm tĩnh mạch:",
+    "options": [
+      "Phytomenadion",
+      "Carbazochrom",
+      "Menadiol",
+      "Dobesylat calci"
+    ],
+    "correct": 2,
+    "explanation": "Menadiol natri diphosphat (vitamin K4) là chế phẩm vitamin K tổng hợp dạng muối tan trong nước nên hấp thu thuận lợi mà không phụ thuộc dịch mật và dùng được qua tất cả các đường (uống, tiêm dưới da, tiêm bắp, tiêm tĩnh mạch) với liều trung bình 15 – 20 mg/ngày.",
+    "distractorExplanations": [
+      "Phytomenadion (vitamin K1) là dạng tự nhiên tan trong dầu, cần acid mật nhũ hóa khi uống và không phải dạng muối tổng hợp tan trong nước như menadiol.",
+      "Carbazochrom (Adrenoxyl) là thuốc cầm máu làm bền thành mao mạch, không phải chế phẩm thuộc nhóm vitamin K.",
+      "Menadiol natri diphosphat (vitamin K4) là chế phẩm vitamin K tổng hợp dạng muối tan trong nước nên hấp thu thuận lợi mà không phụ thuộc dịch mật và dùng được qua tất cả các đường (uống, tiêm dưới da, tiêm bắp, tiêm tĩnh mạch) với liều trung bình 15 – 20 mg/ngày.",
+      "Dobesylat calci là thuốc làm đông máu toàn thân tác động tăng sức bền mao mạch tương tự adrenoxyl, không thuộc nhóm vitamin K."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K (Chế phẩm)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Nhận biết",
+    "question": "Thuốc làm đông máu toàn thân có cơ chế tăng sức đề kháng mao mạch, giảm tính thấm thành mạch tương tự ethamsylat:",
+    "options": [
+      "Thrombokinase",
+      "Hemocoagulen",
+      "Calci clorid",
+      "Dobesylat calci"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình, ethamsylat và dobesylat calci có tác dụng và cơ chế tương tự adrenoxyl (carbazochrom): làm tăng sức đề kháng thành mao mạch và giảm tính thấm thành mạch. Nhờ đó thuốc giúp rút ngắn thời gian chảy máu và cầm máu ở các trường hợp mao mạch kém bền vững.",
+    "distractorExplanations": [
+      "Thrombokinase là enzym làm đông máu tại chỗ chiết xuất từ não và phổi động vật, không tác động theo cơ chế tăng sức bền mao mạch.",
+      "Hemocoagulen là tinh chất máu toàn phần và tiểu cầu dùng tiêm tĩnh mạch thúc đẩy đông máu, không phải dẫn xuất làm bền thành mao mạch.",
+      "Calci clorid cung cấp ion Ca++ để hoạt hóa các yếu tố đông máu VIII, IX, X và chuyển prothrombin thành thrombin.",
+      "Theo giáo trình, ethamsylat và dobesylat calci có tác dụng và cơ chế tương tự adrenoxyl (carbazochrom): làm tăng sức đề kháng thành mao mạch và giảm tính thấm thành mạch. Nhờ đó thuốc giúp rút ngắn thời gian chảy máu và cầm máu ở các trường hợp mao mạch kém bền vững."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Ethamsylat và dobesylat calci"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Nhận biết",
+    "question": "Thuốc làm đông máu toàn thân cung cấp ion giúp hoạt hóa yếu tố VIII, IX, X, thường uống cách quãng 3 – 4 ngày/đợt:",
+    "options": [
+      "Calci clorid",
+      "Natri citrat",
+      "Carbazochrom",
+      "Thrombokinase"
+    ],
+    "correct": 0,
+    "explanation": "Calci clorid cung cấp ion Ca++ cần thiết để hoạt hóa các yếu tố đông máu (đặc biệt là yếu tố VIII, IX, X) và giúp chuyển prothrombin thành thrombin tham gia tạo cục máu đông. Theo giáo trình, liều trung bình là uống 2 – 4 g/ngày và thường dùng cách quãng 3 – 4 ngày mỗi đợt.",
+    "distractorExplanations": [
+      "Calci clorid cung cấp ion Ca++ cần thiết để hoạt hóa các yếu tố đông máu (đặc biệt là yếu tố VIII, IX, X) và giúp chuyển prothrombin thành thrombin tham gia tạo cục máu đông. Theo giáo trình, liều trung bình là uống 2 – 4 g/ngày và thường dùng cách quãng 3 – 4 ngày mỗi đợt.",
+      "Natri citrat là thuốc chống đông máu tại chỗ (tác dụng ngược lại) bằng cách gắn kết giữ lại ion Ca++ tự do trong máu.",
+      "Carbazochrom làm tăng sức đề kháng mao mạch và giảm tính thấm thành mạch, không cung cấp Ca++ cho thác đông máu.",
+      "Thrombokinase là chế phẩm làm đông máu tại chỗ dùng cho chảy máu cam hoặc răng miệng, không phải muối khoáng uống theo đợt."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Calci clorid"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Thông hiểu",
+    "question": "Khi dùng vitamin K bằng đường uống, tác dụng cầm máu thường bắt đầu xuất hiện sau khoảng:",
+    "options": [
+      "1 – 2 giờ",
+      "6 – 12 giờ",
+      "15 – 30 phút",
+      "24 – 36 giờ"
+    ],
+    "correct": 1,
+    "explanation": "Khác với đường tiêm khởi phát sau 1 – 2 giờ, khi uống vitamin K cần thời gian nhũ hóa (với dạng tan trong dầu), hấp thu qua ruột vào tuần hoàn tới gan và kích thích carboxyl hóa các tiền yếu tố II, VII, IX, X. Do đó tác dụng chỉ xuất hiện sau uống 6 – 12 giờ và kéo dài 8 – 12 giờ.",
+    "distractorExplanations": [
+      "Khoảng 1 – 2 giờ là thời gian xuất hiện tác dụng khi dùng vitamin K bằng đường tiêm chứ không phải đường uống.",
+      "Khác với đường tiêm khởi phát sau 1 – 2 giờ, khi uống vitamin K cần thời gian nhũ hóa (với dạng tan trong dầu), hấp thu qua ruột vào tuần hoàn tới gan và kích thích carboxyl hóa các tiền yếu tố II, VII, IX, X. Do đó tác dụng chỉ xuất hiện sau uống 6 – 12 giờ và kéo dài 8 – 12 giờ.",
+      "Thời gian 15 – 30 phút là quá ngắn vì vitamin K phải đi vào gan để tổng hợp mới các yếu tố đông máu có hoạt tính.",
+      "Thời gian 24 – 36 giờ chậm hơn đáng kể so với mốc khởi phát thực tế 6 – 12 giờ sau uống theo giáo trình."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K (Dược động học)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng",
+    "question": "BN truyền tĩnh mạch liên tục UFH liều 400 – 500 IU/kg/24 giờ, cần xét nghiệm kiểm tra đông máu để chỉnh liều tiếp theo sau:",
+    "options": [
+      "30 – 60 phút",
+      "12 – 18 giờ",
+      "4 – 6 giờ",
+      "24 – 48 giờ"
+    ],
+    "correct": 2,
+    "explanation": "Heparin không phân đoạn có thời gian bán thải ngắn phụ thuộc liều (~1 – 2,5 giờ) và đáp ứng chống đông thay đổi giữa các cá thể. Theo giáo trình, sau khi bắt đầu truyền tĩnh mạch liên tục 4 – 6 giờ phải làm xét nghiệm kiểm tra tình hình đông máu (aPTT) để hiệu chỉnh liều duy trì tiếp theo.",
+    "distractorExplanations": [
+      "Mốc 30 – 60 phút sau khi khởi đầu truyền tĩnh mạch liên tục là quá sớm, nồng độ thuốc và đáp ứng aPTT chưa đạt trạng thái cân bằng ổn định.",
+      "Chờ tới 12 – 18 giờ mới kiểm tra đông máu sẽ chậm trễ phát hiện tình trạng quá liều gây xuất huyết hoặc dưới liều gây tái tắc mạch.",
+      "Heparin không phân đoạn có thời gian bán thải ngắn phụ thuộc liều (~1 – 2,5 giờ) và đáp ứng chống đông thay đổi giữa các cá thể. Theo giáo trình, sau khi bắt đầu truyền tĩnh mạch liên tục 4 – 6 giờ phải làm xét nghiệm kiểm tra tình hình đông máu (aPTT) để hiệu chỉnh liều duy trì tiếp theo.",
+      "Đợi 24 – 48 giờ là quá muộn đối với thuốc tiêm truyền tĩnh mạch có t1/2 ngắn và cửa sổ điều trị hẹp như heparin không phân đoạn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin (Chế phẩm và liều dùng)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng",
+    "question": "Thai phụ béo phì đang tiêm dưới da enoxaparin liều điều trị, xét nghiệm chuyên biệt cần chỉ định để theo dõi hiệu quả là:",
+    "options": [
+      "Chỉ số PT/INR",
+      "Thời gian máu chảy",
+      "Thời gian thrombin",
+      "Nồng độ Anti-Xa"
+    ],
+    "correct": 3,
+    "explanation": "LMWH (enoxaparin) không cần theo dõi xét nghiệm thường quy ở bệnh nhân thông thường. Tuy nhiên trên các đối tượng có thể tích phân bố hoặc thanh thải thay đổi mạnh như phụ nữ có thai, người béo phì hay suy thận, cần định lượng hoạt độ Anti-Xa để hiệu chỉnh liều chính xác.",
+    "distractorExplanations": [
+      "PT/INR dùng để theo dõi thuốc chống đông đường uống kháng vitamin K (warfarin), không phản ánh hiệu lực ức chế yếu tố Xa của enoxaparin.",
+      "Thời gian máu chảy đánh giá chức năng tiểu cầu và sức bền mao mạch, không dùng theo dõi thuốc chống đông nhóm heparin.",
+      "Thời gian thrombin (TT) phản ánh ức chế trực tiếp yếu tố IIa, không nhạy với LMWH vốn ức chế ưu thế yếu tố Xa.",
+      "LMWH (enoxaparin) không cần theo dõi xét nghiệm thường quy ở bệnh nhân thông thường. Tuy nhiên trên các đối tượng có thể tích phân bố hoặc thanh thải thay đổi mạnh như phụ nữ có thai, người béo phì hay suy thận, cần định lượng hoạt độ Anti-Xa để hiệu chỉnh liều chính xác."
+    ],
+    "reference": "Trọng tâm Dược lý 2 – Heparin trọng lượng phân tử thấp (LMWH)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Thông hiểu",
+    "question": "Trong hội chứng giảm tiểu cầu do heparin (HIT type II), kháng thể IgG gắn đặc hiệu vào phức hợp giữa heparin với:",
+    "options": [
+      "Yếu tố 4 tiểu cầu",
+      "Antithrombin III",
+      "Lipoprotein lipase",
+      "Fibrinogen huyết tương"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế miễn dịch của HIT type II là sự hình thành kháng thể IgG kháng lại phức hợp cấu trúc mới tạo thành giữa heparin và yếu tố 4 tiểu cầu (PF4). Phức hợp miễn dịch này gắn lên thụ thể tiểu cầu gây hoạt hóa tiểu cầu ồ ạt, làm tiểu cầu kết tập tạo huyết khối và giảm mạnh số lượng tiểu cầu lưu hành.",
+    "distractorExplanations": [
+      "Cơ chế miễn dịch của HIT type II là sự hình thành kháng thể IgG kháng lại phức hợp cấu trúc mới tạo thành giữa heparin và yếu tố 4 tiểu cầu (PF4). Phức hợp miễn dịch này gắn lên thụ thể tiểu cầu gây hoạt hóa tiểu cầu ồ ạt, làm tiểu cầu kết tập tạo huyết khối và giảm mạnh số lượng tiểu cầu lưu hành.",
+      "Antithrombin III là protein huyết tương gắn heparin để tạo tác dụng chống đông sinh lý chứ không phải kháng nguyên gây hội chứng HIT type II.",
+      "Lipoprotein lipase là enzym được heparin giải phóng khỏi nội mô mạch giúp hạ triglycerid, không liên quan đến cơ chế miễn dịch của HIT.",
+      "Fibrinogen huyết tương là chất nền tạo fibrin và cầu nối kết tập tiểu cầu, không phải thành phần kết hợp với heparin tạo kháng nguyên HIT type II."
+    ],
+    "reference": "Trọng tâm Dược lý 2 – Hội chứng Giảm tiểu cầu do Heparin (HIT type II)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Thông hiểu",
+    "question": "Các đặc điểm sau đúng với hội chứng giảm tiểu cầu do heparin (HIT type II), TRỪ:",
+    "options": [
+      "Khởi phát sau 5 – 10 ngày dùng thuốc",
+      "Giảm nhẹ tiểu cầu rồi tự hết sau 24 giờ",
+      "Tiểu cầu giảm > 50% kèm huyết khối",
+      "Tỷ lệ gặp ở LMWH thấp hơn so với UFH"
+    ],
+    "correct": 1,
+    "explanation": "HIT type II là phản ứng miễn dịch qua kháng thể IgG xuất hiện muộn (sau 5 – 10 ngày dùng thuốc), gây tụt tiểu cầu > 50% kèm biến chứng nghịch lý huyết khối tắc mạch đe dọa hoại tử chi và tử vong. Hiện tượng giảm tiểu cầu nhẹ, thoáng qua không biến chứng chỉ gặp ở HIT type I không miễn dịch.",
+    "distractorExplanations": [
+      "Đúng với HIT type II: phản ứng miễn dịch qua trung gian IgG cần thời gian tạo kháng thể nên thường xảy ra sau 5 – 10 ngày điều trị heparin.",
+      "HIT type II là phản ứng miễn dịch qua kháng thể IgG xuất hiện muộn (sau 5 – 10 ngày dùng thuốc), gây tụt tiểu cầu > 50% kèm biến chứng nghịch lý huyết khối tắc mạch đe dọa hoại tử chi và tử vong. Hiện tượng giảm tiểu cầu nhẹ, thoáng qua không biến chứng chỉ gặp ở HIT type I không miễn dịch.",
+      "Đúng với HIT type II: tiểu cầu giảm sâu > 50% so với ban đầu đi kèm hoạt hóa tiểu cầu tạo cục huyết khối tắc mạch dữ dội.",
+      "Đúng: nhờ chuỗi polysaccharid ngắn và ít tương tác tiểu cầu, LMWH có tỷ lệ gây HIT type II thấp hơn rõ rệt so với heparin không phân đoạn."
+    ],
+    "reference": "Trọng tâm Dược lý 2 – Hội chứng Giảm tiểu cầu do Heparin (HIT type II)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Thông hiểu",
+    "question": "Ngoài bất hoạt yếu tố đông máu qua antithrombin III, heparin góp phần chống huyết khối nhẹ nhờ bám nội mạc mạch kích thích tiết:",
+    "options": [
+      "Plasminogen",
+      "Prostacyclin",
+      "Yếu tố tPA",
+      "Thromboxan"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình, heparin có thể bám vào thành tế bào nội mạc mạch máu để kích thích tổng hợp và bài tiết yếu tố hoạt hóa plasminogen của mô (tPA). Nhờ tăng phóng thích tPA thúc đẩy chuyển plasminogen thành plasmin, heparin có thêm khả năng chống huyết khối nhẹ.",
+    "distractorExplanations": [
+      "Plasminogen là tiền chất lưu hành sẵn trong huyết tương do gan tổng hợp chứ không phải yếu tố được heparin kích thích nội mạc mạch tiết ra.",
+      "Prostacyclin (PGI2) do nội mạc mạch tổng hợp từ acid arachidonic giúp giãn mạch và chống kết tập tiểu cầu, không phải cơ chế bài tiết được nêu của heparin.",
+      "Theo giáo trình, heparin có thể bám vào thành tế bào nội mạc mạch máu để kích thích tổng hợp và bài tiết yếu tố hoạt hóa plasminogen của mô (tPA). Nhờ tăng phóng thích tPA thúc đẩy chuyển plasminogen thành plasmin, heparin có thêm khả năng chống huyết khối nhẹ.",
+      "Thromboxan A2 do tiểu cầu tổng hợp và gây kết tập tiểu cầu – co mạch, hoàn toàn ngược với tác dụng chống huyết khối của heparin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin (Tác dụng và cơ chế)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng cao",
+    "question": "BN có tiền sử giảm tiểu cầu do heparin (HIT) nay cần tiêm thuốc chống đông dự phòng huyết khối (CrCl 65 mL/phút), chọn:",
+    "options": [
+      "Enoxaparin",
+      "Dalteparin",
+      "Nadroparin",
+      "Fondaparinux"
+    ],
+    "correct": 3,
+    "explanation": "Fondaparinux là pentasaccharid tổng hợp gắn chọn lọc antithrombin III để ức chế hoàn toàn yếu tố Xa. Nhờ kích thước nhỏ và cấu trúc tổng hợp thuần nhất, thuốc tuyệt đối không tạo phản ứng chéo với kháng thể HIT nên dùng thay thế an toàn khi có tiền sử HIT và chức năng thận còn tốt (CrCl ≥ 30 mL/phút).",
+    "distractorExplanations": [
+      "Enoxaparin thuộc nhóm heparin trọng lượng phân tử thấp vẫn có thể phản ứng chéo với kháng thể kháng phức hợp Heparin–PF4 ở người có tiền sử HIT.",
+      "Dalteparin là LMWH nguồn gốc heparin nên không được chọn khi bệnh nhân đã có tiền sử hội chứng giảm tiểu cầu do heparin.",
+      "Nadroparin cũng là heparin trọng lượng phân tử thấp, có nguy cơ tái kích hoạt phản ứng miễn dịch HIT ở bệnh nhân có tiền sử mẫn cảm.",
+      "Fondaparinux là pentasaccharid tổng hợp gắn chọn lọc antithrombin III để ức chế hoàn toàn yếu tố Xa. Nhờ kích thước nhỏ và cấu trúc tổng hợp thuần nhất, thuốc tuyệt đối không tạo phản ứng chéo với kháng thể HIT nên dùng thay thế an toàn khi có tiền sử HIT và chức năng thận còn tốt (CrCl ≥ 30 mL/phút)."
+    ],
+    "reference": "Trọng tâm Dược lý 2 – Fondaparinux"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng",
+    "question": "Các tình trạng sau CHỐNG CHỈ ĐỊNH dùng dẫn xuất coumarin, TRỪ:",
+    "options": [
+      "Huyết khối tĩnh mạch sâu ổn định",
+      "Bệnh nhân viêm tụy cấp",
+      "Người cao tuổi trên 70 tuổi",
+      "Loét dạ dày – tá tràng tiến triển"
+    ],
+    "correct": 0,
+    "explanation": "Dẫn xuất coumarin được chỉ định để phòng và điều trị các bệnh huyết khối tắc mạch như huyết khối tĩnh mạch sâu, rung nhĩ hay nghẽn mạch. Theo giáo trình, thuốc chống chỉ định ở người cao tuổi (> 70 tuổi), yếu, tăng huyết áp, loét dạ dày – tá tràng tiến triển, viêm tụy cấp, suy gan thận và thai phụ.",
+    "distractorExplanations": [
+      "Dẫn xuất coumarin được chỉ định để phòng và điều trị các bệnh huyết khối tắc mạch như huyết khối tĩnh mạch sâu, rung nhĩ hay nghẽn mạch. Theo giáo trình, thuốc chống chỉ định ở người cao tuổi (> 70 tuổi), yếu, tăng huyết áp, loét dạ dày – tá tràng tiến triển, viêm tụy cấp, suy gan thận và thai phụ.",
+      "Viêm tụy cấp là một trong những chống chỉ định cụ thể được liệt kê trong giáo trình đối với các thuốc chống đông kháng vitamin K.",
+      "Người cao tuổi trên 70 tuổi và thể trạng yếu có nguy cơ tai biến chảy máu cao nên thuộc nhóm chống chỉ định dùng coumarin trong giáo trình.",
+      "Loét dạ dày – tá tràng tiến triển rất dễ bùng phát xuất huyết tiêu hóa nặng đe dọa tính mạng khi dùng thuốc kháng vitamin K."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Chống chỉ định)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng cao",
+    "question": "BN lao đang uống đồng thời rifampicin và warfarin có INR ổn định 2,5; nếu ngừng rifampicin mà giữ nguyên liều warfarin, BN dễ gặp:",
+    "options": [
+      "Giảm INR và tái tắc mạch",
+      "Tăng INR và xuất huyết nặng",
+      "Hoại tử da do thiếu protein C",
+      "Giảm hấp thu warfarin ở ruột"
+    ],
+    "correct": 1,
+    "explanation": "Rifampicin cảm ứng mạnh enzym microsom gan làm tăng chuyển hóa warfarin nên trước đó bác sĩ phải tăng liều warfarin mới giữ được INR 2,5. Khi ngừng rifampicin mà không giảm liều warfarin theo, tác dụng cảm ứng enzym mất dần khiến warfarin chuyển hóa chậm lại, tích lũy gây tăng vọt INR và xuất huyết nặng.",
+    "distractorExplanations": [
+      "Giảm INR xảy ra khi mới bắt đầu thêm rifampicin (làm tăng chuyển hóa warfarin), ngược lại khi ngừng rifampicin nồng độ warfarin sẽ tăng vọt.",
+      "Rifampicin cảm ứng mạnh enzym microsom gan làm tăng chuyển hóa warfarin nên trước đó bác sĩ phải tăng liều warfarin mới giữ được INR 2,5. Khi ngừng rifampicin mà không giảm liều warfarin theo, tác dụng cảm ứng enzym mất dần khiến warfarin chuyển hóa chậm lại, tích lũy gây tăng vọt INR và xuất huyết nặng.",
+      "Hoại tử da do tụt protein C thường gặp ở 2 – 3 ngày đầu mới khởi trị warfarin khi chưa gối đầu heparin, không phải hậu quả của ngừng rifampicin.",
+      "Rifampicin không ảnh hưởng tới hấp thu warfarin tại ruột mà tương tác thông qua cảm ứng enzym chuyển hóa ở microsom gan."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Tương tác thuốc)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng cao",
+    "question": "BN đang duy trì warfarin ổn định bỗng bị nhiễm độc thyroxin (cường giáp nặng) dễ xảy ra biến chứng xuất huyết vì thyroxin:",
+    "options": [
+      "Ức chế tổng hợp vitamin K2 tại ruột",
+      "Giảm hấp thu vitamin K1 qua mật",
+      "Tăng chuyển hóa các yếu tố đông máu",
+      "Cảm ứng enzym chuyển hóa warfarin"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình, tình trạng nhiễm độc thyroxin (cường giáp) làm tăng tốc độ dị hóa – chuyển hóa các yếu tố đông máu trong cơ thể. Khi các yếu tố đông máu II, VII, IX, X bị giáng hóa nhanh hơn trong lúc đang bị warfarin ức chế tổng hợp, hiệu lực chống đông tăng mạnh và gây xuất huyết.",
+    "distractorExplanations": [
+      "Ức chế tổng hợp vitamin K2 tại ruột là cơ chế tương tác của kháng sinh phổ rộng (neomycin, tetracyclin), không phải do hormon tuyến giáp thyroxin.",
+      "Nhiễm độc thyroxin không ức chế bài tiết acid mật làm giảm hấp thu vitamin K1 tại ruột.",
+      "Theo giáo trình, tình trạng nhiễm độc thyroxin (cường giáp) làm tăng tốc độ dị hóa – chuyển hóa các yếu tố đông máu trong cơ thể. Khi các yếu tố đông máu II, VII, IX, X bị giáng hóa nhanh hơn trong lúc đang bị warfarin ức chế tổng hợp, hiệu lực chống đông tăng mạnh và gây xuất huyết.",
+      "Nếu cảm ứng enzym chuyển hóa warfarin sẽ làm thuốc bị thải nhanh hơn và giảm nguy cơ xuất huyết, trái ngược với thực tế lâm sàng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Tương tác thuốc)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng cao",
+    "question": "BN đang duy trì acenocoumarol có INR 2,5; sau 1 tuần uống thêm allopurinol thấy INR tăng vọt lên 4,8 do allopurinol:",
+    "options": [
+      "Đẩy thuốc khỏi protein huyết tương",
+      "Diệt vi khuẩn tổng hợp vitamin K2",
+      "Cảm ứng enzym microsom tại gan",
+      "Ức chế chuyển hóa coumarin ở gan"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình, allopurinol (cùng cloramphenicol, cimetidin, diazepam, metronidazol, nortriptylin) ức chế enzym microsom gan chịu trách nhiệm chuyển hóa các dẫn xuất coumarin. Phối hợp đồng thời làm chậm giáng hóa acenocoumarol, khiến INR tăng vọt và dễ gây chảy máu.",
+    "distractorExplanations": [
+      "Cơ chế đẩy coumarin khỏi protein huyết tương thuộc về phenylbutazon, salicylat, cloral hydrat, sulfamid và acid ethacrynic chứ không phải allopurinol.",
+      "Diệt vi khuẩn ruột tổng hợp vitamin K2 là cơ chế tương tác của kháng sinh đường uống (neomycin, tetracyclin), không phải của allopurinol trị gút.",
+      "Cảm ứng enzym microsom gan làm giảm INR chứ không làm tăng INR từ 2,5 lên 4,8.",
+      "Theo giáo trình, allopurinol (cùng cloramphenicol, cimetidin, diazepam, metronidazol, nortriptylin) ức chế enzym microsom gan chịu trách nhiệm chuyển hóa các dẫn xuất coumarin. Phối hợp đồng thời làm chậm giáng hóa acenocoumarol, khiến INR tăng vọt và dễ gây chảy máu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Tương tác thuốc)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng",
+    "question": "Các thuốc sau làm giảm hấp thu dẫn xuất coumarin qua đường tiêu hóa khi dùng đồng thời, TRỪ:",
+    "options": [
+      "Metronidazol",
+      "Cholestyramin",
+      "Than hoạt",
+      "Thuốc nhuận tràng"
+    ],
+    "correct": 0,
+    "explanation": "Cholestyramin (tạo phức không tan), than hoạt (hấp phụ), thuốc nhuận tràng, thuốc tăng pH dạ dày và thuốc kháng cholinergic đều làm giảm hấp thu coumarin qua ruột nên giảm hiệu lực chống đông. Ngược lại, metronidazol ức chế chuyển hóa coumarin ở gan làm tăng mạnh tác dụng và độc tính.",
+    "distractorExplanations": [
+      "Cholestyramin (tạo phức không tan), than hoạt (hấp phụ), thuốc nhuận tràng, thuốc tăng pH dạ dày và thuốc kháng cholinergic đều làm giảm hấp thu coumarin qua ruột nên giảm hiệu lực chống đông. Ngược lại, metronidazol ức chế chuyển hóa coumarin ở gan làm tăng mạnh tác dụng và độc tính.",
+      "Cholestyramin là nhựa trao đổi ion gắn kết trực tiếp tạo phức với dẫn xuất coumarin trong ống tiêu hóa làm giảm hấp thu thuốc.",
+      "Than hoạt có diện tích bề mặt hấp phụ lớn nên giữ chặt các phân tử coumarin trong lòng ruột và ngăn thuốc vào tuần hoàn.",
+      "Thuốc nhuận tràng làm tăng nhu động đẩy nhanh tốc độ vận chuyển qua ruột, rút ngắn thời gian tiếp xúc và làm giảm hấp thu coumarin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Tương tác thuốc)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Thông hiểu",
+    "question": "Phát biểu nào sau đây SAI về dược động học của các dẫn xuất coumarin:",
+    "options": [
+      "Hấp thu tốt qua đường tiêu hóa",
+      "Thải hoàn toàn dạng hoạt tính qua mật",
+      "Liên kết rất mạnh với protein huyết tương",
+      "Có chu kỳ gan – ruột, qua được nhau thai"
+    ],
+    "correct": 1,
+    "explanation": "Các dẫn xuất coumarin hấp thu tốt đường uống, gắn 90 – 99% protein huyết tương, có chu kỳ gan – ruột và qua được nhau thai, sữa mẹ. Tuy nhiên trước khi thải trừ (qua thận và một phần qua phân), thuốc được chuyển hóa qua hệ microsom gan để tạo chất chuyển hóa mất hoạt tính chứ không thải nguyên dạng còn hoạt tính qua mật.",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: các dẫn xuất coumarin và indandion đều hấp thu tốt qua đường tiêu hóa khi uống.",
+      "Các dẫn xuất coumarin hấp thu tốt đường uống, gắn 90 – 99% protein huyết tương, có chu kỳ gan – ruột và qua được nhau thai, sữa mẹ. Tuy nhiên trước khi thải trừ (qua thận và một phần qua phân), thuốc được chuyển hóa qua hệ microsom gan để tạo chất chuyển hóa mất hoạt tính chứ không thải nguyên dạng còn hoạt tính qua mật.",
+      "Đúng theo giáo trình: các thuốc gắn rất mạnh với protein huyết tương (dicoumarol và marcoumar 99%, warfarin 97%, tromexan 90%).",
+      "Đúng theo giáo trình: các dẫn xuất coumarin có chu kỳ gan – ruột giúp kéo dài tác dụng và qua được hàng rào nhau thai lẫn sữa mẹ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Dược động học)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng",
+    "question": "Trong tình huống cấp cứu, xét nghiệm chuyên biệt dùng đánh giá mức độ chống đông của rivaroxaban và apixaban là:",
+    "options": [
+      "Thời gian ecarin",
+      "Chỉ số PT/INR",
+      "Anti-Xa hiệu chuẩn",
+      "Thời gian máu chảy"
+    ],
+    "correct": 2,
+    "explanation": "Rivaroxaban, apixaban và edoxaban ức chế trực tiếp yếu tố Xa nên không cần theo dõi thường quy. Tuy nhiên trong trường hợp cấp cứu (xuất huyết nặng, chuẩn bị mổ khẩn), có thể định lượng bằng xét nghiệm hoạt độ Anti-Xa đã được hiệu chuẩn riêng cho từng thuốc nhóm -xaban.",
+    "distractorExplanations": [
+      "Thời gian đông máu ecarin (ECT) hoặc dTT là xét nghiệm cấp cứu dành riêng cho thuốc ức chế trực tiếp thrombin (dabigatran), không dùng cho nhóm -xaban.",
+      "PT/INR dùng để theo dõi nhóm kháng vitamin K (warfarin) và không phản ánh định lượng chính xác nồng độ rivaroxaban hay apixaban.",
+      "Rivaroxaban, apixaban và edoxaban ức chế trực tiếp yếu tố Xa nên không cần theo dõi thường quy. Tuy nhiên trong trường hợp cấp cứu (xuất huyết nặng, chuẩn bị mổ khẩn), có thể định lượng bằng xét nghiệm hoạt độ Anti-Xa đã được hiệu chuẩn riêng cho từng thuốc nhóm -xaban.",
+      "Thời gian máu chảy chỉ khảo sát độ bền thành mạch và chức năng tiểu cầu, không đánh giá được tác dụng ức chế yếu tố Xa."
+    ],
+    "reference": "Trọng tâm Dược lý 2 – Thuốc ức chế trực tiếp yếu tố Xa"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng",
+    "question": "Idarucizumab hóa giải tức thì tác dụng chống đông của dabigatran nhờ gắn vào thuốc này với ái lực mạnh hơn thrombin gấp:",
+    "options": [
+      "35 lần",
+      "100 lần",
+      "1.000 lần",
+      "350 lần"
+    ],
+    "correct": 3,
+    "explanation": "Idarucizumab (Praxbind) là mảnh kháng thể đơn dòng nhân hóa đặc hiệu giải độc cho dabigatran. Nhờ liên kết trực tiếp với dabigatran tự do và dabigatran đã gắn với ái lực cao gấp 350 lần so với ái lực của dabigatran với thrombin, thuốc nhanh chóng giải phóng thrombin để phục hồi đông máu.",
+    "distractorExplanations": [
+      "Ái lực gấp 35 lần thấp hơn thực tế 10 lần so với đặc tính liên kết siêu chặt của kháng thể đơn dòng idarucizumab.",
+      "Ái lực gấp 100 lần vẫn thấp hơn giá trị thực tế là 350 lần được thiết kế ở idarucizumab.",
+      "Giá trị 1.000 lần là mức tăng hoạt tính của antithrombin III khi tạo phức với heparin, không phải ái lực gắn của idarucizumab.",
+      "Idarucizumab (Praxbind) là mảnh kháng thể đơn dòng nhân hóa đặc hiệu giải độc cho dabigatran. Nhờ liên kết trực tiếp với dabigatran tự do và dabigatran đã gắn với ái lực cao gấp 350 lần so với ái lực của dabigatran với thrombin, thuốc nhanh chóng giải phóng thrombin để phục hồi đông máu."
+    ],
+    "reference": "Trọng tâm Dược lý 2 – Dabigatran"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Thông hiểu",
+    "question": "Ở trạng thái sinh lý bình thường, cấu trúc nào trên bề mặt tiểu cầu ngăn không cho tiểu cầu dính vào nội mạc mạch lành:",
+    "options": [
+      "Lớp glycoprotein",
+      "Phân tử serotonin",
+      "Sợi fibrin đơn phân",
+      "Chuỗi thromboxan A2"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình, bình thường tiểu cầu lưu hành trong máu không bám dính vào thành mạch và không tự tập kết được là nhờ bề mặt tiểu cầu được phủ một lớp glycoprotein ngăn cản kết dính với nội mạc mạch máu bình thường. Chỉ khi thành mạch tổn thương bộc lộ collagen, tiểu cầu mới hoạt hóa và bám dính.",
+    "distractorExplanations": [
+      "Theo giáo trình, bình thường tiểu cầu lưu hành trong máu không bám dính vào thành mạch và không tự tập kết được là nhờ bề mặt tiểu cầu được phủ một lớp glycoprotein ngăn cản kết dính với nội mạc mạch máu bình thường. Chỉ khi thành mạch tổn thương bộc lộ collagen, tiểu cầu mới hoạt hóa và bám dính.",
+      "Serotonin là chất trung gian được tiểu cầu giải phóng khi đã bị hoạt hóa nhằm thúc đẩy tăng Ca++ nội bào và kết tập tiểu cầu.",
+      "Fibrin đơn phân chỉ hình thành trong quá trình đông máu dưới tác dụng của thrombin để nối kết tiểu cầu thành cục đông chứ không bảo vệ bề mặt tiểu cầu lành.",
+      "Thromboxan A2 là chất trung gian lipid thúc đẩy ngưng kết tiểu cầu và co mạch khi tiểu cầu được hoạt hóa."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hiện tượng tập kết tiểu cầu"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng cao",
+    "question": "Ngoài ức chế tổng hợp TXA2, aspirin khi dùng liều cao kéo dài còn làm tăng nguy cơ chảy máu do cơ chế nào:",
+    "options": [
+      "Hoạt hóa plasminogen thành plasmin",
+      "Đối kháng tác dụng với vitamin K",
+      "Phá hủy trực tiếp yếu tố VIII",
+      "Gắn chelat làm giảm Ca++ máu"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình, aspirin liều cao còn làm giảm tổng hợp prothrombin tại gan, cơ chế được giải thích là do đối kháng cạnh tranh với vitamin K (tương tự nhóm coumarin). Vì vậy ngộ độc salicylat liều cao gây chảy máu do giảm prothrombin thứ phát là một trong các chỉ định điều trị bằng vitamin K.",
+    "distractorExplanations": [
+      "Aspirin không hoạt hóa plasminogen thành plasmin như các thuốc tiêu sợi huyết (streptokinase, alteplase).",
+      "Theo giáo trình, aspirin liều cao còn làm giảm tổng hợp prothrombin tại gan, cơ chế được giải thích là do đối kháng cạnh tranh với vitamin K (tương tự nhóm coumarin). Vì vậy ngộ độc salicylat liều cao gây chảy máu do giảm prothrombin thứ phát là một trong các chỉ định điều trị bằng vitamin K.",
+      "Aspirin không có tác dụng phân hủy hay bất hoạt trực tiếp yếu tố VIII trong huyết tương.",
+      "Aspirin không phải tác nhân gắn chelat Ca++ như natri citrat dùng chống đông máu ngoài cơ thể."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K và Aspirin"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng",
+    "question": "Đặc điểm của nhóm thuốc kháng thụ thể GP IIb/IIIa (abciximab, tirofiban, eptifibatide), TRỪ:",
+    "options": [
+      "Phong bế gắn fibrinogen và yếu tố vWF",
+      "Tiêm tĩnh mạch trong can thiệp PCI",
+      "Cần chuyển hóa qua CYP2C19 để hoạt hóa",
+      "Nguy cơ xuất huyết nặng và giảm tiểu cầu"
+    ],
+    "correct": 2,
+    "explanation": "Các thuốc kháng thụ thể GP IIb/IIIa có hoạt tính trực tiếp qua đường tiêm tĩnh mạch trong can thiệp mạch vành qua da (PCI) cấp cứu nhằm ngăn fibrinogen và yếu tố von Willebrand nối các tiểu cầu, đi kèm nguy cơ xuất huyết nặng và giảm tiểu cầu cấp. Thuốc cần hoạt hóa qua CYP2C19 ở gan là clopidogrel chứ không phải nhóm này.",
+    "distractorExplanations": [
+      "Đúng: nhóm này phong bế con đường chung cuối cùng là gắn kết giữa fibrinogen, yếu tố von Willebrand với thụ thể GP IIb/IIIa.",
+      "Đúng: abciximab, tirofiban và eptifibatide được dùng đường tiêm tĩnh mạch trong can thiệp mạch vành qua da (PCI) cấp cứu.",
+      "Các thuốc kháng thụ thể GP IIb/IIIa có hoạt tính trực tiếp qua đường tiêm tĩnh mạch trong can thiệp mạch vành qua da (PCI) cấp cứu nhằm ngăn fibrinogen và yếu tố von Willebrand nối các tiểu cầu, đi kèm nguy cơ xuất huyết nặng và giảm tiểu cầu cấp. Thuốc cần hoạt hóa qua CYP2C19 ở gan là clopidogrel chứ không phải nhóm này.",
+      "Đúng: vì ức chế kết tập tiểu cầu mạnh nhất trong các thuốc chống tiểu cầu nên biến chứng nổi bật là xuất huyết nặng và giảm tiểu cầu cấp."
+    ],
+    "reference": "Trọng tâm Dược lý 2 – Thuốc kháng thụ thể Glycoprotein IIb/IIIa"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Nhận biết",
+    "question": "Thuốc chống kết tập tiểu cầu dẫn xuất thienopyridin, liều uống chuẩn thường dùng là 75 mg một lần mỗi ngày:",
+    "options": [
+      "Ticlopidin",
+      "Ticagrelor",
+      "Dipyridamol",
+      "Clopidogrel"
+    ],
+    "correct": 3,
+    "explanation": "Clopidogrel là dẫn xuất thienopyridin có cấu trúc và cơ chế ức chế không thuận nghịch gắn ADP vào thụ thể P2Y12 tương tự ticlopidin nhưng dung nạp tốt hơn nhiều. Theo giáo trình, liều chuẩn thường dùng là uống 75 mg một lần mỗi ngày (thay cho ticlopidin phải uống 250 mg chia 2 lần trong bữa ăn).",
+    "distractorExplanations": [
+      "Ticlopidin cũng là dẫn xuất thienopyridin nhưng chế phẩm viên 125 mg thường uống 2 viên/ngày (250 mg/ngày) trong bữa ăn.",
+      "Ticagrelor thuộc nhóm non-thienopyridin gắn thuận nghịch P2Y12, không phải dẫn xuất thienopyridin liều 75 mg/ngày.",
+      "Dipyridamol không thuộc nhóm thienopyridin; liều dùng thường là 75 – 150 mg/ngày chia 2 lần để ức chế phosphodiesterase.",
+      "Clopidogrel là dẫn xuất thienopyridin có cấu trúc và cơ chế ức chế không thuận nghịch gắn ADP vào thụ thể P2Y12 tương tự ticlopidin nhưng dung nạp tốt hơn nhiều. Theo giáo trình, liều chuẩn thường dùng là uống 75 mg một lần mỗi ngày (thay cho ticlopidin phải uống 250 mg chia 2 lần trong bữa ăn)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống kết tập tiểu cầu (Clopidogrel)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Nhận biết",
+    "question": "Hoạt chất nào sau đây thuộc nhóm thuốc làm tiêu sợi huyết dùng trong điều trị huyết khối tắc mạch cấp:",
+    "options": [
+      "Urokinase",
+      "Aprotinin",
+      "Ethamsylat",
+      "Dabigatran"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình và bảng tổng hợp Dược lý 2, nhóm thuốc làm tiêu fibrin (tiêu sợi huyết) gồm streptokinase, urokinase, anistreplase, alteplase và tenecteplase. Các thuốc này xúc tác chuyển plasminogen thành plasmin nhằm thủy phân lưới fibrin, giúp làm tan cục máu đông đang gây tắc mạch.",
+    "distractorExplanations": [
+      "Theo giáo trình và bảng tổng hợp Dược lý 2, nhóm thuốc làm tiêu fibrin (tiêu sợi huyết) gồm streptokinase, urokinase, anistreplase, alteplase và tenecteplase. Các thuốc này xúc tác chuyển plasminogen thành plasmin nhằm thủy phân lưới fibrin, giúp làm tan cục máu đông đang gây tắc mạch.",
+      "Aprotinin là thuốc chống tiêu fibrin có nguồn gốc động vật (ức chế plasmin và các protease), tác dụng ngược với urokinase.",
+      "Ethamsylat là thuốc làm đông máu toàn thân giúp tăng sức bền mao mạch, không phải thuốc làm tan cục máu đông.",
+      "Dabigatran là thuốc chống đông uống ức chế trực tiếp thrombin nhằm ngăn tạo cục máu đông mới chứ không tiêu hủy cục fibrin đã hình thành."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các thuốc làm tiêu fibrin"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Thông hiểu",
+    "question": "Các đặc điểm về nguồn gốc và cơ chế tác dụng của streptokinase đều đúng, TRỪ:",
+    "options": [
+      "Phân lập từ liên cầu tan máu nhóm A",
+      "Bất hoạt trực tiếp antithrombin III",
+      "Chuyển plasminogen thành plasmin",
+      "Thủy phân nucleoprotein tan sợi huyết"
+    ],
+    "correct": 1,
+    "explanation": "Streptokinase phân lập từ liên cầu khuẩn tan máu nhóm A, tạo phức với tiền chất plasminogen để chuyển thành plasmin làm tiêu fibrin, đồng thời xúc tác thủy phân nucleoprotein thành base purin tự do và pyrimidin nucleotid giúp tan sợi huyết. Thuốc hoàn toàn không tác động bất hoạt antithrombin III.",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: streptokinase được phân lập từ liên cầu khuẩn tan máu nhóm A nên mang tính kháng nguyên cao.",
+      "Streptokinase phân lập từ liên cầu khuẩn tan máu nhóm A, tạo phức với tiền chất plasminogen để chuyển thành plasmin làm tiêu fibrin, đồng thời xúc tác thủy phân nucleoprotein thành base purin tự do và pyrimidin nucleotid giúp tan sợi huyết. Thuốc hoàn toàn không tác động bất hoạt antithrombin III.",
+      "Đúng theo giáo trình: cơ chế chính của streptokinase là tạo phức hoạt hóa chuyển plasminogen thành plasmin phân hủy fibrin.",
+      "Đúng theo giáo trình: streptokinase còn xúc tác phản ứng thủy phân nucleoprotein thành base purin tự do và pyrimidin nucleotid hỗ trợ làm tan sợi huyết."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Streptokinase (Tác dụng và cơ chế)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng cao",
+    "question": "Dù không qua được hàng rào nhau thai, streptokinase vẫn CHỐNG CHỈ ĐỊNH cho phụ nữ mang thai vì nguy cơ:",
+    "options": [
+      "Dị tật xương và mũi thai nhi",
+      "Tăng bilirubin huyết ở thai nhi",
+      "Bong rau thai sớm và xuất huyết",
+      "Kháng vitamin K qua đường sữa mẹ"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình, streptokinase có phân tử lượng lớn nên không qua được nhau thai vào tuần hoàn thai nhi. Tuy nhiên thuốc vẫn chống chỉ định trong thai kỳ vì tác dụng tiêu sợi huyết mạnh dễ làm phá vỡ cục máu đông ở giường mạch rau thai, dẫn đến bong rau thai sớm và băng huyết nguy hiểm.",
+    "distractorExplanations": [
+      "Dị tật mũi, mắt và xương bào thai (hội chứng warfarin bào thai) là tác dụng gây quái thai của thuốc kháng vitamin K qua được nhau thai, không phải streptokinase.",
+      "Tăng bilirubin huyết và thiếu máu tan máu ở trẻ sơ sinh thiếu tháng là tai biến của vitamin K liều cao (> 5 mg/kg/ngày).",
+      "Theo giáo trình, streptokinase có phân tử lượng lớn nên không qua được nhau thai vào tuần hoàn thai nhi. Tuy nhiên thuốc vẫn chống chỉ định trong thai kỳ vì tác dụng tiêu sợi huyết mạnh dễ làm phá vỡ cục máu đông ở giường mạch rau thai, dẫn đến bong rau thai sớm và băng huyết nguy hiểm.",
+      "Streptokinase không có cơ chế kháng vitamin K và là thuốc tiêm tác dụng ngắn không dùng đường uống trong thời kỳ cho con bú."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Streptokinase (Chống chỉ định)"
+  },
+  {
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng",
+    "question": "BN chảy máu kéo dài sau phẫu thuật đường tiết niệu do tăng tiêu sợi huyết tại chỗ, KHÔNG chọn aprotinin vì thuốc:",
+    "options": [
+      "Không qua được màng lọc cầu thận",
+      "Bị thủy phân ngay tại bàng quang",
+      "Chuyển hóa tại thận thành plasmin",
+      "Thải qua thận dạng mất hoạt tính"
+    ],
+    "correct": 3,
+    "explanation": "Aprotinin là đa peptid ức chế protease (plasmin, trypsin, kallikrein) dùng chống tiêu fibrin toàn thân hiệu quả. Tuy nhiên theo giáo trình, thuốc thải trừ qua thận hoàn toàn dưới dạng đã mất hoạt tính sinh học nên không còn tác dụng ức chế plasmin trong nước tiểu, do đó không dùng chống tiêu fibrin đường tiết niệu.",
+    "distractorExplanations": [
+      "Aprotinin có thải trừ qua thận nhưng ở dạng đã bị chuyển hóa mất hoạt tính, không phải vì bị giữ lại hoàn toàn không lọc qua cầu thận.",
+      "Nguyên nhân mất hiệu quả ở đường tiết niệu là do aprotinin bài xuất qua thận đã ở dạng mất hoạt tính sẵn từ trước, không phải mới bị thủy phân tại bàng quang.",
+      "Aprotinin là chất ức chế plasmin chứ không bao giờ chuyển hóa thành plasmin gây tiêu sợi huyết thêm.",
+      "Aprotinin là đa peptid ức chế protease (plasmin, trypsin, kallikrein) dùng chống tiêu fibrin toàn thân hiệu quả. Tuy nhiên theo giáo trình, thuốc thải trừ qua thận hoàn toàn dưới dạng đã mất hoạt tính sinh học nên không còn tác dụng ức chế plasmin trong nước tiểu, do đó không dùng chống tiêu fibrin đường tiết niệu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống tiêu fibrin (Aprotinin)"
+  }
+]

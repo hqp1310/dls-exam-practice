@@ -1,0 +1,477 @@
+[
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "question": "Muối sắt đường uống có hàm lượng sắt nguyên tố cao nhất (~33%):",
+    "options": ["Sắt fumarat", "Sắt sulfat khô", "Sắt sulfat ngậm nước", "Sắt gluconat"],
+    "correct": 0,
+    "explanation": "Các muối sắt hóa trị II đường uống chứa tỷ lệ sắt nguyên tố khác nhau: sắt fumarat cao nhất (~33%), tiếp đến sắt sulfat khô (~30%), sắt sulfat ngậm nước (~20%) và thấp nhất là sắt gluconat (~12%). Khi quy đổi liều điều trị thiếu máu (tính theo sắt nguyên tố, thường ~200 mg/ngày ở người lớn), cần chọn số viên phù hợp từng muối để tránh thiếu hoặc quá liều.",
+    "distractorExplanations": [
+      "Các muối sắt hóa trị II đường uống chứa tỷ lệ sắt nguyên tố khác nhau: sắt fumarat cao nhất (~33%), tiếp đến sắt sulfat khô (~30%), sắt sulfat ngậm nước (~20%) và thấp nhất là sắt gluconat (~12%). Khi quy đổi liều điều trị thiếu máu (tính theo sắt nguyên tố, thường ~200 mg/ngày ở người lớn), cần chọn số viên phù hợp từng muối để tránh thiếu hoặc quá liều.",
+      "Sắt sulfat dạng khô chứa khoảng 30% sắt nguyên tố, đứng thứ hai sau sắt fumarat.",
+      "Sắt sulfat ngậm nước (heptahydrat) chỉ chứa khoảng 20% sắt nguyên tố, thấp hơn fumarat và sulfat khô.",
+      "Sắt gluconat chỉ chứa khoảng 12% sắt nguyên tố, thấp nhất trong các muối sắt uống phổ biến."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt đường uống"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "question": "Chế phẩm sắt tiêm tĩnh mạch thế hệ mới ít nguy cơ sốc phản vệ hơn sắt dextran:",
+    "options": ["Sắt oxalat", "Sắt sucrose", "Sắt fumarat", "Sắt gluconat"],
+    "correct": 1,
+    "explanation": "Sắt dextran (thế hệ cũ) mang phức hợp cao phân tử dextran dễ kích hoạt phản ứng quá mẫn và sốc phản vệ chết người nên bắt buộc tiêm liều thử nghiệm. Các chế phẩm sắt tiêm thế hệ mới như sắt sucrose và ferric carboxymaltose giải phóng sắt ổn định hơn, không chứa gốc dextran nên an toàn hơn hẳn. Các muối oxalat, fumarat, gluconat chỉ dùng đường uống.",
+    "distractorExplanations": [
+      "Sắt oxalat (Feroxalat) là viên nén 50 mg dùng đường uống, không phải chế phẩm tiêm tĩnh mạch.",
+      "Sắt dextran (thế hệ cũ) mang phức hợp cao phân tử dextran dễ kích hoạt phản ứng quá mẫn và sốc phản vệ chết người nên bắt buộc tiêm liều thử nghiệm. Các chế phẩm sắt tiêm thế hệ mới như sắt sucrose và ferric carboxymaltose giải phóng sắt ổn định hơn, không chứa gốc dextran nên an toàn hơn hẳn. Các muối oxalat, fumarat, gluconat chỉ dùng đường uống.",
+      "Sắt fumarat là muối sắt đường uống (~33% sắt nguyên tố), không dùng tiêm tĩnh mạch.",
+      "Sắt gluconat (Fergon) là viên nén 0,3 g dùng đường uống, không phải dạng tiêm tĩnh mạch."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt đường tiêm tĩnh mạch"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "question": "Protein thuộc nhóm β-glycoprotein vận chuyển sắt đặc hiệu trong huyết tương:",
+    "options": ["Apoferritin", "Hemosiderin", "Transferrin", "Ferroportin"],
+    "correct": 2,
+    "explanation": "Sau khi vào máu từ ferritin niêm mạc ruột, sắt gắn với β-glycoprotein huyết tương gọi là transferrin để vận chuyển đặc hiệu tới tủy xương (tạo hồng cầu), mô (tạo enzym, myoglobin) hoặc nơi dự trữ. Sắt đi vào nội bào nhờ gắn thụ thể transferrin trên màng tế bào. Mẹo nhớ: apoferritin vận chuyển ở ruột, transferrin vận chuyển trong máu.",
+    "distractorExplanations": [
+      "Apoferritin là albumin ở tế bào niêm mạc ruột mang sắt vào máu rồi quay lại niêm mạc, không phải β-glycoprotein huyết tương.",
+      "Hemosiderin là dạng sắt dự trữ lắng đọng không hòa tan trong mô khi thừa sắt, không làm nhiệm vụ vận chuyển.",
+      "Sau khi vào máu từ ferritin niêm mạc ruột, sắt gắn với β-glycoprotein huyết tương gọi là transferrin để vận chuyển đặc hiệu tới tủy xương (tạo hồng cầu), mô (tạo enzym, myoglobin) hoặc nơi dự trữ. Sắt đi vào nội bào nhờ gắn thụ thể transferrin trên màng tế bào. Mẹo nhớ: apoferritin vận chuyển ở ruột, transferrin vận chuyển trong máu.",
+      "Ferroportin là kênh xuất sắt trên màng đáy tế bào ruột và đại thực bào, chịu sự điều hòa ức chế của hepcidin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Động học của sắt"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "question": "Tổng lượng sắt trong cơ thể và liều sắt uống trung bình ở người lớn theo giáo trình:",
+    "options": ["1–2 g; 50 mg/ngày", "3–5 g; 50 mg/ngày", "10–15 g; 200 mg/ngày", "3–5 g; 200 mg/ngày"],
+    "correct": 3,
+    "explanation": "Cơ thể người trưởng thành chứa khoảng 3–5 gam sắt, phân bố chủ yếu trong hemoglobin hồng cầu, myoglobin cơ, một số enzym và dự trữ ở gan, lách, tủy xương. Khi điều trị thiếu máu thiếu sắt ở người lớn, liều trung bình là 200 mg/ngày (hoặc 2–3 mg/kg/24 giờ), uống sau bữa ăn để giảm kích ứng tiêu hóa. Không nhầm 50 mg (hàm lượng viên sắt oxalat) với liều ngày.",
+    "distractorExplanations": [
+      "1–2 g quá thấp so với tổng lượng sắt cơ thể (3–5 g), còn 50 mg/ngày là hàm lượng một viên sắt oxalat chứ không phải liều trung bình.",
+      "3–5 g đúng là tổng lượng sắt cơ thể, nhưng liều uống trung bình ở người lớn là 200 mg/ngày chứ không phải 50 mg/ngày.",
+      "10–15 g gấp 2–3 lần lượng sắt sinh lý của người trưởng thành, dễ gây nhiễm mô hemosiderin.",
+      "Cơ thể người trưởng thành chứa khoảng 3–5 gam sắt, phân bố chủ yếu trong hemoglobin hồng cầu, myoglobin cơ, một số enzym và dự trữ ở gan, lách, tủy xương. Khi điều trị thiếu máu thiếu sắt ở người lớn, liều trung bình là 200 mg/ngày (hoặc 2–3 mg/kg/24 giờ), uống sau bữa ăn để giảm kích ứng tiêu hóa. Không nhầm 50 mg (hàm lượng viên sắt oxalat) với liều ngày."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt: vai trò và liều dùng"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "question": "Quy định dùng chế phẩm sắt đường uống theo giáo trình ĐÚNG, TRỪ:",
+    "options": [
+      "Người cao tuổi dùng viên nén",
+      "Trẻ dưới 12 tuổi dùng siro",
+      "Uống sau bữa ăn giảm kích ứng",
+      "Liều người lớn 2–3 mg/kg/ngày"
+    ],
+    "correct": 0,
+    "explanation": "Giáo trình quy định rõ: trẻ dưới 12 tuổi VÀ người cao tuổi không được dùng viên sắt mà chỉ dùng dạng siro hoặc thuốc giọt (do khó nuốt, nguy cơ mắc kẹt viên gây loét thực quản, kích ứng niêm mạc tiêu hóa nặng). Dạng lỏng giúp dễ chia liều và dung nạp tốt hơn ở hai nhóm tuổi nhạy cảm này. Bẫy thi: sinh viên hay quên đối tượng người cao tuổi cũng bị cấm dùng dạng viên.",
+    "distractorExplanations": [
+      "Giáo trình quy định rõ: trẻ dưới 12 tuổi VÀ người cao tuổi không được dùng viên sắt mà chỉ dùng dạng siro hoặc thuốc giọt (do khó nuốt, nguy cơ mắc kẹt viên gây loét thực quản, kích ứng niêm mạc tiêu hóa nặng). Dạng lỏng giúp dễ chia liều và dung nạp tốt hơn ở hai nhóm tuổi nhạy cảm này. Bẫy thi: sinh viên hay quên đối tượng người cao tuổi cũng bị cấm dùng dạng viên.",
+      "Trẻ dưới 12 tuổi chỉ dùng dạng siro hoặc thuốc giọt là quy định đúng trong giáo trình.",
+      "Giáo trình khuyến cáo uống sắt sau bữa ăn để giảm kích ứng niêm mạc dạ dày – ruột.",
+      "Liều trung bình cho người lớn theo giáo trình là 200 mg/ngày hoặc 2–3 mg/kg/24 giờ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt: chống chỉ định và liều dùng"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "question": "BN 28 tuổi thiếu máu tan máu mạn do hồng cầu hình cầu, nên bổ sung thuốc nào?",
+    "options": ["Sắt sulfat", "Acid folic", "Sắt dextran", "Vitamin B6"],
+    "correct": 1,
+    "explanation": "Trong thiếu máu tan máu mạn, tủy xương phải tăng sinh hồng cầu bù trừ liên tục nên tiêu thụ rất nhiều folat để tổng hợp ADN → dễ thiếu folat thứ phát; vì vậy giáo trình xếp thiếu máu tan máu vào chỉ định của acid folic. Ngược lại, sắt giải phóng từ hồng cầu vỡ được giữ lại trong cơ thể, bổ sung thêm sắt dễ gây nhiễm hemosiderin nên sắt bị chống chỉ định.",
+    "distractorExplanations": [
+      "Sắt sulfat chống chỉ định trong thiếu máu tan máu vì cơ thể không mất sắt ra ngoài, bổ sung thêm gây ứ sắt mô.",
+      "Trong thiếu máu tan máu mạn, tủy xương phải tăng sinh hồng cầu bù trừ liên tục nên tiêu thụ rất nhiều folat để tổng hợp ADN → dễ thiếu folat thứ phát; vì vậy giáo trình xếp thiếu máu tan máu vào chỉ định của acid folic. Ngược lại, sắt giải phóng từ hồng cầu vỡ được giữ lại trong cơ thể, bổ sung thêm sắt dễ gây nhiễm hemosiderin nên sắt bị chống chỉ định.",
+      "Sắt dextran cũng chống chỉ định trong thiếu máu tan máu do làm tăng nguy cơ nhiễm hemosiderin.",
+      "Vitamin B6 chỉ tham gia tổng hợp hem và dùng trong thiếu B6 hoặc phòng viêm thần kinh do isoniazid, không phải thuốc bù chính trong tan máu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt và Acid folic"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "question": "Thuốc gắp sắt đường uống thải trừ qua nước tiểu dùng trong ứ sắt mạn, ngoài deferasirox:",
+    "options": ["Deferoxamin", "Dimercaprol", "Deferiprone", "Calci EDTA"],
+    "correct": 2,
+    "explanation": "BN truyền máu nhiều lần (như Thalassemia) bị ứ đọng sắt mạn ở gan và cơ tim; ngoài deferasirox (thải chủ yếu qua phân), deferiprone cũng là thuốc gắp sắt đường uống tiện dụng, tạo chelat thải sắt qua nước tiểu. Deferoxamin hấp thu kém qua tiêu hóa nên phải tiêm/truyền (chủ yếu dùng trong ngộ độc sắt cấp). Dimercaprol và calci EDTA dùng gắp kim loại nặng khác.",
+    "distractorExplanations": [
+      "Deferoxamin không dùng đường uống để thải sắt toàn thân vì hấp thu rất kém, phải tiêm truyền tĩnh mạch hoặc dưới da.",
+      "Dimercaprol (BAL) là chất giải độc arsen, thủy ngân, vàng; không phải thuốc gắp sắt điều trị ứ sắt mạn.",
+      "BN truyền máu nhiều lần (như Thalassemia) bị ứ đọng sắt mạn ở gan và cơ tim; ngoài deferasirox (thải chủ yếu qua phân), deferiprone cũng là thuốc gắp sắt đường uống tiện dụng, tạo chelat thải sắt qua nước tiểu. Deferoxamin hấp thu kém qua tiêu hóa nên phải tiêm/truyền (chủ yếu dùng trong ngộ độc sắt cấp). Dimercaprol và calci EDTA dùng gắp kim loại nặng khác.",
+      "Calci EDTA dùng giải độc chì, không dùng thải sắt mạn tính."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Ứ đọng sắt mạn tính"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "question": "Trẻ ngộ độc sắt cấp đang truyền deferoxamin, dấu hiệu nước tiểu gợi ý đã dọn sạch sắt tự do:",
+    "options": [
+      "Nước tiểu đỏ cam đậm dần",
+      "Nước tiểu đục trắng như sữa",
+      "Nước tiểu xanh lục trở lại",
+      "Nước tiểu nhạt màu dần"
+    ],
+    "correct": 3,
+    "explanation": "Deferoxamin gắn đặc hiệu với ion Fe3+ tự do tạo phức hợp chelat ferrioxamin bền vững đào thải qua thận, làm nước tiểu chuyển màu đỏ cam/rượu vang hồng (vin rose) đặc trưng. Theo dõi lâm sàng thấy nước tiểu nhạt màu dần chứng tỏ lượng sắt tự do gây độc trong tuần hoàn đã giảm mạnh và được dọn sạch, là cơ sở cân nhắc giảm liều hoặc ngừng truyền.",
+    "distractorExplanations": [
+      "Nước tiểu đỏ cam đậm chứng tỏ phức hợp ferrioxamin vẫn đang được tạo thành nhiều do còn nhiều sắt tự do trong máu.",
+      "Nước tiểu đục trắng như sữa gợi ý tiểu dưỡng chấp hoặc nhiễm khuẩn, không liên quan đến phức hợp ferrioxamin.",
+      "Màu xanh lục không phải màu của phức chelat sắt – deferoxamin (đặc trưng của phức này là đỏ cam/rượu vang hồng).",
+      "Deferoxamin gắn đặc hiệu với ion Fe3+ tự do tạo phức hợp chelat ferrioxamin bền vững đào thải qua thận, làm nước tiểu chuyển màu đỏ cam/rượu vang hồng (vin rose) đặc trưng. Theo dõi lâm sàng thấy nước tiểu nhạt màu dần chứng tỏ lượng sắt tự do gây độc trong tuần hoàn đã giảm mạnh và được dọn sạch, là cơ sở cân nhắc giảm liều hoặc ngừng truyền."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Ngộ độc sắt và Deferoxamin"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "question": "Enzym ở ruột thủy phân folat dạng polyglutamat từ thức ăn trước khi khử và hấp thu:",
+    "options": ["Carboxypeptidase", "DHF reductase", "Cynureninase", "Ferrochelatase"],
+    "correct": 0,
+    "explanation": "Acid folic tự nhiên trong thực phẩm tồn tại dưới dạng chuỗi polyglutamat không qua được màng ruột. Vào ống tiêu hóa, chuỗi này phải được thủy phân cắt bớt gốc glutamat nhờ enzym carboxypeptidase, sau đó mới bị khử nhờ dihydrofolat (DHF) reductase ở niêm mạc ruột và methyl hóa tạo MDHF để hấp thu vào máu.",
+    "distractorExplanations": [
+      "Acid folic tự nhiên trong thực phẩm tồn tại dưới dạng chuỗi polyglutamat không qua được màng ruột. Vào ống tiêu hóa, chuỗi này phải được thủy phân cắt bớt gốc glutamat nhờ enzym carboxypeptidase, sau đó mới bị khử nhờ dihydrofolat (DHF) reductase ở niêm mạc ruột và methyl hóa tạo MDHF để hấp thu vào máu.",
+      "DHF reductase là enzym khử folat ở bước sau thủy phân chứ không cắt liên kết polyglutamat.",
+      "Cynureninase là enzym phụ thuộc vitamin B6 chuyển tryptophan thành acid nicotinic, không liên quan hấp thu folat.",
+      "Ferrochelatase là enzym gắn sắt vào protoporphyrin IX tạo hem, không tham gia chuyển hóa folat."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic: dược động học"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "question": "BN viêm khớp dạng thấp dùng methotrexat kéo dài, thuốc phối hợp giảm độc tính huyết học:",
+    "options": ["Vitamin B12", "Acid folic", "Sắt fumarat", "Epoetin alfa"],
+    "correct": 1,
+    "explanation": "Methotrexat là thuốc kháng acid folic (ức chế enzym dihydrofolat reductase), ngăn tạo tetrahydrofolat dẫn đến thiếu folat, ức chế tổng hợp ADN và gây thiếu máu hồng cầu to, giảm tế bào máu. Giáo trình chỉ định bổ sung acid folic cho người đang điều trị thuốc kháng acid folic (methotrexat) để phục hồi kho folat cho tế bào lành.",
+    "distractorExplanations": [
+      "Vitamin B12 không bù trực tiếp được tình trạng ức chế DHF reductase do methotrexat gây ra; phải bổ sung acid folic (hoặc acid folinic).",
+      "Methotrexat là thuốc kháng acid folic (ức chế enzym dihydrofolat reductase), ngăn tạo tetrahydrofolat dẫn đến thiếu folat, ức chế tổng hợp ADN và gây thiếu máu hồng cầu to, giảm tế bào máu. Giáo trình chỉ định bổ sung acid folic cho người đang điều trị thuốc kháng acid folic (methotrexat) để phục hồi kho folat cho tế bào lành.",
+      "Sắt fumarat dùng cho thiếu máu thiếu sắt nhược sắc, không giải quyết thiếu máu hồng cầu to do thuốc kháng folat.",
+      "Epoetin alfa kích thích tiền thân hồng cầu nhưng không khắc phục được khâu tổng hợp ADN bị methotrexat phong bế."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic: chỉ định"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "question": "Liều acid folic điều trị thiếu máu hồng cầu to cho trẻ dưới 1 tuổi theo giáo trình:",
+    "options": ["50 µg/kg/24 giờ", "200 µg/kg/24 giờ", "500 µg/kg/24 giờ", "5 mg/kg/24 giờ"],
+    "correct": 2,
+    "explanation": "Giáo trình phân chia liều điều trị thiếu máu hồng cầu to theo tuổi: người lớn và trẻ em trên 1 tuổi dùng 5 mg/24 giờ; trẻ em dưới 1 tuổi dùng 500 µg/kg/24 giờ (tức 0,5 mg/kg/24 giờ). Mức 200–400 µg/24 giờ là liều bổ sung cho phụ nữ mang thai (không tính theo kg). Không nhầm 5 mg/ngày của người lớn thành 5 mg/kg ở trẻ nhỏ.",
+    "distractorExplanations": [
+      "50 µg/kg/24 giờ quá thấp so với liều điều trị thiếu máu hồng cầu to của giáo trình.",
+      "200 µg/24 giờ (không theo kg) là mức cận dưới bổ sung cho phụ nữ mang thai, không phải liều điều trị cho trẻ dưới 1 tuổi.",
+      "Giáo trình phân chia liều điều trị thiếu máu hồng cầu to theo tuổi: người lớn và trẻ em trên 1 tuổi dùng 5 mg/24 giờ; trẻ em dưới 1 tuổi dùng 500 µg/kg/24 giờ (tức 0,5 mg/kg/24 giờ). Mức 200–400 µg/24 giờ là liều bổ sung cho phụ nữ mang thai (không tính theo kg). Không nhầm 5 mg/ngày của người lớn thành 5 mg/kg ở trẻ nhỏ.",
+      "5 mg/24 giờ là liều cố định cho người lớn và trẻ trên 1 tuổi, nếu tính 5 mg/kg cho trẻ nhỏ sẽ quá liều gấp 10 lần."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic: chế phẩm và liều dùng"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "question": "Các đối tượng sau được giáo trình chỉ định bổ sung acid folic, TRỪ:",
+    "options": [
+      "Người bệnh sốt rét",
+      "Dùng thuốc hydantoin",
+      "Thiếu máu tan máu",
+      "Thiếu máu nhược sắc"
+    ],
+    "correct": 3,
+    "explanation": "Giáo trình chỉ định acid folic cho thiếu máu hồng cầu to, thiếu máu tan máu (do tăng sinh hồng cầu tiêu thụ folat), người dùng methotrexat, người dùng thuốc chống động kinh nhóm hydantoin, bệnh nhân sốt rét (ký sinh trùng và thuốc sốt rét ảnh hưởng chuyển hóa folat) và phụ nữ mang thai. Thiếu máu nhược sắc là đặc trưng của thiếu sắt, điều trị bằng sắt.",
+    "distractorExplanations": [
+      "Bệnh nhân sốt rét được giáo trình liệt kê rõ vào nhóm đối tượng cần bổ sung acid folic.",
+      "Thuốc chống động kinh hydantoin (phenytoin) gây thiếu folat nên là chỉ định của acid folic.",
+      "Thiếu máu tan máu làm tăng nhu cầu folat cho tạo máu nên thuộc chỉ định bổ sung acid folic.",
+      "Giáo trình chỉ định acid folic cho thiếu máu hồng cầu to, thiếu máu tan máu (do tăng sinh hồng cầu tiêu thụ folat), người dùng methotrexat, người dùng thuốc chống động kinh nhóm hydantoin, bệnh nhân sốt rét (ký sinh trùng và thuốc sốt rét ảnh hưởng chuyển hóa folat) và phụ nữ mang thai. Thiếu máu nhược sắc là đặc trưng của thiếu sắt, điều trị bằng sắt."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic: chỉ định"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "question": "Vi sinh vật được dùng để nuôi cấy sản xuất vitamin B12:",
+    "options": [
+      "Streptomyces griseus",
+      "Escherichia coli",
+      "Saccharomyces cerevisiae",
+      "Bacillus subtilis"
+    ],
+    "correct": 0,
+    "explanation": "Trong tự nhiên, vitamin B12 có chủ yếu trong thực phẩm nguồn gốc động vật (thịt, cá, trứng, gan) và được một số vi khuẩn ruột tổng hợp lượng nhỏ. Trong sản xuất công nghiệp, người ta thu nhận vitamin B12 từ môi trường nuôi cấy xạ khuẩn Streptomyces griseus (vi sinh vật nổi tiếng cũng sinh streptomycin). Thực vật hầu như không chứa vitamin B12.",
+    "distractorExplanations": [
+      "Trong tự nhiên, vitamin B12 có chủ yếu trong thực phẩm nguồn gốc động vật (thịt, cá, trứng, gan) và được một số vi khuẩn ruột tổng hợp lượng nhỏ. Trong sản xuất công nghiệp, người ta thu nhận vitamin B12 từ môi trường nuôi cấy xạ khuẩn Streptomyces griseus (vi sinh vật nổi tiếng cũng sinh streptomycin). Thực vật hầu như không chứa vitamin B12.",
+      "Escherichia coli sống ở ruột chỉ tổng hợp một lượng rất nhỏ B12, không phải nguồn nuôi cấy sản xuất nêu trong giáo trình.",
+      "Saccharomyces cerevisiae (men bia) giàu vitamin nhóm B khác như B1, B2, PP nhưng không phải nguồn tổng hợp B12.",
+      "Bacillus subtilis là vi khuẩn dùng trong chế phẩm men vi sinh tiêu hóa, không dùng nuôi cấy thu B12."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12: nguồn gốc và nhu cầu"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "question": "Đặc điểm dược động học của vitamin B12 sau đây ĐÚNG, TRỪ:",
+    "options": [
+      "Tích trữ ~90% lượng thuốc ở gan",
+      "Thải trừ chậm chủ yếu qua mật",
+      "Cần yếu tố nội để hấp thu đường uống",
+      "Vận chuyển trong máu nhờ transcobalamin II"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình, vitamin B12 hấp thu qua đường tiêu hóa nhờ yếu tố nội của niêm mạc dạ dày, vào máu gắn transcobalamin II tới mô, tích trữ nhiều ở gan (~90%), thần kinh trung ương, tim và nhau thai. Tuy nhiên lượng dư thừa không gắn protein được thải trừ NHANH qua nước tiểu, phần lớn trong 8 giờ đầu – không phải thải trừ chậm qua mật.",
+    "distractorExplanations": [
+      "Giáo trình nêu rõ vitamin B12 tích trữ nhiều nhất ở gan (khoảng 90% tổng lượng dự trữ cơ thể).",
+      "Theo giáo trình, vitamin B12 hấp thu qua đường tiêu hóa nhờ yếu tố nội của niêm mạc dạ dày, vào máu gắn transcobalamin II tới mô, tích trữ nhiều ở gan (~90%), thần kinh trung ương, tim và nhau thai. Tuy nhiên lượng dư thừa không gắn protein được thải trừ NHANH qua nước tiểu, phần lớn trong 8 giờ đầu – không phải thải trừ chậm qua mật.",
+      "Muốn hấp thu B12 qua đường tiêu hóa bắt buộc phải có yếu tố nội (glycoprotein dạ dày).",
+      "Vào máu, vitamin B12 gắn với transcobalamin II để vận chuyển tới các mô."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12: dược động học"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "question": "Chế phẩm cobalamin có cả dạng viên uống và ống tiêm hàm lượng đến 5000 µg theo giáo trình:",
+    "options": [
+      "Cyanocobalamin",
+      "Hydroxocobalamin",
+      "Methylcobalamin",
+      "Deoxyadenosylcobalamin"
+    ],
+    "correct": 1,
+    "explanation": "Trong các cobalamin hoạt động, giáo trình nhấn mạnh hai chế phẩm chính là cyanocobalamin (Redisol, ống 30, 100, 500 và 1000 µg) và hydroxocobalamin (Codroxomin, ống tiêm hàm lượng 50–5000 µg kèm dạng viên 200, 500 và 1000 µg). Hydroxocobalamin gắn protein huyết tương bền hơn nên duy trì nồng độ lâu hơn cyanocobalamin.",
+    "distractorExplanations": [
+      "Theo giáo trình, cyanocobalamin (Redisol) được nêu ở dạng ống 30, 100, 500 và 1000 µg.",
+      "Trong các cobalamin hoạt động, giáo trình nhấn mạnh hai chế phẩm chính là cyanocobalamin (Redisol, ống 30, 100, 500 và 1000 µg) và hydroxocobalamin (Codroxomin, ống tiêm hàm lượng 50–5000 µg kèm dạng viên 200, 500 và 1000 µg). Hydroxocobalamin gắn protein huyết tương bền hơn nên duy trì nồng độ lâu hơn cyanocobalamin.",
+      "Methylcobalamin là một dạng coenzym nội sinh của B12 nhưng không phải chế phẩm Codroxomin ống 50–5000 µg nêu trong giáo trình.",
+      "5-deoxyadenosylcobalamin là dạng coenzym nội sinh trong ty thể, không có chế phẩm điều trị phổ biến như hydroxocobalamin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12: chế phẩm và liều dùng"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "question": "BN thiếu máu hồng cầu to do thiếu B12 nhưng chỉ uống acid folic liều cao; nguy cơ xảy ra:",
+    "options": [
+      "Làm nặng thêm tình trạng thiếu máu hồng cầu to",
+      "Gây ứ đọng sắt và nhiễm hemosiderin tại gan",
+      "Hết thiếu máu nhưng nặng tổn thương thần kinh",
+      "Gây tăng huyết áp và thuyên tắc mạch huyết khối"
+    ],
+    "correct": 2,
+    "explanation": "Acid folic liều cao đi thẳng vào con đường tổng hợp ADN, giúp tủy xương tạo lại hồng cầu bình thường nên che lấp triệu chứng thiếu máu. Tuy nhiên acid folic không thay thế được B12 trong phản ứng L-methylmalonyl-CoA → succinyl-CoA cần cho chuyển hóa lipid bao myelin thần kinh. Hậu quả là tổn thương đa dây thần kinh tiếp tục tiến triển nặng, dễ bỏ sót chẩn đoán.",
+    "distractorExplanations": [
+      "Acid folic liều cao tạm thời cải thiện dòng hồng cầu chứ không làm nặng thêm tình trạng thiếu máu trên xét nghiệm.",
+      "Acid folic không gây ứ đọng sắt hay nhiễm hemosiderin (đó là hậu quả của thừa sắt hoặc tan máu).",
+      "Acid folic liều cao đi thẳng vào con đường tổng hợp ADN, giúp tủy xương tạo lại hồng cầu bình thường nên che lấp triệu chứng thiếu máu. Tuy nhiên acid folic không thay thế được B12 trong phản ứng L-methylmalonyl-CoA → succinyl-CoA cần cho chuyển hóa lipid bao myelin thần kinh. Hậu quả là tổn thương đa dây thần kinh tiếp tục tiến triển nặng, dễ bỏ sót chẩn đoán.",
+      "Tăng huyết áp và thuyên tắc mạch huyết khối là biến chứng quá liều hoặc vượt ngưỡng Hb của erythropoietin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12 và Acid folic"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "question": "BN viêm đa dây thần kinh cần điều trị bằng vitamin B12; đường dùng và liều theo giáo trình:",
+    "options": [
+      "Uống 500–5000 µg/ngày",
+      "Tiêm 100–1000 µg/tháng",
+      "Uống 2–10 µg/ngày",
+      "Tiêm 500–5000 µg/ngày"
+    ],
+    "correct": 3,
+    "explanation": "Giáo trình tách hai phác đồ liều B12: điều trị thiếu máu khởi đầu 100–1000 µg/24 giờ trong 1–2 tuần rồi duy trì 100–1000 µg/lần/tháng; còn điều trị viêm dây thần kinh phải dùng liều cao và bắt buộc dạng tiêm 500–5000 µg/ngày để đạt nồng độ cao thấm vào mô thần kinh. Lưu ý theo dõi phản ứng dị ứng nặng khi tiêm liều cao.",
+    "distractorExplanations": [
+      "Đường uống hấp thu phụ thuộc yếu tố nội và hạn chế liều tối đa, giáo trình yêu cầu dùng dạng tiêm cho viêm dây thần kinh.",
+      "100–1000 µg/lần/tháng là liều DUY TRÌ trong điều trị thiếu máu, quá thấp cho viêm dây thần kinh.",
+      "2 µg/ngày chỉ là nhu cầu sinh lý hằng ngày của người bình thường, không có tác dụng điều trị viêm thần kinh.",
+      "Giáo trình tách hai phác đồ liều B12: điều trị thiếu máu khởi đầu 100–1000 µg/24 giờ trong 1–2 tuần rồi duy trì 100–1000 µg/lần/tháng; còn điều trị viêm dây thần kinh phải dùng liều cao và bắt buộc dạng tiêm 500–5000 µg/ngày để đạt nồng độ cao thấm vào mô thần kinh. Lưu ý theo dõi phản ứng dị ứng nặng khi tiêm liều cao."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12: chế phẩm và liều dùng"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "question": "Mối liên quan sinh hóa giữa vitamin B12 và acid folic sau đây ĐÚNG, TRỪ:",
+    "options": [
+      "Folat tham gia tạo succinyl-CoA",
+      "B12 tái tạo tetrahydrofolat",
+      "Folat cần tạo ADN-thymin",
+      "Thiếu B12 gây tăng homocystein"
+    ],
+    "correct": 0,
+    "explanation": "Phản ứng chuyển L-methylmalonyl-CoA thành succinyl-CoA chỉ cần vitamin B12 làm coenzym (không cần acid folic), phục vụ chuyển hóa ceton, lipid và hệ thần kinh. Còn B12 và folat giao nhau tại phản ứng 5-methyl-THF + homocystein → methionin + THF: nhờ B12 mà folat được tái tạo để tạo ADN-thymin, nên thiếu B12 làm tăng homocystein và acid methylmalonic máu.",
+    "distractorExplanations": [
+      "Phản ứng chuyển L-methylmalonyl-CoA thành succinyl-CoA chỉ cần vitamin B12 làm coenzym (không cần acid folic), phục vụ chuyển hóa ceton, lipid và hệ thần kinh. Còn B12 và folat giao nhau tại phản ứng 5-methyl-THF + homocystein → methionin + THF: nhờ B12 mà folat được tái tạo để tạo ADN-thymin, nên thiếu B12 làm tăng homocystein và acid methylmalonic máu.",
+      "B12 chuyển nhóm methyl từ 5-methyl-THF sang homocystein, giải phóng tetrahydrofolat dạng hoạt động.",
+      "Tetrahydrofolat chuyển deoxyuridylat thành thymidylat để tổng hợp ADN-thymin.",
+      "Thiếu B12 làm ứ cơ chất homocystein do phản ứng tạo methionin bị ngừng trệ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12 và Acid folic"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "question": "Chế phẩm erythropoietin được gắn thêm chuỗi acid sialic giúp kéo dài thời gian bán thải:",
+    "options": ["Epoetin alfa", "Darbepoetin alfa", "Filgrastim", "Romiplostim"],
+    "correct": 1,
+    "explanation": "Darbepoetin alfa là chế phẩm tái tổ hợp thế hệ mới của erythropoietin, được bổ sung thêm chuỗi acid sialic chứa nhiều carbohydrate nên làm chậm thanh thải qua thận và kéo dài thời gian bán thải gấp ~3 lần so với epoetin alfa. Nhờ vậy bệnh nhân suy thận mạn chỉ cần tiêm thưa hơn (mỗi tuần hoặc mỗi 2 tuần một lần) mà vẫn giữ cùng cảnh báo mục tiêu Hb.",
+    "distractorExplanations": [
+      "Epoetin alfa có cấu trúc giống erythropoietin nội sinh, không gắn thêm chuỗi acid sialic nên t1/2 ngắn hơn, phải tiêm nhiều lần/tuần.",
+      "Darbepoetin alfa là chế phẩm tái tổ hợp thế hệ mới của erythropoietin, được bổ sung thêm chuỗi acid sialic chứa nhiều carbohydrate nên làm chậm thanh thải qua thận và kéo dài thời gian bán thải gấp ~3 lần so với epoetin alfa. Nhờ vậy bệnh nhân suy thận mạn chỉ cần tiêm thưa hơn (mỗi tuần hoặc mỗi 2 tuần một lần) mà vẫn giữ cùng cảnh báo mục tiêu Hb.",
+      "Filgrastim là yếu tố kích thích dòng bạch cầu hạt (G-CSF), không phải erythropoietin.",
+      "Romiplostim là chất chủ vận thụ thể thrombopoietin kích thích tạo tiểu cầu, không liên quan đến erythropoietin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Erythropoietin"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "question": "BN suy thận mạn đang tiêm epoetin alfa có Hb 12,6 g/dL. Xử trí an toàn nhất:",
+    "options": [
+      "Duy trì liều để đạt Hb 14 g/dL",
+      "Tăng liều kèm truyền sắt tĩnh mạch",
+      "Giảm liều hoặc tạm ngừng epoetin",
+      "Chuyển sang tiêm pegfilgrastim"
+    ],
+    "correct": 2,
+    "explanation": "Theo cảnh báo an toàn hộp đen, không được nâng Hb vượt quá 11,5–12 g/dL khi dùng EPO (mục tiêu chuẩn 10–11,5 g/dL). Hb > 12 g/dL làm tăng độ nhớt máu, dẫn tới tăng đột biến biến cố tử vong tim mạch, nhồi máu cơ tim, đột quỵ và huyết khối tĩnh mạch sâu. Khi Hb đã đạt 12,6 g/dL, phải giảm liều hoặc tạm ngừng epoetin ngay.",
+    "distractorExplanations": [
+      "Nâng Hb lên mức người khỏe mạnh (14 g/dL) bị nghiêm cấm khi dùng EPO vì làm tăng mạnh tỷ lệ tử vong tim mạch và đột quỵ.",
+      "Tăng liều EPO và truyền thêm sắt khi Hb đã vượt 12 g/dL sẽ đẩy Hb tăng cao hơn nữa, gây nguy cơ tắc mạch nguy hiểm.",
+      "Theo cảnh báo an toàn hộp đen, không được nâng Hb vượt quá 11,5–12 g/dL khi dùng EPO (mục tiêu chuẩn 10–11,5 g/dL). Hb > 12 g/dL làm tăng độ nhớt máu, dẫn tới tăng đột biến biến cố tử vong tim mạch, nhồi máu cơ tim, đột quỵ và huyết khối tĩnh mạch sâu. Khi Hb đã đạt 12,6 g/dL, phải giảm liều hoặc tạm ngừng epoetin ngay.",
+      "Pegfilgrastim kích thích dòng bạch cầu hạt (G-CSF), không thay thế epoetin và không phải cách xử trí quá ngưỡng Hb."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Erythropoietin: cảnh báo an toàn"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "question": "Vị trí thụ thể đích mà erythropoietin gắn kết để kích thích tạo hồng cầu tại tủy xương:",
+    "options": [
+      "Thụ thể trên tế bào CFU-E",
+      "Thụ thể c-Mpl mẫu tiểu cầu",
+      "Thụ thể trên tiền thân bạch cầu",
+      "Thụ thể transferrin màng tế bào"
+    ],
+    "correct": 0,
+    "explanation": "Erythropoietin nội sinh (từ tế bào cạnh cầu thận) hoặc tái tổ hợp gắn trực tiếp lên thụ thể EPO trên bề mặt tế bào tiền thân dòng hồng cầu (CFU-E: Colony-Forming Unit – Erythroid) trong tủy xương. Hoạt hóa thụ thể thúc đẩy tăng sinh, biệt hóa và giải phóng hồng cầu lưới ra máu ngoại vi sau vài ngày, đòi hỏi tủy xương phải có đủ sắt dự trữ.",
+    "distractorExplanations": [
+      "Erythropoietin nội sinh (từ tế bào cạnh cầu thận) hoặc tái tổ hợp gắn trực tiếp lên thụ thể EPO trên bề mặt tế bào tiền thân dòng hồng cầu (CFU-E: Colony-Forming Unit – Erythroid) trong tủy xương. Hoạt hóa thụ thể thúc đẩy tăng sinh, biệt hóa và giải phóng hồng cầu lưới ra máu ngoại vi sau vài ngày, đòi hỏi tủy xương phải có đủ sắt dự trữ.",
+      "Thụ thể c-Mpl là thụ thể của thrombopoietin trên mẫu tiểu cầu, là đích tác dụng của romiplostim và eltrombopag.",
+      "Thụ thể trên tiền thân dòng bạch cầu hạt là đích của G-CSF (filgrastim) và GM-CSF (sargramostim).",
+      "Thụ thể transferrin giúp đưa phức sắt – transferrin vào nội bào chứ không phải thụ thể tín hiệu của erythropoietin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Erythropoietin: cơ chế"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "question": "BN nhiễm HIV bị thiếu máu nặng do dùng zidovudin; thuốc kích thích tạo máu phù hợp:",
+    "options": ["Filgrastim", "Romiplostim", "Sargramostim", "Epoetin alfa"],
+    "correct": 3,
+    "explanation": "Zidovudin (AZT) ức chế tủy xương gây thiếu máu rõ rệt ở BN HIV/AIDS. Giáo trình nêu EPO được dùng trong thiếu máu do AIDS, và hướng dẫn lâm sàng chỉ định epoetin alfa để kích thích tiền thân dòng hồng cầu (CFU-E) khắc phục thiếu máu do zidovudin, giảm nhu cầu truyền máu cho người bệnh. Cần kiểm tra đủ kho sắt dự trữ trước khi dùng.",
+    "distractorExplanations": [
+      "Filgrastim kích thích dòng bạch cầu hạt trung tính (G-CSF), không điều trị thiếu máu giảm hồng cầu do zidovudin.",
+      "Romiplostim kích thích tạo tiểu cầu (chủ vận c-Mpl), không tăng sinh dòng hồng cầu.",
+      "Sargramostim kích thích dòng hạt – đại thực bào (GM-CSF), không phải lựa chọn điều trị thiếu máu hồng cầu do zidovudin.",
+      "Zidovudin (AZT) ức chế tủy xương gây thiếu máu rõ rệt ở BN HIV/AIDS. Giáo trình nêu EPO được dùng trong thiếu máu do AIDS, và hướng dẫn lâm sàng chỉ định epoetin alfa để kích thích tiền thân dòng hồng cầu (CFU-E) khắc phục thiếu máu do zidovudin, giảm nhu cầu truyền máu cho người bệnh. Cần kiểm tra đủ kho sắt dự trữ trước khi dùng."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Erythropoietin"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "question": "Đặc điểm của nhóm kích thích dòng bạch cầu hạt (G-CSF) sau đây ĐÚNG, TRỪ:",
+    "options": [
+      "Gây hội chứng rò rỉ mao mạch nổi bật",
+      "Tăng giải phóng bạch cầu trung tính",
+      "Thường gây đau nhức xương dữ dội",
+      "Có nguy cơ hiếm gặp là vỡ lách"
+    ],
+    "correct": 0,
+    "explanation": "Filgrastim và pegfilgrastim (gắn PEG kéo dài tác dụng) chọn lọc trên thụ thể tiền thân bạch cầu hạt, đẩy nhanh sinh sản bạch cầu trung tính và huy động tế bào gốc ra máu ngoại vi; ADR thường gặp là đau nhức xương do tủy tăng sinh mạnh, hiếm nhưng nguy hiểm là vỡ lách. Hội chứng rò rỉ mao mạch phù nề nổi bật là đặc trưng của sargramostim (GM-CSF).",
+    "distractorExplanations": [
+      "Filgrastim và pegfilgrastim (gắn PEG kéo dài tác dụng) chọn lọc trên thụ thể tiền thân bạch cầu hạt, đẩy nhanh sinh sản bạch cầu trung tính và huy động tế bào gốc ra máu ngoại vi; ADR thường gặp là đau nhức xương do tủy tăng sinh mạnh, hiếm nhưng nguy hiểm là vỡ lách. Hội chứng rò rỉ mao mạch phù nề nổi bật là đặc trưng của sargramostim (GM-CSF).",
+      "G-CSF kích thích đặc hiệu tiền thân dòng bạch cầu hạt, làm tăng nhanh bạch cầu trung tính (neutrophil).",
+      "Đau nhức xương vùng chậu, xương ức là ADR hay gặp nhất của filgrastim do tủy xương tăng sinh ồ ạt.",
+      "Vỡ lách là biến chứng hiếm gặp nhưng đe dọa tính mạng đã được cảnh báo ở người dùng G-CSF."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Yếu tố kích thích tạo máu"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "question": "Yếu tố kích thích tạo máu phổ rộng trên bạch cầu trung tính, ái toan và monocyte:",
+    "options": ["Filgrastim", "Sargramostim", "Pegfilgrastim", "Epoetin alfa"],
+    "correct": 1,
+    "explanation": "Sargramostim là yếu tố kích thích dòng hạt – đại thực bào tái tổ hợp (GM-CSF). Khác với G-CSF chỉ chọn lọc trên bạch cầu trung tính, sargramostim tác động phổ rộng lên cả tiền thân bạch cầu trung tính, bạch cầu ái toan và đại thực bào monocyte, dùng phục hồi tủy sau ghép tủy xương tự thân hoặc đồng loại. Thuốc gây sốt và rò rỉ mao mạch nhiều hơn G-CSF.",
+    "distractorExplanations": [
+      "Filgrastim (G-CSF) tác động chọn lọc trên dòng tiền thân bạch cầu hạt trung tính, không kích thích rộng lên ái toan và monocyte.",
+      "Sargramostim là yếu tố kích thích dòng hạt – đại thực bào tái tổ hợp (GM-CSF). Khác với G-CSF chỉ chọn lọc trên bạch cầu trung tính, sargramostim tác động phổ rộng lên cả tiền thân bạch cầu trung tính, bạch cầu ái toan và đại thực bào monocyte, dùng phục hồi tủy sau ghép tủy xương tự thân hoặc đồng loại. Thuốc gây sốt và rò rỉ mao mạch nhiều hơn G-CSF.",
+      "Pegfilgrastim là dạng gắn PEG kéo dài tác dụng của filgrastim (G-CSF), cũng chọn lọc trên bạch cầu trung tính.",
+      "Epoetin alfa kích thích tiền thân dòng hồng cầu (CFU-E), không kích thích các dòng bạch cầu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, GM-CSF"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "question": "Chất chủ vận thụ thể thrombopoietin đường uống điều trị giảm tiểu cầu miễn dịch mạn:",
+    "options": ["Romiplostim", "Oprelvekin", "Eltrombopag", "Sargramostim"],
+    "correct": 2,
+    "explanation": "Eltrombopag là phân tử nhỏ dùng ĐƯỜNG UỐNG, kích hoạt trực tiếp thụ thể thrombopoietin (c-Mpl) trên bề mặt mẫu tiểu cầu trong tủy xương để tăng tạo tiểu cầu. Thuốc chỉ định trong xuất huyết giảm tiểu cầu miễn dịch vô căn (ITP) mạn kháng corticoid/cắt lách và giảm tiểu cầu ở BN viêm gan C mạn cần dùng interferon. Romiplostim cũng chủ vận c-Mpl nhưng là peptibody tiêm dưới da.",
+    "distractorExplanations": [
+      "Romiplostim kích hoạt thụ thể c-Mpl tương tự nhưng là peptibody dùng đường tiêm dưới da, không uống được.",
+      "Oprelvekin là interleukin-11 tái tổ hợp dùng đường tiêm dưới da để kích thích tạo tiểu cầu.",
+      "Eltrombopag là phân tử nhỏ dùng ĐƯỜNG UỐNG, kích hoạt trực tiếp thụ thể thrombopoietin (c-Mpl) trên bề mặt mẫu tiểu cầu trong tủy xương để tăng tạo tiểu cầu. Thuốc chỉ định trong xuất huyết giảm tiểu cầu miễn dịch vô căn (ITP) mạn kháng corticoid/cắt lách và giảm tiểu cầu ở BN viêm gan C mạn cần dùng interferon. Romiplostim cũng chủ vận c-Mpl nhưng là peptibody tiêm dưới da.",
+      "Sargramostim là GM-CSF đường tiêm kích thích bạch cầu dòng hạt và đại thực bào, không phải chủ vận thụ thể tiểu cầu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Chất chủ vận TPO"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "question": "BN lao đang dùng isoniazid được kê thêm vitamin B6; BN cũng mắc Parkinson dùng L-dopa. Nguy cơ:",
+    "options": [
+      "Tăng độc tính trên gan của isoniazid",
+      "Gây thiếu máu tan máu cấp tính",
+      "Gây ức chế tủy xương giảm tiểu cầu",
+      "Giảm hiệu quả điều trị của L-dopa"
+    ],
+    "correct": 3,
+    "explanation": "Vitamin B6 (pyridoxin) là coenzym của enzym dopa-decarboxylase; khi dùng đồng thời với L-dopa (chế phẩm đơn độc không có chất ức chế decarboxylase ngoại vi), B6 làm tăng chuyển L-dopa thành dopamin ngay tại ngoại vi (không qua được hàng rào máu não) → giảm tác dụng trị Parkinson của L-dopa. Giáo trình chống phối hợp đồng thời B6 với L-dopa.",
+    "distractorExplanations": [
+      "Vitamin B6 giúp phòng viêm dây thần kinh ngoại biên do isoniazid, không làm tăng độc tính gan của thuốc này.",
+      "Vitamin B6 tham gia tổng hợp hem và không gây tan máu cấp khi phối hợp L-dopa.",
+      "Vitamin B6 là vitamin nhóm hỗ trợ tạo máu, không gây ức chế tủy xương hay giảm tiểu cầu.",
+      "Vitamin B6 (pyridoxin) là coenzym của enzym dopa-decarboxylase; khi dùng đồng thời với L-dopa (chế phẩm đơn độc không có chất ức chế decarboxylase ngoại vi), B6 làm tăng chuyển L-dopa thành dopamin ngay tại ngoại vi (không qua được hàng rào máu não) → giảm tác dụng trị Parkinson của L-dopa. Giáo trình chống phối hợp đồng thời B6 với L-dopa."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B6: tương tác thuốc"
+  },
+  {
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "question": "Vitamin B2 và vitamin B6 trong nhóm hỗ trợ tạo máu có đặc điểm sau, TRỪ:",
+    "options": [
+      "Thiếu B6 không ảnh hưởng tổng hợp hem",
+      "Vitamin B2 là coenzym của FMN và FAD",
+      "Thiếu B6 thường kèm thiếu vitamin PP",
+      "Thiếu B2 gây loét miệng, viêm giác mạc"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin B6 là coenzym cần cho tổng hợp hem (nên thiếu B6 nặng gây thiếu máu) và tham gia phản ứng của cynureninase chuyển tryptophan thành acid nicotinic (nên thiếu B6 thường kèm thiếu vitamin PP). Vitamin B2 (riboflavin) tạo thành hai coenzym FMN và FAD tham gia hô hấp tế bào, thiếu B2 gây lưỡi đỏ, loét miệng, viêm giác mạc – kết mạc.",
+    "distractorExplanations": [
+      "Vitamin B6 là coenzym cần cho tổng hợp hem (nên thiếu B6 nặng gây thiếu máu) và tham gia phản ứng của cynureninase chuyển tryptophan thành acid nicotinic (nên thiếu B6 thường kèm thiếu vitamin PP). Vitamin B2 (riboflavin) tạo thành hai coenzym FMN và FAD tham gia hô hấp tế bào, thiếu B2 gây lưỡi đỏ, loét miệng, viêm giác mạc – kết mạc.",
+      "Vitamin B2 tạo FMN (flavin mononucleotid) và FAD (flavin adenin dinucleotid) cần cho hô hấp mô.",
+      "Do B6 cần cho enzym cynureninase chuyển tryptophan thành acid nicotinic nên thiếu B6 thường kéo theo thiếu vitamin PP.",
+      "Thiếu vitamin B2 gây tổn thương da, niêm mạc, lưỡi đỏ sẫm, nứt loét miệng, viêm giác mạc và kết mạc mắt."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B6 và Vitamin B2"
+  }
+]

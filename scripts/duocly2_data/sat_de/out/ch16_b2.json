@@ -1,0 +1,462 @@
+[
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "BN thiếu vitamin nặng do hội chứng kém hấp thu và tiêu chảy mạn tính; nguyên tắc bổ sung đúng nhất là:",
+    "options": [
+      "Dùng vitamin bằng đường tiêm",
+      "Uống liều cao gấp đôi lúc đói",
+      "Chỉ điều chỉnh bằng thực phẩm",
+      "Phối hợp uống kèm muối mật"
+    ],
+    "correct": 0,
+    "explanation": "Khi thiếu vitamin xuất phát từ rối loạn hấp thu tại ruột (viêm loét, tiêu chảy mạn, cắt dạ dày, bệnh gan tụy) hoặc thiếu yếu tố cần cho hấp thu qua ruột (như yếu tố nội), thuốc dùng đường uống sẽ không vào được tuần hoàn. Trường hợp này bắt buộc phải bổ sung vitamin bằng đường tiêm để đảm bảo sinh khả dụng và hiệu quả điều trị.",
+    "distractorExplanations": [
+      "Khi thiếu vitamin xuất phát từ rối loạn hấp thu tại ruột (viêm loét, tiêu chảy mạn, cắt dạ dày, bệnh gan tụy) hoặc thiếu yếu tố cần cho hấp thu qua ruột (như yếu tố nội), thuốc dùng đường uống sẽ không vào được tuần hoàn. Trường hợp này bắt buộc phải bổ sung vitamin bằng đường tiêm để đảm bảo sinh khả dụng và hiệu quả điều trị.",
+      "Đường tiêu hóa đang rối loạn hấp thu nên uống liều cao lúc đói vẫn không hấp thu hiệu quả, thậm chí nhóm tan trong dầu còn cần bữa ăn có mỡ và muối mật.",
+      "Chế độ ăn giàu vitamin chỉ áp dụng khi thiếu nhẹ và đường tiêu hóa hấp thu bình thường; thiếu nặng do kém hấp thu không thể khắc phục chỉ bằng thực phẩm.",
+      "Muối mật chỉ hỗ trợ nhũ hóa nhóm vitamin tan trong dầu chứ không giải quyết được tình trạng niêm mạc ruột kém hấp thu hay thiếu yếu tố nội cho vitamin B12."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Đại cương (Nhu cầu và nguyên nhân thiếu vitamin)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Các nguyên nhân sau đều dễ dẫn đến thiếu hụt vitamin trong cơ thể, TRỪ:",
+    "options": [
+      "Dùng kháng sinh phổ rộng diệt khuẩn ruột",
+      "Phẫu thuật cắt đoạn dạ dày hay bệnh gan",
+      "Khiếm khuyết yếu tố nội hay enzym hấp thu",
+      "Thường xuyên bổ sung đa sinh tố liều chuẩn"
+    ],
+    "correct": 3,
+    "explanation": "Nguyên nhân thiếu vitamin gồm ăn uống thiếu hoặc tăng nhu cầu (mang thai, cho con bú, mới ốm dậy), rối loạn hấp thu (cắt dạ dày, bệnh gan tụy, tiêu chảy), khuyết tật di truyền thiếu enzym/yếu tố nội, và dùng kháng sinh diệt vi khuẩn tổng hợp vitamin ở ruột (như K2, B2, B12, biotin). Bổ sung đa sinh tố liều chuẩn không gây thiếu hụt mà còn dự phòng thiếu vitamin.",
+    "distractorExplanations": [
+      "Đúng là nguyên nhân gây thiếu: kháng sinh phổ rộng kéo dài tiêu diệt hệ vi khuẩn cộng sinh ở ruột vốn tổng hợp vitamin K2, biotin, B1, B2, B12.",
+      "Đúng là nguyên nhân gây thiếu: cắt dạ dày làm mất yếu tố nội hấp thu B12, còn bệnh gan mật làm thiếu acid mật để hấp thu vitamin tan trong dầu.",
+      "Đúng là nguyên nhân gây thiếu: khuyết tật di truyền gây thiếu yếu tố nội hoặc enzym chuyển hóa khiến vitamin không hấp thu hoặc không hoạt hóa được.",
+      "Nguyên nhân thiếu vitamin gồm ăn uống thiếu hoặc tăng nhu cầu (mang thai, cho con bú, mới ốm dậy), rối loạn hấp thu (cắt dạ dày, bệnh gan tụy, tiêu chảy), khuyết tật di truyền thiếu enzym/yếu tố nội, và dùng kháng sinh diệt vi khuẩn tổng hợp vitamin ở ruột (như K2, B2, B12, biotin). Bổ sung đa sinh tố liều chuẩn không gây thiếu hụt mà còn dự phòng thiếu vitamin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Đại cương (Nguyên nhân thiếu vitamin)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "question": "Theo quy ước hoạt tính sinh học, 1 đơn vị quốc tế (IU) vitamin A tương ứng với lượng nào sau đây?",
+    "options": [
+      "0,3 µg retinol hoặc 0,6 µg beta-caroten",
+      "0,6 µg retinol hoặc 0,3 µg beta-caroten",
+      "0,025 µg retinol hoặc 0,3 µg beta-caroten",
+      "1,0 mg retinol hoặc 0,6 µg beta-caroten"
+    ],
+    "correct": 0,
+    "explanation": "Hoạt tính của vitamin A được chuẩn hóa bằng đơn vị quốc tế (IU): 1 IU bằng 0,3 µg vitamin A (retinol) hoặc 0,6 µg beta-caroten. Tiền chất beta-caroten có hoạt tính mạnh nhất trong các caroten thực vật nhưng khi vào cơ thể cần enzym carotenase phân cắt chuyển hóa nên hiệu suất quy đổi chỉ bằng một nửa theo khối lượng so với retinol.",
+    "distractorExplanations": [
+      "Hoạt tính của vitamin A được chuẩn hóa bằng đơn vị quốc tế (IU): 1 IU bằng 0,3 µg vitamin A (retinol) hoặc 0,6 µg beta-caroten. Tiền chất beta-caroten có hoạt tính mạnh nhất trong các caroten thực vật nhưng khi vào cơ thể cần enzym carotenase phân cắt chuyển hóa nên hiệu suất quy đổi chỉ bằng một nửa theo khối lượng so với retinol.",
+      "Con số này bị đảo ngược tỷ lệ: beta-caroten là tiền chất nên cần khối lượng gấp đôi (0,6 µg) mới cho hoạt tính bằng 0,3 µg retinol.",
+      "0,025 µg là mức quy đổi của 1 IU cholecalciferol (vitamin D3), không phải đơn vị quy đổi của retinol.",
+      "1,0 mg là giá trị quy đổi cho 1 đơn vị hoạt tính của alpha-tocoferol (vitamin E), lớn hơn rất nhiều so với đơn vị của retinol."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin A (Nguồn gốc)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "question": "Trẻ 2 tuổi uống nhầm nhiều viên nang vitamin A, sau 5 giờ xuất hiện nôn, co giật và phồng thóp; ngưỡng liều gây ngộ độc cấp ở trẻ em là:",
+    "options": [
+      "Trên 100.000 IU/ngày",
+      "Trên 300.000 IU/ngày",
+      "Trên 600.000 IU/ngày",
+      "Trên 1.500.000 IU/ngày"
+    ],
+    "correct": 1,
+    "explanation": "Ngộ độc cấp tính vitamin A xảy ra khi dùng liều rất cao: ở trẻ em ngưỡng là trên 300.000 IU/ngày (người lớn là trên 1.500.000 IU/ngày). Triệu chứng xuất hiện sau uống 4–6 giờ gồm buồn nôn, nôn, kích thích, nhức đầu, mê sảng, tiêu chảy, đặc biệt ở trẻ nhỏ có dấu hiệu phồng thóp và co giật do tăng áp lực nội sọ cấp.",
+    "distractorExplanations": [
+      "Liều trên 100.000 IU/ngày dùng liên tục 10–15 ngày là ngưỡng gây ngộ độc mạn tính vitamin A ở người dùng kéo dài, không phải ngưỡng ngộ độc cấp ở trẻ em.",
+      "Ngộ độc cấp tính vitamin A xảy ra khi dùng liều rất cao: ở trẻ em ngưỡng là trên 300.000 IU/ngày (người lớn là trên 1.500.000 IU/ngày). Triệu chứng xuất hiện sau uống 4–6 giờ gồm buồn nôn, nôn, kích thích, nhức đầu, mê sảng, tiêu chảy, đặc biệt ở trẻ nhỏ có dấu hiệu phồng thóp và co giật do tăng áp lực nội sọ cấp.",
+      "600.000 IU là hàm lượng ống tiêm hoặc dung dịch uống liều cao của vitamin D (calciferol) trị loãng xương, không phải ngưỡng ngộ độc cấp vitamin A ở trẻ.",
+      "Trên 1.500.000 IU/ngày là ngưỡng liều gây ngộ độc cấp tính vitamin A đối với người lớn, cao gấp 5 lần ngưỡng ở trẻ em."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin A (Tác dụng không mong muốn)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "question": "Phụ nữ trong độ tuổi sinh đẻ điều trị vảy nến bằng acitretin cần tránh thai tối thiểu bao lâu sau khi ngừng thuốc?",
+    "options": [
+      "1 tháng",
+      "6 tháng",
+      "1 năm",
+      "3 năm"
+    ],
+    "correct": 3,
+    "explanation": "Các dẫn chất retinoid đường uống (isotretinoin, acitretin) gây quái thai cực mạnh (dị tật sọ mặt, tai, tim mạch). Riêng acitretin rất thân lipid, tích lũy lâu trong mô mỡ và có thể chuyển hóa ngược thành etretinat tồn lưu kéo dài, nên bắt buộc thực hiện biện pháp ngừa thai nghiêm ngặt trong suốt thời gian điều trị và kéo dài tối thiểu 3 năm sau khi ngừng thuốc.",
+    "distractorExplanations": [
+      "Ngừa thai 1 tháng trước khi khởi trị và sau khi ngừng thuốc là thời gian áp dụng cho isotretinoin, không đủ an toàn đối với acitretin.",
+      "6 tháng vẫn chưa đủ để thải trừ hết lượng acitretin và chất chuyển hóa tích lũy sâu trong mô mỡ cơ thể.",
+      "Sau 1 năm nồng độ acitretin dự trữ trong mô mỡ vẫn có thể gây quái thai nếu bệnh nhân mang thai.",
+      "Các dẫn chất retinoid đường uống (isotretinoin, acitretin) gây quái thai cực mạnh (dị tật sọ mặt, tai, tim mạch). Riêng acitretin rất thân lipid, tích lũy lâu trong mô mỡ và có thể chuyển hóa ngược thành etretinat tồn lưu kéo dài, nên bắt buộc thực hiện biện pháp ngừa thai nghiêm ngặt trong suốt thời gian điều trị và kéo dài tối thiểu 3 năm sau khi ngừng thuốc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin A (Cảnh báo quái thai retinoid)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "question": "Tiền chất tại da người chuyển hóa thành cholecalciferol dưới tác dụng của tia tử ngoại là:",
+    "options": [
+      "Ergosterol nấm men",
+      "7-dehydrocholesterol",
+      "Beta-caroten thực vật",
+      "25-OH-cholecalciferol"
+    ],
+    "correct": 1,
+    "explanation": "Trong cơ thể người, vitamin D3 (cholecalciferol) được tổng hợp nội sinh từ tiền chất 7-dehydrocholesterol tại các tế bào dưới da nhờ ánh sáng tử ngoại (UVB) của mặt trời. Khi tiếp xúc đủ ánh nắng, lượng vitamin D3 tạo ra ở da có thể đáp ứng đủ nhu cầu hàng ngày (400 IU) cho cơ thể trước khi qua gan và thận hoạt hóa.",
+    "distractorExplanations": [
+      "Ergosterol là tiền chất có trong nấm và men bia; dưới tác dụng của tia tử ngoại nó chuyển thành vitamin D2 (ergocalciferol) chứ không phải tiền chất tự nhiên dưới da người.",
+      "Trong cơ thể người, vitamin D3 (cholecalciferol) được tổng hợp nội sinh từ tiền chất 7-dehydrocholesterol tại các tế bào dưới da nhờ ánh sáng tử ngoại (UVB) của mặt trời. Khi tiếp xúc đủ ánh nắng, lượng vitamin D3 tạo ra ở da có thể đáp ứng đủ nhu cầu hàng ngày (400 IU) cho cơ thể trước khi qua gan và thận hoạt hóa.",
+      "Beta-caroten là tiền vitamin A có nguồn gốc thực vật, được enzym carotenase chuyển hóa thành vitamin A chứ không tạo vitamin D3.",
+      "Calcifediol (25-hydroxycholecalciferol) là sản phẩm chuyển hóa đầu tiên của vitamin D3 tại gan, không phải tiền chất nằm ở tế bào dưới da."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin D (Nguồn gốc)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Phát biểu nào SAI về dược động học và chỉ định của vitamin D?",
+    "options": [
+      "Gắn alpha-globulin huyết tương, chủ yếu thải qua phân",
+      "Khi calci máu giảm, phối hợp PTH huy động từ xương",
+      "Chỉ định hỗ trợ điều trị một số bệnh da như xơ cứng bì",
+      "Thải trừ chủ yếu qua nước tiểu với bán thải vài phút"
+    ],
+    "correct": 3,
+    "explanation": "Vitamin D là vitamin tan trong dầu, vào máu gắn với alpha-globulin huyết tương, tích lũy tại gan, mỡ, xương, cơ và niêm mạc ruột, thải trừ chủ yếu qua phân (chỉ một phần nhỏ qua nước tiểu) với thời gian bán thải kéo dài 19–48 giờ. Ngoài còi xương và loãng xương, thuốc còn chỉ định hạ calci máu, co giật do suy cận giáp và chứng xơ cứng bì.",
+    "distractorExplanations": [
+      "Đúng với dược động học của vitamin D: thuốc liên kết với alpha-globulin huyết tương và thải trừ chủ yếu qua phân.",
+      "Đúng với cơ chế điều hòa calci máu: khi hấp thu ở ruột chưa đủ làm calci máu hạ, vitamin D phối hợp hormon cận giáp (PTH) huy động calci từ xương.",
+      "Đúng với chỉ định trong giáo trình: ngoài bệnh lý xương và hạ calci máu, vitamin D còn dùng trong một số bệnh ngoài da như chứng xơ cứng bì.",
+      "Vitamin D là vitamin tan trong dầu, vào máu gắn với alpha-globulin huyết tương, tích lũy tại gan, mỡ, xương, cơ và niêm mạc ruột, thải trừ chủ yếu qua phân (chỉ một phần nhỏ qua nước tiểu) với thời gian bán thải kéo dài 19–48 giờ. Ngoài còi xương và loãng xương, thuốc còn chỉ định hạ calci máu, co giật do suy cận giáp và chứng xơ cứng bì."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin D"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "question": "Dạng tocoferol có hoạt tính sinh học mạnh nhất, với 1 mg tương đương 1 đơn vị vitamin E là:",
+    "options": [
+      "Beta-tocoferol",
+      "Gamma-tocoferol",
+      "Alpha-tocoferol",
+      "Delta-tocoferol"
+    ],
+    "correct": 2,
+    "explanation": "Vitamin E gồm bốn đồng phân tự nhiên có hoạt tính sinh học tương tự nhau là alpha, beta, gamma và delta-tocoferol, có nhiều trong dầu thực vật (như dầu cám, dầu bột lúa mì, dầu đậu nành) và hạt nảy mầm. Trong đó alpha-tocoferol sở hữu hoạt tính sinh học mạnh nhất và được chọn làm chuẩn quy đổi: 1 mg alpha-tocoferol bằng 1 đơn vị vitamin E.",
+    "distractorExplanations": [
+      "Beta-tocoferol có hoạt tính sinh học yếu hơn đáng kể so với đồng phân alpha-tocoferol và không dùng làm chuẩn quy đổi 1 mg = 1 đơn vị.",
+      "Gamma-tocoferol phổ biến trong một số dầu thực vật nhưng hoạt tính vitamin E thấp hơn alpha-tocoferol.",
+      "Vitamin E gồm bốn đồng phân tự nhiên có hoạt tính sinh học tương tự nhau là alpha, beta, gamma và delta-tocoferol, có nhiều trong dầu thực vật (như dầu cám, dầu bột lúa mì, dầu đậu nành) và hạt nảy mầm. Trong đó alpha-tocoferol sở hữu hoạt tính sinh học mạnh nhất và được chọn làm chuẩn quy đổi: 1 mg alpha-tocoferol bằng 1 đơn vị vitamin E.",
+      "Delta-tocoferol là đồng phân có hoạt tính sinh học thấp nhất trong bốn dạng tocoferol tự nhiên."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin E"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "BN rung nhĩ đang dùng warfarin tự ý bổ sung vitamin E liều cao kéo dài có nguy cơ cao nhất gặp tai biến nào?",
+    "options": [
+      "Xuất huyết chảy máu nặng",
+      "Huyết khối tắc mạch phổi",
+      "Sỏi thận calci oxalat",
+      "Tăng áp lực nội sọ cấp"
+    ],
+    "correct": 0,
+    "explanation": "Dù ít độc hơn vitamin A và D, vitamin E dùng liều cao kéo dài có khả năng ức chế enzym phụ thuộc vitamin K và cản trở tổng hợp các yếu tố đông máu II, VII, IX, X. Trên bệnh nhân đang điều trị thuốc chống đông kháng vitamin K như warfarin, tương tác hiệp đồng bất lợi này làm INR tăng vọt và gây xuất huyết chảy máu trầm trọng.",
+    "distractorExplanations": [
+      "Dù ít độc hơn vitamin A và D, vitamin E dùng liều cao kéo dài có khả năng ức chế enzym phụ thuộc vitamin K và cản trở tổng hợp các yếu tố đông máu II, VII, IX, X. Trên bệnh nhân đang điều trị thuốc chống đông kháng vitamin K như warfarin, tương tác hiệp đồng bất lợi này làm INR tăng vọt và gây xuất huyết chảy máu trầm trọng.",
+      "Vitamin E liều cao không làm tăng đông máu hay đối kháng làm mất tác dụng của warfarin; ngược lại nó làm tăng mạnh nguy cơ chảy máu.",
+      "Sỏi thận calci oxalat là biến chứng đặc trưng khi lạm dụng vitamin C liều cao kéo dài, không phải tương tác giữa vitamin E và warfarin.",
+      "Tăng áp lực nội sọ cấp (giả u não) là biểu hiện ngộ độc vitamin A liều cao, không phải tai biến do phối hợp vitamin E với warfarin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin E"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Vitamin K đóng vai trò đồng yếu tố cho enzym gamma-glutamyl carboxylase để hoạt hóa nhóm yếu tố đông máu nào ở gan?",
+    "options": [
+      "II, VII, IX, X",
+      "I, V, VIII, XI",
+      "II, V, IX, XII",
+      "VII, VIII, X, XIII"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin K là đồng yếu tố bắt buộc của enzym gamma-glutamyl carboxylase tại gan nhằm carboxyl hóa các gốc glutamat trên tiền chất của các yếu tố đông máu II (prothrombin), VII, IX và X (cùng protein C, S và osteocalcin ở xương). Nhờ nhóm gamma-carboxyglutamat, các yếu tố này gắn được Ca2+ để tham gia dòng thác đông máu.",
+    "distractorExplanations": [
+      "Vitamin K là đồng yếu tố bắt buộc của enzym gamma-glutamyl carboxylase tại gan nhằm carboxyl hóa các gốc glutamat trên tiền chất của các yếu tố đông máu II (prothrombin), VII, IX và X (cùng protein C, S và osteocalcin ở xương). Nhờ nhóm gamma-carboxyglutamat, các yếu tố này gắn được Ca2+ để tham gia dòng thác đông máu.",
+      "Các yếu tố I (fibrinogen), V, VIII và XI đều không phụ thuộc vào quá trình gamma-carboxyl hóa của vitamin K để hoạt hóa.",
+      "Yếu tố V và XII không phải yếu tố đông máu phụ thuộc vitamin K (chỉ có II, VII, IX, X thuộc nhóm phụ thuộc vitamin K).",
+      "Yếu tố VIII và XIII không chịu sự carboxyl hóa phụ thuộc vitamin K; tập hợp đúng chỉ gồm II, VII, IX và X."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin K"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Nhận định nào SAI về vitamin K trong lâm sàng?",
+    "options": [
+      "Trẻ sơ sinh dễ thiếu do ruột vô khuẩn và sữa mẹ nghèo K",
+      "Tiêm tĩnh mạch nhanh K1 có thể gây phản vệ, tụt huyết áp",
+      "K1 có nguồn gốc thực vật, K2 do vi khuẩn đường ruột tạo ra",
+      "Nên tiêm tĩnh mạch nhanh menadion thay K1 cho trẻ sơ sinh"
+    ],
+    "correct": 3,
+    "explanation": "Trẻ sơ sinh cần tiêm bắp dự phòng vitamin K1 (phytonadion) ngay sau sinh vì đường ruột trẻ còn vô khuẩn chưa tạo được K2 và sữa mẹ chứa rất ít vitamin K, dễ gây xuất huyết não – màng não. Không được dùng menadion (K3) cho trẻ sơ sinh vì thuốc gây tan máu, vàng da nhân (nhất là trẻ thiếu G6PD), và cũng tránh tiêm tĩnh mạch nhanh K1 vì nguy cơ sốc phản vệ, co thắt phế quản.",
+    "distractorExplanations": [
+      "Đúng với đặc điểm sinh lý trẻ sơ sinh: hệ vi khuẩn ruột chưa phát triển và nguồn vitamin K trong sữa mẹ thấp nên trẻ rất dễ bị hội chứng xuất huyết.",
+      "Đúng với cảnh báo an toàn của vitamin K1 (phytonadion): tiêm tĩnh mạch nhanh dễ gây phản ứng phản vệ, co thắt phế quản và tụt huyết áp nặng.",
+      "Đúng với phân loại tự nhiên: K1 (phytonadion) có trong thực vật, còn K2 (menaquinon) được tổng hợp bởi vi khuẩn đường ruột.",
+      "Trẻ sơ sinh cần tiêm bắp dự phòng vitamin K1 (phytonadion) ngay sau sinh vì đường ruột trẻ còn vô khuẩn chưa tạo được K2 và sữa mẹ chứa rất ít vitamin K, dễ gây xuất huyết não – màng não. Không được dùng menadion (K3) cho trẻ sơ sinh vì thuốc gây tan máu, vàng da nhân (nhất là trẻ thiếu G6PD), và cũng tránh tiêm tĩnh mạch nhanh K1 vì nguy cơ sốc phản vệ, co thắt phế quản."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin K"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "question": "BN nam thiếu men G6PD nhập viện được tiêm tĩnh mạch vitamin C liều rất cao dễ xảy ra biến chứng cấp nào?",
+    "options": [
+      "Cơn bốc hỏa đỏ bừng nửa trên cơ thể",
+      "Co cứng cơ do tăng calci huyết cấp",
+      "Tan máu và giảm độ bền hồng cầu",
+      "Hoại tử tế bào gan cấp tính"
+    ],
+    "correct": 2,
+    "explanation": "Mặc dù vitamin C đường uống liều thấp khá an toàn, khi tiêm tĩnh mạch liều rất cao chất này có thể làm giảm độ bền màng hồng cầu và gây tan máu cấp, đặc biệt nghiêm trọng trên cơ địa người thiếu men G6PD (vốn thiếu hụt glutathion dạng khử bảo vệ hồng cầu trước stress oxy hóa). Ngoài ra tiêm tĩnh mạch vitamin C còn có nguy cơ sốc phản vệ do chất bảo quản.",
+    "distractorExplanations": [
+      "Cơn bốc hỏa đỏ bừng mặt và nửa trên cơ thể do giải phóng PGD2 là tác dụng phụ đặc trưng của niacin (acid nicotinic), không phải của vitamin C.",
+      "Co cứng cơ (tetany) xảy ra khi hạ calci máu chứ không phải tăng calci huyết, và tiêm vitamin C không gây tăng calci huyết cấp.",
+      "Mặc dù vitamin C đường uống liều thấp khá an toàn, khi tiêm tĩnh mạch liều rất cao chất này có thể làm giảm độ bền màng hồng cầu và gây tan máu cấp, đặc biệt nghiêm trọng trên cơ địa người thiếu men G6PD (vốn thiếu hụt glutathion dạng khử bảo vệ hồng cầu trước stress oxy hóa). Ngoài ra tiêm tĩnh mạch vitamin C còn có nguy cơ sốc phản vệ do chất bảo quản.",
+      "Hoại tử tế bào gan cấp tính không phải tai biến đặc trưng khi tiêm tĩnh mạch vitamin C ở bệnh nhân thiếu men G6PD."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin C (Tác dụng không mong muốn)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Các đặc điểm sau đây đúng với acid ascorbic, TRỪ:",
+    "options": [
+      "Phân bố cao ở tuyến yên, thượng thận, não, bạch cầu",
+      "Phối hợp thuốc chống dị ứng do giảm nhạy cảm histamin",
+      "Thường nên duy trì liều uống dự phòng trên 2 g/ngày",
+      "Thải trừ chủ yếu qua nước tiểu dạng oxalat và urat"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình, liều dự phòng thiếu vitamin C chỉ cần 50–100 mg/24 giờ, liều điều trị 200–500 mg/24 giờ và nói chung không nên dùng quá 1 g/24 giờ. Duy trì trên 1–2 g/ngày kéo dài dễ gây loét dạ dày tá tràng, tiêu chảy, sỏi thận oxalat, bệnh gút và hiện tượng bật lại khi ngừng thuốc. Các ý còn lại đều đúng với dược động học và tác dụng của acid ascorbic.",
+    "distractorExplanations": [
+      "Đúng với dược động học của vitamin C: hấp thu dễ qua ruột non và tập trung nồng độ cao đặc biệt tại tuyến yên, tuyến thượng thận, não và bạch cầu.",
+      "Đúng với chỉ định trong giáo trình: vitamin C làm giảm nhạy cảm của cơ thể với histamin nên được phối hợp cùng các thuốc chống dị ứng.",
+      "Theo giáo trình, liều dự phòng thiếu vitamin C chỉ cần 50–100 mg/24 giờ, liều điều trị 200–500 mg/24 giờ và nói chung không nên dùng quá 1 g/24 giờ. Duy trì trên 1–2 g/ngày kéo dài dễ gây loét dạ dày tá tràng, tiêu chảy, sỏi thận oxalat, bệnh gút và hiện tượng bật lại khi ngừng thuốc. Các ý còn lại đều đúng với dược động học và tác dụng của acid ascorbic.",
+      "Đúng với thải trừ của vitamin C: thuốc không tích lũy mà thải chủ yếu qua nước tiểu dưới dạng chất chuyển hóa là oxalat và urat."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin C (Liều dùng)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Thiếu vitamin nào gây ứ đọng các chất cetonic trong máu dẫn đến rối loạn chuyển hóa, suy tim và viêm dây thần kinh ngoại biên?",
+    "options": [
+      "Vitamin B2",
+      "Vitamin B1",
+      "Vitamin B6",
+      "Vitamin B5"
+    ],
+    "correct": 1,
+    "explanation": "Vitamin B1 (thiamin) là coenzym của enzym decarboxylase xúc tác khử nhóm carboxyl của các acid alpha-cetonic (như pyruvat, alpha-cetoglutarat) và transketolase. Khi thiếu vitamin B1, phản ứng khử carboxyl bị đình trệ gây ứ đọng các chất cetonic trong máu, dẫn đến rối loạn chuyển hóa năng lượng với bệnh cảnh Beriberi (suy tim, giãn mạch ngoại biên, phù và viêm dây thần kinh ngoại biên).",
+    "distractorExplanations": [
+      "Thiếu vitamin B2 (riboflavin) gây rối loạn hô hấp mô với biểu hiện chủ yếu ở da và niêm mạc (nứt mép, viêm lưỡi, tổn thương mắt), không gây ứ đọng acid cetonic và Beriberi.",
+      "Vitamin B1 (thiamin) là coenzym của enzym decarboxylase xúc tác khử nhóm carboxyl của các acid alpha-cetonic (như pyruvat, alpha-cetoglutarat) và transketolase. Khi thiếu vitamin B1, phản ứng khử carboxyl bị đình trệ gây ứ đọng các chất cetonic trong máu, dẫn đến rối loạn chuyển hóa năng lượng với bệnh cảnh Beriberi (suy tim, giãn mạch ngoại biên, phù và viêm dây thần kinh ngoại biên).",
+      "Vitamin B6 tham gia chuyển hóa acid amin (transaminase, decarboxylase acid amin); thiếu B6 gây viêm da, thiếu máu và co giật, không phải bệnh tê phù suy tim do ứ cetonic.",
+      "Vitamin B5 cấu tạo coenzym A; thiếu CoA gây thoái hóa thần kinh và hội chứng bàn chân bỏng rát, không đặc trưng bởi ứ đọng acid alpha-cetonic và Beriberi."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B1 (Tác dụng)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "Trẻ sơ sinh thiếu hụt vitamin nào dễ xuất hiện cơn co giật do giảm tổng hợp chất dẫn truyền thần kinh ức chế GABA?",
+    "options": [
+      "Thiamin",
+      "Pyridoxin",
+      "Biotin",
+      "Acid folic"
+    ],
+    "correct": 1,
+    "explanation": "Vitamin B6 (pyridoxin) dạng pyridoxal phosphat là coenzym của enzym decarboxylase xúc tác khử nhóm CO2 để chuyển acid glutamic thành acid gamma-aminobutyric (GABA) — chất dẫn truyền thần kinh ức chế chủ yếu của hệ thần kinh trung ương. Khi thiếu B6 nặng (nhất là ở trẻ nhỏ), lượng GABA sụt giảm gây mất cân bằng hưng phấn – ức chế dẫn tới kích thích và co giật.",
+    "distractorExplanations": [
+      "Thiamin (vitamin B1) tham gia khử carboxyl của acid alpha-cetonic trong chuyển hóa glucid, không phải coenzym của glutamat decarboxylase tổng hợp GABA.",
+      "Vitamin B6 (pyridoxin) dạng pyridoxal phosphat là coenzym của enzym decarboxylase xúc tác khử nhóm CO2 để chuyển acid glutamic thành acid gamma-aminobutyric (GABA) — chất dẫn truyền thần kinh ức chế chủ yếu của hệ thần kinh trung ương. Khi thiếu B6 nặng (nhất là ở trẻ nhỏ), lượng GABA sụt giảm gây mất cân bằng hưng phấn – ức chế dẫn tới kích thích và co giật.",
+      "Biotin là đồng yếu tố cho các phản ứng carboxyl hóa (gắn CO2) trong tổng hợp acid béo và tân tạo đường, không tổng hợp GABA.",
+      "Acid folic tham gia vận chuyển mảnh 1 carbon tạo purin, pyrimidin và ADN; thiếu gây thiếu máu hồng cầu to chứ không gây co giật do thiếu GABA."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B6 (Tác dụng)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "question": "Vitamin B6 là coenzym trực tiếp tham gia xúc tác các phản ứng sau, TRỪ:",
+    "options": [
+      "Chuyển nhóm NH2 của acid amin qua transaminase",
+      "Hydroxyl hóa prolin và lysin tạo sợi collagen",
+      "Khử carboxyl chuyển histidin thành histamin",
+      "Chuyển acid glutamic thành GABA tại thần kinh"
+    ],
+    "correct": 1,
+    "explanation": "Pyridoxal phosphat (dạng hoạt tính của vitamin B6) là coenzym cho 4 nhóm enzym chính trong chuyển hóa acid amin: transaminase (ALAT, ASAT), decarboxylase (tổng hợp GABA, histamin, serotonin), kynureninase (tổng hợp acid nicotinic) và racemase (tổng hợp hem, acid arachidonic). Phản ứng hydroxyl hóa prolin và lysin tạo sợi collagen cần vitamin C, không phải vitamin B6.",
+    "distractorExplanations": [
+      "Đúng với vitamin B6: pyridoxal phosphat là coenzym của ALAT và ASAT giúp chuyển nhóm NH2 từ acid amin tạo thành acid cetonic.",
+      "Pyridoxal phosphat (dạng hoạt tính của vitamin B6) là coenzym cho 4 nhóm enzym chính trong chuyển hóa acid amin: transaminase (ALAT, ASAT), decarboxylase (tổng hợp GABA, histamin, serotonin), kynureninase (tổng hợp acid nicotinic) và racemase (tổng hợp hem, acid arachidonic). Phản ứng hydroxyl hóa prolin và lysin tạo sợi collagen cần vitamin C, không phải vitamin B6.",
+      "Đúng với vitamin B6: enzym decarboxylase phụ thuộc B6 xúc tác chuyển histidin thành histamin và tryptophan thành serotonin.",
+      "Đúng với vitamin B6: decarboxylase phụ thuộc B6 chuyển acid glutamic thành chất dẫn truyền thần kinh ức chế GABA."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B6 (Tác dụng)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "Thuốc nào cần bổ sung thường quy cho người đang điều trị bằng methotrexat để phòng thiếu máu nguyên hồng cầu khổng lồ?",
+    "options": [
+      "Acid folic",
+      "Vitamin B12",
+      "Vitamin B6",
+      "Vitamin C"
+    ],
+    "correct": 0,
+    "explanation": "Methotrexat là thuốc kháng acid folic ức chế mạnh enzym dihydrofolat (DHF) reductase, làm cạn kiệt coenzym tetrahydrofolat (THF) cần thiết cho phản ứng chuyển deoxyuridylat thành thymidylat tạo ADN. Do đó bệnh nhân điều trị methotrexat (hoặc thuốc chống động kinh hydantoin, bệnh nhân sốt rét) cần được bổ sung acid folic hoặc dạng khử hoạt tính để phòng thiếu máu nguyên hồng cầu khổng lồ.",
+    "distractorExplanations": [
+      "Methotrexat là thuốc kháng acid folic ức chế mạnh enzym dihydrofolat (DHF) reductase, làm cạn kiệt coenzym tetrahydrofolat (THF) cần thiết cho phản ứng chuyển deoxyuridylat thành thymidylat tạo ADN. Do đó bệnh nhân điều trị methotrexat (hoặc thuốc chống động kinh hydantoin, bệnh nhân sốt rét) cần được bổ sung acid folic hoặc dạng khử hoạt tính để phòng thiếu máu nguyên hồng cầu khổng lồ.",
+      "Vitamin B12 không bù trừ được sự ức chế DHF reductase trực tiếp của methotrexat trên con đường tổng hợp thymidylat của folat.",
+      "Vitamin B6 tham gia tổng hợp nhân hem và chuyển hóa acid amin, không khắc phục tình trạng kháng folat do methotrexat.",
+      "Vitamin C giúp hấp thu sắt ở tá tràng phòng thiếu máu thiếu sắt, không giải quyết thiếu máu hồng cầu to do thuốc kháng acid folic."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic (Chỉ định)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "BN bệnh Crohn vừa phẫu thuật cắt đoạn cuối hồi tràng; vitamin nào cần tiêm bổ sung định kỳ suốt đời?",
+    "options": [
+      "Acid folic",
+      "Vitamin B12",
+      "Vitamin B6",
+      "Vitamin B1"
+    ],
+    "correct": 1,
+    "explanation": "Vitamin B12 sau khi tách khỏi protein thức ăn nhờ acid dịch vị và pepsin sẽ gắn haptocorrin, xuống tá tràng kết hợp với yếu tố nội do tế bào viền dạ dày tiết ra, rồi được hấp thu đặc hiệu qua thụ thể tại hồi tràng tận cùng. Khi cắt đoạn cuối hồi tràng (hoặc cắt dạ dày), con đường hấp thu qua ruột mất hoàn toàn nên bệnh nhân phải tiêm B12 định kỳ suốt đời.",
+    "distractorExplanations": [
+      "Acid folic hấp thu chủ yếu tại phần đầu ruột non (tá tràng và hỗng tràng trên) nhờ DHF reductase niêm mạc ruột, không phụ thuộc hồi tràng tận cùng.",
+      "Vitamin B12 sau khi tách khỏi protein thức ăn nhờ acid dịch vị và pepsin sẽ gắn haptocorrin, xuống tá tràng kết hợp với yếu tố nội do tế bào viền dạ dày tiết ra, rồi được hấp thu đặc hiệu qua thụ thể tại hồi tràng tận cùng. Khi cắt đoạn cuối hồi tràng (hoặc cắt dạ dày), con đường hấp thu qua ruột mất hoàn toàn nên bệnh nhân phải tiêm B12 định kỳ suốt đời.",
+      "Vitamin B6 hấp thu thụ động nhanh chóng ở phần trên ruột non, không đòi hỏi vị trí đặc hiệu ở hồi tràng tận cùng hay yếu tố nội.",
+      "Vitamin B1 hấp thu dễ dàng ở đoạn đầu ruột non (tá tràng, hỗng tràng), không cần yếu tố nội hay hồi tràng tận cùng để hấp thu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12 (Dược động học & Chỉ định)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "question": "Vitamin nào là coenzym đồng thời của phản ứng tái sinh tetrahydrofolat từ 5-methyl-THF và chuyển L-methylmalonyl-CoA thành succinyl-CoA?",
+    "options": [
+      "Vitamin B6",
+      "Vitamin B9",
+      "Vitamin B12",
+      "Vitamin B2"
+    ],
+    "correct": 2,
+    "explanation": "Các cobalamin (vitamin B12) xúc tác hai phản ứng then chốt trong cơ thể: (1) methylcobalamin giúp 5-methyltetrahydrofolat chuyển nhóm methyl cho homocystein tạo methionin và giải phóng tetrahydrofolat tự do phục vụ tổng hợp ADN hồng cầu; (2) adenosylcobalamin đồng phân hóa L-methylmalonyl-CoA thành succinyl-CoA đi vào chu trình Krebs, bảo vệ chuyển hóa lipid và bao myelin thần kinh.",
+    "distractorExplanations": [
+      "Vitamin B6 tham gia chuyển serin thành glycin cùng tetrahydrofolat nhưng không xúc tác phản ứng đồng phân hóa L-methylmalonyl-CoA thành succinyl-CoA.",
+      "Vitamin B9 (acid folic) cung cấp khung 5-methyl-THF làm cơ chất, nhưng cần coenzym vitamin B12 để chuyển hóa thành THF và không tham gia chuyển L-methylmalonyl-CoA.",
+      "Các cobalamin (vitamin B12) xúc tác hai phản ứng then chốt trong cơ thể: (1) methylcobalamin giúp 5-methyltetrahydrofolat chuyển nhóm methyl cho homocystein tạo methionin và giải phóng tetrahydrofolat tự do phục vụ tổng hợp ADN hồng cầu; (2) adenosylcobalamin đồng phân hóa L-methylmalonyl-CoA thành succinyl-CoA đi vào chu trình Krebs, bảo vệ chuyển hóa lipid và bao myelin thần kinh.",
+      "Vitamin B2 tạo coenzym FMN và FAD cho các phản ứng oxy hóa khử chuỗi hô hấp tế bào, không xúc tác hai phản ứng chuyển hóa đặc hiệu này."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12 (Tác dụng và cơ chế)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "question": "Vitamin nào trong công nghiệp dược có thể thu nhận từ môi trường nuôi cấy vi khuẩn Streptomyces griseus?",
+    "options": [
+      "Vitamin B2",
+      "Vitamin B5",
+      "Vitamin B12",
+      "Vitamin K1"
+    ],
+    "correct": 2,
+    "explanation": "Trong tự nhiên, vitamin B12 (cobalamin) hầu như chỉ có trong nguồn gốc động vật (thịt, cá, trứng, gan) và được một lượng nhỏ vi khuẩn đường ruột tổng hợp. Về mặt sản xuất nguyên liệu làm thuốc, vitamin B12 có thể thu nhận từ môi trường nuôi cấy vi sinh vật Streptomyces griseus để bào chế các dạng cyanocobalamin và hydroxocobalamin.",
+    "distractorExplanations": [
+      "Vitamin B2 (riboflavin) hiện nay chủ yếu được sản xuất bằng phương pháp tổng hợp hóa học, không phải chiết từ Streptomyces griseus.",
+      "Vitamin B5 (acid pantothenic) có trong lòng đỏ trứng, gan, thận và sản xuất tổng hợp, không thu từ môi trường nuôi cấy Streptomyces griseus.",
+      "Trong tự nhiên, vitamin B12 (cobalamin) hầu như chỉ có trong nguồn gốc động vật (thịt, cá, trứng, gan) và được một lượng nhỏ vi khuẩn đường ruột tổng hợp. Về mặt sản xuất nguyên liệu làm thuốc, vitamin B12 có thể thu nhận từ môi trường nuôi cấy vi sinh vật Streptomyces griseus để bào chế các dạng cyanocobalamin và hydroxocobalamin.",
+      "Vitamin K1 (phytonadion) có nguồn gốc từ thực vật hoặc tổng hợp hóa học, không thu nhận từ Streptomyces griseus."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12 (Nguồn gốc)"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "question": "BN rối loạn lipid máu dùng niacin liều cao kéo dài có thể gặp các tác dụng không mong muốn sau, TRỪ:",
+    "options": [
+      "Cơn đỏ bừng mặt kèm nóng rát ngứa",
+      "Tăng acid uric máu khởi phát cơn gút",
+      "Tăng men gan và gây độc tế bào gan",
+      "Hạ đường huyết nặng do tăng tiết insulin"
+    ],
+    "correct": 3,
+    "explanation": "Niacin (acid nicotinic) liều cao trị rối loạn lipid máu thường gây giãn mạch mặt và nửa trên cơ thể (cơn bốc hỏa, đỏ bừng mặt kèm ngứa do PGD2), tăng acid uric máu do cạnh tranh bài tiết ở ống thận dẫn tới khởi phát cơn gút, và tăng men gan gây độc gan. Ngược lại, niacin không gây hạ đường huyết mà có xu hướng làm tăng nhẹ đường huyết.",
+    "distractorExplanations": [
+      "Đúng là ADR điển hình của niacin: giãn mạch mặt và nửa trên cơ thể gây cơn bốc hỏa, đỏ bừng kèm ngứa do giải phóng Prostaglandin D2.",
+      "Đúng là ADR của niacin liều cao: thuốc làm tăng acid uric máu, dễ khởi phát cơn gút cấp ở người có cơ địa tăng acid uric.",
+      "Đúng là ADR của niacin liều cao kéo dài: có thể gây tăng men gan và tổn thương độc tế bào gan, cần theo dõi chức năng gan.",
+      "Niacin (acid nicotinic) liều cao trị rối loạn lipid máu thường gây giãn mạch mặt và nửa trên cơ thể (cơn bốc hỏa, đỏ bừng mặt kèm ngứa do PGD2), tăng acid uric máu do cạnh tranh bài tiết ở ống thận dẫn tới khởi phát cơn gút, và tăng men gan gây độc gan. Ngược lại, niacin không gây hạ đường huyết mà có xu hướng làm tăng nhẹ đường huyết."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin PP"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "question": "Vitamin tan trong nước nào phân phối tới mọi mô, KHÔNG bị phân hủy trong cơ thể và thải trừ qua nước tiểu?",
+    "options": [
+      "Acid ascorbic",
+      "Pyridoxin",
+      "Acid pantothenic",
+      "Thiamin"
+    ],
+    "correct": 2,
+    "explanation": "Vitamin B5 (acid pantothenic) dễ hấp thu qua đường tiêu hóa, phân phối tới tất cả các mô để tham gia cấu tạo coenzym A, đặc biệt không bị phân hủy chuyển hóa thành chất bất hoạt trong cơ thể mà thải trừ qua nước tiểu. Khi thiếu coenzym A sẽ gây thoái hóa thần kinh, thiểu năng tuyến thượng thận, dị cảm tay chân và hội chứng bàn chân bỏng rát.",
+    "distractorExplanations": [
+      "Acid ascorbic (vitamin C) bị chuyển hóa trong cơ thể thành oxalat và urat trước khi thải trừ qua nước tiểu, không giữ nguyên vẹn.",
+      "Pyridoxin (vitamin B6) chuyển hóa ở gan tạo chất chuyển hóa không còn hoạt tính rồi mới thải trừ chủ yếu qua nước tiểu.",
+      "Vitamin B5 (acid pantothenic) dễ hấp thu qua đường tiêu hóa, phân phối tới tất cả các mô để tham gia cấu tạo coenzym A, đặc biệt không bị phân hủy chuyển hóa thành chất bất hoạt trong cơ thể mà thải trừ qua nước tiểu. Khi thiếu coenzym A sẽ gây thoái hóa thần kinh, thiểu năng tuyến thượng thận, dị cảm tay chân và hội chứng bàn chân bỏng rát.",
+      "Thiamin (vitamin B1) khi vào cơ thể được sử dụng khoảng 1 mg mỗi ngày và trải qua quá trình chuyển hóa trước khi thải trừ qua nước tiểu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B5"
+  },
+  {
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "question": "Vitamin nào xúc tác tổng hợp acid béo ngoài ty thể, tạo điều kiện tích lũy mỡ ở gan và chống tiết bã nhờn ở da?",
+    "options": [
+      "Biotin",
+      "Carnitin",
+      "Riboflavin",
+      "Nicotinamid"
+    ],
+    "correct": 0,
+    "explanation": "Biotin (vitamin B8 hay vitamin H) là đồng yếu tố cho các phản ứng carboxyl hóa (pyruvat, acetyl-CoA) thông qua phức hợp CO2–biotin–enzym, thúc đẩy tổng hợp acid béo ngoài ty thể và tích lũy mỡ ở gan. Do điều hòa chuyển hóa lipid tại da, biotin chống tiết mỡ và bã nhờn, giúp phân biệt rõ với carnitin (vận chuyển acid béo VÀO ty thể để oxy hóa sinh năng lượng).",
+    "distractorExplanations": [
+      "Biotin (vitamin B8 hay vitamin H) là đồng yếu tố cho các phản ứng carboxyl hóa (pyruvat, acetyl-CoA) thông qua phức hợp CO2–biotin–enzym, thúc đẩy tổng hợp acid béo ngoài ty thể và tích lũy mỡ ở gan. Do điều hòa chuyển hóa lipid tại da, biotin chống tiết mỡ và bã nhờn, giúp phân biệt rõ với carnitin (vận chuyển acid béo VÀO ty thể để oxy hóa sinh năng lượng).",
+      "Carnitin đóng vai trò ngược lại trong chuyển hóa lipid: vận chuyển các acid béo VÀO bên trong ty thể để oxy hóa tạo năng lượng chứ không tổng hợp acid béo ngoài ty thể.",
+      "Riboflavin (vitamin B2) tham gia tạo FMN, FAD trong chuỗi hô hấp tế bào tại ty thể; thiếu B2 gây viêm da tiết bã chứ không xúc tác carboxyl hóa tổng hợp acid béo ngoài ty thể.",
+      "Nicotinamid (vitamin PP) tạo NAD/NADP cho các phản ứng oxy hóa khử tế bào, không tham gia phức hợp vận chuyển CO2 tổng hợp acid béo ngoài ty thể."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B8 (Biotin)"
+  }
+]

@@ -1,4 +1,4 @@
-// NGÂN HÀNG CÂU HỎI TRẮC NGHIỆM DƯỢC LÝ 2 CHUẨN BỘ Y TẾ (1698 CÂU: 507 CÂU GỐC + 1191 CÂU SÁT ĐỀ)
+// NGÂN HÀNG CÂU HỎI TRẮC NGHIỆM DƯỢC LÝ 2 CHUẨN BỘ Y TẾ (2047 CÂU: 507 CÂU GỐC + 1540 CÂU SÁT ĐỀ)
 // Đào tạo Dược sĩ Đại học - Bác sĩ Đa khoa (Bộ Y tế - PGS.TS. Mai Tất Tố, TS. Vũ Thị Trâm)
 // Chuẩn khung 20 bài (32 tiết) - 100% không mở ngoặc đơn lộ đáp án - Đáp án xáo trộn đều A/B/C/D
 // Tích hợp giải thích chi tiết toàn bộ các phương án Đúng & Sai (Distractor Explanations)
@@ -38818,21 +38818,21 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Trong con đường đông máu nội sinh, sợi collagen khi tổn thương thành mạch hoạt hóa trực tiếp:",
+    "question": "Heparin làm hạ triglycerid huyết tương nhờ kích thích giải phóng enzym nào ở mô:",
     "options": [
-      "Yếu tố III",
-      "Yếu tố VII",
-      "Yếu tố XII",
-      "Yếu tố XI"
+      "Thromboxan synthetase",
+      "Epoxid reductase",
+      "Lipoprotein lipase",
+      "Phosphodiesterase"
     ],
     "correct": 2,
-    "explanation": "Khi thành mạch tổn thương, lớp collagen dưới nội mạc bộc lộ và trực tiếp hoạt hóa yếu tố XII trong máu để khởi phát con đường đông máu nội sinh. Yếu tố XII hoạt hóa kích hoạt tiếp yếu tố IX, VIII cùng nhánh XI – X – V và Ca2+ để tạo thrombokinase nội sinh, xúc tác chuyển prothrombin thành thrombin. Mẹo nhớ: nội sinh bắt đầu từ XII (số lớn nhất, ở trong lòng mạch), ngoại sinh bắt đầu từ III và VII (mô tổn thương).",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương, cơ chế đông máu",
+    "explanation": "Ngoài tác dụng chống đông qua antithrombin III, heparin còn giải phóng lipoprotein lipase từ nội mô thành mạch vào máu. Enzym này thủy phân triglycerid trong các lipoprotein giàu triglycerid thành acid béo tự do, nhờ đó làm hạ triglycerid huyết tương và được chỉ định hỗ trợ trong tăng lipid máu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin (Tác dụng và chỉ định)",
     "distractorExplanations": [
-      "Yếu tố III là thromboplastin do mô bị tổn thương giải phóng để khởi phát con đường ngoại sinh, không phải yếu tố lưu hành trong máu được collagen hoạt hóa.",
-      "Yếu tố VII thuộc con đường đông máu ngoại sinh, được hoạt hóa bởi thromboplastin mô (yếu tố III), phospholipid mô và Ca2+, không do collagen hoạt hóa trực tiếp.",
-      "Khi thành mạch tổn thương, lớp collagen dưới nội mạc bộc lộ và trực tiếp hoạt hóa yếu tố XII trong máu để khởi phát con đường đông máu nội sinh. Yếu tố XII hoạt hóa kích hoạt tiếp yếu tố IX, VIII cùng nhánh XI – X – V và Ca2+ để tạo thrombokinase nội sinh, xúc tác chuyển prothrombin thành thrombin. Mẹo nhớ: nội sinh bắt đầu từ XII (số lớn nhất, ở trong lòng mạch), ngoại sinh bắt đầu từ III và VII (mô tổn thương).",
-      "Yếu tố XI tham gia con đường nội sinh nhưng được phospholipid tiểu cầu hoạt hóa ở bước kế tiếp rồi hoạt hóa yếu tố IX, không phải mắt xích đầu tiên tiếp xúc collagen."
+      "Thromboxan synthetase tham gia tổng hợp TXA2 trong tiểu cầu, là đích tác động của aspirin và NSAIDs, không liên quan đến tác dụng hạ triglycerid của heparin.",
+      "Epoxid reductase là enzym tại gan khử vitamin K-epoxid thành vitamin K dạng hoạt động, là đích ức chế của nhóm coumarin chứ không do heparin giải phóng.",
+      "Ngoài tác dụng chống đông qua antithrombin III, heparin còn giải phóng lipoprotein lipase từ nội mô thành mạch vào máu. Enzym này thủy phân triglycerid trong các lipoprotein giàu triglycerid thành acid béo tự do, nhờ đó làm hạ triglycerid huyết tương và được chỉ định hỗ trợ trong tăng lipid máu.",
+      "Phosphodiesterase là enzym phân hủy AMP vòng trong tiểu cầu bị ức chế bởi dipyridamol, không phải enzym hạ triglycerid huyết tương do heparin giải phóng."
     ]
   },
   {
@@ -38842,45 +38842,45 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thuốc chống đông máu tại chỗ, không dùng đường toàn thân:",
+    "question": "Thuốc chống đông máu tại chỗ dùng bảo quản máu ngoài cơ thể nhờ cơ chế gắn kết Ca++:",
     "options": [
-      "Natri heparin",
+      "Thrombokinase",
+      "Calci clorid",
       "Dicoumarol",
-      "Dipyridamol",
       "Natri citrat"
     ],
     "correct": 3,
-    "explanation": "Trong phân loại thuốc tác dụng trên quá trình đông máu, natri citrat là đại diện thuốc chống đông máu tại chỗ (dùng bảo quản máu, chống đông ngoài cơ thể). Cơ chế của natri citrat là tạo phức chelat với ion Ca2+ (yếu tố IV) làm mất Ca2+ tự do cần cho nhiều bước hoạt hóa yếu tố đông máu và chuyển prothrombin thành thrombin. Vì gây hạ Ca2+ máu nguy hiểm nếu đưa vào tuần hoàn lớn, thuốc không dùng chống đông toàn thân.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương, phân loại thuốc đông cầm máu",
+    "explanation": "Natri citrat là thuốc chống đông máu tại chỗ kinh điển dùng in vitro (túi máu truyền, ống nghiệm). Ion citrat tạo phức chelat với Ca++ tự do trong huyết tương, làm mất yếu tố IV cần cho cả đường đông máu nội sinh, ngoại sinh và chuyển prothrombin thành thrombin.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Phân loại thuốc tác dụng trên quá trình đông máu",
     "distractorExplanations": [
-      "Natri heparin thuộc nhóm thuốc chống đông máu toàn thân (ức chế các yếu tố đông máu qua antithrombin III), dù có thể dùng in vitro nhưng vẫn là thuốc tiêm toàn thân chủ lực.",
-      "Dicoumarol là thuốc chống đông máu toàn thân đường uống thuộc nhóm dẫn xuất 4-hydroxy coumarin (kháng vitamin K), chỉ có tác dụng in vivo tại gan.",
-      "Dipyridamol là thuốc chống đông toàn thân nhóm chống kết tập tiểu cầu (ức chế phosphodiesterase và tăng adenosin), dùng đường uống phòng huyết khối.",
-      "Trong phân loại thuốc tác dụng trên quá trình đông máu, natri citrat là đại diện thuốc chống đông máu tại chỗ (dùng bảo quản máu, chống đông ngoài cơ thể). Cơ chế của natri citrat là tạo phức chelat với ion Ca2+ (yếu tố IV) làm mất Ca2+ tự do cần cho nhiều bước hoạt hóa yếu tố đông máu và chuyển prothrombin thành thrombin. Vì gây hạ Ca2+ máu nguy hiểm nếu đưa vào tuần hoàn lớn, thuốc không dùng chống đông toàn thân."
+      "Thrombokinase là thuốc làm đông máu tại chỗ chiết xuất từ não và phổi động vật, thúc đẩy đông máu chứ không chống đông.",
+      "Calci clorid cung cấp Ca++ giúp hoạt hóa các yếu tố VIII, IX, X và chuyển prothrombin thành thrombin nên thuộc nhóm thuốc làm đông máu.",
+      "Dicoumarol là thuốc chống đông toàn thân nhóm kháng vitamin K, chỉ tác dụng in vivo thông qua ức chế tổng hợp yếu tố đông máu ở gan.",
+      "Natri citrat là thuốc chống đông máu tại chỗ kinh điển dùng in vitro (túi máu truyền, ống nghiệm). Ion citrat tạo phức chelat với Ca++ tự do trong huyết tương, làm mất yếu tố IV cần cho cả đường đông máu nội sinh, ngoại sinh và chuyển prothrombin thành thrombin."
     ]
   },
   {
     "id": 1620,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Nhận biết",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Dạng vitamin K tự nhiên có trong thực vật, tan trong dầu nên cần acid mật để hấp thu:",
+    "question": "Dạng vitamin K tổng hợp tan trong nước, tác dụng chậm do phải chuyển thành dạng có hoạt tính:",
     "options": [
-      "Vitamin K1",
-      "Vitamin K2",
-      "Vitamin K3",
-      "Vitamin K4"
+      "Menadion",
+      "Ethamsylat",
+      "Phytomenadion",
+      "Carbazochrom"
     ],
     "correct": 0,
-    "explanation": "Vitamin K1 (phytomenadion, phylloquinon) là dạng tự nhiên có nhiều trong thực vật như bắp cải, cà chua và có bản chất tan trong dầu. Do tan trong lipid, vitamin K1 đường uống bắt buộc cần acid mật và dịch tụy nhũ hóa mới hấp thu qua ruột được; vì vậy bệnh nhân tắc mật hoặc suy tụy rất dễ thiếu hụt vitamin K và phải ưu tiên bổ sung đường tiêm.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc làm đông máu toàn thân, nhóm vitamin K",
+    "explanation": "Menadion (vitamin K3) là chế phẩm tổng hợp tan được trong nước nên vào thẳng tuần hoàn mà không cần muối mật nhũ hóa. Tuy nhiên vào cơ thể menadion phải chuyển hóa thành vitamin K2 mới có hoạt tính sinh học nên tác dụng khởi phát chậm hơn vitamin K1.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K",
     "distractorExplanations": [
-      "Vitamin K1 (phytomenadion, phylloquinon) là dạng tự nhiên có nhiều trong thực vật như bắp cải, cà chua và có bản chất tan trong dầu. Do tan trong lipid, vitamin K1 đường uống bắt buộc cần acid mật và dịch tụy nhũ hóa mới hấp thu qua ruột được; vì vậy bệnh nhân tắc mật hoặc suy tụy rất dễ thiếu hụt vitamin K và phải ưu tiên bổ sung đường tiêm.",
-      "Vitamin K2 có nguồn gốc do vi khuẩn đường ruột tổng hợp nên dễ thiếu hụt khi loạn khuẩn ruột do kháng sinh kéo dài, không phải dạng có nguồn gốc thực vật.",
-      "Vitamin K3 (menadion) là dạng tổng hợp tan được trong nước nên không phụ thuộc acid mật để hấp thu; vào cơ thể cần chuyển thành vitamin K2 nên tác dụng chậm.",
-      "Vitamin K4 (menadiol natri diphosphat) là dạng tổng hợp tan trong nước, dùng được cả uống lẫn tiêm, không phải vitamin K tự nhiên từ thực vật."
+      "Menadion (vitamin K3) là chế phẩm tổng hợp tan được trong nước nên vào thẳng tuần hoàn mà không cần muối mật nhũ hóa. Tuy nhiên vào cơ thể menadion phải chuyển hóa thành vitamin K2 mới có hoạt tính sinh học nên tác dụng khởi phát chậm hơn vitamin K1.",
+      "Ethamsylat là thuốc cầm máu toàn thân tác động lên thành mạch, làm tăng sức bền mao mạch chứ không phải dẫn xuất vitamin K.",
+      "Phytomenadion (vitamin K1) có nguồn gốc thực vật, tan trong dầu nên cần acid mật và dịch tụy nhũ hóa để hấp thu, có hoạt tính trực tiếp.",
+      "Carbazochrom (Adrenoxyl) giúp tăng sức đề kháng mao mạch và giảm tính thấm thành mạch, không liên quan đến hệ enzym phụ thuộc vitamin K."
     ]
   },
   {
@@ -38890,45 +38890,45 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Cơ chế làm đông máu của vitamin K tại microsom gan là:",
+    "question": "Các đặc điểm dược động học sau đúng với vitamin K1, TRỪ:",
     "options": [
-      "Hoạt hóa trực tiếp antithrombin III",
-      "Carboxyl hóa gốc glutamat của PIVKA",
-      "Ức chế phân hủy lưới fibrin đã tạo",
-      "Giải phóng thromboplastin từ mô"
+      "Thải trừ qua mật dạng liên hợp",
+      "Hấp thu không cần acid mật",
+      "Khoảng 15% thải trừ qua thận",
+      "Tác dụng kéo dài 8 – 12 giờ"
     ],
     "correct": 1,
-    "explanation": "Các tiền chất của yếu tố đông máu II, VII, IX, X (gọi là PIVKA – Protein Induced by Vitamin K Absence) ban đầu chưa có hoạt tính. Vitamin K hoạt hóa hệ enzym ở microsom gan xúc tác carboxyl hóa gốc glutamat trong cấu trúc PIVKA, chuyển chúng thành các yếu tố II, VII, IX, X có hoạt tính để gắn được với Ca2+ trên bề mặt tiểu cầu và thúc đẩy hình thành fibrin. Vì phải qua bước tổng hợp protein tại gan nên thuốc không cầm máu tức thì mà cần 1–2 giờ sau tiêm hoặc 6–12 giờ sau uống.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K, tác dụng và cơ chế",
+    "explanation": "Vitamin K1 (phytomenadion) là vitamin tan trong dầu nên bắt buộc cần acid mật và dịch tụy nhũ hóa mới hấp thu được qua ruột. Sau khi tới gan, thuốc phát huy tác dụng kéo dài 8 – 12 giờ, thải trừ chủ yếu qua mật dưới dạng liên hợp glucuronic và khoảng 15% qua thận.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K (Dược động học)",
     "distractorExplanations": [
-      "Hoạt hóa antithrombin III là cơ chế chống đông máu của heparin (làm mất hiệu lực thrombin và các yếu tố IXa, Xa, XIa, XIIa), hoàn toàn trái ngược tác dụng của vitamin K.",
-      "Các tiền chất của yếu tố đông máu II, VII, IX, X (gọi là PIVKA – Protein Induced by Vitamin K Absence) ban đầu chưa có hoạt tính. Vitamin K hoạt hóa hệ enzym ở microsom gan xúc tác carboxyl hóa gốc glutamat trong cấu trúc PIVKA, chuyển chúng thành các yếu tố II, VII, IX, X có hoạt tính để gắn được với Ca2+ trên bề mặt tiểu cầu và thúc đẩy hình thành fibrin. Vì phải qua bước tổng hợp protein tại gan nên thuốc không cầm máu tức thì mà cần 1–2 giờ sau tiêm hoặc 6–12 giờ sau uống.",
-      "Ức chế phân hủy lưới fibrin là cơ chế của nhóm thuốc chống tiêu fibrin (như aprotinin, acid aminocaproic, AMCA), không phải cơ chế tạo yếu tố đông máu của vitamin K.",
-      "Giải phóng thromboplastin (yếu tố III) xảy ra khi mô bị tổn thương trong con đường đông máu ngoại sinh, không phải cơ chế sinh hóa của vitamin K ở microsom gan."
+      "Đúng theo dược động học vitamin K1: thuốc chuyển hóa tại gan và bài xuất chủ yếu qua mật dưới dạng liên hợp với acid glucuronic.",
+      "Vitamin K1 (phytomenadion) là vitamin tan trong dầu nên bắt buộc cần acid mật và dịch tụy nhũ hóa mới hấp thu được qua ruột. Sau khi tới gan, thuốc phát huy tác dụng kéo dài 8 – 12 giờ, thải trừ chủ yếu qua mật dưới dạng liên hợp glucuronic và khoảng 15% qua thận.",
+      "Đúng theo giáo trình: ngoài đường mật là chủ yếu, có một phần nhỏ vitamin K (khoảng 15%) được thải trừ qua thận.",
+      "Đúng theo giáo trình: tác dụng của vitamin K xuất hiện sau tiêm 1 – 2 giờ hoặc uống 6 – 12 giờ và kéo dài khoảng 8 – 12 giờ."
     ]
   },
   {
     "id": 1622,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng",
+    "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Trẻ sơ sinh thiếu tháng dùng vitamin K liều trên 5 mg/kg/ngày dễ gặp tai biến nào?",
+    "question": "Vitamin K hoạt hóa hệ enzym microsom gan để xúc tác phản ứng nào trên các tiền chất PIVKA:",
     "options": [
-      "Huyết khối tĩnh mạch sâu cấp",
-      "Suy tủy xương, giảm bạch cầu",
-      "Tăng bilirubin huyết, tan máu",
-      "Hoại tử da vùng ngực và đùi"
+      "Acetyl hóa gốc serin",
+      "Methyl hóa nhân purin",
+      "Carboxyl hóa gốc glutamat",
+      "Phosphoryl hóa chuỗi peptid"
     ],
     "correct": 2,
-    "explanation": "Ở trẻ sơ sinh thiếu tháng, hệ enzym chuyển hóa và liên hợp bilirubin tại gan cùng hàng rào chống oxy hóa hồng cầu còn chưa hoàn thiện. Dùng vitamin K liều cao (> 5 mg/kg/ngày, đặc biệt các dẫn chất tổng hợp tan trong nước) dễ gây thiếu máu tan máu và tăng bilirubin tự do trong máu, kéo theo nguy cơ vàng da nhân não. Do đó khi dự phòng xuất huyết sơ sinh chỉ dùng vitamin K1 với liều sinh lý thấp.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K, tác dụng không mong muốn",
+    "explanation": "Các tiền chất của yếu tố II, VII, IX, X gọi là PIVKA chưa có hoạt tính cho đến khi gốc glutamat trên phân tử được carboxyl hóa nhờ hệ enzym microsom gan có vitamin K làm đồng yếu tố. Sau khi carboxyl hóa, các yếu tố này gắn được Ca++ lên bề mặt tiểu cầu để tham gia thác đông máu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K (Tác dụng và cơ chế)",
     "distractorExplanations": [
-      "Huyết khối tĩnh mạch sâu cấp không phải tai biến đặc trưng do dùng quá liều vitamin K ở trẻ sơ sinh thiếu tháng, mà thường liên quan hội chứng tăng đông hoặc HIT typ II.",
-      "Suy tủy xương và giảm bạch cầu hạt có thể gặp với thuốc kháng vitamin K (đặc biệt nhóm indandion), không phải độc tính đặc hiệu của vitamin K liều cao ở trẻ đẻ non.",
-      "Ở trẻ sơ sinh thiếu tháng, hệ enzym chuyển hóa và liên hợp bilirubin tại gan cùng hàng rào chống oxy hóa hồng cầu còn chưa hoàn thiện. Dùng vitamin K liều cao (> 5 mg/kg/ngày, đặc biệt các dẫn chất tổng hợp tan trong nước) dễ gây thiếu máu tan máu và tăng bilirubin tự do trong máu, kéo theo nguy cơ vàng da nhân não. Do đó khi dự phòng xuất huyết sơ sinh chỉ dùng vitamin K1 với liều sinh lý thấp.",
-      "Hoại tử da vùng ngực và chi dưới là biến chứng đặc trưng của thuốc chống đông kháng vitamin K (coumarin/warfarin) do rối loạn thẩm thấu mao mạch hoặc tụt sớm protein C."
+      "Acetyl hóa gốc serin là cơ chế ức chế không thuận nghịch COX-1 tiểu cầu của aspirin, không phải phản ứng hoạt hóa yếu tố đông máu.",
+      "Methyl hóa nhân purin không phải là phản ứng sinh hóa tham gia hoạt hóa các tiền yếu tố đông máu phụ thuộc vitamin K.",
+      "Các tiền chất của yếu tố II, VII, IX, X gọi là PIVKA chưa có hoạt tính cho đến khi gốc glutamat trên phân tử được carboxyl hóa nhờ hệ enzym microsom gan có vitamin K làm đồng yếu tố. Sau khi carboxyl hóa, các yếu tố này gắn được Ca++ lên bề mặt tiểu cầu để tham gia thác đông máu.",
+      "Phosphoryl hóa chuỗi peptid là cơ chế điều hòa tín hiệu nội bào nói chung, không phải bước hoạt hóa PIVKA thành II, VII, IX, X."
     ]
   },
   {
@@ -38938,45 +38938,45 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Vitamin K được chỉ định trong các trường hợp chảy máu sau, TRỪ:",
+    "question": "BN xuất huyết do quá liều warfarin được tiêm tĩnh mạch nhanh vitamin K1 có nguy cơ gặp:",
     "options": [
-      "Chảy máu do tắc mật kéo dài",
-      "Chảy máu do ngộ độc coumarin",
-      "Chảy máu do loạn khuẩn ruột",
-      "Chảy máu do thủng loét dạ dày"
+      "Hoại tử da vùng ngực và chi",
+      "Chai cứng, áp xe vùng tiêm bắp",
+      "Đông máu lan tỏa trong lòng mạch",
+      "Co thắt khí quản, tụt huyết áp"
     ],
     "correct": 3,
-    "explanation": "Vitamin K chỉ phát huy hiệu quả cầm máu khi cơ thể thiếu hụt vitamin K hoặc giảm prothrombin máu thứ phát; thuốc không có tác dụng bịt kín tổn thương mạch máu lớn hay ổ loét cơ học. Do đó giáo trình chống chỉ định dùng vitamin K cho chảy máu không do thiếu vitamin K như chấn thương, sốc mất máu, xuất huyết tiêu hóa nặng do viêm loét dạ dày – tá tràng hoặc thủng dạ dày (phải xử trí ngoại khoa và bù dịch/máu kịp thời).",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K, chỉ định và chống chỉ định",
+    "explanation": "Khi dùng đường tĩnh mạch, vitamin K bắt buộc phải tiêm thật chậm và theo dõi sát mạch, huyết áp. Nếu tiêm tĩnh mạch quá nhanh, thuốc có thể gây phản ứng cấp tính nghiêm trọng gồm co thắt khí quản, nhịp tim nhanh, tím tái, tụt huyết áp, toát mồ hôi và đỏ bừng mặt.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K (Tác dụng không mong muốn)",
     "distractorExplanations": [
-      "Bệnh lý gan mật, tắc mật làm thiếu acid mật để nhũ hóa và hấp thu vitamin K tan trong dầu ở ruột nên đây là chỉ định đúng của vitamin K.",
-      "Ngộ độc coumarin (hoặc indandion, salicylat) gây giảm prothrombin máu thứ phát do đối kháng vitamin K nên vitamin K là chỉ định kinh điển để giải độc.",
-      "Loạn khuẩn đường ruột (thường sau dùng kháng sinh phổ rộng kéo dài) làm giảm nguồn vitamin K2 do vi khuẩn ruột tổng hợp nên cần bổ sung vitamin K.",
-      "Vitamin K chỉ phát huy hiệu quả cầm máu khi cơ thể thiếu hụt vitamin K hoặc giảm prothrombin máu thứ phát; thuốc không có tác dụng bịt kín tổn thương mạch máu lớn hay ổ loét cơ học. Do đó giáo trình chống chỉ định dùng vitamin K cho chảy máu không do thiếu vitamin K như chấn thương, sốc mất máu, xuất huyết tiêu hóa nặng do viêm loét dạ dày – tá tràng hoặc thủng dạ dày (phải xử trí ngoại khoa và bù dịch/máu kịp thời)."
+      "Hoại tử da vùng ngực, đùi, chi dưới là tai biến của chính thuốc kháng vitamin K (do protein C giảm nhanh), không phải do tiêm tĩnh mạch nhanh vitamin K1.",
+      "Chai cứng tại vùng tiêm là tác dụng không mong muốn gặp khi tiêm bắp vitamin K chứ không phải biến chứng cấp khi tiêm tĩnh mạch nhanh.",
+      "Đông máu trong lòng mạch là nguy cơ chết người khi tiêm tĩnh mạch nhầm chế phẩm thrombin tại chỗ, không phải của vitamin K1.",
+      "Khi dùng đường tĩnh mạch, vitamin K bắt buộc phải tiêm thật chậm và theo dõi sát mạch, huyết áp. Nếu tiêm tĩnh mạch quá nhanh, thuốc có thể gây phản ứng cấp tính nghiêm trọng gồm co thắt khí quản, nhịp tim nhanh, tím tái, tụt huyết áp, toát mồ hôi và đỏ bừng mặt."
     ]
   },
   {
     "id": 1624,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Thông hiểu",
+    "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Nhận định về tác dụng không mong muốn của nhóm vitamin K sau đây là SAI:",
+    "question": "Các trường hợp sau được chỉ định dùng vitamin K, TRỪ:",
     "options": [
-      "Vitamin K1 độc tính cao, khoảng trị liệu hẹp",
-      "Tiêm tĩnh mạch nhanh gây tụt huyết áp, tím tái",
-      "Tiêm bắp có thể gây chai cứng tại vùng tiêm",
-      "Vitamin K3, K4 gây albumin niệu, nặng suy gan"
+      "Sốc mất máu do chấn thương",
+      "Chảy máu ở trẻ sơ sinh",
+      "Chuẩn bị BN tắc mật sắp mổ",
+      "Ngộ độc dẫn xuất coumarin"
     ],
     "correct": 0,
-    "explanation": "Nhóm vitamin K có vùng điều trị rộng; riêng vitamin K1 (phytomenadion) rất ít độc với liều độc gấp tới 100 lần liều điều trị nên nhận định \"độc tính cao, khoảng trị liệu hẹp\" là sai. Tuy vậy khi dùng vẫn phải tuân thủ đường dùng và đối tượng: tiêm tĩnh mạch thật chậm để tránh phản ứng kiểu phản vệ, tránh lạm dụng K3/K4 ở người suy gan hoặc liều cao ở trẻ sơ sinh thiếu tháng.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K, tác dụng không mong muốn",
+    "explanation": "Vitamin K chỉ hiệu quả khi chảy máu do thiếu vitamin K hoặc giảm prothrombin thứ phát. Trong sốc mất máu do chấn thương, chảy máu loét hoặc thủng dạ dày cấp, nguyên nhân không phải thiếu vitamin K nên thuốc không kịp hoặc không có tác dụng cầm máu và bị chống chỉ định.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K (Chỉ định và chống chỉ định)",
     "distractorExplanations": [
-      "Nhóm vitamin K có vùng điều trị rộng; riêng vitamin K1 (phytomenadion) rất ít độc với liều độc gấp tới 100 lần liều điều trị nên nhận định \"độc tính cao, khoảng trị liệu hẹp\" là sai. Tuy vậy khi dùng vẫn phải tuân thủ đường dùng và đối tượng: tiêm tĩnh mạch thật chậm để tránh phản ứng kiểu phản vệ, tránh lạm dụng K3/K4 ở người suy gan hoặc liều cao ở trẻ sơ sinh thiếu tháng.",
-      "Nhận định này đúng: tiêm tĩnh mạch vitamin K phải tiêm thật chậm, nếu tiêm nhanh dễ gây co thắt khí quản, tim đập nhanh, tím tái, tụt huyết áp, toát mồ hôi và đỏ bừng mặt.",
-      "Nhận định này đúng: tiêm bắp vitamin K (đặc biệt chế phẩm dầu K1) có thể gây đau và chai cứng tại vị trí tiêm.",
-      "Nhận định này đúng: các dạng tổng hợp K3, K4 ngoài gây kích ứng tiêu hóa (buồn nôn, nôn) còn kích ứng niêm mạc thận gây albumin niệu và làm nặng thêm tổn thương ở người suy gan."
+      "Vitamin K chỉ hiệu quả khi chảy máu do thiếu vitamin K hoặc giảm prothrombin thứ phát. Trong sốc mất máu do chấn thương, chảy máu loét hoặc thủng dạ dày cấp, nguyên nhân không phải thiếu vitamin K nên thuốc không kịp hoặc không có tác dụng cầm máu và bị chống chỉ định.",
+      "Trẻ sơ sinh dễ thiếu hụt vitamin K do chưa có hệ vi khuẩn ruột tổng hợp và dự trữ gan thấp nên cần dùng vitamin K phòng và trị chảy máu.",
+      "Bệnh nhân tắc mật thiếu acid mật nhũ hóa làm kém hấp thu vitamin K, cần bổ sung trước phẫu thuật để tránh chảy máu do giảm prothrombin.",
+      "Ngộ độc coumarin hoặc indandion ức chế tái tạo vitamin K dạng khử, nên bổ sung vitamin K là chỉ định đặc hiệu để hồi phục yếu tố II, VII, IX, X."
     ]
   },
   {
@@ -38986,141 +38986,141 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thuốc cầm máu toàn thân tác dụng tăng sức đề kháng mao mạch, giảm tính thấm thành mạch:",
+    "question": "Thuốc làm đông máu toàn thân có tác dụng tăng sức bền mao mạch, giảm tính thấm thành mạch:",
     "options": [
       "Phytomenadion",
       "Carbazochrom",
-      "Coagulen",
-      "Thrombokinase"
+      "Thrombokinase",
+      "Hemocoagulen"
     ],
     "correct": 1,
-    "explanation": "Carbazochrom (biệt dược Adrenoxyl) tác động trực tiếp lên vi tuần hoàn bằng cách làm tăng sức bền thành mao mạch và giảm tính thấm thành mạch, từ đó rút ngắn thời gian chảy máu với hiệu lực kéo dài 6–24 giờ sau tiêm. Thuốc không làm thay đổi các yếu tố đông máu huyết tương và được chỉ định trong chảy máu do mao mạch kém bền, rong kinh, phòng chảy máu sau phẫu thuật tạo hình, tai mũi họng hoặc cắt tiền liệt tuyến (cơ chế tương tự ethamsylat, dobesylat calci).",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc làm đông máu toàn thân, Adrenoxyl",
+    "explanation": "Carbazochrom (Adrenoxyl) làm tăng sức đề kháng của mao mạch và giảm tính thấm thành mạch, qua đó rút ngắn thời gian chảy máu với hiệu lực kéo dài 6 – 24 giờ sau tiêm. Thuốc thường dùng trong rong kinh hoặc dự phòng chảy máu sau phẫu thuật tạo hình, tai mũi họng, tiền liệt tuyến.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Adrenoxyl (Carbazochrom)",
     "distractorExplanations": [
-      "Phytomenadion (vitamin K1) cầm máu nhờ hoạt hóa enzym gan carboxyl hóa các yếu tố đông máu II, VII, IX, X, không tác dụng trực tiếp lên độ bền mao mạch.",
-      "Carbazochrom (biệt dược Adrenoxyl) tác động trực tiếp lên vi tuần hoàn bằng cách làm tăng sức bền thành mao mạch và giảm tính thấm thành mạch, từ đó rút ngắn thời gian chảy máu với hiệu lực kéo dài 6–24 giờ sau tiêm. Thuốc không làm thay đổi các yếu tố đông máu huyết tương và được chỉ định trong chảy máu do mao mạch kém bền, rong kinh, phòng chảy máu sau phẫu thuật tạo hình, tai mũi họng hoặc cắt tiền liệt tuyến (cơ chế tương tự ethamsylat, dobesylat calci).",
-      "Coagulen là tinh chất máu toàn phần giàu tinh chất tiểu cầu, tác dụng thúc đẩy quá trình đông máu chứ không làm tăng sức đề kháng thành mao mạch.",
-      "Thrombokinase là chế phẩm enzym cầm máu tại chỗ chiết xuất từ não và phổi động vật, không phải thuốc toàn thân làm bền thành mao mạch."
+      "Phytomenadion (vitamin K1) tác động tại gan thông qua carboxyl hóa các tiền yếu tố đông máu II, VII, IX, X chứ không tác động lên sức bền mao mạch.",
+      "Carbazochrom (Adrenoxyl) làm tăng sức đề kháng của mao mạch và giảm tính thấm thành mạch, qua đó rút ngắn thời gian chảy máu với hiệu lực kéo dài 6 – 24 giờ sau tiêm. Thuốc thường dùng trong rong kinh hoặc dự phòng chảy máu sau phẫu thuật tạo hình, tai mũi họng, tiền liệt tuyến.",
+      "Thrombokinase là thuốc làm đông máu tại chỗ (tinh chất não và phổi động vật), thúc đẩy chuyển prothrombin thành thrombin tại vị trí chảy máu.",
+      "Hemocoagulen là tinh chất máu toàn phần và tiểu cầu dùng đường tiêm tĩnh mạch để thúc đẩy đông máu, không hoạt động theo cơ chế bền thành mao mạch."
     ]
   },
   {
     "id": 1626,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Nhận biết",
+    "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Chế phẩm làm đông máu toàn thân từ tinh chất máu toàn phần, giàu tinh chất tiểu cầu:",
+    "question": "Khi dùng chế phẩm thrombin để điều trị chảy máu dạ dày, đường dùng bắt buộc là:",
     "options": [
-      "Adrenoxyl",
-      "Ethamsylat",
-      "Coagulen",
-      "Aprotinin"
+      "Tiêm tĩnh mạch chậm",
+      "Tiêm bắp sâu",
+      "Đường uống",
+      "Tiêm dưới da"
     ],
     "correct": 2,
-    "explanation": "Coagulen là chế phẩm tinh chất máu toàn phần, đặc biệt chứa tinh chất của tiểu cầu nên có tác dụng thúc đẩy đông máu và cầm máu toàn thân. Trên lâm sàng có hai dạng phân biệt đường dùng: Coagulen ống 20 mL dùng đường uống (1–5 ống/ngày) và Hemocoagulen ống 5 mL dùng tiêm tĩnh mạch (1–2 ống/ngày, trường hợp nặng tới 4 ống/ngày).",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc làm đông máu toàn thân, Coagulen",
+    "explanation": "Thrombin chuyển trực tiếp fibrinogen thành fibrin đơn phân rồi polyme không tan nên chỉ được dùng tại chỗ (đắp, phun) hoặc uống để tiếp xúc trực tiếp ổ chảy máu ở dạ dày. Tuyệt đối không tiêm tĩnh mạch hay tiêm vào tuần hoàn vì sẽ gây đông máu lan tỏa trong lòng mạch.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc làm đông máu tại chỗ (Thrombin)",
     "distractorExplanations": [
-      "Adrenoxyl (carbazochrom) là chất cầm máu tác dụng tăng sức đề kháng mao mạch và giảm tính thấm thành mạch, không phải tinh chất máu toàn phần hay tiểu cầu.",
-      "Ethamsylat là thuốc cầm máu tổng hợp có cơ chế tăng sức bền mao mạch tương tự adrenoxyl, không có nguồn gốc từ tinh chất máu động vật.",
-      "Coagulen là chế phẩm tinh chất máu toàn phần, đặc biệt chứa tinh chất của tiểu cầu nên có tác dụng thúc đẩy đông máu và cầm máu toàn thân. Trên lâm sàng có hai dạng phân biệt đường dùng: Coagulen ống 20 mL dùng đường uống (1–5 ống/ngày) và Hemocoagulen ống 5 mL dùng tiêm tĩnh mạch (1–2 ống/ngày, trường hợp nặng tới 4 ống/ngày).",
-      "Aprotinin là đa peptid ức chế protease chiết xuất từ tụy, tuyến mang tai, phổi, gan động vật với tác dụng chống tiêu fibrin, không phải tinh chất tiểu cầu."
+      "Tiêm tĩnh mạch thrombin bị chống chỉ định tuyệt đối vì enzym này chuyển ngay fibrinogen huyết tương thành cục fibrin gây tắc mạch chết người.",
+      "Thrombin không được dùng đường tiêm bắp; thuốc thuộc nhóm enzym làm đông máu chỉ tác động tại chỗ tiếp xúc ổ chảy máu.",
+      "Thrombin chuyển trực tiếp fibrinogen thành fibrin đơn phân rồi polyme không tan nên chỉ được dùng tại chỗ (đắp, phun) hoặc uống để tiếp xúc trực tiếp ổ chảy máu ở dạ dày. Tuyệt đối không tiêm tĩnh mạch hay tiêm vào tuần hoàn vì sẽ gây đông máu lan tỏa trong lòng mạch.",
+      "Thrombin không có chỉ định tiêm dưới da vì chỉ tạo cục đông tại vị trí tiếp xúc trực tiếp với máu chảy ở niêm mạc hoặc vết thương."
     ]
   },
   {
     "id": 1627,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Thông hiểu",
+    "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Enzym làm đông máu tại chỗ chuyển fibrinogen thành fibrin, có thể uống trị chảy máu dạ dày nhưng CẤM tiêm tĩnh mạch:",
+    "question": "Thai phụ tuần thứ 20 bị huyết khối tĩnh mạch sâu chi dưới, thuốc chống đông an toàn nhất:",
     "options": [
-      "Urokinase",
-      "Thrombokinase",
-      "Streptokinase",
-      "Thrombin"
+      "Warfarin",
+      "Acenocoumarol",
+      "Phenprocoumon",
+      "Heparin"
     ],
     "correct": 3,
-    "explanation": "Thrombin xúc tác trực tiếp giai đoạn III của quá trình đông máu: chuyển fibrinogen hòa tan thành fibrin đơn phân rồi trùng hợp thành mạng lưới fibrin polyme không tan giúp cầm máu nhanh tại vị trí chảy máu (đắp tại chỗ hoặc uống trị chảy máu dạ dày). Tuyệt đối cấm tiêm tĩnh mạch thrombin vì thuốc sẽ khởi phát đông máu lan tỏa ngay trong lòng mạch gây tắc mạch chết người.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc làm đông máu tại chỗ, Thrombin",
+    "explanation": "Heparin có phân tử lượng lớn và mang điện tích âm mạnh nên không đi qua được hàng rào nhau thai và sữa mẹ, an toàn cho thai nhi trong suốt thai kỳ. Ngược lại, các thuốc kháng vitamin K qua nhau thai gây quái thai (dị tật mũi, mắt, xương), sảy thai và xuất huyết thai nhi.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin và dẫn xuất coumarin",
     "distractorExplanations": [
-      "Urokinase là thuốc tiêu sợi huyết chuyển plasminogen thành plasmin, có tác dụng làm tan huyết khối chứ không tạo fibrin cầm máu.",
-      "Thrombokinase xúc tác giai đoạn II chuyển prothrombin thành thrombin, được dùng đắp tại chỗ chảy máu cam, răng miệng chứ không chuyển trực tiếp fibrinogen thành fibrin và không chỉ định uống trị chảy máu dạ dày.",
-      "Streptokinase là thuốc làm tiêu fibrin (hoạt hóa plasminogen thành plasmin làm tan cục máu đông), tác dụng ngược với yêu cầu cầm máu và dùng đường truyền tĩnh mạch.",
-      "Thrombin xúc tác trực tiếp giai đoạn III của quá trình đông máu: chuyển fibrinogen hòa tan thành fibrin đơn phân rồi trùng hợp thành mạng lưới fibrin polyme không tan giúp cầm máu nhanh tại vị trí chảy máu (đắp tại chỗ hoặc uống trị chảy máu dạ dày). Tuyệt đối cấm tiêm tĩnh mạch thrombin vì thuốc sẽ khởi phát đông máu lan tỏa ngay trong lòng mạch gây tắc mạch chết người."
+      "Warfarin qua được nhau thai, gây hội chứng warfarin bào thai (dị tật xương, mũi) trong 3 tháng đầu và xuất huyết ở thai nhi về cuối thai kỳ.",
+      "Acenocoumarol là dẫn xuất coumarin qua nhau thai và sữa mẹ, chống chỉ định tuyệt đối ở phụ nữ có thai và cho con bú.",
+      "Phenprocoumon (Marcoumar) là thuốc kháng vitamin K tác dụng rất dài (t1/2 ~156 giờ), qua nhau thai gây dị tật và chảy máu nên chống chỉ định.",
+      "Heparin có phân tử lượng lớn và mang điện tích âm mạnh nên không đi qua được hàng rào nhau thai và sữa mẹ, an toàn cho thai nhi trong suốt thai kỳ. Ngược lại, các thuốc kháng vitamin K qua nhau thai gây quái thai (dị tật mũi, mắt, xương), sảy thai và xuất huyết thai nhi."
     ]
   },
   {
     "id": 1628,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Nhận biết",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Chế phẩm cầm máu tại chỗ chiết xuất từ não và phổi động vật, dùng khi chảy máu cam hoặc răng miệng:",
+    "question": "Các tác dụng không mong muốn sau có thể gặp khi dùng heparin kéo dài, TRỪ:",
     "options": [
-      "Thrombokinase",
-      "Calci clorid",
-      "Dobesylat calci",
-      "Hemocoagulen"
+      "Hoại tử da vùng ngực, đùi",
+      "Giảm số lượng tiểu cầu",
+      "Rụng tóc",
+      "Loãng xương, gãy xương tự phát"
     ],
     "correct": 0,
-    "explanation": "Thrombokinase là chế phẩm cầm máu tại chỗ điều chế từ tinh chất não và phổi động vật, chứa thrombokinase cùng các yếu tố đông máu giúp nhanh chóng chuyển prothrombin thành thrombin tại ổ chảy máu. Thuốc thích hợp cho chảy máu ít, tại chỗ, hay tái diễn như chảy máu cam, chảy máu răng miệng; trường hợp chảy máu nhiều cần kết hợp băng ép chặt.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc làm đông máu tại chỗ, Thrombokinase",
+    "explanation": "Dùng heparin kéo dài có thể gây chảy máu, dị ứng, giảm tiểu cầu (HIT), rụng tóc, loãng xương và gãy xương tự phát. Hoại tử da vùng ngực, mông hoặc chi dưới là tai biến đặc trưng của dẫn xuất coumarin trong những ngày đầu do protein C sụt giảm nhanh gây tăng đông vi mạch.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin (Tác dụng không mong muốn)",
     "distractorExplanations": [
-      "Thrombokinase là chế phẩm cầm máu tại chỗ điều chế từ tinh chất não và phổi động vật, chứa thrombokinase cùng các yếu tố đông máu giúp nhanh chóng chuyển prothrombin thành thrombin tại ổ chảy máu. Thuốc thích hợp cho chảy máu ít, tại chỗ, hay tái diễn như chảy máu cam, chảy máu răng miệng; trường hợp chảy máu nhiều cần kết hợp băng ép chặt.",
-      "Calci clorid là muối vô cơ cung cấp ion Ca2+ dùng đường uống (2–4 g/ngày, cách quãng 3–4 ngày/đợt) để làm đông máu toàn thân, không chiết xuất từ mô động vật.",
-      "Dobesylat calci là thuốc cầm máu toàn thân tác dụng làm tăng sức bền mao mạch tương tự adrenoxyl và ethamsylat, không phải enzym cầm máu tại chỗ.",
-      "Hemocoagulen là tinh chất máu toàn phần giàu tinh chất tiểu cầu dùng đường tiêm tĩnh mạch để cầm máu toàn thân, khác nguồn gốc não – phổi và đường dùng của thrombokinase."
+      "Dùng heparin kéo dài có thể gây chảy máu, dị ứng, giảm tiểu cầu (HIT), rụng tóc, loãng xương và gãy xương tự phát. Hoại tử da vùng ngực, mông hoặc chi dưới là tai biến đặc trưng của dẫn xuất coumarin trong những ngày đầu do protein C sụt giảm nhanh gây tăng đông vi mạch.",
+      "Giảm tiểu cầu (nhẹ không miễn dịch hoặc nặng qua trung gian miễn dịch HIT) là biến chứng quan trọng của heparin.",
+      "Rụng tóc là tác dụng phụ có thể gặp ở cả bệnh nhân điều trị bằng heparin kéo dài lẫn các dẫn xuất coumarin.",
+      "Loãng xương và gãy xương tự phát là tác dụng không mong muốn đã được ghi nhận khi điều trị heparin kéo dài."
     ]
   },
   {
     "id": 1629,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Thông hiểu",
+    "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Đặc điểm dược động học của heparin sau đây đúng, TRỪ:",
+    "question": "Kháng sinh nào gây kết tủa, mất tác dụng khi trộn lẫn trực tiếp trong dung dịch với heparin:",
     "options": [
-      "Không hấp thu qua đường tiêu hóa",
-      "Qua được nhau thai nên cấm ở thai phụ",
-      "Phân tử lượng càng cao thải càng nhanh",
-      "Chuyển hóa qua hệ võng nội mô ở gan"
+      "Amoxicillin",
+      "Gentamicin",
+      "Ciprofloxacin",
+      "Metronidazol"
     ],
     "correct": 1,
-    "explanation": "Heparin là mucopolysaccharid có khối lượng phân tử lớn và tích điện âm mạnh nên KHÔNG qua được hàng rào nhau thai và không bài tiết qua sữa mẹ. Vì vậy, trái với thuốc kháng vitamin K, heparin an toàn cho thai nhi và là lựa chọn chống đông ưu tiên ở phụ nữ mang thai cũng như thời kỳ cho con bú. Mẹo nhớ: phân tử lớn, tích điện âm → không qua niêm mạc ruột (phải tiêm), không qua nhau thai (dùng được khi có thai).",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống đông máu, Heparin",
+    "explanation": "Heparin là mucopolysaccharid mang điện tích âm mạnh nên dễ tương kỵ hóa lý, tạo phức kết tủa và mất hoạt tính khi pha trộn trực tiếp với các thuốc mang tính kiềm/cation như gentamicin, colistin hoặc cephaloridin. Mẹo nhớ: tránh pha chung heparin với aminoglycosid trong cùng bơm tiêm hoặc chai dịch.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin (Tương tác thuốc)",
     "distractorExplanations": [
-      "Đặc điểm này đúng: do phân tử lớn và phân cực mạnh, heparin không hấp thu qua đường tiêu hóa nên bắt buộc dùng đường tiêm (tiêm tĩnh mạch hoặc tiêm dưới da).",
-      "Heparin là mucopolysaccharid có khối lượng phân tử lớn và tích điện âm mạnh nên KHÔNG qua được hàng rào nhau thai và không bài tiết qua sữa mẹ. Vì vậy, trái với thuốc kháng vitamin K, heparin an toàn cho thai nhi và là lựa chọn chống đông ưu tiên ở phụ nữ mang thai cũng như thời kỳ cho con bú. Mẹo nhớ: phân tử lớn, tích điện âm → không qua niêm mạc ruột (phải tiêm), không qua nhau thai (dùng được khi có thai).",
-      "Đặc điểm này đúng: thời gian bán thải của heparin phụ thuộc phân tử lượng, phân tử lượng càng cao thải càng nhanh (UFH khoảng 1–2,5 giờ tùy liều, còn LMWH dài gấp 2–3 lần, khoảng 4–6 giờ).",
-      "Đặc điểm này đúng: heparin được chuyển hóa ở gan nhờ hệ võng nội mô và thải trừ qua thận theo cơ chế phụ thuộc liều."
+      "Amoxicillin không nằm trong nhóm kháng sinh gây kết tủa tương kỵ trực tiếp với heparin được cảnh báo trong giáo trình.",
+      "Heparin là mucopolysaccharid mang điện tích âm mạnh nên dễ tương kỵ hóa lý, tạo phức kết tủa và mất hoạt tính khi pha trộn trực tiếp với các thuốc mang tính kiềm/cation như gentamicin, colistin hoặc cephaloridin. Mẹo nhớ: tránh pha chung heparin với aminoglycosid trong cùng bơm tiêm hoặc chai dịch.",
+      "Ciprofloxacin không phải là kháng sinh được nêu trong tương kỵ kết tủa trực tiếp khi pha chung với dung dịch heparin.",
+      "Metronidazol có thể tương tác dược động học (ức chế chuyển hóa warfarin ở gan) chứ không phải tương kỵ kết tủa trực tiếp với heparin."
     ]
   },
   {
     "id": 1630,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Thông hiểu",
+    "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Ngoài tác dụng chống đông máu, heparin làm hạ triglycerid huyết tương chủ yếu do:",
+    "question": "BN huyết khối tĩnh mạch sâu kèm suy thận nặng (CrCl 18 mL/phút), thuốc chống đông tiêm an toàn nhất:",
     "options": [
-      "Ức chế HMG-CoA reductase tại gan",
-      "Tạo phức không tan với acid mật",
-      "Giải phóng lipoproteinlipase ở mô",
-      "Giảm hấp thu cholesterol ở ruột"
+      "Enoxaparin tiêm dưới da",
+      "Dalteparin tiêm dưới da",
+      "Heparin không phân đoạn",
+      "Fondaparinux tiêm dưới da"
     ],
     "correct": 2,
-    "explanation": "Bên cạnh tác dụng chống đông, chống viêm, kháng histamin/serotonin/bradykinin và ức chế tiết aldosteron, heparin còn kích thích giải phóng enzym lipoproteinlipase từ các mô vào tuần hoàn. Enzym này thủy phân triglycerid trong chylomicron và VLDL thành acid béo tự do, làm trong huyết tương và hạ triglycerid máu; nhờ vậy tăng lipid máu cũng là một chỉ định được ghi nhận của heparin trong giáo trình.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin, tác dụng và cơ chế",
+    "explanation": "Heparin không phân đoạn (UFH) được thanh thải chủ yếu qua hệ võng nội mô ở gan nên không tích lũy khi suy thận nặng, là lựa chọn an toàn nhất khi CrCl < 30 mL/phút. Ngược lại, LMWH và fondaparinux thải trừ chủ yếu qua thận nên bị chống chỉ định hoặc phải giảm liều nghiêm ngặt.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Trọng tâm Dược lý 2 – Heparin và Fondaparinux",
     "distractorExplanations": [
-      "Ức chế HMG-CoA reductase tại gan là cơ chế hạ LDL-cholesterol của nhóm statin, không phải cơ chế hạ triglycerid của heparin.",
-      "Tạo phức không tan với acid mật trong lòng ruột là cơ chế của nhựa trao đổi ion (cholestyramin, colestipol), không liên quan heparin vốn dùng đường tiêm.",
-      "Bên cạnh tác dụng chống đông, chống viêm, kháng histamin/serotonin/bradykinin và ức chế tiết aldosteron, heparin còn kích thích giải phóng enzym lipoproteinlipase từ các mô vào tuần hoàn. Enzym này thủy phân triglycerid trong chylomicron và VLDL thành acid béo tự do, làm trong huyết tương và hạ triglycerid máu; nhờ vậy tăng lipid máu cũng là một chỉ định được ghi nhận của heparin trong giáo trình.",
-      "Giảm hấp thu cholesterol chọn lọc tại bờ bàn chải ruột non là cơ chế của ezetimib, không phải tác dụng của heparin."
+      "Enoxaparin (LMWH) thải trừ qua thận nên tích lũy gây nguy cơ xuất huyết nặng ở bệnh nhân suy thận có CrCl < 30 mL/phút.",
+      "Dalteparin thuộc nhóm heparin trọng lượng phân tử thấp, thải chủ yếu qua cầu thận nên không an toàn khi CrCl xuống mức 18 mL/phút.",
+      "Heparin không phân đoạn (UFH) được thanh thải chủ yếu qua hệ võng nội mô ở gan nên không tích lũy khi suy thận nặng, là lựa chọn an toàn nhất khi CrCl < 30 mL/phút. Ngược lại, LMWH và fondaparinux thải trừ chủ yếu qua thận nên bị chống chỉ định hoặc phải giảm liều nghiêm ngặt.",
+      "Fondaparinux thải trừ gần như hoàn toàn qua thận dưới dạng không đổi và chống chỉ định tuyệt đối khi CrCl < 30 mL/phút."
     ]
   },
   {
@@ -39130,117 +39130,117 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thai phụ dùng heparin chống đông kéo dài nhiều tháng có nguy cơ đặc thù gặp tác dụng không mong muốn nào?",
+    "question": "Liều protamin sulfat cần thiết để trung hòa hoàn toàn 5.000 IU heparin không phân đoạn:",
     "options": [
-      "Hoại tử da vùng ngực và đùi sớm",
-      "Dị tật xương mũi của thai nhi",
-      "Nước tiểu đỏ và giảm bạch cầu",
-      "Loãng xương và gãy xương tự phát"
+      "5 mg",
+      "25 mg",
+      "100 mg",
+      "50 mg"
     ],
     "correct": 3,
-    "explanation": "Dù heparin không qua nhau thai nên an toàn cho thai nhi, việc sử dụng heparin kéo dài (thường gặp ở thai phụ điều trị dự phòng huyết khối suốt thai kỳ) lại gây rụng tóc, tiêu xương dẫn đến loãng xương và gãy xương tự phát ở người mẹ. Nguy cơ này rõ rệt hơn ở heparin không phân đoạn so với heparin trọng lượng phân tử thấp, nên cần theo dõi sát và cân nhắc bổ sung calci, vitamin D khi điều trị dài ngày.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin, tác dụng không mong muốn",
+    "explanation": "Protamin sulfat là polypeptid kiềm tính gắn trực tiếp với heparin mang điện tích âm tạo phức bền mất hoạt tính chống đông. Theo tỷ lệ chuẩn trong giáo trình, 1 mg protamin sulfat trung hòa được 100 đơn vị heparin, do đó 5.000 IU heparin cần 50 mg protamin sulfat tiêm tĩnh mạch chậm.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin (Tác dụng không mong muốn)",
     "distractorExplanations": [
-      "Hoại tử da vùng ngực và chi dưới trong giai đoạn đầu điều trị là biến chứng đặc thù của warfarin/coumarin (do tụt nhanh protein C hoặc rối loạn thẩm thấu mao mạch), không do heparin.",
-      "Dị tật ở mắt, mũi, xương của thai nhi là hội chứng quái thai đặc trưng khi dùng thuốc kháng vitamin K (coumarin, indandion) trong 3 tháng đầu thai kỳ, không do heparin vì heparin không qua nhau thai.",
-      "Nước tiểu đỏ, tăng bạch cầu ưa eosin và giảm bạch cầu hạt là các tác dụng không mong muốn của nhóm kháng vitamin K (đặc biệt dẫn xuất indandion), không đặc trưng cho heparin.",
-      "Dù heparin không qua nhau thai nên an toàn cho thai nhi, việc sử dụng heparin kéo dài (thường gặp ở thai phụ điều trị dự phòng huyết khối suốt thai kỳ) lại gây rụng tóc, tiêu xương dẫn đến loãng xương và gãy xương tự phát ở người mẹ. Nguy cơ này rõ rệt hơn ở heparin không phân đoạn so với heparin trọng lượng phân tử thấp, nên cần theo dõi sát và cân nhắc bổ sung calci, vitamin D khi điều trị dài ngày."
+      "Liều 5 mg protamin sulfat chỉ đủ để trung hòa khoảng 500 IU heparin không phân đoạn theo tỷ lệ chuẩn 1 mg cho 100 IU.",
+      "Liều 25 mg protamin sulfat mới trung hòa được khoảng 2.500 IU heparin, chỉ đạt một nửa nhu cầu với 5.000 IU.",
+      "Liều 100 mg tương ứng trung hòa 10.000 IU heparin; dùng dư thừa protamin sulfat có thể gây tác dụng chống đông nghịch lý nhẹ và tụt huyết áp.",
+      "Protamin sulfat là polypeptid kiềm tính gắn trực tiếp với heparin mang điện tích âm tạo phức bền mất hoạt tính chống đông. Theo tỷ lệ chuẩn trong giáo trình, 1 mg protamin sulfat trung hòa được 100 đơn vị heparin, do đó 5.000 IU heparin cần 50 mg protamin sulfat tiêm tĩnh mạch chậm."
     ]
   },
   {
     "id": 1632,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "BN quá liều 5.000 IU heparin không phân đoạn gây đái máu, liều protamin sulfat cần tiêm để trung hòa tương ứng:",
+    "question": "Dẫn xuất coumarin có thời gian bán thải ngắn nhất (chỉ khoảng 1 – 2 giờ) trong nhóm kháng vitamin K:",
     "options": [
-      "50 mg",
-      "5 mg",
-      "100 mg",
-      "500 mg"
+      "Ethyl bicoumacetat",
+      "Phenprocoumon",
+      "Warfarin natri",
+      "Dicoumarol"
     ],
     "correct": 0,
-    "explanation": "Protamin sulfat là một protein mang điện tích dương mạnh, khi tiêm tĩnh mạch chậm sẽ tạo phức ion bền vững với phân tử heparin mang điện tích âm để trung hòa tức thì hoạt tính chống đông. Theo định lượng chuẩn trong giáo trình, 1 mg protamin sulfat trung hòa được 100 đơn vị (IU) heparin; do đó để trung hòa 5.000 IU heparin cần 5.000 / 100 = 50 mg protamin sulfat (tránh tiêm dư vì bản thân protamin dư cũng có tính chống đông nhẹ).",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin, tác dụng không mong muốn và xử trí",
+    "explanation": "Trong nhóm dẫn xuất coumarin, phần lớn thuốc có thời gian bán thải dài như phenprocoumon (156 giờ), dicoumarol (24 – 96 giờ), warfarin (37 giờ) hoặc acenocoumarol (24 giờ). Riêng ethyl bicoumacetat (Tromexan) liên kết protein huyết tương thấp hơn (90%) và có t1/2 rất ngắn, chỉ khoảng 1 – 2 giờ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Dược động học)",
     "distractorExplanations": [
-      "Protamin sulfat là một protein mang điện tích dương mạnh, khi tiêm tĩnh mạch chậm sẽ tạo phức ion bền vững với phân tử heparin mang điện tích âm để trung hòa tức thì hoạt tính chống đông. Theo định lượng chuẩn trong giáo trình, 1 mg protamin sulfat trung hòa được 100 đơn vị (IU) heparin; do đó để trung hòa 5.000 IU heparin cần 5.000 / 100 = 50 mg protamin sulfat (tránh tiêm dư vì bản thân protamin dư cũng có tính chống đông nhẹ).",
-      "5 mg protamin sulfat chỉ trung hòa được khoảng 500 IU heparin, quá thấp nên không đủ cầm máu trong tình huống quá liều 5.000 IU.",
-      "100 mg protamin sulfat tương ứng mức trung hòa tới 10.000 IU heparin, gấp đôi liều cần thiết và làm tăng nguy cơ tụt huyết áp, phản ứng phản vệ hoặc tác dụng chống đông nghịch lý.",
-      "500 mg protamin sulfat gấp 10 lần liều chuẩn (tương đương 50.000 IU heparin), là nhầm lẫn hệ số 10 thay vì 100 đơn vị/mg và cực kỳ nguy hiểm."
+      "Trong nhóm dẫn xuất coumarin, phần lớn thuốc có thời gian bán thải dài như phenprocoumon (156 giờ), dicoumarol (24 – 96 giờ), warfarin (37 giờ) hoặc acenocoumarol (24 giờ). Riêng ethyl bicoumacetat (Tromexan) liên kết protein huyết tương thấp hơn (90%) và có t1/2 rất ngắn, chỉ khoảng 1 – 2 giờ.",
+      "Phenprocoumon (Marcoumar) có thời gian bán thải dài nhất trong nhóm coumarin, lên tới khoảng 156 giờ.",
+      "Warfarin natri gắn 97% vào protein huyết tương và có thời gian bán thải trung bình khoảng 37 giờ.",
+      "Dicoumarol gắn 99% vào protein huyết tương và có thời gian bán thải kéo dài 24 – 96 giờ tùy thuộc vào liều dùng."
     ]
   },
   {
     "id": 1633,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Thông hiểu",
+    "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thuốc chống đông phân tử lượng thấp từ 1.000 đến 10.000 Da sau đây, TRỪ:",
+    "question": "Thuốc kháng vitamin K hay gây dị ứng và có thể làm nước tiểu chuyển màu đỏ hơn cả:",
     "options": [
-      "Enoxaparin",
-      "Calci heparin",
-      "Dalteparin",
-      "Nadroparin"
+      "Warfarin natri",
+      "Phenyl-indandion",
+      "Acenocoumarol",
+      "Ethyl bicoumacetat"
     ],
     "correct": 1,
-    "explanation": "Calci heparin (cùng với natri heparin) là chế phẩm thuộc nhóm heparin phân tử lượng cao hay heparin không phân đoạn (10.000–30.000 Da), ức chế cả thrombin và yếu tố Xa, thời gian bán thải ngắn hơn và dễ gây giảm tiểu cầu hơn. Ngược lại, enoxaparin, dalteparin và nadroparin là các heparin phân tử lượng thấp (1.000–10.000 Da) có hoạt tính chuyên biệt trên yếu tố Xa, thời gian bán thải dài hơn (4–6 giờ) và ít gây chảy máu hơn. Mẹo nhớ: các LMWH đều có đuôi \"-parin\" kèm tiền tố (eno-, dalte-, nadro-).",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin, chế phẩm và liều dùng",
+    "explanation": "Các dẫn xuất indandion (như phenyl-indandion, fluorophenyl-indandion) gây tỷ lệ phản ứng dị ứng cao hơn rõ rệt so với nhóm coumarin, biểu hiện bằng viêm da, viêm niêm mạc hầu họng, sốt, giảm bạch cầu hạt, tăng bạch cầu ưa eosin, viêm gan thận và làm nước tiểu có màu đỏ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (ADR)",
     "distractorExplanations": [
-      "Enoxaparin (Lovenox) là đại diện kinh điển của nhóm heparin phân tử lượng thấp (1.000–10.000 Da), thường tiêm dưới da phòng và điều trị huyết khối.",
-      "Calci heparin (cùng với natri heparin) là chế phẩm thuộc nhóm heparin phân tử lượng cao hay heparin không phân đoạn (10.000–30.000 Da), ức chế cả thrombin và yếu tố Xa, thời gian bán thải ngắn hơn và dễ gây giảm tiểu cầu hơn. Ngược lại, enoxaparin, dalteparin và nadroparin là các heparin phân tử lượng thấp (1.000–10.000 Da) có hoạt tính chuyên biệt trên yếu tố Xa, thời gian bán thải dài hơn (4–6 giờ) và ít gây chảy máu hơn. Mẹo nhớ: các LMWH đều có đuôi \"-parin\" kèm tiền tố (eno-, dalte-, nadro-).",
-      "Dalteparin (Fragmin) thuộc nhóm heparin phân tử lượng thấp, tác dụng chọn lọc trên yếu tố Xa và có thời gian bán thải dài hơn heparin không phân đoạn.",
-      "Nadroparin (Fraxiparin) thuộc nhóm heparin phân tử lượng thấp, dùng tiêm dưới da ngăn huyết khối sau phẫu thuật hoặc điều trị huyết khối tĩnh mạch sâu."
+      "Warfarin natri là dẫn xuất 4-hydroxy coumarin, ít gây phản ứng dị ứng và không tạo chất chuyển hóa nhuộm đỏ nước tiểu đặc trưng như indandion.",
+      "Các dẫn xuất indandion (như phenyl-indandion, fluorophenyl-indandion) gây tỷ lệ phản ứng dị ứng cao hơn rõ rệt so với nhóm coumarin, biểu hiện bằng viêm da, viêm niêm mạc hầu họng, sốt, giảm bạch cầu hạt, tăng bạch cầu ưa eosin, viêm gan thận và làm nước tiểu có màu đỏ.",
+      "Acenocoumarol (Sintrom) thuộc nhóm dẫn xuất coumarin, ít gây dị ứng quá mẫn và giảm bạch cầu hạt hơn nhóm indandion.",
+      "Ethyl bicoumacetat thuộc nhóm coumarin tác dụng ngắn, không thuộc nhóm indandion vốn nổi bật về nguy cơ dị ứng và đổi màu nước tiểu."
     ]
   },
   {
     "id": 1634,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Thông hiểu",
+    "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Dẫn xuất 4-hydroxy coumarin có thời gian bán thải ngắn nhất, chỉ khoảng 1 – 2 giờ:",
+    "question": "Các thuốc sau làm giảm tác dụng chống đông của warfarin khi phối hợp, TRỪ:",
     "options": [
-      "Phenprocoumon",
-      "Acenocoumarol",
-      "Ethyl bicoumacetat",
-      "Warfarin natri"
+      "Rifampicin",
+      "Phenobarbital",
+      "Cimetidin",
+      "Cholestyramin"
     ],
     "correct": 2,
-    "explanation": "Đa số thuốc kháng vitamin K nhóm coumarin gắn protein huyết tương rất mạnh (97–99%) nên có thời gian bán thải dài từ một ngày đến nhiều ngày. Riêng ethyl bicoumacetat (biệt dược Tromexan) gắn protein huyết tương thấp hơn (khoảng 90%) và chuyển hóa nhanh nên có thời gian bán thải ngắn nhất nhóm, chỉ 1–2 giờ; điều này giúp thuốc dễ điều chỉnh nhanh khi cần nhưng hiệu lực chống đông kém ổn định hơn nếu uống thưa.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion, dược động học",
+    "explanation": "Cimetidin ức chế enzym microsom gan chuyển hóa warfarin, làm tăng nồng độ thuốc tự do trong máu và tăng nguy cơ xuất huyết. Ngược lại, rifampicin và phenobarbital gây cảm ứng enzym gan đẩy nhanh giáng hóa warfarin, còn cholestyramin tạo phức tại ruột làm giảm hấp thu thuốc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Tương tác thuốc)",
     "distractorExplanations": [
-      "Phenprocoumon (Marcoumar) gắn protein huyết tương tới 99% và có thời gian bán thải dài nhất nhóm (khoảng 156 giờ), hoàn toàn ngược với đặc điểm bán thải ngắn.",
-      "Acenocoumarol (Sintrom) có thời gian bán thải khoảng 24 giờ, dài hơn nhiều so với mức 1–2 giờ của ethyl bicoumacetat.",
-      "Đa số thuốc kháng vitamin K nhóm coumarin gắn protein huyết tương rất mạnh (97–99%) nên có thời gian bán thải dài từ một ngày đến nhiều ngày. Riêng ethyl bicoumacetat (biệt dược Tromexan) gắn protein huyết tương thấp hơn (khoảng 90%) và chuyển hóa nhanh nên có thời gian bán thải ngắn nhất nhóm, chỉ 1–2 giờ; điều này giúp thuốc dễ điều chỉnh nhanh khi cần nhưng hiệu lực chống đông kém ổn định hơn nếu uống thưa.",
-      "Warfarin natri (Coumadin) gắn protein huyết tương khoảng 97% và có thời gian bán thải khoảng 37 giờ, thuộc nhóm tác dụng kéo dài trung bình – dài."
+      "Rifampicin là chất cảm ứng mạnh enzym microsom gan, làm tăng chuyển hóa warfarin nên làm giảm hiệu quả chống đông.",
+      "Phenobarbital (barbiturat) gây cảm ứng enzym microsom gan, tăng thanh thải warfarin và làm giảm tác dụng chống đông.",
+      "Cimetidin ức chế enzym microsom gan chuyển hóa warfarin, làm tăng nồng độ thuốc tự do trong máu và tăng nguy cơ xuất huyết. Ngược lại, rifampicin và phenobarbital gây cảm ứng enzym gan đẩy nhanh giáng hóa warfarin, còn cholestyramin tạo phức tại ruột làm giảm hấp thu thuốc.",
+      "Cholestyramin là nhựa trao đổi ion tạo phức không tan với dẫn xuất coumarin trong lòng ruột, làm giảm hấp thu thuốc qua tiêu hóa."
     ]
   },
   {
     "id": 1635,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Thông hiểu",
+    "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thuốc chống đông kháng vitamin K KHÔNG thuộc nhóm dẫn xuất 4-hydroxy coumarin:",
+    "question": "BN ĐTĐ típ 2 dùng tolbutamid, khi phối hợp thêm dicoumarol dễ bị hạ đường huyết nặng do:",
     "options": [
-      "Phenprocoumon",
-      "Dicoumarol",
-      "Warfarin natri",
-      "Phenyl indandion"
+      "Cảm ứng enzym microsom gan",
+      "Giảm hấp thu qua đường tiêu hóa",
+      "Tăng bài tiết thuốc qua cầu thận",
+      "Ức chế enzym chuyển hóa ở gan"
     ],
     "correct": 3,
-    "explanation": "Nhóm thuốc chống đông kháng vitamin K gồm hai phân nhóm hóa học: dẫn xuất 4-hydroxy coumarin (dicoumarol, warfarin, acenocoumarol, ethyl bicoumacetat, phenprocoumon) và dẫn xuất indandion (phenyl-indandion, fluorophenyl-indandion, clophenindion). Tuy cùng cơ chế ức chế epoxid-reductase, các dẫn xuất indandion như phenyl indandion (Pindion) hay gây phản ứng dị ứng nặng hơn (sốt, viêm da, viêm niêm mạc hầu họng, viêm gan thận, giảm bạch cầu hạt) nên hiện ít dùng hơn coumarin.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion",
+    "explanation": "Không chỉ chịu tác động từ thuốc khác, bản thân các dẫn xuất coumarin (như dicoumarol) cũng là chất ức chế enzym microsom gan. Khi dùng chung với tolbutamid hoặc diphenylhydantoin, coumarin kìm hãm chuyển hóa khiến các thuốc này tích lũy trong máu, làm tăng độc tính và gây hạ đường huyết nặng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Tương tác thuốc)",
     "distractorExplanations": [
-      "Phenprocoumon (Marcoumar) thuộc nhóm dẫn xuất 4-hydroxy coumarin, nổi bật với thời gian bán thải dài nhất (156 giờ).",
-      "Dicoumarol là dẫn xuất 4-hydroxy coumarin kinh điển (gắn protein huyết tương 99%, t1/2 từ 24 đến 96 giờ).",
-      "Warfarin natri (Coumadin) thuộc nhóm dẫn xuất 4-hydroxy coumarin phổ biến nhất trên lâm sàng hiện nay.",
-      "Nhóm thuốc chống đông kháng vitamin K gồm hai phân nhóm hóa học: dẫn xuất 4-hydroxy coumarin (dicoumarol, warfarin, acenocoumarol, ethyl bicoumacetat, phenprocoumon) và dẫn xuất indandion (phenyl-indandion, fluorophenyl-indandion, clophenindion). Tuy cùng cơ chế ức chế epoxid-reductase, các dẫn xuất indandion như phenyl indandion (Pindion) hay gây phản ứng dị ứng nặng hơn (sốt, viêm da, viêm niêm mạc hầu họng, viêm gan thận, giảm bạch cầu hạt) nên hiện ít dùng hơn coumarin."
+      "Nếu cảm ứng enzym microsom gan sẽ đẩy nhanh giáng hóa tolbutamid và làm giảm tác dụng hạ đường huyết chứ không gây hạ đường huyết nặng.",
+      "Giảm hấp thu tolbutamid qua đường tiêu hóa sẽ làm giảm nồng độ thuốc trong máu, trái ngược với biểu hiện ngộ độc hạ đường huyết.",
+      "Tăng bài tiết qua cầu thận sẽ thúc đẩy thải trừ tolbutamid nhanh hơn, làm giảm nồng độ và giảm nguy cơ hạ đường huyết.",
+      "Không chỉ chịu tác động từ thuốc khác, bản thân các dẫn xuất coumarin (như dicoumarol) cũng là chất ức chế enzym microsom gan. Khi dùng chung với tolbutamid hoặc diphenylhydantoin, coumarin kìm hãm chuyển hóa khiến các thuốc này tích lũy trong máu, làm tăng độc tính và gây hạ đường huyết nặng."
     ]
   },
   {
@@ -39250,45 +39250,45 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "So sánh giữa heparin và nhóm coumarin, nhận định nào sau đây SAI?",
+    "question": "Nhận định nào sau đây SAI khi so sánh heparin và nhóm dẫn xuất coumarin:",
     "options": [
-      "Coumarin chống đông cả in vitro và in vivo",
-      "Heparin dùng được cho phụ nữ mang thai",
-      "Coumarin khởi phát tác dụng chậm hơn",
-      "Heparin không hấp thu qua đường uống"
+      "Đều có tác dụng chống đông cả in vitro và in vivo",
+      "Heparin không qua rau thai, coumarin qua rau thai",
+      "Heparin theo dõi aPTT, coumarin theo dõi bằng INR",
+      "Heparin khởi phát nhanh, coumarin khởi phát chậm"
     ],
     "correct": 0,
-    "explanation": "Nhóm coumarin tác động gián tiếp bằng cách ức chế enzym epoxid-reductase ở tế bào gan, ngăn tổng hợp các yếu tố đông máu II, VII, IX, X mới; thuốc không bất hoạt trực tiếp các yếu tố đông máu đã có sẵn trong máu nên CHỈ có tác dụng in vivo, hoàn toàn không có tác dụng in vitro. Ngược lại, heparin tạo phức với antithrombin III bất hoạt trực tiếp thrombin và yếu tố đông máu nên chống đông nhanh cả in vitro lẫn in vivo.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin và các dẫn xuất coumarin",
+    "explanation": "Heparin tạo phức trực tiếp với antithrombin III có sẵn trong huyết tương nên chống đông nhanh cả in vitro (ống nghiệm) và in vivo. Ngược lại, dẫn xuất coumarin ức chế tái tạo vitamin K để ngăn tổng hợp yếu tố II, VII, IX, X tại gan nên chỉ có tác dụng chống đông in vivo.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin và dẫn xuất coumarin",
     "distractorExplanations": [
-      "Nhóm coumarin tác động gián tiếp bằng cách ức chế enzym epoxid-reductase ở tế bào gan, ngăn tổng hợp các yếu tố đông máu II, VII, IX, X mới; thuốc không bất hoạt trực tiếp các yếu tố đông máu đã có sẵn trong máu nên CHỈ có tác dụng in vivo, hoàn toàn không có tác dụng in vitro. Ngược lại, heparin tạo phức với antithrombin III bất hoạt trực tiếp thrombin và yếu tố đông máu nên chống đông nhanh cả in vitro lẫn in vivo.",
-      "Nhận định này đúng: heparin không qua nhau thai và sữa mẹ nên dùng được cho phụ nữ có thai và cho con bú, trong khi coumarin chống chỉ định vì gây quái thai và xuất huyết bào thai.",
-      "Nhận định này đúng: coumarin cần chờ các yếu tố đông máu đã lưu hành trong máu cạn dần mới phát huy đủ tác dụng (chậm vài ngày), còn heparin tác dụng tức thì ngay sau tiêm.",
-      "Nhận định này đúng: heparin không hấp thu qua đường tiêu hóa nên phải tiêm, ngược lại các dẫn xuất coumarin hấp thu tốt qua đường uống."
+      "Heparin tạo phức trực tiếp với antithrombin III có sẵn trong huyết tương nên chống đông nhanh cả in vitro (ống nghiệm) và in vivo. Ngược lại, dẫn xuất coumarin ức chế tái tạo vitamin K để ngăn tổng hợp yếu tố II, VII, IX, X tại gan nên chỉ có tác dụng chống đông in vivo.",
+      "Đúng: heparin phân tử lớn không qua nhau thai, dùng được cho thai phụ; coumarin qua nhau thai gây quái thai và xuất huyết bào thai.",
+      "Đúng: heparin không phân đoạn theo dõi bằng aPTT (1,5 – 2,5 lần chứng), còn coumarin theo dõi chuẩn hóa qua chỉ số PT/INR.",
+      "Đúng: heparin bất hoạt trực tiếp yếu tố đông máu sẵn có nên tác dụng tức thì, còn coumarin cần 3 – 5 ngày chờ các yếu tố cũ cạn kiệt."
     ]
   },
   {
     "id": 1637,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng cao",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Các thuốc sau phối hợp làm tăng tác dụng và nguy cơ chảy máu của warfarin, TRỪ:",
+    "question": "Thuốc chống đông đường uống thế hệ mới thải trừ 80% qua thận, rất nhạy ẩm nên phải giữ nguyên trong vỉ nhôm:",
     "options": [
-      "Metronidazol",
-      "Rifampicin",
-      "Cimetidin",
-      "Phenylbutazon"
+      "Rivaroxaban",
+      "Dabigatran",
+      "Apixaban",
+      "Edoxaban"
     ],
     "correct": 1,
-    "explanation": "Warfarin được chuyển hóa thành dạng mất hoạt tính bởi hệ enzym microsom gan và có khoảng trị liệu hẹp nên rất nhạy cảm với tương tác cảm ứng/ức chế enzym. Rifampicin (cùng barbiturat, griseofulvin, spironolacton) là chất cảm ứng mạnh enzym microsom gan, thúc đẩy chuyển hóa warfarin khiến nồng độ thuốc giảm mạnh → GIẢM tác dụng chống đông và tăng nguy cơ tái phát huyết khối, trái ngược với 3 thuốc còn lại đều làm tăng chảy máu.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion, tương tác thuốc",
+    "explanation": "Dabigatran etexilat là tiền dược ức chế trực tiếp thrombin, đào thải tới 80% qua thận nên dễ tích lũy khi suy thận. Viên nang thuốc cực kỳ nhạy cảm với độ ẩm (dễ thủy phân mất hoạt tính) nên không được chia liều vào hộp chia thuốc mà phải bảo quản nguyên trong vỉ nhôm gốc đến sát lúc uống.",
+    "reference": "Trọng tâm Dược lý 2 – Thuốc chống đông đường uống thế hệ mới (DOACs)",
     "distractorExplanations": [
-      "Metronidazol ức chế chuyển hóa warfarin tại microsom gan, làm tăng nồng độ warfarin tự do và tăng mạnh nguy cơ xuất huyết.",
-      "Warfarin được chuyển hóa thành dạng mất hoạt tính bởi hệ enzym microsom gan và có khoảng trị liệu hẹp nên rất nhạy cảm với tương tác cảm ứng/ức chế enzym. Rifampicin (cùng barbiturat, griseofulvin, spironolacton) là chất cảm ứng mạnh enzym microsom gan, thúc đẩy chuyển hóa warfarin khiến nồng độ thuốc giảm mạnh → GIẢM tác dụng chống đông và tăng nguy cơ tái phát huyết khối, trái ngược với 3 thuốc còn lại đều làm tăng chảy máu.",
-      "Cimetidin là chất ức chế enzym microsom gan điển hình, kìm hãm chuyển hóa coumarin nên làm tăng tác dụng và độc tính chảy máu của warfarin.",
-      "Phenylbutazon gắn mạnh vào protein huyết tương và đẩy warfarin (vốn gắn 97%) ra dạng tự do, đồng thời gây hại niêm mạc tiêu hóa nên làm tăng đột ngột nguy cơ chảy máu."
+      "Rivaroxaban ức chế trực tiếp yếu tố Xa, không có yêu cầu đặc biệt về bảo quản chống thủy phân nhạy ẩm trong vỉ nhôm như dabigatran.",
+      "Dabigatran etexilat là tiền dược ức chế trực tiếp thrombin, đào thải tới 80% qua thận nên dễ tích lũy khi suy thận. Viên nang thuốc cực kỳ nhạy cảm với độ ẩm (dễ thủy phân mất hoạt tính) nên không được chia liều vào hộp chia thuốc mà phải bảo quản nguyên trong vỉ nhôm gốc đến sát lúc uống.",
+      "Apixaban ức chế trực tiếp yếu tố Xa và chỉ thải trừ qua thận khoảng 27%, thấp hơn rất nhiều so với tỷ lệ 80% của dabigatran.",
+      "Edoxaban thuộc nhóm ức chế yếu tố Xa, thải trừ qua thận khoảng 50% và không có đặc điểm nhạy ẩm đặc thù như dabigatran etexilat."
     ]
   },
   {
@@ -39298,213 +39298,213 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "BN đang dùng warfarin uống thêm tolbutamid dễ bị hạ đường huyết nặng do warfarin:",
+    "question": "BN rung nhĩ kèm suy thận mạn (CrCl 35 mL/phút), thuốc chống đông đường uống thế hệ mới thải qua thận ít nhất:",
     "options": [
-      "Cảm ứng enzym microsom gan",
-      "Kích thích tụy tiết insulin",
-      "Ức chế enzym microsom gan",
-      "Tăng hấp thu thuốc tại ruột"
+      "Dabigatran",
+      "Edoxaban",
+      "Apixaban",
+      "Rivaroxaban"
     ],
     "correct": 2,
-    "explanation": "Không chỉ chịu ảnh hưởng bởi các thuốc chuyển hóa qua gan khác, bản thân các dẫn xuất coumarin (như warfarin) cũng là chất ức chế hệ enzym microsom gan. Khi phối hợp, coumarin kìm hãm chuyển hóa của tolbutamid (và diphenylhydantoin/phenytoin), làm thuốc tích lũy tăng nồng độ trong máu và gây độc tính (hạ đường huyết nặng với tolbutamid, ngộ độc thần kinh với phenytoin). Vì vậy cần theo dõi đường huyết sát và hiệu chỉnh liều khi kê đồng thời.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion, tương tác thuốc",
+    "explanation": "Trong các thuốc chống đông đường uống thế hệ mới (DOACs), apixaban có tỷ lệ thải trừ qua thận thấp nhất (chỉ khoảng 27%, phần còn lại thải qua gan và phân). Vì ít phụ thuộc vào chức năng thận, apixaban ít bị tích lũy nhất và được xem là lựa chọn an toàn hàng đầu trên bệnh nhân suy thận mạn.",
+    "reference": "Trọng tâm Dược lý 2 – Thuốc chống đông đường uống thế hệ mới (DOACs)",
     "distractorExplanations": [
-      "Nếu cảm ứng enzym microsom gan thì chuyển hóa tolbutamid sẽ tăng nhanh làm giảm nồng độ và giảm tác dụng hạ đường huyết, trái ngược với biến chứng hạ đường huyết nặng.",
-      "Kích thích tế bào beta tụy tiết insulin là cơ chế trực tiếp của nhóm sulfonylurea (như tolbutamid), không phải tác dụng dược lý của warfarin.",
-      "Không chỉ chịu ảnh hưởng bởi các thuốc chuyển hóa qua gan khác, bản thân các dẫn xuất coumarin (như warfarin) cũng là chất ức chế hệ enzym microsom gan. Khi phối hợp, coumarin kìm hãm chuyển hóa của tolbutamid (và diphenylhydantoin/phenytoin), làm thuốc tích lũy tăng nồng độ trong máu và gây độc tính (hạ đường huyết nặng với tolbutamid, ngộ độc thần kinh với phenytoin). Vì vậy cần theo dõi đường huyết sát và hiệu chỉnh liều khi kê đồng thời.",
-      "Warfarin không có cơ chế làm tăng hấp thu tolbutamid qua niêm mạc ruột non; tương tác xảy ra chủ yếu ở pha chuyển hóa tại gan."
+      "Dabigatran đào thải tới 80% qua thận nên phụ thuộc rất lớn vào độ thanh thải creatinin và có nguy cơ tích lũy xuất huyết cao nhất khi suy thận.",
+      "Edoxaban thải trừ qua thận khoảng 50%, cao hơn đáng kể so với tỷ lệ 27% của apixaban.",
+      "Trong các thuốc chống đông đường uống thế hệ mới (DOACs), apixaban có tỷ lệ thải trừ qua thận thấp nhất (chỉ khoảng 27%, phần còn lại thải qua gan và phân). Vì ít phụ thuộc vào chức năng thận, apixaban ít bị tích lũy nhất và được xem là lựa chọn an toàn hàng đầu trên bệnh nhân suy thận mạn.",
+      "Rivaroxaban có tỷ lệ thải trừ qua thận khoảng một phần ba ở dạng còn hoạt tính (cao hơn apixaban) và đòi hỏi chỉnh liều thận trọng hơn khi suy thận."
     ]
   },
   {
     "id": 1639,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng cao",
+    "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Aspirin liều cao trên 2 g/ngày lại hạn chế tác dụng chống kết tập tiểu cầu vì:",
+    "question": "Thuốc ức chế trực tiếp yếu tố Xa đường uống mà liều 15 – 20 mg bắt buộc uống cùng thức ăn để tối đa hóa hấp thu:",
     "options": [
-      "Kích thích hoạt hóa thụ thể GP IIb/IIIa",
-      "Hoạt hóa mạnh thromboxan synthetase",
-      "Tăng giải phóng ADP từ màng tiểu cầu",
-      "Ức chế cả COX nội mạc, giảm PGI2"
+      "Apixaban",
+      "Dabigatran",
+      "Edoxaban",
+      "Rivaroxaban"
     ],
     "correct": 3,
-    "explanation": "Ở liều thấp (100–160 mg/ngày), aspirin ức chế chọn lọc cyclooxygenase (COX) của tiểu cầu làm giảm tổng hợp thromboxan A2 (TXA2 – gây kết tập tiểu cầu, co mạch) mà ít ảnh hưởng thành mạch. Khi tăng lên liều cao (> 2 g/ngày), aspirin ức chế cả COX của tế bào nội mô thành mạch làm giảm tổng hợp prostacyclin (PGI2 – chất giãn mạch và đối kháng tác dụng kết tập của TXA2), khiến hiệu quả chống kết tập tiểu cầu bị hạn chế đáng kể.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống kết tập tiểu cầu, Aspirin",
+    "explanation": "Rivaroxaban ở liều điều trị cao (15 mg và 20 mg) có độ tan hạn chế nên nếu uống lúc đói sinh khả dụng giảm đáng kể (chỉ khoảng 66%). Khi uống cùng bữa ăn, thời gian lưu ở dạ dày – ruột kéo dài và sự hòa tan tăng lên giúp sinh khả dụng đạt gần như tối đa (> 80 – 100%).",
+    "reference": "Trọng tâm Dược lý 2 – Thuốc chống đông đường uống thế hệ mới (DOACs)",
     "distractorExplanations": [
-      "Aspirin không kích thích trực tiếp thụ thể GP IIb/IIIa; hiện tượng giảm hiệu lực ở liều cao bắt nguồn từ mất cân bằng TXA2/PGI2 do ức chế COX nội mạc.",
-      "Aspirin và các NSAID ức chế thromboxan synthetase chứ không bao giờ hoạt hóa enzym này ngay cả khi dùng liều cao.",
-      "Ngược lại, aspirin có ái lực với receptor màng tiểu cầu giúp ổn định màng và ngăn giải phóng ADP, không làm tăng phóng thích ADP.",
-      "Ở liều thấp (100–160 mg/ngày), aspirin ức chế chọn lọc cyclooxygenase (COX) của tiểu cầu làm giảm tổng hợp thromboxan A2 (TXA2 – gây kết tập tiểu cầu, co mạch) mà ít ảnh hưởng thành mạch. Khi tăng lên liều cao (> 2 g/ngày), aspirin ức chế cả COX của tế bào nội mô thành mạch làm giảm tổng hợp prostacyclin (PGI2 – chất giãn mạch và đối kháng tác dụng kết tập của TXA2), khiến hiệu quả chống kết tập tiểu cầu bị hạn chế đáng kể."
+      "Apixaban hấp thu ổn định không phụ thuộc vào bữa ăn, có thể uống cùng hoặc không cùng thức ăn ở mọi mức liều.",
+      "Dabigatran ức chế trực tiếp thrombin (không phải yếu tố Xa), thức ăn chỉ làm chậm nhẹ thời gian đạt đỉnh chứ không bắt buộc để tăng sinh khả dụng.",
+      "Edoxaban ức chế trực tiếp yếu tố Xa nhưng có thể uống cùng hoặc không cùng bữa ăn do thức ăn ảnh hưởng không đáng kể tới hấp thu.",
+      "Rivaroxaban ở liều điều trị cao (15 mg và 20 mg) có độ tan hạn chế nên nếu uống lúc đói sinh khả dụng giảm đáng kể (chỉ khoảng 66%). Khi uống cùng bữa ăn, thời gian lưu ở dạ dày – ruột kéo dài và sự hòa tan tăng lên giúp sinh khả dụng đạt gần như tối đa (> 80 – 100%)."
     ]
   },
   {
     "id": 1640,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng",
+    "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Dẫn xuất thienopyridin làm tăng PGD2, PGE1 tiểu cầu và còn tác dụng kéo dài 4 ngày sau ngừng thuốc:",
+    "question": "Dùng aspirin liều cao (> 2 g/ngày) lại làm hạn chế tác dụng chống kết tập tiểu cầu vì:",
     "options": [
-      "Ticlopidin",
-      "Dipyridamol",
-      "Tirofiban",
-      "Aspirin"
+      "Ức chế tổng hợp PGI2 ở thành mạch",
+      "Cảm ứng trực tiếp thromboxan synthetase",
+      "Hoạt hóa thụ thể GP IIb/IIIa trên màng",
+      "Kích thích tiểu cầu giải phóng thêm ADP"
     ],
     "correct": 0,
-    "explanation": "Ticlopidin (Ticlid) là dẫn xuất thienopyridin hấp thu nhanh qua tiêu hóa (uống trong bữa ăn), thời gian bán thải khoảng 30 giờ; tác dụng kéo dài 4 ngày sau khi dùng và duy trì thêm 4 ngày sau khi ngừng thuốc. Bên cạnh cơ chế chính là ức chế gắn ADP vào receptor trên màng tiểu cầu để cản trở hoạt hóa GP IIb/IIIa, giáo trình còn nhấn mạnh ticlopidin làm tăng PGD2 và PGE1 trong tiểu cầu giúp chống kết dính tiểu cầu và kéo dài thời gian chảy máu.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống kết tập tiểu cầu, Ticlopidin",
+    "explanation": "Aspirin liều thấp ức chế chọn lọc COX của tiểu cầu làm giảm TXA2 (gây kết tập) mà ít ảnh hưởng nội mô mạch máu. Khi tăng lên liều cao (> 2 g/ngày), thuốc ức chế cả COX của thành mạch làm giảm mạnh tổng hợp prostacyclin (PGI2) – chất đối kháng sinh lý với TXA2, khiến hiệu quả chống kết tập tiểu cầu bị hạn chế.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Aspirin (Tác dụng và cơ chế)",
     "distractorExplanations": [
-      "Ticlopidin (Ticlid) là dẫn xuất thienopyridin hấp thu nhanh qua tiêu hóa (uống trong bữa ăn), thời gian bán thải khoảng 30 giờ; tác dụng kéo dài 4 ngày sau khi dùng và duy trì thêm 4 ngày sau khi ngừng thuốc. Bên cạnh cơ chế chính là ức chế gắn ADP vào receptor trên màng tiểu cầu để cản trở hoạt hóa GP IIb/IIIa, giáo trình còn nhấn mạnh ticlopidin làm tăng PGD2 và PGE1 trong tiểu cầu giúp chống kết dính tiểu cầu và kéo dài thời gian chảy máu.",
-      "Dipyridamol không thuộc nhóm thienopyridin mà chống kết tập tiểu cầu qua ức chế sát nhập adenosin và ức chế phosphodiesterase làm tăng AMP vòng tiểu cầu.",
-      "Tirofiban là chất ức chế trực tiếp receptor GP IIb/IIIa đường tiêm tĩnh mạch dùng phối hợp heparin trong hội chứng vành cấp, không phải dẫn xuất thienopyridin đường uống.",
-      "Aspirin là dẫn xuất salicylat tác động qua acetyl hóa COX tiểu cầu giảm TXA2, không thuộc dẫn xuất thienopyridin và không làm tăng PGD2, PGE1."
+      "Aspirin liều thấp ức chế chọn lọc COX của tiểu cầu làm giảm TXA2 (gây kết tập) mà ít ảnh hưởng nội mô mạch máu. Khi tăng lên liều cao (> 2 g/ngày), thuốc ức chế cả COX của thành mạch làm giảm mạnh tổng hợp prostacyclin (PGI2) – chất đối kháng sinh lý với TXA2, khiến hiệu quả chống kết tập tiểu cầu bị hạn chế.",
+      "Aspirin ức chế chứ không cảm ứng enzym tổng hợp thromboxan A2 của tiểu cầu.",
+      "Aspirin ngăn hoạt hóa gián tiếp GP IIb/IIIa thông qua giảm TXA2, không bao giờ hoạt hóa thụ thể này.",
+      "Aspirin còn giúp ổn định màng tiểu cầu nên làm giảm giải phóng ADP chứ không kích thích tiểu cầu tiết thêm ADP."
     ]
   },
   {
     "id": 1641,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng",
+    "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thuốc ức chế thụ thể GP IIb/IIIa tiểu cầu, thường phối hợp heparin trong nhồi máu cơ tim và đau thắt ngực không ổn định:",
+    "question": "BN sau đặt stent mạch vành đang dùng clopidogrel, cần thuốc bảo vệ dạ dày, TRÁNH chọn:",
     "options": [
-      "Ticlopidin",
-      "Tirofiban",
-      "Clopidogrel",
-      "Dipyridamol"
+      "Pantoprazol",
+      "Omeprazol",
+      "Famotidin",
+      "Sucralfat"
     ],
     "correct": 1,
-    "explanation": "Thụ thể GP IIb/IIIa trên màng tiểu cầu là vị trí gắn fibrinogen tạo cầu nối liên kết các tiểu cầu – con đường chung cuối cùng của sự kết tập tiểu cầu. Tirofiban (cùng với lamifiban, abciximab, eptifibatid) phong bế trực tiếp thụ thể GP IIb/IIIa nên cho hiệu lực chống kết tập cực mạnh; trên lâm sàng thường dùng đường tiêm phối hợp với heparin mang lại hiệu quả tốt trong nhồi máu cơ tim cấp và cơn đau thắt ngực không ổn định.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống kết tập tiểu cầu, chất ức chế GP IIb/IIIa",
+    "explanation": "Clopidogrel là tiền dược cần được gan hoạt hóa qua enzym CYP2C19 để tạo chất chuyển hóa gắn thụ thể P2Y12. Omeprazol là thuốc ức chế mạnh CYP2C19 nên khi phối hợp sẽ làm giảm hoạt hóa clopidogrel, giảm tác dụng chống kết tập tiểu cầu và tăng nguy cơ tái tắc stent mạch vành.",
+    "reference": "Trọng tâm Dược lý 2 – Thuốc kháng thụ thể P2Y12 (Clopidogrel)",
     "distractorExplanations": [
-      "Ticlopidin chỉ ngăn hoạt hóa GP IIb/IIIa một cách gián tiếp thông qua ức chế thụ thể ADP (P2Y12) đường uống, không phải chất ức chế trực tiếp thụ thể GP IIb/IIIa.",
-      "Thụ thể GP IIb/IIIa trên màng tiểu cầu là vị trí gắn fibrinogen tạo cầu nối liên kết các tiểu cầu – con đường chung cuối cùng của sự kết tập tiểu cầu. Tirofiban (cùng với lamifiban, abciximab, eptifibatid) phong bế trực tiếp thụ thể GP IIb/IIIa nên cho hiệu lực chống kết tập cực mạnh; trên lâm sàng thường dùng đường tiêm phối hợp với heparin mang lại hiệu quả tốt trong nhồi máu cơ tim cấp và cơn đau thắt ngực không ổn định.",
-      "Clopidogrel là dẫn xuất thienopyridin ức chế thụ thể ADP đường uống, không gắn trực tiếp lên thụ thể GP IIb/IIIa như tirofiban.",
-      "Dipyridamol ức chế phosphodiesterase và thu hồi adenosin làm tăng AMP vòng tiểu cầu, không phong bế trực tiếp thụ thể GP IIb/IIIa."
+      "Pantoprazol ít ức chế CYP2C19 hơn hẳn omeprazol nên thường được ưu tiên chọn thay thế khi cần dùng PPI cùng clopidogrel.",
+      "Clopidogrel là tiền dược cần được gan hoạt hóa qua enzym CYP2C19 để tạo chất chuyển hóa gắn thụ thể P2Y12. Omeprazol là thuốc ức chế mạnh CYP2C19 nên khi phối hợp sẽ làm giảm hoạt hóa clopidogrel, giảm tác dụng chống kết tập tiểu cầu và tăng nguy cơ tái tắc stent mạch vành.",
+      "Famotidin là thuốc kháng histamin H2 không ức chế CYP2C19, an toàn khi phối hợp với clopidogrel.",
+      "Sucralfat tác dụng bảo vệ niêm mạc dạ dày tại chỗ và hầu như không hấp thu, không ảnh hưởng chuyển hóa clopidogrel qua CYP2C19."
     ]
   },
   {
     "id": 1642,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "BN sau đặt stent mạch vành đang uống clopidogrel, tránh phối hợp thuốc nào do ức chế CYP2C19 làm giảm hoạt hóa tiền dược?",
+    "question": "Thuốc kháng thụ thể P2Y12 gắn thuận nghịch, hay gây khó thở cơ năng và ngưng xoang do ức chế thu hồi adenosin:",
     "options": [
-      "Pantoprazol",
-      "Famotidin",
-      "Omeprazol",
-      "Sucralfat"
+      "Clopidogrel",
+      "Prasugrel",
+      "Ticagrelor",
+      "Ticlopidin"
     ],
     "correct": 2,
-    "explanation": "Clopidogrel là một tiền dược cần được hoạt hóa tại gan chủ yếu nhờ enzym CYP2C19 thành chất chuyển hóa có hoạt tính gắn vào thụ thể P2Y12 tiểu cầu. Omeprazol là chất ức chế mạnh CYP2C19 nên khi dùng chung sẽ cản trở quá trình tạo chất có hoạt tính của clopidogrel, làm suy giảm hiệu quả chống kết tập tiểu cầu và tăng nguy cơ tái tắc stent mạch vành. Khi cần bảo vệ dạ dày ở nhóm bệnh nhân này nên ưu tiên pantoprazol hoặc thuốc kháng H2 ít ức chế CYP2C19.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống kết tập tiểu cầu (bổ sung tương tác lâm sàng Clopidogrel)",
+    "explanation": "Ticagrelor gắn trực tiếp và thuận nghịch vào vị trí dị lập thể của thụ thể P2Y12 mà không cần chuyển hóa qua gan nên khởi phát tác dụng nhanh hơn clopidogrel. Do đồng thời ức chế chất vận chuyển thu hồi adenosin nội sinh, thuốc gây tác dụng phụ đặc thù là khó thở cơ năng và ngưng xoang, chậm nhịp.",
+    "reference": "Trọng tâm Dược lý 2 – Thuốc kháng thụ thể P2Y12 (Ticagrelor)",
     "distractorExplanations": [
-      "Pantoprazol là thuốc ức chế bơm proton hầu như không ức chế mạnh CYP2C19 nên thường được ưu tiên lựa chọn thay thế khi cần dùng PPI cùng clopidogrel.",
-      "Famotidin là thuốc kháng thụ thể H2 không ức chế CYP2C19 (khác với cimetidin), do đó không làm giảm hoạt hóa tiền dược clopidogrel.",
-      "Clopidogrel là một tiền dược cần được hoạt hóa tại gan chủ yếu nhờ enzym CYP2C19 thành chất chuyển hóa có hoạt tính gắn vào thụ thể P2Y12 tiểu cầu. Omeprazol là chất ức chế mạnh CYP2C19 nên khi dùng chung sẽ cản trở quá trình tạo chất có hoạt tính của clopidogrel, làm suy giảm hiệu quả chống kết tập tiểu cầu và tăng nguy cơ tái tắc stent mạch vành. Khi cần bảo vệ dạ dày ở nhóm bệnh nhân này nên ưu tiên pantoprazol hoặc thuốc kháng H2 ít ức chế CYP2C19.",
-      "Sucralfat tác dụng bao phủ niêm mạc dạ dày tại chỗ và hầu như không hấp thu vào tuần hoàn toàn thân nên không ức chế enzym CYP2C19 tại gan."
+      "Clopidogrel là tiền dược thienopyridin gắn không thuận nghịch vào thụ thể P2Y12 qua CYP2C19, không ức chế thu hồi adenosin.",
+      "Prasugrel thuộc nhóm thienopyridin gắn không thuận nghịch P2Y12, nổi bật với nguy cơ xuất huyết nặng nhưng không gây khó thở do adenosin.",
+      "Ticagrelor gắn trực tiếp và thuận nghịch vào vị trí dị lập thể của thụ thể P2Y12 mà không cần chuyển hóa qua gan nên khởi phát tác dụng nhanh hơn clopidogrel. Do đồng thời ức chế chất vận chuyển thu hồi adenosin nội sinh, thuốc gây tác dụng phụ đặc thù là khó thở cơ năng và ngưng xoang, chậm nhịp.",
+      "Ticlopidin là thienopyridin thế hệ cũ gắn không thuận nghịch P2Y12, gây rối loạn tiêu hóa và giảm bạch cầu hạt chứ không gây khó thở do adenosin."
     ]
   },
   {
     "id": 1643,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thuốc tiêu fibrin phân lập từ liên cầu khuẩn tan máu nhóm A, có tính kháng nguyên và dùng được tại chỗ thông ống dẫn lưu mủ:",
+    "question": "Dẫn xuất thienopyridin uống trong bữa ăn, t1/2 khoảng 30 giờ, tác dụng còn kéo dài 4 ngày sau ngừng thuốc:",
     "options": [
-      "Tenecteplase",
-      "Alteplase",
-      "Urokinase",
-      "Streptokinase"
+      "Dipyridamol",
+      "Ticagrelor",
+      "Tirofiban",
+      "Ticlopidin"
     ],
     "correct": 3,
-    "explanation": "Streptokinase là enzym phân lập từ liên cầu khuẩn tan máu nhóm A, tạo phức với plasminogen để chuyển thành plasmin làm tiêu sợi huyết, đồng thời thủy phân nucleoprotein thành base purin tự do và pyrimidin nucleotid giúp làm loãng mủ đặc. Do bản chất là \"protein lạ\", thuốc có tính kháng nguyên cao dễ gây dị ứng/sốc phản vệ và bị kháng thể trung hòa nếu tái sử dụng sớm. Ngoài chỉ định toàn thân trị huyết khối cấp, thuốc còn dùng tại chỗ điều trị viêm mủ màng phổi, đọng máu màng phổi/khớp và thông ống dẫn lưu mủ.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các thuốc làm tiêu fibrin, Streptokinase",
+    "explanation": "Ticlopidin là dẫn xuất thienopyridin hấp thu nhanh qua tiêu hóa và nên uống trong bữa ăn để tăng dung nạp. Thuốc có t1/2 khoảng 30 giờ, ức chế không hồi phục gắn ADP vào thụ thể tiểu cầu (làm tăng PGD2, PGE1) nên tác dụng chống kết tập kéo dài 4 ngày trong lúc dùng và 4 ngày sau khi ngừng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống kết tập tiểu cầu (Ticlopidin)",
     "distractorExplanations": [
-      "Tenecteplase là dẫn xuất tái tổ hợp biến đổi từ t-PA của người có tính chọn lọc cao trên fibrin cục máu đông, không phải protein vi khuẩn.",
-      "Alteplase là chất hoạt hóa plasminogen mô tái tổ hợp (rt-PA) giống protein người nên không có tính kháng nguyên mạnh như streptokinase và không có nguồn gốc liên cầu.",
-      "Urokinase là enzym phân lập từ thận hoặc nước tiểu người nên ít gây phản ứng kháng nguyên và không xuất xứ từ liên cầu khuẩn tan máu nhóm A.",
-      "Streptokinase là enzym phân lập từ liên cầu khuẩn tan máu nhóm A, tạo phức với plasminogen để chuyển thành plasmin làm tiêu sợi huyết, đồng thời thủy phân nucleoprotein thành base purin tự do và pyrimidin nucleotid giúp làm loãng mủ đặc. Do bản chất là \"protein lạ\", thuốc có tính kháng nguyên cao dễ gây dị ứng/sốc phản vệ và bị kháng thể trung hòa nếu tái sử dụng sớm. Ngoài chỉ định toàn thân trị huyết khối cấp, thuốc còn dùng tại chỗ điều trị viêm mủ màng phổi, đọng máu màng phổi/khớp và thông ống dẫn lưu mủ."
+      "Dipyridamol không phải dẫn xuất thienopyridin; thuốc ức chế phosphodiesterase và tăng adenosin, t1/2 ngắn hơn và hồi phục nhanh.",
+      "Ticagrelor thuộc nhóm non-thienopyridin gắn thuận nghịch P2Y12 nên tiểu cầu hồi phục nhanh hơn sau ngừng thuốc.",
+      "Tirofiban là chất đối kháng trực tiếp thụ thể GP IIb/IIIa dùng đường tiêm tĩnh mạch, không phải thuốc uống dẫn xuất thienopyridin.",
+      "Ticlopidin là dẫn xuất thienopyridin hấp thu nhanh qua tiêu hóa và nên uống trong bữa ăn để tăng dung nạp. Thuốc có t1/2 khoảng 30 giờ, ức chế không hồi phục gắn ADP vào thụ thể tiểu cầu (làm tăng PGD2, PGE1) nên tác dụng chống kết tập kéo dài 4 ngày trong lúc dùng và 4 ngày sau khi ngừng."
     ]
   },
   {
     "id": 1644,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng cao",
+    "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thai phụ bị nghẽn mạch phổi nặng dù streptokinase không qua nhau thai vẫn chống chỉ định chủ yếu vì nguy cơ:",
+    "question": "BN tràn mủ màng phổi có ống dẫn lưu bị tắc do cục fibrin, thuốc nào có thể bơm tại chỗ để thông:",
     "options": [
-      "Bong rau sớm và xuất huyết",
-      "Dị tật xương mũi của thai",
-      "Tan máu và vàng da sơ sinh",
-      "Suy giảm tiểu cầu bào thai"
+      "Streptokinase",
+      "Aprotinin",
+      "Thrombin",
+      "Acid tranexamic"
     ],
     "correct": 0,
-    "explanation": "Dù streptokinase có phân tử lớn không qua được hàng rào nhau thai (không gây độc trực tiếp trên thai như coumarin), thuốc lại hoạt hóa mạnh hệ plasmin toàn thân gây tiêu fibrin lan tỏa tại giường mạch máu tử cung – bánh rau. Hậu quả là nguy cơ rất cao gây bong rau non (bong rau sớm) kèm xuất huyết tử cung ồ ạt đe dọa tính mạng cả mẹ và con. Ngoài thai kỳ, giáo trình cũng chống chỉ định streptokinase sau phẫu thuật chưa quá 8 ngày, mới đẻ/sảy thai chưa quá 4 ngày, dùng thuốc chưa quá 6 tháng hoặc mới nhiễm liên cầu.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Streptokinase, chống chỉ định",
+    "explanation": "Ngoài chỉ định toàn thân trong nhồi máu cơ tim hay tắc mạch cấp, streptokinase còn được dùng tại chỗ để làm tan sợi huyết trong viêm mủ màng phổi, đọng máu màng phổi, ổ khớp và thông ống dẫn lưu mủ bị tắc. Thuốc hoạt hóa plasminogen thành plasmin làm tiêu mạng lưới fibrin gây bít tắc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc làm tiêu fibrin (Streptokinase)",
     "distractorExplanations": [
-      "Dù streptokinase có phân tử lớn không qua được hàng rào nhau thai (không gây độc trực tiếp trên thai như coumarin), thuốc lại hoạt hóa mạnh hệ plasmin toàn thân gây tiêu fibrin lan tỏa tại giường mạch máu tử cung – bánh rau. Hậu quả là nguy cơ rất cao gây bong rau non (bong rau sớm) kèm xuất huyết tử cung ồ ạt đe dọa tính mạng cả mẹ và con. Ngoài thai kỳ, giáo trình cũng chống chỉ định streptokinase sau phẫu thuật chưa quá 8 ngày, mới đẻ/sảy thai chưa quá 4 ngày, dùng thuốc chưa quá 6 tháng hoặc mới nhiễm liên cầu.",
-      "Dị tật xương mũi, mắt và xương bào thai là hậu quả của thuốc kháng vitamin K (coumarin) đi qua nhau thai trong 3 tháng đầu, không xảy ra với streptokinase.",
-      "Tan máu và tăng bilirubin gây vàng da ở trẻ sơ sinh thiếu tháng là tai biến của vitamin K liều cao (> 5 mg/kg/ngày), không phải lý do chống chỉ định streptokinase ở thai phụ.",
-      "Streptokinase không qua được hàng rào nhau thai nên không trực tiếp gây suy giảm tiểu cầu ở tuần hoàn bào thai."
+      "Ngoài chỉ định toàn thân trong nhồi máu cơ tim hay tắc mạch cấp, streptokinase còn được dùng tại chỗ để làm tan sợi huyết trong viêm mủ màng phổi, đọng máu màng phổi, ổ khớp và thông ống dẫn lưu mủ bị tắc. Thuốc hoạt hóa plasminogen thành plasmin làm tiêu mạng lưới fibrin gây bít tắc.",
+      "Aprotinin tạo phức bất hoạt plasmin để chống tiêu fibrin, tác dụng ngược lại với mục tiêu làm tan sợi huyết gây tắc ống dẫn lưu.",
+      "Thrombin thúc đẩy chuyển fibrinogen thành fibrin làm đông máu tại chỗ, không có tác dụng tiêu sợi huyết để thông tắc ống dẫn lưu.",
+      "Acid tranexamic là thuốc chống tiêu fibrin ngăn cản plasminogen gắn fibrin, làm bền cục máu đông nên sẽ càng gây bít tắc ống dẫn lưu."
     ]
   },
   {
     "id": 1645,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng cao",
+    "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "BN chảy máu đường tiết niệu do tiêu fibrin cấp, KHÔNG chọn aprotinin vì đặc điểm dược động học nào?",
+    "question": "Các trường hợp sau CHỐNG CHỈ ĐỊNH dùng streptokinase, TRỪ:",
     "options": [
-      "Không lọc qua được cầu thận",
-      "Thải qua thận dạng mất hoạt tính",
-      "Gây kết tinh tại ống lượn xa",
-      "Bán thải quá dài gây tích lũy"
+      "Mới phẫu thuật chưa quá 8 ngày",
+      "Nhồi máu cơ tim cấp giờ thứ 2",
+      "Mới đẻ hoặc sảy thai chưa quá 4 ngày",
+      "Mới mắc bệnh do liên cầu khuẩn"
     ],
     "correct": 1,
-    "explanation": "Aprotinin là đa peptid ức chế protease (tạo phức bất hoạt plasmin, đồng thời ức chế trypsin, chymotrypsin, kalikrein) lấy từ tụy, phổi, gan, tuyến mang tai động vật; uống bị phân hủy nên phải tiêm và có thời gian bán thải ngắn. Tuy thải trừ qua thận nhưng aprotinin bài xuất ra nước tiểu hoàn toàn dưới dạng đã mất hoạt tính nên không còn tác dụng ức chế plasmin tại đường tiết niệu; vì vậy chống chỉ định hoặc không dùng aprotinin cho chảy máu tiêu fibrin đường tiết niệu.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống tiêu fibrin, Aprotinin",
+    "explanation": "Streptokinase tạo phức với plasminogen thành dạng hoạt hóa chuyển plasminogen thành plasmin làm tiêu cục máu đông, được chỉ định trong nhồi máu cơ tim cấp, tắc mạch phổi thể nặng, tắc động mạch cấp. Thuốc chống chỉ định khi mới mổ < 8 ngày, mới đẻ/sảy thai < 4 ngày, hoặc mới nhiễm liên cầu do có sẵn kháng thể trung hòa và nguy cơ sốc phản vệ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc làm tiêu fibrin (Streptokinase)",
     "distractorExplanations": [
-      "Aprotinin vẫn thải trừ qua đường thận chứ không bị chặn hoàn toàn ở cầu thận; vấn đề cốt lõi là dạng thải ra không còn hoạt tính chống tiêu fibrin.",
-      "Aprotinin là đa peptid ức chế protease (tạo phức bất hoạt plasmin, đồng thời ức chế trypsin, chymotrypsin, kalikrein) lấy từ tụy, phổi, gan, tuyến mang tai động vật; uống bị phân hủy nên phải tiêm và có thời gian bán thải ngắn. Tuy thải trừ qua thận nhưng aprotinin bài xuất ra nước tiểu hoàn toàn dưới dạng đã mất hoạt tính nên không còn tác dụng ức chế plasmin tại đường tiết niệu; vì vậy chống chỉ định hoặc không dùng aprotinin cho chảy máu tiêu fibrin đường tiết niệu.",
-      "Gây kết tinh tại ống thận là độc tính điển hình của nhóm sulfamid kháng khuẩn, không phải đặc điểm dược động học của aprotinin.",
-      "Trái lại, aprotinin có thời gian bán thải ngắn (không phải quá dài), nên nguyên nhân không dùng cho đường tiết niệu là do thuốc thải qua thận ở dạng mất hoạt tính."
+      "Bệnh nhân sau phẫu thuật chưa quá 8 ngày có vết thương chưa liền vững, dùng thuốc tiêu sợi huyết gây xuất huyết ổ mổ nghiêm trọng.",
+      "Streptokinase tạo phức với plasminogen thành dạng hoạt hóa chuyển plasminogen thành plasmin làm tiêu cục máu đông, được chỉ định trong nhồi máu cơ tim cấp, tắc mạch phổi thể nặng, tắc động mạch cấp. Thuốc chống chỉ định khi mới mổ < 8 ngày, mới đẻ/sảy thai < 4 ngày, hoặc mới nhiễm liên cầu do có sẵn kháng thể trung hòa và nguy cơ sốc phản vệ.",
+      "Phụ nữ mới sinh hoặc sảy thai chưa quá 4 ngày có nguy cơ băng huyết tử cung nặng nếu dùng streptokinase làm tan cục máu đông cầm máu.",
+      "Người mới nhiễm liên cầu khuẩn tan máu nhóm A đã sinh hiệu giá kháng thể cao kháng streptokinase, làm mất tác dụng và dễ gây sốc phản vệ."
     ]
   },
   {
     "id": 1646,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thuốc chống tiêu fibrin tổng hợp dùng được đường uống, ức chế hoạt hóa plasminogen và kìm hãm plasmin:",
+    "question": "Phát biểu nào sau đây SAI về thuốc chống tiêu fibrin aprotinin:",
     "options": [
-      "Aprotinin",
-      "Phytomenadion",
-      "Acid aminocaproic",
-      "Carbazochrom"
+      "Là đa peptid động vật, dễ gây dị ứng",
+      "Uống mất tác dụng nên phải dùng tiêm",
+      "Chống chảy máu tốt ở đường tiết niệu",
+      "Ức chế plasmin, trypsin và kallikrein"
     ],
     "correct": 2,
-    "explanation": "Acid ε-aminocaproic (EACA, cùng nhóm tổng hợp với PAMBA và AMCA/acid tranexamic) chống tiêu fibrin theo hai khâu: ức chế sự hoạt hóa plasminogen thành plasmin và kìm hãm không cho plasmin tác động lên fibrin, giúp cục máu đông không bị giáng hóa sớm. Khác với aprotinin là peptid phải tiêm, thuốc tổng hợp này dùng được đường uống và chỉ định phòng chảy máu sau phẫu thuật tạo hình, tai mũi họng, cắt bỏ tiền liệt tuyến, trạng thái thiếu fibrin nguyên phát hoặc tiêu fibrin cấp.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống tiêu fibrin tổng hợp",
+    "explanation": "Aprotinin là đa peptid chiết xuất từ tụy, tuyến mang tai, phổi hoặc gan động vật nên bị dịch tiêu hóa phân hủy khi uống (phải tiêm) và dễ gây dị ứng. Thuốc tạo phức bất hoạt plasmin, trypsin, chymotrypsin, kallikrein; tuy nhiên aprotinin thải qua thận dưới dạng mất hoạt tính nên không dùng chống tiêu fibrin đường tiết niệu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống tiêu fibrin (Aprotinin)",
     "distractorExplanations": [
-      "Aprotinin là đa peptid nguồn gốc động vật (không phải thuốc tổng hợp), bị phân hủy khi uống nên phải tiêm, và cơ chế là tạo phức trực tiếp bất hoạt plasmin cùng các protease khác.",
-      "Phytomenadion (vitamin K1) thúc đẩy tổng hợp các yếu tố đông máu II, VII, IX, X ở gan, không phải thuốc chống tiêu fibrin và không ức chế plasminogen.",
-      "Acid ε-aminocaproic (EACA, cùng nhóm tổng hợp với PAMBA và AMCA/acid tranexamic) chống tiêu fibrin theo hai khâu: ức chế sự hoạt hóa plasminogen thành plasmin và kìm hãm không cho plasmin tác động lên fibrin, giúp cục máu đông không bị giáng hóa sớm. Khác với aprotinin là peptid phải tiêm, thuốc tổng hợp này dùng được đường uống và chỉ định phòng chảy máu sau phẫu thuật tạo hình, tai mũi họng, cắt bỏ tiền liệt tuyến, trạng thái thiếu fibrin nguyên phát hoặc tiêu fibrin cấp.",
-      "Carbazochrom (Adrenoxyl) cầm máu nhờ tăng sức đề kháng mao mạch và giảm tính thấm thành mạch, không ức chế hệ plasminogen – plasmin."
+      "Đúng theo giáo trình: aprotinin là đa peptid lấy từ mô động vật (tụy, tuyến mang tai, phổi, gan), điều chế đắt tiền và có thể gây dị ứng.",
+      "Đúng theo giáo trình: vì bản chất là đa peptid bị enzym tiêu hóa phá hủy nên aprotinin uống mất tác dụng, bắt buộc dùng đường tiêm.",
+      "Aprotinin là đa peptid chiết xuất từ tụy, tuyến mang tai, phổi hoặc gan động vật nên bị dịch tiêu hóa phân hủy khi uống (phải tiêm) và dễ gây dị ứng. Thuốc tạo phức bất hoạt plasmin, trypsin, chymotrypsin, kallikrein; tuy nhiên aprotinin thải qua thận dưới dạng mất hoạt tính nên không dùng chống tiêu fibrin đường tiết niệu.",
+      "Đúng theo giáo trình: ngoài tạo phức bất hoạt plasmin, aprotinin còn ức chế các protease khác như trypsin, chymotrypsin và kallikrein."
     ]
   },
   {
@@ -39514,21 +39514,21 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Trong điều kiện sinh lý bình thường, máu sau khi ra khỏi lòng mạch sẽ đông lại sau:",
+    "question": "Chất được mô tổn thương giải phóng để khởi phát con đường đông máu ngoại sinh cùng Ca++ và phospholipid mô:",
     "options": [
-      "30 – 45 phút",
-      "10 – 15 phút",
-      "15 – 30 giây",
-      "2 – 4 phút"
+      "Yếu tố VIII",
+      "Yếu tố XII",
+      "Yếu tố XI",
+      "Yếu tố III"
     ],
     "correct": 3,
-    "explanation": "Đông máu là cơ chế tự bảo vệ của cơ thể giúp máu chuyển từ thể lỏng sang thể đặc nhờ chuyển fibrinogen hòa tan thành mạng lưới fibrin không hòa tan dưới xúc tác của thrombin. Theo giáo trình, ở người bình thường máu sau khi ra khỏi lòng mạch khoảng 2 – 4 phút sẽ đông lại qua 3 giai đoạn liên tiếp: tạo thrombokinase, tạo thrombin và tạo fibrin. Khoảng thời gian này là mốc cơ bản để nhận biết tình trạng chậm đông máu trên lâm sàng.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương, cơ chế đông máu",
+    "explanation": "Khi mô bị tổn thương, tế bào giải phóng thromboplastin (yếu tố III) và phospholipid mô. Hai yếu tố này kết hợp với ion Ca++ để hoạt hóa yếu tố VII, từ đó hoạt hóa tiếp yếu tố IX, V nhằm tạo thrombokinase ngoại sinh cho giai đoạn I của quá trình đông máu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương cơ chế đông máu",
     "distractorExplanations": [
-      "Khoảng 30 – 45 phút phản ánh rối loạn đông máu nặng (thiếu yếu tố đông máu hoặc đang dùng thuốc chống đông liều cao), không phải trị số sinh lý.",
-      "Khoảng 10 – 15 phút là thời gian đông máu kéo dài bất thường, không phải mốc sinh lý 2 – 4 phút bình thường khi máu ra khỏi lòng mạch.",
-      "Khoảng 15 – 30 giây là quá nhanh so với tốc độ hoàn tất cả ba giai đoạn đông máu huyết tương để tạo cục máu đông vững chắc.",
-      "Đông máu là cơ chế tự bảo vệ của cơ thể giúp máu chuyển từ thể lỏng sang thể đặc nhờ chuyển fibrinogen hòa tan thành mạng lưới fibrin không hòa tan dưới xúc tác của thrombin. Theo giáo trình, ở người bình thường máu sau khi ra khỏi lòng mạch khoảng 2 – 4 phút sẽ đông lại qua 3 giai đoạn liên tiếp: tạo thrombokinase, tạo thrombin và tạo fibrin. Khoảng thời gian này là mốc cơ bản để nhận biết tình trạng chậm đông máu trên lâm sàng."
+      "Yếu tố VIII tham gia con đường đông máu nội sinh (được yếu tố IX hoạt hóa), không phải yếu tố mô khởi phát đường ngoại sinh.",
+      "Yếu tố XII được sợi collagen hoạt hóa khi thành mạch tổn thương, đóng vai trò khởi phát con đường đông máu nội sinh chứ không phải ngoại sinh.",
+      "Yếu tố XI được phospholipid tiểu cầu hoạt hóa trong nhánh đông máu nội sinh để tiếp tục hoạt hóa yếu tố IX.",
+      "Khi mô bị tổn thương, tế bào giải phóng thromboplastin (yếu tố III) và phospholipid mô. Hai yếu tố này kết hợp với ion Ca++ để hoạt hóa yếu tố VII, từ đó hoạt hóa tiếp yếu tố IX, V nhằm tạo thrombokinase ngoại sinh cho giai đoạn I của quá trình đông máu."
     ]
   },
   {
@@ -39538,21 +39538,21 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Dạng vitamin K tổng hợp tan trong nước, vào cơ thể phải chuyển thành vitamin K2 nên tác dụng chậm:",
+    "question": "Thuốc làm đông máu tại chỗ chiết xuất từ não và phổi động vật, dùng cầm máu cam hoặc răng miệng:",
     "options": [
-      "Vitamin K3",
-      "Vitamin K1",
-      "Vitamin K2",
-      "Vitamin K4"
+      "Thrombokinase",
+      "Carbazochrom",
+      "Ethamsylat",
+      "Phytomenadion"
     ],
     "correct": 0,
-    "explanation": "Vitamin K3 (menadion) là dẫn chất tổng hợp có ưu điểm tan được trong nước nên đi vào tuần hoàn mà không cần acid mật hay dịch tụy nhũ hóa. Tuy nhiên, bản thân vitamin K3 chưa có hoạt tính trực tiếp mà sau khi vào cơ thể phải chuyển hóa thành vitamin K2 có hoạt tính mới kích hoạt được quá trình carboxyl hóa PIVKA tại microsom gan, do đó vitamin K3 xuất hiện tác dụng chậm. Cần lưu ý dạng K3, K4 cũng dễ gây kích ứng tiêu hóa và albumin niệu hơn K1.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K, nguồn gốc và dược động học",
+    "explanation": "Thrombokinase là tinh chất não và phổi động vật chứa enzym thrombokinase cùng các yếu tố đông máu. Thuốc chỉ dùng tại chỗ trong các trường hợp chảy máu ít, bề mặt như chảy máu cam hay chảy máu răng miệng (nếu chảy máu nhiều cần phối hợp băng ép chặt).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc làm đông máu tại chỗ (Thrombokinase)",
     "distractorExplanations": [
-      "Vitamin K3 (menadion) là dẫn chất tổng hợp có ưu điểm tan được trong nước nên đi vào tuần hoàn mà không cần acid mật hay dịch tụy nhũ hóa. Tuy nhiên, bản thân vitamin K3 chưa có hoạt tính trực tiếp mà sau khi vào cơ thể phải chuyển hóa thành vitamin K2 có hoạt tính mới kích hoạt được quá trình carboxyl hóa PIVKA tại microsom gan, do đó vitamin K3 xuất hiện tác dụng chậm. Cần lưu ý dạng K3, K4 cũng dễ gây kích ứng tiêu hóa và albumin niệu hơn K1.",
-      "Vitamin K1 (phytomenadion) là vitamin tự nhiên có trong thực vật, bản chất tan trong dầu nên cần acid mật và dịch tụy nhũ hóa để hấp thu, không phải dạng tổng hợp tan trong nước.",
-      "Vitamin K2 là dạng có hoạt tính sinh học do vi khuẩn đường ruột tổng hợp hoặc được tạo thành từ vitamin K3, không phải chế phẩm tổng hợp tan trong nước ban đầu.",
-      "Vitamin K4 (menadiol natri diphosphat) là dạng tổng hợp tan trong nước dùng đường uống hoặc tiêm, nhưng giáo trình chỉ nêu đặc điểm chuyển thành K2 gây tác dụng chậm đối với vitamin K3."
+      "Thrombokinase là tinh chất não và phổi động vật chứa enzym thrombokinase cùng các yếu tố đông máu. Thuốc chỉ dùng tại chỗ trong các trường hợp chảy máu ít, bề mặt như chảy máu cam hay chảy máu răng miệng (nếu chảy máu nhiều cần phối hợp băng ép chặt).",
+      "Carbazochrom (Adrenoxyl) là thuốc cầm máu toàn thân tổng hợp giúp tăng sức bền mao mạch, không phải tinh chất não phổi động vật.",
+      "Ethamsylat là thuốc làm đông máu toàn thân đường uống hoặc tiêm bắp tác động lên sức bền thành mao mạch.",
+      "Phytomenadion (vitamin K1) là thuốc đông máu toàn thân nguồn gốc thực vật, kích thích tổng hợp yếu tố đông máu ở gan."
     ]
   },
   {
@@ -39562,69 +39562,69 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Muối vô cơ uống 2 – 4 g/ngày, dùng cách quãng 3 – 4 ngày/đợt để làm đông máu toàn thân:",
+    "question": "Thuốc làm đông máu toàn thân dùng uống hoặc tiêm bắp, làm tăng sức bền mao mạch tương tự adrenoxyl:",
     "options": [
-      "Dobesylat calci",
-      "Calci clorid",
-      "Natri citrat",
-      "Calci heparin"
+      "Coagulen",
+      "Ethamsylat",
+      "Menadiol",
+      "Thrombin"
     ],
     "correct": 1,
-    "explanation": "Calci clorid cung cấp ion Ca2+ (yếu tố IV) – yếu tố thiết yếu để hoạt hóa các yếu tố đông máu, đặc biệt là yếu tố VIII, IX, X và xúc tác chuyển prothrombin thành thrombin trong cả con đường nội sinh lẫn ngoại sinh. Theo giáo trình, calci clorid được xếp vào nhóm thuốc làm đông máu toàn thân với liều trung bình đường uống 2 – 4 g/ngày và phải dùng cách quãng từng đợt 3 – 4 ngày để tránh tích lũy tăng calci máu.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc làm đông máu toàn thân, Calci clorid",
+    "explanation": "Ethamsylat (và dobesylat calci) có tác dụng và cơ chế tương tự adrenoxyl (carbazochrom): làm tăng sức đề kháng mao mạch và giảm tính thấm thành mạch, giúp rút ngắn thời gian chảy máu. Thuốc dùng uống 750 – 1.500 mg/ngày hoặc tiêm bắp 250 – 500 mg/ngày.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Ethamsylat và dobesylat calci",
     "distractorExplanations": [
-      "Dobesylat calci là thuốc cầm máu toàn thân có cơ chế tăng sức bền mao mạch và giảm tính thấm thành mạch tương tự adrenoxyl, không dùng theo phác đồ muối vô cơ 2 – 4 g/ngày.",
-      "Calci clorid cung cấp ion Ca2+ (yếu tố IV) – yếu tố thiết yếu để hoạt hóa các yếu tố đông máu, đặc biệt là yếu tố VIII, IX, X và xúc tác chuyển prothrombin thành thrombin trong cả con đường nội sinh lẫn ngoại sinh. Theo giáo trình, calci clorid được xếp vào nhóm thuốc làm đông máu toàn thân với liều trung bình đường uống 2 – 4 g/ngày và phải dùng cách quãng từng đợt 3 – 4 ngày để tránh tích lũy tăng calci máu.",
-      "Natri citrat là thuốc chống đông máu tại chỗ (tác dụng ngược lại) nhờ tạo phức chelat làm mất ion Ca2+ tự do, dùng bảo quản máu ngoài cơ thể.",
-      "Calci heparin là chế phẩm thuộc nhóm heparin phân tử lượng cao dùng đường tiêm để chống đông máu toàn thân, trái ngược hoàn toàn tác dụng cầm máu."
+      "Coagulen là tinh chất máu toàn phần và tiểu cầu dùng uống để thúc đẩy đông máu, không hoạt động theo cơ chế bền thành mao mạch.",
+      "Ethamsylat (và dobesylat calci) có tác dụng và cơ chế tương tự adrenoxyl (carbazochrom): làm tăng sức đề kháng mao mạch và giảm tính thấm thành mạch, giúp rút ngắn thời gian chảy máu. Thuốc dùng uống 750 – 1.500 mg/ngày hoặc tiêm bắp 250 – 500 mg/ngày.",
+      "Menadiol natri diphosphat (vitamin K4) là vitamin K tổng hợp tan trong nước, tham gia carboxyl hóa tiền yếu tố đông máu ở gan.",
+      "Thrombin là enzym làm đông máu tại chỗ chuyển trực tiếp fibrinogen thành fibrin, không dùng đường tiêm bắp."
     ]
   },
   {
     "id": 1650,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Thông hiểu",
+    "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Đặc điểm dược động học của nhóm vitamin K sau đây đúng, TRỪ:",
+    "question": "Chế phẩm làm đông máu toàn thân có bản chất tinh chất máu toàn phần, đặc biệt chứa tinh chất tiểu cầu:",
     "options": [
-      "Xuất hiện tác dụng sau tiêm khoảng 1 – 2 giờ",
-      "Dạng tự nhiên cần acid mật để hấp thu",
-      "Thải chủ yếu qua thận ở dạng nguyên vẹn",
-      "Dạng tổng hợp có thể tan được trong nước"
+      "Phytomenadion",
+      "Adrenoxyl",
+      "Coagulen",
+      "Calci clorid"
     ],
     "correct": 2,
-    "explanation": "Sau khi hấp thu vào tuần hoàn và tập trung tới gan để xúc tác tổng hợp các yếu tố đông máu II, VII, IX, X, vitamin K được chuyển hóa rồi bài xuất chủ yếu qua mật dưới dạng liên hợp với acid glucuronic; chỉ một phần nhỏ (khoảng 15%) được thải trừ qua thận. Do đó nhận định vitamin K thải chủ yếu qua thận ở dạng nguyên vẹn là sai về đường thải trừ lẫn dạng chuyển hóa.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K, dược động học",
+    "explanation": "Coagulen (dạng ống 20 mL dùng đường uống) và hemocoagulen (dạng ống 5 mL tiêm tĩnh mạch) là tinh chất máu toàn phần, đặc biệt chứa tinh chất của tiểu cầu. Chế phẩm này giúp bổ sung trực tiếp các yếu tố từ tiểu cầu và huyết tương nhằm thúc đẩy quá trình đông máu và cầm máu nhanh.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Coagulen",
     "distractorExplanations": [
-      "Nhận định này đúng: vì cần thời gian để gan tổng hợp và carboxyl hóa các tiền yếu tố đông máu, vitamin K xuất hiện tác dụng sau tiêm 1 – 2 giờ hoặc sau uống 6 – 12 giờ và kéo dài 8 – 12 giờ.",
-      "Nhận định này đúng: vitamin K tự nhiên (như K1) tan trong dầu nên bắt buộc phải có acid mật và dịch tụy nhũ hóa mới hấp thu qua ruột được.",
-      "Sau khi hấp thu vào tuần hoàn và tập trung tới gan để xúc tác tổng hợp các yếu tố đông máu II, VII, IX, X, vitamin K được chuyển hóa rồi bài xuất chủ yếu qua mật dưới dạng liên hợp với acid glucuronic; chỉ một phần nhỏ (khoảng 15%) được thải trừ qua thận. Do đó nhận định vitamin K thải chủ yếu qua thận ở dạng nguyên vẹn là sai về đường thải trừ lẫn dạng chuyển hóa.",
-      "Nhận định này đúng: các dạng vitamin K tổng hợp (K3, K4) có tính chất tan được trong nước nên dễ đi vào tuần hoàn mà không lệ thuộc vào dịch mật."
+      "Phytomenadion là vitamin K1 chiết xuất hoặc tổng hợp tương đương nguồn thực vật, không phải tinh chất máu và tiểu cầu.",
+      "Adrenoxyl (carbazochrom) là hoạt chất tổng hợp tác động làm giảm tính thấm thành mao mạch chứ không chứa tinh chất tiểu cầu.",
+      "Coagulen (dạng ống 20 mL dùng đường uống) và hemocoagulen (dạng ống 5 mL tiêm tĩnh mạch) là tinh chất máu toàn phần, đặc biệt chứa tinh chất của tiểu cầu. Chế phẩm này giúp bổ sung trực tiếp các yếu tố từ tiểu cầu và huyết tương nhằm thúc đẩy quá trình đông máu và cầm máu nhanh.",
+      "Calci clorid là muối vô cơ cung cấp ion Ca++ cần cho hoạt hóa các yếu tố đông máu, không phải chế phẩm tinh chất máu."
     ]
   },
   {
     "id": 1651,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Nhận biết",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thuốc cầm máu toàn thân tăng sức đề kháng mao mạch, có cơ chế tương tự adrenoxyl:",
+    "question": "Vai trò của ion Ca++ (calci clorid) trong quá trình đông máu gồm các ý sau, TRỪ:",
     "options": [
-      "Aprotinin",
-      "Coagulen",
-      "Thrombin",
-      "Ethamsylat"
+      "Tham gia đường nội sinh và ngoại sinh",
+      "Hoạt hóa các yếu tố VIII, IX, X",
+      "Chuyển prothrombin thành thrombin",
+      "Ức chế plasmin phân hủy lưới fibrin"
     ],
     "correct": 3,
-    "explanation": "Ethamsylat (cùng với dobesylat calci) được xếp cùng nhóm tác dụng với adrenoxyl (carbazochrom), giúp làm tăng sức đề kháng của mao mạch và giảm tính thấm thành mạch, từ đó rút ngắn thời gian chảy máu. Nhóm thuốc này hữu ích trong xuất huyết do mao mạch kém bền vững, rong kinh và dự phòng chảy máu sau phẫu thuật tạo hình, tai mũi họng hoặc cắt tiền liệt tuyến với liều uống 750 – 1500 mg/ngày hoặc tiêm bắp 250 – 500 mg/ngày.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Ethamsylat và dobesylat calci",
+    "explanation": "Ion Ca++ là yếu tố IV thiết yếu trong hầu hết các bước của thác đông máu nội sinh và ngoại sinh, đặc biệt giúp hoạt hóa các yếu tố VIII, IX, X và xúc tác chuyển prothrombin thành thrombin. Tuy nhiên Ca++ không ức chế plasmin; đó là vai trò của các thuốc chống tiêu fibrin.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương và Calci clorid",
     "distractorExplanations": [
-      "Aprotinin là đa peptid ức chế protease dùng để chống tiêu fibrin (tạo phức bất hoạt plasmin), không phải thuốc tác động lên thành mao mạch.",
-      "Coagulen là tinh chất máu toàn phần giàu tinh chất tiểu cầu thúc đẩy quá trình đông máu, không có cơ chế tác động lên sức bền thành mao mạch như adrenoxyl.",
-      "Thrombin là enzym làm đông máu tại chỗ chuyển fibrinogen thành fibrin (không tiêm tĩnh mạch), khác hẳn thuốc cầm máu toàn thân tăng sức bền mao mạch.",
-      "Ethamsylat (cùng với dobesylat calci) được xếp cùng nhóm tác dụng với adrenoxyl (carbazochrom), giúp làm tăng sức đề kháng của mao mạch và giảm tính thấm thành mạch, từ đó rút ngắn thời gian chảy máu. Nhóm thuốc này hữu ích trong xuất huyết do mao mạch kém bền vững, rong kinh và dự phòng chảy máu sau phẫu thuật tạo hình, tai mũi họng hoặc cắt tiền liệt tuyến với liều uống 750 – 1500 mg/ngày hoặc tiêm bắp 250 – 500 mg/ngày."
+      "Đúng theo sơ đồ đông máu: Ca++ góp mặt ở cả nhánh ngoại sinh (cùng yếu tố III, VII) và nhánh nội sinh tạo thrombokinase.",
+      "Đúng theo giáo trình: Ca++ cần thiết để hoạt hóa các yếu tố đông máu, nhất là các yếu tố VIII, IX và X.",
+      "Đúng theo giáo trình: cùng với thrombokinase và yếu tố V, X, Ca++ cần để chuyển prothrombin thành thrombin ở giai đoạn II.",
+      "Ion Ca++ là yếu tố IV thiết yếu trong hầu hết các bước của thác đông máu nội sinh và ngoại sinh, đặc biệt giúp hoạt hóa các yếu tố VIII, IX, X và xúc tác chuyển prothrombin thành thrombin. Tuy nhiên Ca++ không ức chế plasmin; đó là vai trò của các thuốc chống tiêu fibrin."
     ]
   },
   {
@@ -39634,69 +39634,69 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Đa peptid động vật bất hoạt plasmin, đồng thời ức chế trypsin, chymotrypsin và kalikrein:",
+    "question": "Khi dùng vitamin K bằng đường tiêm, hiệu lực cầm máu thường bắt đầu xuất hiện sau:",
     "options": [
-      "Aprotinin",
-      "Acid tranexamic",
-      "Acid aminocaproic",
-      "Carbazochrom"
+      "1 – 2 giờ",
+      "5 – 10 phút",
+      "6 – 12 giờ",
+      "24 – 48 giờ"
     ],
     "correct": 0,
-    "explanation": "Aprotinin là chất ức chế protease đa đích có bản chất đa peptid chiết xuất từ tụy, tuyến mang tai, phổi và gan động vật (uống mất tác dụng nên phải tiêm). Thuốc tạo phức \"aprotinin – plasmin\" làm mất hoạt tính phân giải fibrin của plasmin, đồng thời ức chế các enzym hủy protein khác như trypsin, chymotrypsin và kalikrein. Tuy nhiên, vì thải qua thận ở dạng mất hoạt tính nên không dùng chống tiêu fibrin đường tiết niệu và thuốc có thể gây dị ứng.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống tiêu fibrin, Aprotinin",
+    "explanation": "Vitamin K không tác động trực tiếp lên cục máu đông mà cần thời gian tới gan để carboxyl hóa tổng hợp các yếu tố II, VII, IX, X có hoạt tính. Do đó theo giáo trình, thuốc bắt đầu xuất hiện tác dụng sau tiêm 1 – 2 giờ (hoặc sau uống 6 – 12 giờ) và kéo dài 8 – 12 giờ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K (Dược động học)",
     "distractorExplanations": [
-      "Aprotinin là chất ức chế protease đa đích có bản chất đa peptid chiết xuất từ tụy, tuyến mang tai, phổi và gan động vật (uống mất tác dụng nên phải tiêm). Thuốc tạo phức \"aprotinin – plasmin\" làm mất hoạt tính phân giải fibrin của plasmin, đồng thời ức chế các enzym hủy protein khác như trypsin, chymotrypsin và kalikrein. Tuy nhiên, vì thải qua thận ở dạng mất hoạt tính nên không dùng chống tiêu fibrin đường tiết niệu và thuốc có thể gây dị ứng.",
-      "Acid tranexamic (AMCA) là dẫn xuất tổng hợp gắn cạnh tranh vị trí lysin trên plasminogen để ngăn tạo và tác động của plasmin, không phải đa peptid động vật và không ức chế kalikrein.",
-      "Acid aminocaproic (EACA) là thuốc tổng hợp dùng được đường uống giúp ức chế hoạt hóa plasminogen và kìm hãm plasmin, không phải đa peptid ức chế trypsin hay chymotrypsin.",
-      "Carbazochrom (Adrenoxyl) cầm máu nhờ làm tăng sức đề kháng mao mạch và giảm tính thấm thành mạch, không phải chất ức chế protease hay plasmin."
+      "Vitamin K không tác động trực tiếp lên cục máu đông mà cần thời gian tới gan để carboxyl hóa tổng hợp các yếu tố II, VII, IX, X có hoạt tính. Do đó theo giáo trình, thuốc bắt đầu xuất hiện tác dụng sau tiêm 1 – 2 giờ (hoặc sau uống 6 – 12 giờ) và kéo dài 8 – 12 giờ.",
+      "Khoảng 5 – 10 phút là quá sớm vì vitamin K phải đi vào gan kích thích tổng hợp mới các yếu tố đông máu hoàn chỉnh; cấp cứu tức thì cần dùng FFP hoặc PCC.",
+      "Khoảng 6 – 12 giờ là thời gian khởi phát tác dụng khi dùng vitamin K bằng đường uống chứ không phải đường tiêm.",
+      "Thời gian 24 – 48 giờ là quá chậm so với khởi phát thực tế sau tiêm (1 – 2 giờ) của vitamin K."
     ]
   },
   {
     "id": 1653,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Thông hiểu",
+    "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Ngoài bất hoạt yếu tố đông máu, heparin bám vào tế bào nội mạc mạch kích thích bài tiết chất nào?",
+    "question": "So với vitamin K1, các chế phẩm tổng hợp vitamin K3 và K4 dễ gây tác dụng phụ đặc trưng nào:",
     "options": [
-      "Prostacyclin thành mạch máu",
-      "Chất hoạt hóa plasminogen mô",
-      "Thromboxan A2 của tiểu cầu",
-      "Thromboplastin mô ngoại sinh"
+      "Loãng xương và gãy xương tự phát",
+      "Kích ứng thận gây albumin niệu",
+      "Hoại tử da vùng ngực, chi dưới",
+      "Giảm tiểu cầu kèm huyết khối"
     ],
     "correct": 1,
-    "explanation": "Bên cạnh cơ chế chủ đạo tạo phức với antithrombin III bất hoạt thrombin và các yếu tố IXa, Xa, XIa, XIIa, heparin còn bám được vào tế bào nội mạc mạch máu để kích thích tổng hợp và bài tiết yếu tố hoạt hóa plasminogen của mô (tissue Plasminogen Activator – tPA). Nhờ tăng phóng thích tPA chuyển plasminogen thành plasmin, heparin góp phần tạo khả năng chống huyết khối nhẹ tại lòng mạch.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin, tác dụng và cơ chế",
+    "explanation": "Các vitamin K tổng hợp (menadion K3, menadiol K4) dễ gây rối loạn tiêu hóa (buồn nôn, nôn), kích ứng niêm mạc thận gây albumin niệu và làm nặng thêm tình trạng tổn thương gan ở người suy gan. Ngoài ra liều cao ở trẻ sơ sinh thiếu tháng còn gây tan máu và tăng bilirubin huyết.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K (Tác dụng không mong muốn)",
     "distractorExplanations": [
-      "Prostacyclin (PGI2) do nội mạc mạch tổng hợp từ acid arachidonic giúp giãn mạch và chống kết tập tiểu cầu, không phải chất do heparin kích thích nội mạc bài tiết để tiêu huyết khối.",
-      "Bên cạnh cơ chế chủ đạo tạo phức với antithrombin III bất hoạt thrombin và các yếu tố IXa, Xa, XIa, XIIa, heparin còn bám được vào tế bào nội mạc mạch máu để kích thích tổng hợp và bài tiết yếu tố hoạt hóa plasminogen của mô (tissue Plasminogen Activator – tPA). Nhờ tăng phóng thích tPA chuyển plasminogen thành plasmin, heparin góp phần tạo khả năng chống huyết khối nhẹ tại lòng mạch.",
-      "Thromboxan A2 (TXA2) được tổng hợp trong tiểu cầu gây co mạch và thúc đẩy kết tập tiểu cầu, hoàn toàn ngược với tác dụng chống huyết khối của heparin.",
-      "Thromboplastin mô (yếu tố III) được giải phóng khi mô bị tổn thương để khởi phát con đường đông máu ngoại sinh, trái ngược với tác dụng chống đông của heparin."
+      "Loãng xương và gãy xương tự phát là tác dụng không mong muốn khi điều trị kéo dài bằng heparin chứ không phải vitamin K3, K4.",
+      "Các vitamin K tổng hợp (menadion K3, menadiol K4) dễ gây rối loạn tiêu hóa (buồn nôn, nôn), kích ứng niêm mạc thận gây albumin niệu và làm nặng thêm tình trạng tổn thương gan ở người suy gan. Ngoài ra liều cao ở trẻ sơ sinh thiếu tháng còn gây tan máu và tăng bilirubin huyết.",
+      "Hoại tử da vùng ngực, đùi, chi dưới là tai biến do cạn kiệt nhanh protein C khi mới khởi trị thuốc kháng vitamin K.",
+      "Giảm tiểu cầu nghịch lý kèm huyết khối (HIT type II) là phản ứng miễn dịch đặc trưng của heparin với phức hợp PF4."
     ]
   },
   {
     "id": 1654,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Các nhận định về heparin trọng lượng phân tử thấp (LMWH) sau đây đúng, TRỪ:",
+    "question": "Dạng vitamin K do hệ vi khuẩn đường ruột tổng hợp, dễ bị thiếu hụt khi dùng kháng sinh phổ rộng kéo dài:",
     "options": [
-      "Thời gian bán thải dài hơn heparin chuẩn",
-      "Ít gây giảm tiểu cầu hơn heparin chuẩn",
-      "Protamin sulfat trung hòa hoàn toàn thuốc",
-      "Ưu thế ức chế chọn lọc yếu tố Xa"
+      "Vitamin K1",
+      "Vitamin K3",
+      "Vitamin K2",
+      "Vitamin K4"
     ],
     "correct": 2,
-    "explanation": "Heparin trọng lượng phân tử thấp (LMWH) có chuỗi polysaccharid ngắn (< 18 gốc đường) nên chủ yếu tạo phức với AT-III để ức chế chọn lọc yếu tố Xa và ít gắn được đồng thời vào cả AT-III lẫn thrombin. Chính vì chuỗi ngắn mang ít điện tích âm hơn nên protamin sulfat (mang điện tích dương) chỉ trung hòa được một phần (khoảng 60% hoạt tính anti-Xa) của LMWH, không trung hòa hoàn toàn như với heparin không phân đoạn.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin và bảng phân loại LMWH",
+    "explanation": "Vitamin K2 được tổng hợp tự nhiên bởi hệ vi khuẩn thường trú ở đường ruột. Khi người bệnh dùng kháng sinh phổ rộng đường uống kéo dài gây loạn khuẩn ruột, nguồn tổng hợp vitamin K2 bị suy giảm dẫn đến thiếu hụt vitamin K và giảm carboxyl hóa các yếu tố đông máu II, VII, IX, X.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K (Nguồn gốc và chỉ định)",
     "distractorExplanations": [
-      "Nhận định này đúng: LMWH có thời gian bán thải dài gấp 2 – 3 lần heparin chuẩn (khoảng 4 – 6 giờ), cho phép tiêm dưới da 1 – 2 lần/ngày.",
-      "Nhận định này đúng: do ít tương tác với tiểu cầu và yếu tố PF4 hơn heparin phân tử lượng cao, LMWH có tỷ lệ gây giảm tiểu cầu (HIT) thấp hơn đáng kể.",
-      "Heparin trọng lượng phân tử thấp (LMWH) có chuỗi polysaccharid ngắn (< 18 gốc đường) nên chủ yếu tạo phức với AT-III để ức chế chọn lọc yếu tố Xa và ít gắn được đồng thời vào cả AT-III lẫn thrombin. Chính vì chuỗi ngắn mang ít điện tích âm hơn nên protamin sulfat (mang điện tích dương) chỉ trung hòa được một phần (khoảng 60% hoạt tính anti-Xa) của LMWH, không trung hòa hoàn toàn như với heparin không phân đoạn.",
-      "Nhận định này đúng: LMWH ức chế chuyên biệt yếu tố Xa (tỷ lệ Xa:IIa từ 2:1 đến 4:1) và hầu như không ức chế thrombin nên giảm nguy cơ chảy máu."
+      "Vitamin K1 (phytomenadion) có nguồn gốc từ thực vật (bắp cải, cà chua), được đưa vào cơ thể qua thức ăn chứ không do vi khuẩn ruột tạo ra.",
+      "Vitamin K3 (menadion) là chế phẩm tổng hợp hóa dược tan trong nước, vào cơ thể mới chuyển thành vitamin K2 có hoạt tính.",
+      "Vitamin K2 được tổng hợp tự nhiên bởi hệ vi khuẩn thường trú ở đường ruột. Khi người bệnh dùng kháng sinh phổ rộng đường uống kéo dài gây loạn khuẩn ruột, nguồn tổng hợp vitamin K2 bị suy giảm dẫn đến thiếu hụt vitamin K và giảm carboxyl hóa các yếu tố đông máu II, VII, IX, X.",
+      "Vitamin K4 (menadiol natri diphosphat) là dạng tổng hợp tan trong nước dùng làm thuốc, không phải dạng do vi khuẩn ruột sinh tổng hợp."
     ]
   },
   {
@@ -39706,141 +39706,141 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "BN suy thận nặng (CrCl 18 mL/phút) cần chống đông đường tiêm ngay, thuốc an toàn nhất:",
+    "question": "Trong quá liều enoxaparin gây chảy máu, protamin sulfat chỉ trung hòa được tối đa khoảng:",
     "options": [
-      "Fondaparinux",
-      "Enoxaparin",
-      "Dalteparin",
-      "Natri heparin"
+      "5% hoạt tính anti-Xa",
+      "100% hoạt tính anti-Xa",
+      "20% hoạt tính anti-Xa",
+      "60% hoạt tính anti-Xa"
     ],
     "correct": 3,
-    "explanation": "Natri heparin (heparin không phân đoạn – UFH) được chuyển hóa chủ yếu ở gan nhờ hệ võng nội mô và thanh thải ít phụ thuộc vào chức năng lọc cầu thận, đồng thời có thời gian bán thải ngắn (~1 – 2,5 giờ) và trung hòa được hoàn toàn bằng protamin sulfat. Ngược lại, các LMWH (enoxaparin, dalteparin) và fondaparinux thải trừ chủ yếu qua thận nên tích lũy gây xuất huyết nặng, chống chỉ định hoặc phải hiệu chỉnh nghiêm ngặt khi CrCl < 30 mL/phút.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin, dược động học và bảng so sánh",
+    "explanation": "Protamin sulfat trung hòa hoàn toàn được heparin không phân đoạn (1 mg cho 100 IU) vì chuỗi polysaccharid dài gắn tốt với protamin. Tuy nhiên các LMWH như enoxaparin có chuỗi ngắn (< 18 gốc đường) nên protamin sulfat gắn kém hơn, chỉ trung hòa được khoảng 60% hoạt tính anti-Xa.",
+    "reference": "Trọng tâm Dược lý 2 – Heparin trọng lượng phân tử thấp (LMWH)",
     "distractorExplanations": [
-      "Fondaparinux đào thải gần như hoàn toàn qua thận ở dạng nguyên vẹn và chưa có chất giải độc đặc hiệu nên chống chỉ định tuyệt đối khi CrCl < 30 mL/phút.",
-      "Enoxaparin (LMWH) đào thải chủ yếu qua thận, có t1/2 kéo dài rõ rệt ở người suy thận nặng (CrCl < 30 mL/phút), dễ tích lũy gây xuất huyết nặng.",
-      "Dalteparin cũng là heparin trọng lượng phân tử thấp thải trừ qua thận nên không an toàn bằng heparin không phân đoạn khi CrCl dưới 30 mL/phút.",
-      "Natri heparin (heparin không phân đoạn – UFH) được chuyển hóa chủ yếu ở gan nhờ hệ võng nội mô và thanh thải ít phụ thuộc vào chức năng lọc cầu thận, đồng thời có thời gian bán thải ngắn (~1 – 2,5 giờ) và trung hòa được hoàn toàn bằng protamin sulfat. Ngược lại, các LMWH (enoxaparin, dalteparin) và fondaparinux thải trừ chủ yếu qua thận nên tích lũy gây xuất huyết nặng, chống chỉ định hoặc phải hiệu chỉnh nghiêm ngặt khi CrCl < 30 mL/phút."
+      "Mức 5% là gần như không đáng kể (tương tự fondaparinux vốn không chịu tác động của protamin sulfat), không đúng với LMWH.",
+      "Mức trung hòa 100% chỉ đạt được với heparin không phân đoạn (UFH) đường tĩnh mạch, không đạt được với heparin trọng lượng phân tử thấp.",
+      "Mức 20% thấp hơn nhiều so với hiệu quả trung hòa thực tế khoảng 60% hoạt tính anti-Xa của protamin sulfat trên enoxaparin.",
+      "Protamin sulfat trung hòa hoàn toàn được heparin không phân đoạn (1 mg cho 100 IU) vì chuỗi polysaccharid dài gắn tốt với protamin. Tuy nhiên các LMWH như enoxaparin có chuỗi ngắn (< 18 gốc đường) nên protamin sulfat gắn kém hơn, chỉ trung hòa được khoảng 60% hoạt tính anti-Xa."
     ]
   },
   {
     "id": 1656,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng",
+    "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Khi truyền tĩnh mạch heparin, KHÔNG được trộn lẫn trực tiếp trong cùng bơm tiêm với kháng sinh nào?",
+    "question": "BN dùng UFH ngày thứ 7 có tiểu cầu giảm từ 240 xuống 70 G/L kèm huyết khối chi dưới, xử trí ĐÚNG:",
     "options": [
-      "Gentamicin",
-      "Amoxicillin",
-      "Metronidazol",
-      "Azithromycin"
+      "Ngừng UFH, chuyển argatroban",
+      "Truyền tiểu cầu, giảm liều UFH",
+      "Đổi sang enoxaparin tiêm dưới da",
+      "Tiêm vitamin K1 và protamin"
     ],
     "correct": 0,
-    "explanation": "Heparin là một mucopolysaccharid mang điện tích âm mạnh. Khi trộn lẫn trực tiếp trong cùng bơm tiêm hoặc dung dịch truyền với các kháng sinh mang tính kiềm/tích điện dương như gentamicin (cùng colistin, cephaloridin), hai phân tử sẽ tương tác tĩnh điện tạo phức kết tủa không tan và làm mất hoàn toàn tác dụng chống đông cũng như hoạt tính kháng khuẩn. Do đó bắt buộc phải tách riêng đường truyền hoặc tráng dây truyền kỹ giữa các lần tiêm.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin, tương tác thuốc",
+    "explanation": "Tiểu cầu giảm > 50% sau 5 – 10 ngày dùng UFH kèm huyết khối mới là hội chứng HIT type II qua trung gian kháng thể IgG kháng phức hợp Heparin–PF4. Phải ngừng ngay toàn bộ heparin (kể cả tráng catheter) và chuyển sang chất ức chế thrombin trực tiếp như argatroban hoặc bivalirudin; tuyệt đối không truyền tiểu cầu vì làm nặng thêm huyết khối.",
+    "reference": "Trọng tâm Dược lý 2 – Hội chứng Giảm tiểu cầu do Heparin (HIT type II)",
     "distractorExplanations": [
-      "Heparin là một mucopolysaccharid mang điện tích âm mạnh. Khi trộn lẫn trực tiếp trong cùng bơm tiêm hoặc dung dịch truyền với các kháng sinh mang tính kiềm/tích điện dương như gentamicin (cùng colistin, cephaloridin), hai phân tử sẽ tương tác tĩnh điện tạo phức kết tủa không tan và làm mất hoàn toàn tác dụng chống đông cũng như hoạt tính kháng khuẩn. Do đó bắt buộc phải tách riêng đường truyền hoặc tráng dây truyền kỹ giữa các lần tiêm.",
-      "Amoxicillin không nằm trong nhóm thuốc gây tương kỵ kết tủa trực tiếp với heparin được nhấn mạnh trong tương tác thuốc của giáo trình.",
-      "Metronidazol tương tác dược động học với warfarin (ức chế chuyển hóa ở gan), không gây kết tủa vật lý mất tác dụng khi dùng cùng heparin.",
-      "Azithromycin không phải kháng sinh gây tương kỵ kết tủa đặc trưng với heparin như gentamicin, colistin hay cephaloridin."
+      "Tiểu cầu giảm > 50% sau 5 – 10 ngày dùng UFH kèm huyết khối mới là hội chứng HIT type II qua trung gian kháng thể IgG kháng phức hợp Heparin–PF4. Phải ngừng ngay toàn bộ heparin (kể cả tráng catheter) và chuyển sang chất ức chế thrombin trực tiếp như argatroban hoặc bivalirudin; tuyệt đối không truyền tiểu cầu vì làm nặng thêm huyết khối.",
+      "Truyền khối tiểu cầu trong HIT type II bị chống chỉ định tuyệt đối vì cung cấp thêm PF4 làm bùng phát cơn huyết khối tắc mạch dữ dội.",
+      "Enoxaparin có phản ứng chéo cao với kháng thể HIT nên không được dùng để thay thế khi bệnh nhân đang bị HIT cấp.",
+      "Protamin không loại bỏ được kháng thể HIT đang lưu hành, còn vitamin K1 chỉ dùng giải độc kháng vitamin K."
     ]
   },
   {
     "id": 1657,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng cao",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "BN dùng heparin ngày thứ 7 giảm tiểu cầu > 50% kèm huyết khối tĩnh mạch mới, xử trí CẤM thực hiện:",
+    "question": "Phát biểu nào sau đây SAI về đặc điểm dược động học của heparin:",
     "options": [
-      "Ngừng ngay mọi dạng heparin",
-      "Truyền khối tiểu cầu dự phòng",
-      "Chuyển sang dùng argatroban",
-      "Thay thế bằng bivalirudin"
+      "Không hấp thu qua đường uống nên phải tiêm",
+      "Phân tử lượng càng thấp thải trừ càng nhanh",
+      "Không qua được hàng rào nhau thai và sữa mẹ",
+      "Thời gian bán thải UFH tăng dần theo liều"
     ],
     "correct": 1,
-    "explanation": "Đây là hội chứng giảm tiểu cầu do heparin typ II (HIT typ II) qua trung gian kháng thể IgG kháng phức hợp heparin – PF4, gây hoạt hóa tiểu cầu ồ ạt dẫn tới vừa giảm tiểu cầu vừa hình thành huyết khối tắc mạch nghịch lý dữ dội. Xử trí cấp cứu là ngừng ngay mọi nguồn heparin (kể cả tráng catheter) và đổi sang thuốc ức chế thrombin trực tiếp (argatroban, bivalirudin) hoặc fondaparinux. Tuyệt đối cấm truyền tiểu cầu vì tiểu cầu mới truyền sẽ tiếp tục bị kháng thể hoạt hóa, làm bùng phát tắc mạch đe dọa tính mạng.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin và xử trí HIT typ II",
+    "explanation": "Theo giáo trình, thời gian bán thải của heparin tỷ lệ nghịch với phân tử lượng: phân tử lượng càng cao thì thải trừ càng nhanh. Do đó UFH (10.000 – 30.000 Da) có t1/2 chỉ khoảng 1 – 2,5 giờ phụ thuộc liều, trong khi LMWH có t1/2 dài hơn 2 – 3 lần (khoảng 4 – 6 giờ).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin (Dược động học)",
     "distractorExplanations": [
-      "Ngừng ngay toàn bộ heparin (bao gồm cả liều nhỏ tráng catheter hay LMWH) là bước xử trí bắt buộc đầu tiên để cắt nguồn tạo phức kháng nguyên heparin – PF4.",
-      "Đây là hội chứng giảm tiểu cầu do heparin typ II (HIT typ II) qua trung gian kháng thể IgG kháng phức hợp heparin – PF4, gây hoạt hóa tiểu cầu ồ ạt dẫn tới vừa giảm tiểu cầu vừa hình thành huyết khối tắc mạch nghịch lý dữ dội. Xử trí cấp cứu là ngừng ngay mọi nguồn heparin (kể cả tráng catheter) và đổi sang thuốc ức chế thrombin trực tiếp (argatroban, bivalirudin) hoặc fondaparinux. Tuyệt đối cấm truyền tiểu cầu vì tiểu cầu mới truyền sẽ tiếp tục bị kháng thể hoạt hóa, làm bùng phát tắc mạch đe dọa tính mạng.",
-      "Chuyển sang argatroban (thuốc ức chế trực tiếp thrombin đường tiêm) là lựa chọn đúng và an toàn để duy trì chống đông trong hội chứng HIT typ II.",
-      "Bivalirudin là thuốc ức chế trực tiếp thrombin đường tĩnh mạch không gây phản ứng chéo với kháng thể HIT nên được khuyến cáo thay thế heparin."
+      "Đúng: heparin là phân tử lớn mang điện tích âm mạnh nên không hấp thu qua niêm mạc tiêu hóa, bắt buộc dùng đường tiêm.",
+      "Theo giáo trình, thời gian bán thải của heparin tỷ lệ nghịch với phân tử lượng: phân tử lượng càng cao thì thải trừ càng nhanh. Do đó UFH (10.000 – 30.000 Da) có t1/2 chỉ khoảng 1 – 2,5 giờ phụ thuộc liều, trong khi LMWH có t1/2 dài hơn 2 – 3 lần (khoảng 4 – 6 giờ).",
+      "Đúng: heparin không qua được nhau thai và sữa mẹ nên là thuốc chống đông an toàn cho phụ nữ có thai và cho con bú.",
+      "Đúng: với UFH tiêm tĩnh mạch, t1/2 tăng theo liều dùng (1 giờ ở liều 100 µg/kg; 1,6 giờ ở 200 µg/kg và 2,5 giờ ở 400 µg/kg)."
     ]
   },
   {
     "id": 1658,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Thông hiểu",
+    "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Chống chỉ định sử dụng heparin trong các tình trạng sau, TRỪ:",
+    "question": "Các tình trạng sau CHỐNG CHỈ ĐỊNH dùng heparin, TRỪ:",
     "options": [
-      "Tăng huyết áp không ổn định",
-      "Mới phẫu thuật sọ não, mắt",
-      "Viêm tĩnh mạch huyết khối",
-      "Bệnh ưa chảy máu di truyền"
+      "Mới phẫu thuật mắt hoặc não",
+      "Loét dạ dày – tá tràng chảy máu",
+      "Thai kỳ ba tháng đầu",
+      "Tăng huyết áp không kiểm soát"
     ],
     "correct": 2,
-    "explanation": "Heparin có tác dụng chống đông máu nhanh cả in vitro và in vivo nên được chỉ định hàng đầu để phòng và điều trị các bệnh lý tắc nghẽn mạch cấp như viêm tĩnh mạch huyết khối, tắc mạch phổi, viêm mạch vành và nghẽn mạch sau mổ. Ngược lại, thuốc chống chỉ định tuyệt đối khi đang có nguy cơ xuất huyết nội tạng hoặc vết thương hở như tăng huyết áp không ổn định, mới mổ não/tủy sống/mắt, bệnh ưa chảy máu, giảm tiểu cầu và suy gan thận nặng.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin, chỉ định và chống chỉ định",
+    "explanation": "Heparin không đi qua hàng rào nhau thai và sữa mẹ nên được chỉ định an toàn ở phụ nữ mang thai (kể cả ba tháng đầu) khi cần chống đông. Ngược lại, thuốc chống chỉ định khi đang có chảy máu ổ loét tiêu hóa, mới mổ não – tủy sống – mắt, bệnh ưa chảy máu hoặc tăng huyết áp không ổn định.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin (Chỉ định và chống chỉ định)",
     "distractorExplanations": [
-      "Tăng huyết áp không ổn định (khó kiểm soát) là chống chỉ định của heparin do nguy cơ rất cao gây xuất huyết não đe dọa tính mạng.",
-      "Bệnh nhân mới phẫu thuật não, tủy sống hoặc mắt chống chỉ định dùng heparin vì chỉ một ổ chảy máu nhỏ cũng gây biến chứng thần kinh hoặc mù lòa không hồi phục.",
-      "Heparin có tác dụng chống đông máu nhanh cả in vitro và in vivo nên được chỉ định hàng đầu để phòng và điều trị các bệnh lý tắc nghẽn mạch cấp như viêm tĩnh mạch huyết khối, tắc mạch phổi, viêm mạch vành và nghẽn mạch sau mổ. Ngược lại, thuốc chống chỉ định tuyệt đối khi đang có nguy cơ xuất huyết nội tạng hoặc vết thương hở như tăng huyết áp không ổn định, mới mổ não/tủy sống/mắt, bệnh ưa chảy máu, giảm tiểu cầu và suy gan thận nặng.",
-      "Bệnh ưa chảy máu (hemophilia) hoặc giảm tiểu cầu sẵn có làm suy giảm nặng khả năng cầm máu nên chống chỉ định dùng heparin."
+      "Bệnh nhân mới mổ não, tủy sống hoặc mắt có nguy cơ xuất huyết nội sọ hay nội nhãn gây mù lòa và tử vong nên chống chỉ định heparin.",
+      "Loét dạ dày – tá tràng đang chảy máu là chống chỉ định tuyệt đối của heparin vì làm xuất huyết tiêu hóa ồ ạt không cầm được.",
+      "Heparin không đi qua hàng rào nhau thai và sữa mẹ nên được chỉ định an toàn ở phụ nữ mang thai (kể cả ba tháng đầu) khi cần chống đông. Ngược lại, thuốc chống chỉ định khi đang có chảy máu ổ loét tiêu hóa, mới mổ não – tủy sống – mắt, bệnh ưa chảy máu hoặc tăng huyết áp không ổn định.",
+      "Tăng huyết áp khó kiểm soát (không ổn định) làm tăng vọt nguy cơ tai biến xuất huyết não khi dùng heparin."
     ]
   },
   {
     "id": 1659,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Nhận biết",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Dẫn xuất 4-hydroxy coumarin gắn protein huyết tương 99%, thời gian bán thải dài nhất tới 156 giờ:",
+    "question": "Ngoài tác dụng chống đông máu qua antithrombin III, heparin còn có các tác dụng sau, TRỪ:",
     "options": [
-      "Acenocoumarol",
-      "Dicoumarol",
-      "Warfarin natri",
-      "Phenprocoumon"
+      "Làm hạ triglycerid huyết tương",
+      "Giải phóng tPA từ nội mạc mạch",
+      "Chống viêm và kháng histamin",
+      "Kích thích tăng tiết aldosteron"
     ],
     "correct": 3,
-    "explanation": "Trong nhóm dẫn xuất 4-hydroxy coumarin, phenprocoumon (biệt dược Marcoumar) liên kết cực mạnh với protein huyết tương tới 99% nên phần thuốc tự do bị chuyển hóa và thải trừ rất chậm, dẫn đến thời gian bán thải dài nhất nhóm đạt khoảng 156 giờ (gần 1 tuần). Đặc điểm này giúp hiệu lực chống đông duy trì kéo dài nhưng khi xảy ra quá liều xuất huyết sẽ chậm hồi phục hơn nhiều so với acenocoumarol hay ethyl bicoumacetat.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion, dược động học",
+    "explanation": "Theo giáo trình, heparin bám vào nội mạc mạch kích thích tiết tPA (chống huyết khối nhẹ), có tác dụng chống viêm, ức chế phản ứng quá mẫn (kháng histamin, serotonin, bradykinin), giải phóng lipoprotein lipase làm hạ triglycerid và ức chế tiết aldosteron chứ không kích thích tăng tiết aldosteron.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin (Tác dụng và cơ chế)",
     "distractorExplanations": [
-      "Acenocoumarol (Sintrom) có thời gian bán thải chỉ khoảng 24 giờ, ngắn hơn rất nhiều so với mốc 156 giờ của phenprocoumon.",
-      "Dicoumarol cũng gắn protein huyết tương tới 99% nhưng thời gian bán thải ngắn hơn phenprocoumon, dao động khoảng 24 – 96 giờ.",
-      "Warfarin natri (Coumadin) gắn protein huyết tương 97% với thời gian bán thải trung bình khoảng 37 giờ.",
-      "Trong nhóm dẫn xuất 4-hydroxy coumarin, phenprocoumon (biệt dược Marcoumar) liên kết cực mạnh với protein huyết tương tới 99% nên phần thuốc tự do bị chuyển hóa và thải trừ rất chậm, dẫn đến thời gian bán thải dài nhất nhóm đạt khoảng 156 giờ (gần 1 tuần). Đặc điểm này giúp hiệu lực chống đông duy trì kéo dài nhưng khi xảy ra quá liều xuất huyết sẽ chậm hồi phục hơn nhiều so với acenocoumarol hay ethyl bicoumacetat."
+      "Đúng theo giáo trình: heparin giải phóng lipoprotein lipase ở mô làm thủy phân và hạ triglycerid huyết tương.",
+      "Đúng theo giáo trình: heparin kích thích tổng hợp và bài tiết yếu tố hoạt hóa plasminogen của mô (tPA), góp phần chống huyết khối nhẹ.",
+      "Đúng theo giáo trình: heparin có hoạt tính chống viêm, ức chế các phản ứng quá mẫn, kháng histamin, serotonin và bradykinin.",
+      "Theo giáo trình, heparin bám vào nội mạc mạch kích thích tiết tPA (chống huyết khối nhẹ), có tác dụng chống viêm, ức chế phản ứng quá mẫn (kháng histamin, serotonin, bradykinin), giải phóng lipoprotein lipase làm hạ triglycerid và ức chế tiết aldosteron chứ không kích thích tăng tiết aldosteron."
     ]
   },
   {
     "id": 1660,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Thông hiểu",
+    "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Khi điều trị chống đông duy trì bằng dẫn xuất coumarin theo giáo trình, cần giữ tỷ lệ prothrombin ở mức:",
+    "question": "Dẫn xuất 4-hydroxy coumarin có thời gian bán thải dài nhất trong nhóm kháng vitamin K, lên tới khoảng 156 giờ:",
     "options": [
-      "20% so với bình thường",
-      "50% so với bình thường",
-      "80% so với bình thường",
-      "5% so với bình thường"
+      "Phenprocoumon",
+      "Warfarin natri",
+      "Acenocoumarol",
+      "Dicoumarol"
     ],
     "correct": 0,
-    "explanation": "Liều dùng của các thuốc kháng vitamin K phụ thuộc rất lớn vào cơ địa, chế độ ăn và tương tác thuốc trên từng cá thể, đồng thời khoảng trị liệu của nhóm thuốc này hẹp. Theo giáo trình Bộ Y tế, trong quá trình điều trị duy trì cần theo dõi xét nghiệm đông máu định kỳ để điều chỉnh liều sao cho tỷ lệ prothrombin giữ ở mức 20% so với bình thường (tương ứng mức ức chế đủ ngừa huyết khối mà chưa gây xuất huyết tự phát; trong thực hành hiện đại thường quy đổi theo chỉ số INR 2,0 – 3,0).",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion, chế phẩm và liều dùng",
+    "explanation": "Trong các dẫn xuất coumarin, phenprocoumon (Marcoumar) gắn protein huyết tương tới 99% và có thời gian bán thải dài nhất, lên tới khoảng 156 giờ (gần một tuần). Do thời gian tồn lưu dài và tích lũy mạnh, thuốc đòi hỏi theo dõi sát tỷ lệ prothrombin hay INR khi điều chỉnh liều.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Dược động học)",
     "distractorExplanations": [
-      "Liều dùng của các thuốc kháng vitamin K phụ thuộc rất lớn vào cơ địa, chế độ ăn và tương tác thuốc trên từng cá thể, đồng thời khoảng trị liệu của nhóm thuốc này hẹp. Theo giáo trình Bộ Y tế, trong quá trình điều trị duy trì cần theo dõi xét nghiệm đông máu định kỳ để điều chỉnh liều sao cho tỷ lệ prothrombin giữ ở mức 20% so với bình thường (tương ứng mức ức chế đủ ngừa huyết khối mà chưa gây xuất huyết tự phát; trong thực hành hiện đại thường quy đổi theo chỉ số INR 2,0 – 3,0).",
-      "Mức 50% so với bình thường chưa đủ ngưỡng ức chế các yếu tố đông máu phụ thuộc vitamin K để dự phòng huyết khối tắc mạch hiệu quả.",
-      "Tỷ lệ prothrombin 80% gần như nằm trong giới hạn đông máu bình thường, cho thấy liều thuốc chống đông chưa đạt hiệu lực điều trị.",
-      "Hạ tỷ lệ prothrombin xuống quá thấp tới 5% đồng nghĩa quá liều trầm trọng, khiến bệnh nhân đối mặt nguy cơ xuất huyết nội tạng và xuất huyết não rất cao."
+      "Trong các dẫn xuất coumarin, phenprocoumon (Marcoumar) gắn protein huyết tương tới 99% và có thời gian bán thải dài nhất, lên tới khoảng 156 giờ (gần một tuần). Do thời gian tồn lưu dài và tích lũy mạnh, thuốc đòi hỏi theo dõi sát tỷ lệ prothrombin hay INR khi điều chỉnh liều.",
+      "Warfarin natri gắn protein huyết tương 97% và có thời gian bán thải trung bình khoảng 37 giờ, ngắn hơn nhiều so với phenprocoumon.",
+      "Acenocoumarol (Sintrom) có thời gian bán thải khoảng 24 giờ, ngắn hơn warfarin và phenprocoumon.",
+      "Dicoumarol có thời gian bán thải dao động 24 – 96 giờ, vẫn ngắn hơn đáng kể so với 156 giờ của phenprocoumon."
     ]
   },
   {
@@ -39850,45 +39850,45 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Các trường hợp sau chống chỉ định dùng thuốc kháng vitamin K, TRỪ:",
+    "question": "BN mang van tim cơ học đang điều trị duy trì bằng warfarin, khoảng INR mục tiêu cần đạt là:",
     "options": [
-      "Người cao tuổi yếu trên 70 tuổi",
-      "Huyết khối sau thay van cơ học",
-      "Loét dạ dày – tá tràng tiến triển",
-      "Viêm tụy cấp hoặc xuất huyết não"
+      "1,5 – 2,0",
+      "2,5 – 3,5",
+      "2,0 – 3,0",
+      "4,0 – 5,0"
     ],
     "correct": 1,
-    "explanation": "Ở bệnh nhân thay van tim cơ học, nguy cơ hình thành huyết khối kẹt van rất cao và thuốc kháng vitamin K (như warfarin, acenocoumarol với INR mục tiêu 2,5 – 3,5) vẫn là lựa chọn bắt buộc lâu dài, trong khi DOACs không thay thế được. Ngược lại, giáo trình chống chỉ định kháng vitamin K ở người trên 70 tuổi thể trạng yếu, loét dạ dày – tá tràng tiến triển, viêm tụy cấp, tai biến mạch máu não, tăng huyết áp, suy gan thận và thai phụ.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion, chống chỉ định",
+    "explanation": "Mục tiêu INR chuẩn khi dùng thuốc kháng vitamin K thay đổi theo mức độ nguy cơ huyết khối: với rung nhĩ hoặc huyết khối tĩnh mạch sâu cần đạt INR 2,0 – 3,0; riêng bệnh nhân mang van tim cơ học có nguy cơ tạo cục máu đông rất cao trên bề mặt van nhân tạo nên đòi hỏi mức INR cao hơn là 2,5 – 3,5.",
+    "reference": "Trọng tâm Dược lý 2 – Thuốc kháng Vitamin K",
     "distractorExplanations": [
-      "Người cao tuổi trên 70 tuổi, thể trạng yếu có nguy cơ té ngã, suy giảm chức năng gan thận và xuất huyết tiêu hóa/não rất cao nên chống chỉ định dùng kháng vitamin K.",
-      "Ở bệnh nhân thay van tim cơ học, nguy cơ hình thành huyết khối kẹt van rất cao và thuốc kháng vitamin K (như warfarin, acenocoumarol với INR mục tiêu 2,5 – 3,5) vẫn là lựa chọn bắt buộc lâu dài, trong khi DOACs không thay thế được. Ngược lại, giáo trình chống chỉ định kháng vitamin K ở người trên 70 tuổi thể trạng yếu, loét dạ dày – tá tràng tiến triển, viêm tụy cấp, tai biến mạch máu não, tăng huyết áp, suy gan thận và thai phụ.",
-      "Loét dạ dày – tá tràng tiến triển hoặc chảy máu đường tiêu hóa là chống chỉ định tuyệt đối vì thuốc làm bùng phát xuất huyết ồ ạt từ ổ loét.",
-      "Viêm tụy cấp (gây rối loạn hấp thu mỡ/vitamin K và nguy cơ xuất huyết tụy) cũng như tai biến mạch máu não đều nằm trong chống chỉ định của kháng vitamin K."
+      "Mức INR 1,5 – 2,0 là chưa đủ ngưỡng chống đông điều trị, khiến bệnh nhân mang van tim cơ học dễ bị kẹt van do huyết khối.",
+      "Mục tiêu INR chuẩn khi dùng thuốc kháng vitamin K thay đổi theo mức độ nguy cơ huyết khối: với rung nhĩ hoặc huyết khối tĩnh mạch sâu cần đạt INR 2,0 – 3,0; riêng bệnh nhân mang van tim cơ học có nguy cơ tạo cục máu đông rất cao trên bề mặt van nhân tạo nên đòi hỏi mức INR cao hơn là 2,5 – 3,5.",
+      "Khoảng INR 2,0 – 3,0 là mục tiêu tiêu chuẩn cho rung nhĩ hoặc huyết khối tĩnh mạch sâu, chưa đủ cho bệnh nhân van tim cơ học.",
+      "INR từ 4,0 – 5,0 nằm trong vùng quá liều chống đông, làm tăng rất cao nguy cơ xuất huyết nội tạng và xuất huyết não."
     ]
   },
   {
     "id": 1662,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Thông hiểu",
+    "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Nhóm chống đông kháng vitamin K dễ gây dị ứng nặng, giảm bạch cầu hạt và nước tiểu đỏ:",
+    "question": "BN DVT mới khởi trị warfarin cần gối đầu heparin ít nhất 5 ngày nhằm phòng ngừa tăng đông tạm thời do:",
     "options": [
-      "Dẫn xuất coumarin",
-      "Heparin trọng lượng thấp",
-      "Dẫn xuất indandion",
-      "Thuốc ức chế Xa trực tiếp"
+      "Yếu tố VII có t1/2 dài hơn protein S",
+      "Heparin kích thích tổng hợp protein C",
+      "Protein C giảm nhanh hơn yếu tố II",
+      "Warfarin hoạt hóa trực tiếp yếu tố II"
     ],
     "correct": 2,
-    "explanation": "Cùng thuộc nhóm kháng vitamin K ức chế epoxid-reductase nhưng các dẫn xuất indandion (như phenyl indandion, fluorophenyl indandion) gây tỷ lệ phản ứng dị ứng và độc tính huyết học cao hơn hẳn dẫn xuất coumarin. Biểu hiện đặc trưng gồm sốt, nổi mẩn, viêm da, viêm niêm mạc họng hầu, viêm gan thận, tăng bạch cầu ưa eosin, giảm bạch cầu hạt và đổi màu nước tiểu đỏ (dễ nhầm với tiểu máu); vì vậy nhóm này ít được dùng hơn coumarin.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion, tác dụng không mong muốn",
+    "explanation": "Trong 48 – 72 giờ đầu dùng warfarin, protein C (chất chống đông nội sinh phụ thuộc vitamin K) có t1/2 rất ngắn (6 – 8 giờ) nên tụt nhanh, trong khi prothrombin (yếu tố II) có t1/2 tới 60 giờ vẫn còn lưu hành. Sự mất cân bằng này gây trạng thái tăng đông tạm thời và hoại tử da nếu không gối đầu heparin đủ 5 ngày.",
+    "reference": "Trọng tâm Dược lý 2 – Hiện tượng Hoại tử da do Warfarin",
     "distractorExplanations": [
-      "Dẫn xuất coumarin (như warfarin, acenocoumarol) có cùng cơ chế kháng vitamin K nhưng ít gây dị ứng nặng và ít gây giảm bạch cầu hạt, nước tiểu đỏ hơn so với nhóm indandion.",
-      "Heparin trọng lượng phân tử thấp (LMWH) là thuốc tiêm ức chế yếu tố Xa qua AT-III, không thuộc nhóm kháng vitamin K và không gây nước tiểu đỏ đặc trưng.",
-      "Cùng thuộc nhóm kháng vitamin K ức chế epoxid-reductase nhưng các dẫn xuất indandion (như phenyl indandion, fluorophenyl indandion) gây tỷ lệ phản ứng dị ứng và độc tính huyết học cao hơn hẳn dẫn xuất coumarin. Biểu hiện đặc trưng gồm sốt, nổi mẩn, viêm da, viêm niêm mạc họng hầu, viêm gan thận, tăng bạch cầu ưa eosin, giảm bạch cầu hạt và đổi màu nước tiểu đỏ (dễ nhầm với tiểu máu); vì vậy nhóm này ít được dùng hơn coumarin.",
-      "Thuốc ức chế Xa trực tiếp (rivaroxaban, apixaban) không phải thuốc kháng vitamin K và không có độc tính dị ứng, giảm bạch cầu hạt điển hình của indandion."
+      "Thực tế yếu tố VII cũng có t1/2 ngắn (khoảng 4 – 6 giờ) chứ không dài hơn protein S, và nguyên nhân chính gây tăng đông sớm là tụt nhanh protein C so với yếu tố II, X.",
+      "Heparin không kích thích gan tổng hợp protein C mà ức chế trực tiếp thrombin và yếu tố Xa sẵn có trong máu để che chắn giai đoạn đầu.",
+      "Trong 48 – 72 giờ đầu dùng warfarin, protein C (chất chống đông nội sinh phụ thuộc vitamin K) có t1/2 rất ngắn (6 – 8 giờ) nên tụt nhanh, trong khi prothrombin (yếu tố II) có t1/2 tới 60 giờ vẫn còn lưu hành. Sự mất cân bằng này gây trạng thái tăng đông tạm thời và hoại tử da nếu không gối đầu heparin đủ 5 ngày.",
+      "Warfarin ức chế carboxyl hóa yếu tố II ở gan chứ không bao giờ hoạt hóa trực tiếp yếu tố này."
     ]
   },
   {
@@ -39898,21 +39898,21 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "BN huyết khối tĩnh mạch sâu mới khởi trị warfarin cần gối đầu heparin tối thiểu 5 ngày nhằm:",
+    "question": "Các thuốc sau đẩy dẫn xuất coumarin khỏi protein huyết tương làm tăng nguy cơ xuất huyết, TRỪ:",
     "options": [
-      "Kích thích gan tạo yếu tố II mới",
-      "Ngăn warfarin gắn protein huyết tương",
-      "Tăng hấp thu warfarin qua tiêu hóa",
-      "Tránh tăng đông sớm do tụt protein C"
+      "Acid ethacrynic",
+      "Phenylbutazon",
+      "Cloral hydrat",
+      "Spironolacton"
     ],
     "correct": 3,
-    "explanation": "Warfarin ức chế tổng hợp cả các yếu tố đông máu (II, VII, IX, X) lẫn hai protein chống đông tự nhiên là protein C và protein S. Trong 48 – 72 giờ đầu, protein C (có t1/2 chỉ 6 – 8 giờ) tụt rất nhanh trong khi prothrombin/yếu tố II (t1/2 tới ~60 giờ) vẫn còn lưu hành ở nồng độ cao, đẩy bệnh nhân vào trạng thái tăng đông tạm thời và nguy cơ hoại tử da. Do đó bắt buộc phải gối đầu heparin ít nhất 5 ngày cho tới khi INR đạt > 2,0 trong 2 ngày liên tiếp.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Kháng vitamin K, đặc điểm lâm sàng và hoại tử da",
+    "explanation": "Phenylbutazon, cloral hydrat, acid ethacrynic, salicylat và sulfamid cạnh tranh gắn kết và đẩy coumarin ra khỏi protein huyết tương, làm tăng nồng độ thuốc tự do gây chảy máu. Ngược lại, spironolacton thuộc nhóm cảm ứng enzym microsom gan (cùng barbiturat, rifampicin) nên làm giảm tác dụng của coumarin.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Tương tác thuốc)",
     "distractorExplanations": [
-      "Warfarin ức chế tổng hợp yếu tố II có hoạt tính tại gan chứ không phải heparin kích thích tạo yếu tố II; chính vì yếu tố II cũ tồn tại lâu (60 giờ) nên mới cần gối đầu heparin.",
-      "Heparin không cạnh tranh gắn protein huyết tương với warfarin; vai trò của heparin là tạo tác dụng chống đông tức thì trong lúc chờ warfarin phát huy hiệu lực.",
-      "Heparin dùng đường tiêm không ảnh hưởng đến tốc độ hấp thu warfarin qua niêm mạc ruột.",
-      "Warfarin ức chế tổng hợp cả các yếu tố đông máu (II, VII, IX, X) lẫn hai protein chống đông tự nhiên là protein C và protein S. Trong 48 – 72 giờ đầu, protein C (có t1/2 chỉ 6 – 8 giờ) tụt rất nhanh trong khi prothrombin/yếu tố II (t1/2 tới ~60 giờ) vẫn còn lưu hành ở nồng độ cao, đẩy bệnh nhân vào trạng thái tăng đông tạm thời và nguy cơ hoại tử da. Do đó bắt buộc phải gối đầu heparin ít nhất 5 ngày cho tới khi INR đạt > 2,0 trong 2 ngày liên tiếp."
+      "Acid ethacrynic được giáo trình liệt kê trong nhóm thuốc đẩy coumarin khỏi protein huyết tương, làm tăng độc tính chống đông.",
+      "Phenylbutazon gắn protein huyết tương rất mạnh, đẩy coumarin ra dạng tự do và làm tăng đột ngột nguy cơ xuất huyết.",
+      "Cloral hydrat (chất chuyển hóa acid trichloroacetic) đẩy mạnh các dẫn xuất coumarin khỏi vị trí gắn albumin huyết tương.",
+      "Phenylbutazon, cloral hydrat, acid ethacrynic, salicylat và sulfamid cạnh tranh gắn kết và đẩy coumarin ra khỏi protein huyết tương, làm tăng nồng độ thuốc tự do gây chảy máu. Ngược lại, spironolacton thuộc nhóm cảm ứng enzym microsom gan (cùng barbiturat, rifampicin) nên làm giảm tác dụng của coumarin."
     ]
   },
   {
@@ -39922,21 +39922,21 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "BN uống cholestyramin cùng warfarin bị giảm hiệu lực chống đông chủ yếu do cholestyramin:",
+    "question": "BN đang ổn định INR với acenocoumarol, sau 5 ngày uống neomycin hoặc tetracyclin có nguy cơ:",
     "options": [
-      "Tạo phức cản trở hấp thu thuốc",
-      "Cảm ứng mạnh enzym microsom gan",
-      "Tăng tổng hợp vitamin K ở ruột",
-      "Hoạt hóa yếu tố II, VII, IX, X"
+      "Tăng mạnh INR và dễ xuất huyết",
+      "Giảm mạnh INR và tắc mạch tái phát",
+      "Giảm hấp thu acenocoumarol ở ruột",
+      "Cảm ứng enzym chuyển hóa ở gan"
     ],
     "correct": 0,
-    "explanation": "Cholestyramin là nhựa trao đổi anion dùng hạ lipid máu, không hấp thu qua ruột. Khi uống đồng thời với các dẫn xuất coumarin (như warfarin), cholestyramin gắn kết và tạo phức trực tiếp với phân tử thuốc chống đông ngay trong lòng ống tiêu hóa (tương tự than hoạt), đồng thời cản trở chu kỳ gan – ruột của coumarin. Kết quả là hấp thu warfarin giảm mạnh và hiệu lực chống đông bị suy yếu, nên cần uống hai thuốc cách xa nhau nhiều giờ.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion, tương tác thuốc",
+    "explanation": "Các kháng sinh đường uống như neomycin, tetracyclin, sulfamid tiêu diệt hệ vi khuẩn thường trú ở ruột làm giảm nguồn cung cấp vitamin K2 nội sinh. Khi phối hợp cùng acenocoumarol (vốn đang ức chế tái tạo vitamin K), thiếu hụt vitamin K cộng hưởng làm tăng mạnh INR và tăng nguy cơ xuất huyết.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Tương tác thuốc)",
     "distractorExplanations": [
-      "Cholestyramin là nhựa trao đổi anion dùng hạ lipid máu, không hấp thu qua ruột. Khi uống đồng thời với các dẫn xuất coumarin (như warfarin), cholestyramin gắn kết và tạo phức trực tiếp với phân tử thuốc chống đông ngay trong lòng ống tiêu hóa (tương tự than hoạt), đồng thời cản trở chu kỳ gan – ruột của coumarin. Kết quả là hấp thu warfarin giảm mạnh và hiệu lực chống đông bị suy yếu, nên cần uống hai thuốc cách xa nhau nhiều giờ.",
-      "Cảm ứng enzym microsom gan là cơ chế làm giảm tác dụng warfarin của rifampicin, barbiturat, griseofulvin hoặc spironolacton, không phải của cholestyramin vốn không hấp thu vào tuần hoàn.",
-      "Cholestyramin không kích thích vi khuẩn ruột tăng tổng hợp vitamin K2; trái lại nó còn gắn acid mật nên dùng kéo dài thậm chí có thể làm giảm hấp thu vitamin K tan trong dầu.",
-      "Cholestyramin tác động tại chỗ trong lòng ruột chứ không vào gan để trực tiếp hoạt hóa các yếu tố đông máu II, VII, IX, X."
+      "Các kháng sinh đường uống như neomycin, tetracyclin, sulfamid tiêu diệt hệ vi khuẩn thường trú ở ruột làm giảm nguồn cung cấp vitamin K2 nội sinh. Khi phối hợp cùng acenocoumarol (vốn đang ức chế tái tạo vitamin K), thiếu hụt vitamin K cộng hưởng làm tăng mạnh INR và tăng nguy cơ xuất huyết.",
+      "Giảm INR và tái phát huyết khối xảy ra khi dùng thuốc cảm ứng enzym gan (rifampicin) hoặc giảm hấp thu (cholestyramin), không phải do neomycin hay tetracyclin.",
+      "Giảm hấp thu coumarin qua tiêu hóa là cơ chế của cholestyramin, than hoạt hoặc thuốc nhuận tràng, không phải của tetracyclin.",
+      "Tetracyclin và neomycin không cảm ứng enzym microsom gan chuyển hóa acenocoumarol mà tác động gián tiếp qua diệt vi khuẩn ruột tổng hợp vitamin K2."
     ]
   },
   {
@@ -39946,45 +39946,45 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thuốc làm tăng nhanh độc tính chảy máu của warfarin do đẩy warfarin ra khỏi protein huyết tương:",
+    "question": "BN sau đặt stent mạch vành mang alen mất chức năng CYP2C19*2 vẫn tái tắc stent dù uống đều clopidogrel, nên đổi sang:",
     "options": [
-      "Griseofulvin",
-      "Cloral hydrat",
-      "Spironolacton",
-      "Cholestyramin"
+      "Ticlopidin",
+      "Ticagrelor",
+      "Dipyridamol",
+      "Warfarin"
     ],
     "correct": 1,
-    "explanation": "Warfarin gắn rất mạnh với albumin huyết tương (tỷ lệ ~97%), chỉ 3% ở dạng tự do có hoạt tính dược lý. Cloral hydrat (cùng phenylbutazon, salicylat, sulfamid, acid ethacrynic) có ái lực cao với vị trí gắn trên protein huyết tương nên cạnh tranh đẩy warfarin ra dạng tự do. Chỉ cần tăng thêm vài phần trăm dạng tự do cũng làm nồng độ hoạt tính của warfarin tăng vọt đột ngột, dễ gây xuất huyết nguy hiểm.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion, tương tác thuốc",
+    "explanation": "Clopidogrel là tiền dược phụ thuộc CYP2C19 để hoạt hóa; người mang alen mất chức năng CYP2C19*2 hoặc *3 không tạo đủ chất chuyển hóa có hoạt tính nên bị kháng thuốc và dễ tắc stent. Ticagrelor gắn trực tiếp và thuận nghịch vào thụ thể P2Y12 mà không cần chuyển hóa qua gan nên khắc phục được tình trạng này.",
+    "reference": "Trọng tâm Dược lý 2 – Thuốc kháng thụ thể P2Y12",
     "distractorExplanations": [
-      "Griseofulvin là thuốc kháng nấm gây cảm ứng enzym microsom gan, làm tăng chuyển hóa warfarin nên làm giảm tác dụng chống đông thay vì tăng độc tính.",
-      "Warfarin gắn rất mạnh với albumin huyết tương (tỷ lệ ~97%), chỉ 3% ở dạng tự do có hoạt tính dược lý. Cloral hydrat (cùng phenylbutazon, salicylat, sulfamid, acid ethacrynic) có ái lực cao với vị trí gắn trên protein huyết tương nên cạnh tranh đẩy warfarin ra dạng tự do. Chỉ cần tăng thêm vài phần trăm dạng tự do cũng làm nồng độ hoạt tính của warfarin tăng vọt đột ngột, dễ gây xuất huyết nguy hiểm.",
-      "Spironolacton được xếp vào nhóm gây cảm ứng enzym microsom gan trong bảng tương tác của giáo trình, làm giảm hiệu lực chống đông của dẫn xuất coumarin.",
-      "Cholestyramin tạo phức không hấp thu với coumarin ngay trong lòng ruột, dẫn đến giảm hấp thu và giảm tác dụng chống đông."
+      "Ticlopidin cũng là tiền dược thienopyridin cần chuyển hóa qua gan, hiệu lực yếu hơn và nhiều tác dụng phụ huyết học nên không tối ưu sau đặt stent.",
+      "Clopidogrel là tiền dược phụ thuộc CYP2C19 để hoạt hóa; người mang alen mất chức năng CYP2C19*2 hoặc *3 không tạo đủ chất chuyển hóa có hoạt tính nên bị kháng thuốc và dễ tắc stent. Ticagrelor gắn trực tiếp và thuận nghịch vào thụ thể P2Y12 mà không cần chuyển hóa qua gan nên khắc phục được tình trạng này.",
+      "Dipyridamol chỉ ức chế phosphodiesterase và thu hồi adenosin, hiệu lực quá yếu để thay thế thuốc kháng P2Y12 trong dự phòng tắc stent mạch vành.",
+      "Warfarin là thuốc chống đông kháng vitamin K ức chế yếu tố huyết tương, không thay thế được thuốc chống kết tập tiểu cầu trong phòng huyết khối stent."
     ]
   },
   {
     "id": 1666,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thuốc chống đông đường uống thế hệ mới thải trừ qua thận ít nhất (27%), ưu tiên khi suy thận mạn:",
+    "question": "Phát biểu nào sau đây SAI về nhóm thuốc chống đông đường uống thế hệ mới (DOACs):",
     "options": [
-      "Dabigatran",
-      "Rivaroxaban",
-      "Apixaban",
-      "Edoxaban"
+      "Ức chế trực tiếp yếu tố IIa hoặc Xa",
+      "Không cần xét nghiệm theo dõi thường quy",
+      "Cần gắn antithrombin III để có tác dụng",
+      "Khởi phát tác dụng nhanh hơn warfarin"
     ],
     "correct": 2,
-    "explanation": "Trong nhóm thuốc chống đông đường uống trực tiếp (DOACs), apixaban (ức chế trực tiếp yếu tố Xa) có tỷ lệ thải trừ qua thận thấp nhất, chỉ khoảng 27%, phần lớn còn lại chuyển hóa qua gan và thải qua phân. Nhờ ít phụ thuộc vào độ thanh thải thận nhất nên apixaban ít nguy cơ tích lũy gây chảy máu và được xem là lựa chọn an toàn nhất trong các DOACs ở bệnh nhân suy thận mạn (đặc biệt khi so với dabigatran thải tới 80% qua thận).",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Tóm tắt DOACs ức chế trực tiếp yếu tố Xa",
+    "explanation": "Khác với heparin hay fondaparinux vốn phải tạo phức với antithrombin III để ức chế gián tiếp các yếu tố đông máu, các DOACs (dabigatran, rivaroxaban, apixaban, edoxaban) gắn trực tiếp vào vị trí hoạt động của thrombin hoặc yếu tố Xa mà hoàn toàn không phụ thuộc antithrombin III.",
+    "reference": "Trọng tâm Dược lý 2 – Thuốc chống đông đường uống thế hệ mới (DOACs)",
     "distractorExplanations": [
-      "Dabigatran thải trừ tới 80% qua thận ở dạng còn hoạt tính nên rất dễ tích lũy gây xuất huyết ở người suy thận và chống chỉ định khi suy thận nặng.",
-      "Rivaroxaban thải trừ qua thận ở mức cao hơn apixaban (và cần hiệu chỉnh liều chặt chẽ hơn khi giảm chức năng thận), không phải thuốc thải qua thận ít nhất.",
-      "Trong nhóm thuốc chống đông đường uống trực tiếp (DOACs), apixaban (ức chế trực tiếp yếu tố Xa) có tỷ lệ thải trừ qua thận thấp nhất, chỉ khoảng 27%, phần lớn còn lại chuyển hóa qua gan và thải qua phân. Nhờ ít phụ thuộc vào độ thanh thải thận nhất nên apixaban ít nguy cơ tích lũy gây chảy máu và được xem là lựa chọn an toàn nhất trong các DOACs ở bệnh nhân suy thận mạn (đặc biệt khi so với dabigatran thải tới 80% qua thận).",
-      "Edoxaban thải trừ qua thận khoảng 50% (cao hơn mức 27% của apixaban) nên không phải đại diện ít phụ thuộc thận nhất nhóm DOACs."
+      "Đúng: dabigatran ức chế trực tiếp thrombin (IIa), còn rivaroxaban, apixaban và edoxaban ức chế trực tiếp yếu tố Xa.",
+      "Đúng: DOACs có dược động học ổn định, cửa sổ điều trị rộng hơn VKA nên không cần theo dõi INR hay aPTT thường quy.",
+      "Khác với heparin hay fondaparinux vốn phải tạo phức với antithrombin III để ức chế gián tiếp các yếu tố đông máu, các DOACs (dabigatran, rivaroxaban, apixaban, edoxaban) gắn trực tiếp vào vị trí hoạt động của thrombin hoặc yếu tố Xa mà hoàn toàn không phụ thuộc antithrombin III.",
+      "Đúng: do tác động trực tiếp lên yếu tố đông máu sẵn có, DOACs đạt hiệu lực chống đông nhanh sau vài giờ, không phải chờ cạn yếu tố cũ như warfarin."
     ]
   },
   {
@@ -39994,21 +39994,21 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Lưu ý sử dụng các thuốc chống đông đường uống thế hệ mới (DOACs) sau đây đúng, TRỪ:",
+    "question": "Trong tình huống cấp cứu, xét nghiệm chuyên biệt dùng đánh giá mức độ chống đông của dabigatran là:",
     "options": [
-      "Dùng idarucizumab giải độc dabigatran",
-      "Uống rivaroxaban 20 mg ngay trong bữa ăn",
-      "Không cần theo dõi thường quy bằng INR",
-      "Bóc sẵn viên dabigatran ra hộp chia liều"
+      "Thời gian máu chảy",
+      "INR hoặc PT",
+      "Anti-Xa hiệu chuẩn",
+      "ECT hoặc dTT"
     ],
     "correct": 3,
-    "explanation": "Viên nang tiền dược dabigatran etexilate rất nhạy cảm với độ ẩm; khi tiếp xúc không khí ẩm hoạt chất dễ bị thủy phân làm giảm mạnh sinh khả dụng hoặc mất tác dụng. Do đó người bệnh bắt buộc phải bảo quản viên thuốc nguyên vẹn trong vỉ nhôm chống ẩm cho đến ngay trước lúc uống, tuyệt đối không bóc sẵn ra hộp chia liều hay lọ đựng thông thường.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Tóm tắt các thuốc DOACs",
+    "explanation": "Dabigatran không cần theo dõi thường quy nhưng khi cần đánh giá khẩn cấp (phẫu thuật cấp cứu, xuất huyết nặng) phải đo thời gian đông máu ecarin (ECT) hoặc thời gian thrombin pha loãng (dTT) vì hai xét nghiệm này phản ánh tuyến tính nồng độ thuốc ức chế trực tiếp thrombin.",
+    "reference": "Trọng tâm Dược lý 2 – Dabigatran",
     "distractorExplanations": [
-      "Nhận định này đúng: idarucizumab (Praxbind) là kháng thể đơn dòng gắn dabigatran với ái lực mạnh gấp 350 lần thrombin để hóa giải tức thì tác dụng chống đông.",
-      "Nhận định này đúng: rivaroxaban ở mức liều điều trị 15 – 20 mg bắt buộc uống cùng thức ăn để tối đa hóa sinh khả dụng đường uống (nếu uống đói hấp thu giảm mạnh).",
-      "Nhận định này đúng: các DOACs có dược động học ổn định nên không cần theo dõi INR thường quy như warfarin; khi cấp cứu mới cần xét nghiệm chuyên biệt như dTT/ECT hoặc Anti-Xa hiệu chuẩn.",
-      "Viên nang tiền dược dabigatran etexilate rất nhạy cảm với độ ẩm; khi tiếp xúc không khí ẩm hoạt chất dễ bị thủy phân làm giảm mạnh sinh khả dụng hoặc mất tác dụng. Do đó người bệnh bắt buộc phải bảo quản viên thuốc nguyên vẹn trong vỉ nhôm chống ẩm cho đến ngay trước lúc uống, tuyệt đối không bóc sẵn ra hộp chia liều hay lọ đựng thông thường."
+      "Thời gian máu chảy đánh giá chức năng tiểu cầu và thành mạch chứ không phản ánh tác dụng ức chế thrombin của dabigatran.",
+      "PT/INR dùng để theo dõi thuốc kháng vitamin K (warfarin), không nhạy và không phản ánh chính xác nồng độ dabigatran.",
+      "Xét nghiệm Anti-Xa đã hiệu chuẩn được dùng chuyên biệt cho các thuốc ức chế trực tiếp yếu tố Xa (rivaroxaban, apixaban) hoặc LMWH, không dùng cho dabigatran.",
+      "Dabigatran không cần theo dõi thường quy nhưng khi cần đánh giá khẩn cấp (phẫu thuật cấp cứu, xuất huyết nặng) phải đo thời gian đông máu ecarin (ECT) hoặc thời gian thrombin pha loãng (dTT) vì hai xét nghiệm này phản ánh tuyến tính nồng độ thuốc ức chế trực tiếp thrombin."
     ]
   },
   {
@@ -40018,21 +40018,21 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Khi tiểu cầu được hoạt hóa bởi ADP, ion nội bào nào tăng lên giúp hoạt hóa thụ thể GP IIb/IIIa?",
+    "question": "Chế phẩm heparin trọng lượng phân tử thấp dùng tiêm dưới da, ít tương tác tiểu cầu và ức chế ưu thế yếu tố Xa:",
     "options": [
-      "Ca2+",
-      "K+",
-      "Mg2+",
-      "Cl-"
+      "Nadroparin",
+      "Acenocoumarol",
+      "Dabigatran",
+      "Argatroban"
     ],
     "correct": 0,
-    "explanation": "Khi thành mạch tổn thương, tiểu cầu bám vào collagen dưới nội mạc và phóng thích các chất trung gian như ADP, serotonin, fibronectin và yếu tố von Willebrand. Các tín hiệu này làm tăng nhanh nồng độ ion Ca2+ bên trong tiểu cầu, qua đó hoạt hóa thụ thể glycoprotein GP IIb/IIIa trên màng tiểu cầu để gắn fibrin làm cầu nối, thúc đẩy tiểu cầu kết tập tạo nút tiểu cầu cầm máu.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống kết tập tiểu cầu, đại cương",
+    "explanation": "Nadroparin (Fraxiparin), cùng enoxaparin và dalteparin, là heparin trọng lượng phân tử thấp (1.000 – 10.000 Da) dùng đường tiêm dưới da. Nhờ chuỗi polysaccharid ngắn, thuốc tạo phức với antithrombin III ức chế chọn lọc yếu tố Xa, ít ảnh hưởng tiểu cầu nên giảm nguy cơ chảy máu và HIT.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin phân tử lượng thấp",
     "distractorExplanations": [
-      "Khi thành mạch tổn thương, tiểu cầu bám vào collagen dưới nội mạc và phóng thích các chất trung gian như ADP, serotonin, fibronectin và yếu tố von Willebrand. Các tín hiệu này làm tăng nhanh nồng độ ion Ca2+ bên trong tiểu cầu, qua đó hoạt hóa thụ thể glycoprotein GP IIb/IIIa trên màng tiểu cầu để gắn fibrin làm cầu nối, thúc đẩy tiểu cầu kết tập tạo nút tiểu cầu cầm máu.",
-      "Ion K+ chủ yếu duy trì điện thế màng nghỉ tế bào, không phải tín hiệu thứ hai tăng trong bào tương tiểu cầu để hoạt hóa GP IIb/IIIa.",
-      "Ion Mg2+ là đồng yếu tố của nhiều enzym nội bào nhưng không phải ion trung gian tăng vọt trong tiểu cầu sau kích thích ADP để mở khóa thụ thể GP IIb/IIIa.",
-      "Ion Cl- tham gia cân bằng điện giải và dẫn truyền ức chế ở thần kinh, không đóng vai trò hoạt hóa thụ thể GP IIb/IIIa trên màng tiểu cầu."
+      "Nadroparin (Fraxiparin), cùng enoxaparin và dalteparin, là heparin trọng lượng phân tử thấp (1.000 – 10.000 Da) dùng đường tiêm dưới da. Nhờ chuỗi polysaccharid ngắn, thuốc tạo phức với antithrombin III ức chế chọn lọc yếu tố Xa, ít ảnh hưởng tiểu cầu nên giảm nguy cơ chảy máu và HIT.",
+      "Acenocoumarol là thuốc chống đông đường uống nhóm dẫn xuất coumarin kháng vitamin K, không thuộc nhóm heparin trọng lượng phân tử thấp.",
+      "Dabigatran là thuốc chống đông đường uống thế hệ mới ức chế trực tiếp thrombin (IIa), không tác động qua antithrombin III.",
+      "Argatroban là thuốc ức chế trực tiếp thrombin đường tiêm tĩnh mạch dùng thay thế trong hội chứng HIT, không phải heparin trọng lượng phân tử thấp."
     ]
   },
   {
@@ -40042,21 +40042,21 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thuốc kháng thụ thể P2Y12 mạnh hơn clopidogrel nhưng chống chỉ định ở người có tiền sử đột quỵ não:",
+    "question": "Thuốc tổng hợp chống tiêu fibrin bằng cách ức chế hoạt hóa plasminogen, dùng trong trạng thái thiếu fibrin nguyên phát:",
     "options": [
-      "Ticagrelor",
-      "Prasugrel",
-      "Dipyridamol",
-      "Ticlopidin"
+      "Aprotinin",
+      "Acid aminocaproic",
+      "Streptokinase",
+      "Thrombokinase"
     ],
     "correct": 1,
-    "explanation": "Prasugrel là dẫn xuất thienopyridin thế hệ mới ức chế không thuận nghịch thụ thể P2Y12 của ADP, chuyển hóa hoạt hóa nhanh và hiệu lực chống kết tập tiểu cầu mạnh, ít bị ảnh hưởng bởi đa hình gen CYP2C19 hơn clopidogrel. Tuy nhiên, do nguy cơ gây xuất huyết nặng (đặc biệt xuất huyết nội sọ) gia tăng rõ rệt, prasugrel chống chỉ định ở bệnh nhân có tiền sử đột quỵ não hoặc cơn thiếu máu não thoáng qua (TIA).",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống kết tập tiểu cầu, nhóm kháng P2Y12",
+    "explanation": "Acid epsilon-aminocaproic (EACA, cùng PAMBA và AMCA) là thuốc tổng hợp chống tiêu fibrin nhờ ức chế sự hoạt hóa plasminogen và kìm hãm không cho plasmin giáng hóa fibrin. Thuốc được chỉ định trong tiêu fibrin cấp, trạng thái thiếu fibrin nguyên phát và phòng chảy máu sau phẫu thuật.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc tổng hợp có tác dụng chống tiêu fibrin",
     "distractorExplanations": [
-      "Ticagrelor gắn thuận nghịch trực tiếp vào thụ thể P2Y12 không cần hoạt hóa qua gan; chống chỉ định chính là tiền sử xuất huyết nội sọ nhưng không có chống chỉ định chung với mọi tiền sử đột quỵ thiếu máu não như prasugrel.",
-      "Prasugrel là dẫn xuất thienopyridin thế hệ mới ức chế không thuận nghịch thụ thể P2Y12 của ADP, chuyển hóa hoạt hóa nhanh và hiệu lực chống kết tập tiểu cầu mạnh, ít bị ảnh hưởng bởi đa hình gen CYP2C19 hơn clopidogrel. Tuy nhiên, do nguy cơ gây xuất huyết nặng (đặc biệt xuất huyết nội sọ) gia tăng rõ rệt, prasugrel chống chỉ định ở bệnh nhân có tiền sử đột quỵ não hoặc cơn thiếu máu não thoáng qua (TIA).",
-      "Dipyridamol không thuộc nhóm kháng thụ thể P2Y12 (mà ức chế PDE và tăng adenosin), thậm chí còn thường phối hợp với aspirin để dự phòng thứ phát đột quỵ thiếu máu não.",
-      "Ticlopidin là dẫn xuất thienopyridin thế hệ cũ có cùng cơ chế ức chế P2Y12 và tăng PGD2, PGE1; thuốc chủ yếu hạn chế do tác dụng phụ trên huyết học (giảm bạch cầu), không phải thuốc mạnh hơn clopidogrel chống chỉ định đột quỵ."
+      "Aprotinin là đa peptid nguồn gốc động vật (ức chế protease), không phải thuốc tổng hợp hóa học.",
+      "Acid epsilon-aminocaproic (EACA, cùng PAMBA và AMCA) là thuốc tổng hợp chống tiêu fibrin nhờ ức chế sự hoạt hóa plasminogen và kìm hãm không cho plasmin giáng hóa fibrin. Thuốc được chỉ định trong tiêu fibrin cấp, trạng thái thiếu fibrin nguyên phát và phòng chảy máu sau phẫu thuật.",
+      "Streptokinase là thuốc làm tiêu fibrin (hoạt hóa plasminogen thành plasmin làm tan cục máu đông), tác dụng ngược lại hoàn toàn.",
+      "Thrombokinase là thuốc làm đông máu tại chỗ chiết xuất từ não phổi động vật nhằm tạo thrombin, không phải thuốc tổng hợp chống tiêu fibrin."
     ]
   },
   {
@@ -40066,693 +40066,9069 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thuốc kháng thụ thể P2Y12 gây tác dụng phụ đặc thù là khó thở cơ năng và ngưng xoang thất:",
+    "question": "Các thuốc sau tuy dùng đơn lẻ ức chế yếu tiểu cầu nhưng khi phối hợp với aspirin dễ gây chảy máu nguy hiểm, TRỪ:",
     "options": [
-      "Prasugrel",
-      "Clopidogrel",
-      "Ticagrelor",
-      "Ticlopidin"
+      "Penicillin liều cao",
+      "Furosemid",
+      "Acid tranexamic",
+      "Dextran"
     ],
     "correct": 2,
-    "explanation": "Ticagrelor (Brilinta) là chất đối kháng thuận nghịch trực tiếp thụ thể P2Y12 không thuộc nhóm thienopyridin, có ưu điểm khởi phát tác dụng nhanh mà không cần chuyển hóa qua gan. Ngoài nguy cơ chảy máu chung của nhóm, ticagrelor còn ức chế sự thu hồi adenosin nội sinh vào tế bào dẫn tới tích lũy adenosin ngoại bào; hệ quả là tác dụng phụ đặc thù gồm khó thở cơ năng (dyspnea) và rối loạn nhịp chậm như ngưng xoang thất.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống kết tập tiểu cầu, Ticagrelor",
+    "explanation": "Theo giáo trình, penicillin liều cao, dextran, furosemid, clorpromazin, amitriptylin, nitrofurantoin... khi dùng đơn lẻ chỉ ức chế yếu tiểu cầu nhưng phối hợp với aspirin hoặc indandion có thể gây chảy máu nguy hiểm. Ngược lại, acid tranexamic là thuốc chống tiêu fibrin giúp cầm máu chứ không tăng chảy máu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Aspirin (Tương tác thuốc)",
     "distractorExplanations": [
-      "Prasugrel là tiền dược nhóm thienopyridin gắn không hồi phục thụ thể P2Y12; tác dụng phụ nổi bật là tăng nguy cơ xuất huyết nặng chứ không gây khó thở hay ngưng xoang do adenosin.",
-      "Clopidogrel là tiền dược nhóm thienopyridin hoạt hóa qua CYP2C19, không ức chế thu hồi adenosin nên không gây tác dụng phụ đặc thù khó thở và ngưng xoang thất.",
-      "Ticagrelor (Brilinta) là chất đối kháng thuận nghịch trực tiếp thụ thể P2Y12 không thuộc nhóm thienopyridin, có ưu điểm khởi phát tác dụng nhanh mà không cần chuyển hóa qua gan. Ngoài nguy cơ chảy máu chung của nhóm, ticagrelor còn ức chế sự thu hồi adenosin nội sinh vào tế bào dẫn tới tích lũy adenosin ngoại bào; hệ quả là tác dụng phụ đặc thù gồm khó thở cơ năng (dyspnea) và rối loạn nhịp chậm như ngưng xoang thất.",
-      "Ticlopidin thuộc nhóm thienopyridin thế hệ đầu, chủ yếu đáng ngại vì độc tính tủy xương và rối loạn tiêu hóa chứ không gây khó thở cơ năng qua cơ chế adenosin."
+      "Penicillin liều cao làm giảm nhẹ kết tập tiểu cầu và được giáo trình cảnh báo gây chảy máu nguy hiểm khi phối hợp với aspirin.",
+      "Furosemid nằm trong danh mục các thuốc tăng nguy cơ chảy máu khi phối hợp cùng aspirin hoặc dẫn xuất indandion.",
+      "Theo giáo trình, penicillin liều cao, dextran, furosemid, clorpromazin, amitriptylin, nitrofurantoin... khi dùng đơn lẻ chỉ ức chế yếu tiểu cầu nhưng phối hợp với aspirin hoặc indandion có thể gây chảy máu nguy hiểm. Ngược lại, acid tranexamic là thuốc chống tiêu fibrin giúp cầm máu chứ không tăng chảy máu.",
+      "Dextran ảnh hưởng đến tính kết dính tiểu cầu và làm tăng nguy cơ xuất huyết nếu phối hợp cùng thuốc chống kết tập mạnh như aspirin."
     ]
   },
   {
     "id": 1671,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng cao",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "BN đặt stent mạch vành mang alen mất chức năng CYP2C19*2 có nguy cơ tái tắc stent khi dùng:",
+    "question": "Thuốc tiêu sợi huyết tái tổ hợp tác động chọn lọc lên fibrin của cục máu đông và không có tính kháng nguyên:",
     "options": [
-      "Tirofiban",
-      "Ticagrelor",
-      "Aspirin",
-      "Clopidogrel"
+      "Aprotinin",
+      "Streptokinase",
+      "Anistreplase",
+      "Alteplase"
     ],
     "correct": 3,
-    "explanation": "Clopidogrel là một tiền dược không có hoạt tính ban đầu, cần được hệ enzym cytochrom P450 ở gan – chủ yếu là CYP2C19 – chuyển hóa thành dạng thiol có hoạt tính gắn cộng hóa trị vào thụ thể P2Y12 tiểu cầu. Ở bệnh nhân mang alen mất chức năng CYP2C19*2 hoặc CYP2C19*3, quá trình hoạt hóa tiền dược bị suy giảm nghiêm trọng dẫn tới \"kháng clopidogrel\" và tăng nguy cơ huyết khối tái tắc stent; lúc này nên chuyển sang ticagrelor hoặc prasugrel.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống kết tập tiểu cầu, Clopidogrel",
+    "explanation": "Alteplase (t-PA tái tổ hợp) hoạt hóa ưu thế plasminogen đã gắn sẵn trên sợi fibrin của cục máu đông nên chọn lọc hơn, ít gây tiêu fibrinogen toàn thân và không mang tính kháng nguyên (có thể dùng lại khi cần). Ngược lại, streptokinase và anistreplase có nguồn gốc liên cầu nên tính kháng nguyên rất cao.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Trọng tâm Dược lý 2 – Thuốc tiêu sợi huyết",
     "distractorExplanations": [
-      "Tirofiban dùng đường tĩnh mạch ức chế trực tiếp thụ thể GP IIb/IIIa trên bề mặt tiểu cầu, hoàn toàn không liên quan đến chuyển hóa qua CYP2C19.",
-      "Ticagrelor là phân tử có hoạt tính trực tiếp gắn thuận nghịch lên thụ thể P2Y12 mà không cần CYP2C19 chuyển hóa, do đó giữ nguyên hiệu quả ở người mang alen CYP2C19*2.",
-      "Aspirin tác dụng trực tiếp bằng cách acetyl hóa enzym COX-1 tiểu cầu giảm tổng hợp TXA2, không phụ thuộc enzym hoạt hóa CYP2C19 tại gan.",
-      "Clopidogrel là một tiền dược không có hoạt tính ban đầu, cần được hệ enzym cytochrom P450 ở gan – chủ yếu là CYP2C19 – chuyển hóa thành dạng thiol có hoạt tính gắn cộng hóa trị vào thụ thể P2Y12 tiểu cầu. Ở bệnh nhân mang alen mất chức năng CYP2C19*2 hoặc CYP2C19*3, quá trình hoạt hóa tiền dược bị suy giảm nghiêm trọng dẫn tới \"kháng clopidogrel\" và tăng nguy cơ huyết khối tái tắc stent; lúc này nên chuyển sang ticagrelor hoặc prasugrel."
+      "Aprotinin là thuốc chống tiêu fibrin (ức chế plasmin) lấy từ mô động vật, không phải thuốc làm tiêu sợi huyết.",
+      "Streptokinase phân lập từ liên cầu khuẩn tan máu nhóm A nên là protein lạ có tính kháng nguyên rất mạnh và hoạt hóa plasminogen không chọn lọc.",
+      "Anistreplase là phức hợp giữa streptokinase và plasminogen nên vẫn mang đặc tính kháng nguyên của protein liên cầu khuẩn.",
+      "Alteplase (t-PA tái tổ hợp) hoạt hóa ưu thế plasminogen đã gắn sẵn trên sợi fibrin của cục máu đông nên chọn lọc hơn, ít gây tiêu fibrinogen toàn thân và không mang tính kháng nguyên (có thể dùng lại khi cần). Ngược lại, streptokinase và anistreplase có nguồn gốc liên cầu nên tính kháng nguyên rất cao."
     ]
   },
   {
     "id": 1672,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Thông hiểu",
+    "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Các thuốc sau làm tăng nguy cơ chảy máu nguy hiểm khi phối hợp với aspirin, TRỪ:",
+    "question": "BN nhồi máu cơ tim cấp được truyền tĩnh mạch nhanh liều cao streptokinase có thể gặp tai biến huyết động nào:",
     "options": [
-      "Rifampicin",
-      "Dipyridamol",
-      "Natri heparin",
-      "Penicillin liều cao"
+      "Hạ huyết áp toàn thân",
+      "Cơn tăng huyết áp cấp",
+      "Nhịp nhanh thất xoắn đỉnh",
+      "Co thắt mạch vành cấp"
     ],
     "correct": 0,
-    "explanation": "Theo mục tương tác thuốc của giáo trình, khi phối hợp aspirin với các thuốc chống kết tập tiểu cầu khác (dipyridamol), các thuốc chống đông khác (coumarin, natri heparin) hoặc những thuốc vốn đơn lẻ ức chế yếu tiểu cầu (như penicillin liều cao, furosemid, cloroquin, dextran, clopromazin, amitriptylin) đều tạo tác dụng hiệp đồng gây chảy máu nguy hiểm. Ngược lại, rifampicin là chất cảm ứng enzym gan làm giảm tác dụng coumarin, không làm tăng nguy cơ xuất huyết của aspirin.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Aspirin, tương tác thuốc",
+    "explanation": "Theo giáo trình, ngoài biến chứng chảy máu (đặc biệt chảy máu não) và phản ứng dị ứng – sốc phản vệ, khi tiêm truyền tĩnh mạch streptokinase với liều cao có thể gây hạ huyết áp rõ rệt. Cần truyền chậm đúng tốc độ chuẩn trong 30 phút đầu và theo dõi huyết áp liên tục.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Streptokinase (Tác dụng không mong muốn)",
     "distractorExplanations": [
-      "Theo mục tương tác thuốc của giáo trình, khi phối hợp aspirin với các thuốc chống kết tập tiểu cầu khác (dipyridamol), các thuốc chống đông khác (coumarin, natri heparin) hoặc những thuốc vốn đơn lẻ ức chế yếu tiểu cầu (như penicillin liều cao, furosemid, cloroquin, dextran, clopromazin, amitriptylin) đều tạo tác dụng hiệp đồng gây chảy máu nguy hiểm. Ngược lại, rifampicin là chất cảm ứng enzym gan làm giảm tác dụng coumarin, không làm tăng nguy cơ xuất huyết của aspirin.",
-      "Dipyridamol phối hợp cùng aspirin tạo hiệp đồng ức chế kết tập tiểu cầu qua hai cơ chế khác nhau (tăng cAMP và giảm TXA2), làm tăng nguy cơ xuất huyết nếu dùng không kiểm soát.",
-      "Natri heparin ức chế các yếu tố đông máu huyết tương qua AT-III; khi phối hợp với aspirin chống kết tập tiểu cầu sẽ làm tăng mạnh nguy cơ chảy máu.",
-      "Penicillin liều cao (nhóm thuốc có tác dụng ức chế yếu sự kết tập tiểu cầu khi dùng riêng) được giáo trình liệt kê rõ có thể gây chảy máu nguy hiểm khi dùng chung với aspirin."
+      "Theo giáo trình, ngoài biến chứng chảy máu (đặc biệt chảy máu não) và phản ứng dị ứng – sốc phản vệ, khi tiêm truyền tĩnh mạch streptokinase với liều cao có thể gây hạ huyết áp rõ rệt. Cần truyền chậm đúng tốc độ chuẩn trong 30 phút đầu và theo dõi huyết áp liên tục.",
+      "Streptokinase tiêm tĩnh mạch liều cao gây hạ huyết áp chứ không gây cơn tăng huyết áp cấp (tăng huyết áp nặng lại là chống chỉ định của thuốc).",
+      "Xoắn đỉnh là rối loạn nhịp đặc trưng do kéo dài khoảng QT bởi thuốc chống loạn nhịp hay macrolid, không phải tai biến huyết động đặc trưng khi truyền nhanh streptokinase.",
+      "Streptokinase làm tan cục huyết khối gây tắc mạch vành chứ không gây co thắt mạch vành cấp."
     ]
   },
   {
     "id": 1673,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng",
+    "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Chống chỉ định dùng thuốc tiêu sợi huyết streptokinase trong các trường hợp sau, TRỪ:",
+    "question": "BN đã điều trị nhồi máu cơ tim bằng streptokinase cách đây 3 tháng, nay tái nhồi máu, KHÔNG dùng lại thuốc này vì:",
     "options": [
-      "Sau phẫu thuật lớn chưa quá 8 ngày",
-      "Nhồi máu cơ tim cấp giờ thứ hai",
-      "Mới đẻ hoặc sảy thai chưa quá 4 ngày",
-      "Đã dùng streptokinase chưa quá 6 tháng"
+      "Gây hoại tử da do cạn protein C",
+      "Kháng thể trung hòa và sốc phản vệ",
+      "Tích lũy thuốc kéo dài ở mô mỡ",
+      "Cạn kiệt hoàn toàn fibrinogen"
     ],
     "correct": 1,
-    "explanation": "Streptokinase là thuốc tiêu fibrin dùng điều trị cấp cứu các bệnh huyết khối tắc mạch nặng như nhồi máu cơ tim cấp (đặc biệt giờ đầu), huyết khối mạch vành cấp, tắc động mạch cấp chi hoặc nghẽn mạch phổi nặng. Tuy nhiên, thuốc chống chỉ định chặt chẽ khi có vết thương mới chưa lành hoặc tăng nguy cơ phản vệ: sau phẫu thuật chưa quá 8 ngày, mới đẻ hoặc sảy thai chưa quá 4 ngày, có ổ nhiễm khuẩn, mới nhiễm liên cầu và đã dùng streptokinase chưa quá 6 tháng.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc làm tiêu fibrin, Streptokinase",
+    "explanation": "Vì streptokinase chiết xuất từ liên cầu khuẩn là protein lạ có tính kháng nguyên cao, sau lần dùng đầu tiên cơ thể sinh ra lượng lớn kháng thể kháng streptokinase tồn tại nhiều tháng. Nếu tiêm lại sau 5 ngày đến 6 – 12 tháng, thuốc sẽ bị kháng thể trung hòa mất hết tác dụng và gây sốc phản vệ đe dọa tính mạng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Trọng tâm Dược lý 2 – Quy tắc dùng Streptokinase",
     "distractorExplanations": [
-      "Sau phẫu thuật chưa quá 8 ngày là chống chỉ định của streptokinase vì thuốc làm tan các cục máu đông bảo vệ tại vết mổ, gây chảy máu ồ ạt.",
-      "Streptokinase là thuốc tiêu fibrin dùng điều trị cấp cứu các bệnh huyết khối tắc mạch nặng như nhồi máu cơ tim cấp (đặc biệt giờ đầu), huyết khối mạch vành cấp, tắc động mạch cấp chi hoặc nghẽn mạch phổi nặng. Tuy nhiên, thuốc chống chỉ định chặt chẽ khi có vết thương mới chưa lành hoặc tăng nguy cơ phản vệ: sau phẫu thuật chưa quá 8 ngày, mới đẻ hoặc sảy thai chưa quá 4 ngày, có ổ nhiễm khuẩn, mới nhiễm liên cầu và đã dùng streptokinase chưa quá 6 tháng.",
-      "Mới đẻ hoặc sảy thai chưa quá 4 ngày chống chỉ định dùng streptokinase do nguy cơ băng huyết tử cung trầm trọng.",
-      "Đã dùng streptokinase trước đó chưa quá 6 tháng là chống chỉ định vì hiệu giá kháng thể kháng streptokinase còn cao sẽ trung hòa mất tác dụng thuốc và dễ gây sốc phản vệ."
+      "Hoại tử da do cạn kiệt nhanh protein C là tai biến đặc trưng khi mới dùng thuốc kháng vitamin K (warfarin), không liên quan streptokinase.",
+      "Vì streptokinase chiết xuất từ liên cầu khuẩn là protein lạ có tính kháng nguyên cao, sau lần dùng đầu tiên cơ thể sinh ra lượng lớn kháng thể kháng streptokinase tồn tại nhiều tháng. Nếu tiêm lại sau 5 ngày đến 6 – 12 tháng, thuốc sẽ bị kháng thể trung hòa mất hết tác dụng và gây sốc phản vệ đe dọa tính mạng.",
+      "Streptokinase là enzym protein bị giáng hóa nhanh, không tích lũy kéo dài trong mô mỡ suốt 3 tháng.",
+      "Lượng fibrinogen gan tổng hợp hồi phục rất nhanh sau điều trị chứ không bị cạn kiệt kéo dài suốt 3 tháng."
     ]
   },
   {
     "id": 1674,
     "subject": "duocly2",
     "chapter": "Thuốc/QT đông cầm máu",
-    "level": "Vận dụng cao",
+    "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "BN nữ rong kinh nặng nhưng có tiền sử huyết khối tĩnh mạch sâu 2 tháng trước, KHÔNG ĐƯỢC dùng:",
+    "question": "Thuốc chống tiêu fibrin tổng hợp dùng phòng chảy máu sau cắt tiền liệt tuyến nhưng CHỐNG CHỈ ĐỊNH ở người có tiền sử huyết khối:",
     "options": [
-      "Phytomenadion",
       "Carbazochrom",
+      "Dobesylat calci",
       "Acid tranexamic",
-      "Ethamsylat"
+      "Phytomenadion"
     ],
     "correct": 2,
-    "explanation": "Acid tranexamic (AMCA) là thuốc chống tiêu fibrin tổng hợp gắn cạnh tranh vị trí lysin trên plasminogen, ngăn plasmin phân hủy lưới fibrin. Dù thường chỉ định trong rong kinh nguyên phát, thuốc chống chỉ định tuyệt đối ở người có tiền sử huyết khối tắc mạch (như huyết khối tĩnh mạch sâu mới mắc) vì ức chế hệ thống tiêu sợi huyết sinh lý sẽ làm cục máu đông tồn tại dai dẳng và bùng phát tái tắc mạch nguy hiểm. Với bệnh nhân này nên ưu tiên nhóm làm bền thành mao mạch như carbazochrom hoặc ethamsylat.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống tiêu fibrin và Adrenoxyl",
+    "explanation": "Acid tranexamic (AMCA) cạnh tranh gắn vào vị trí lysin của plasminogen, ngăn phân hủy mạng lưới fibrin nên rất hiệu quả trong phòng chảy máu sau cắt tiền liệt tuyến, nhổ răng ở người rối loạn đông máu hoặc rong kinh. Tuy nhiên, vì làm bền cục máu đông nên thuốc chống chỉ định ở người có tiền sử huyết khối tắc mạch.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Trọng tâm Dược lý 2 – Thuốc chống tiêu fibrin",
     "distractorExplanations": [
-      "Phytomenadion (vitamin K1) giúp tổng hợp các yếu tố đông máu phụ thuộc vitamin K khi thiếu hụt, không phong bế con đường tiêu sợi huyết và không mang chống chỉ định tiền sử huyết khối như acid tranexamic.",
-      "Carbazochrom (Adrenoxyl) làm tăng sức đề kháng và giảm tính thấm thành mao mạch, được giáo trình chỉ định cho rong kinh mà không ức chế tiêu sợi huyết.",
-      "Acid tranexamic (AMCA) là thuốc chống tiêu fibrin tổng hợp gắn cạnh tranh vị trí lysin trên plasminogen, ngăn plasmin phân hủy lưới fibrin. Dù thường chỉ định trong rong kinh nguyên phát, thuốc chống chỉ định tuyệt đối ở người có tiền sử huyết khối tắc mạch (như huyết khối tĩnh mạch sâu mới mắc) vì ức chế hệ thống tiêu sợi huyết sinh lý sẽ làm cục máu đông tồn tại dai dẳng và bùng phát tái tắc mạch nguy hiểm. Với bệnh nhân này nên ưu tiên nhóm làm bền thành mao mạch như carbazochrom hoặc ethamsylat.",
-      "Ethamsylat có cơ chế tương tự adrenoxyl (tăng sức bền mao mạch), phù hợp điều trị rong kinh do mao mạch kém bền mà không chống chỉ định tương tự nhóm ức chế plasmin."
+      "Carbazochrom (Adrenoxyl) làm tăng sức đề kháng mao mạch và giảm tính thấm thành mạch, không tác động ức chế hệ tiêu sợi huyết plasmin.",
+      "Dobesylat calci tác dụng tương tự adrenoxyl trên sức bền thành mao mạch, không phải thuốc chống tiêu fibrin gắn vị trí lysin của plasminogen.",
+      "Acid tranexamic (AMCA) cạnh tranh gắn vào vị trí lysin của plasminogen, ngăn phân hủy mạng lưới fibrin nên rất hiệu quả trong phòng chảy máu sau cắt tiền liệt tuyến, nhổ răng ở người rối loạn đông máu hoặc rong kinh. Tuy nhiên, vì làm bền cục máu đông nên thuốc chống chỉ định ở người có tiền sử huyết khối tắc mạch.",
+      "Phytomenadion (vitamin K1) là đồng yếu tố tổng hợp yếu tố II, VII, IX, X ở gan, không phải thuốc tổng hợp chống tiêu fibrin."
     ]
   },
   {
     "id": 1675,
     "subject": "duocly2",
-    "chapter": "Vitamin",
+    "chapter": "Thuốc/QT đông cầm máu",
     "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Một đơn vị quốc tế (1 IU) vitamin A tương đương với lượng retinol nào sau đây?",
+    "question": "Khi thành mạch bị tổn thương, các sợi collagen trong máu hoạt hóa trực tiếp yếu tố nào khởi phát đường nội sinh:",
     "options": [
-      "1,0 µg",
-      "0,6 µg",
-      "0,025 µg",
-      "0,3 µg"
+      "Yếu tố V",
+      "Yếu tố VII",
+      "Yếu tố III",
+      "Yếu tố XII"
     ],
     "correct": 3,
-    "explanation": "Hoạt tính vitamin A được quy đổi theo đơn vị quốc tế (IU): 1 IU tương đương 0,3 µg retinol (vitamin A tinh khiết) hoặc 0,6 µg beta-caroten (tiền vitamin A có hiệu lực quy đổi bằng một nửa retinol do hiệu suất hấp thu và phân cắt tại ruột). Việc nắm rõ hệ số quy đổi giúp tính đúng liều dự phòng, điều trị và tránh ngộ độc khi phối hợp nhiều chế phẩm.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.2 Vitamin A",
+    "explanation": "Con đường đông máu nội sinh được khởi phát ngay trong lòng mạch khi lớp nội mạc bị tổn thương làm bộc lộ các sợi collagen dưới nội mạc. Collagen trực tiếp hoạt hóa yếu tố XII trong máu, kéo theo chuỗi hoạt hóa yếu tố XI, IX, VIII và X để tạo thrombokinase nội sinh.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương cơ chế đông máu",
     "distractorExplanations": [
-      "1,0 µg không phải hệ số quy đổi chuẩn của vitamin A; trong khi 1 IU vitamin E lại tương đương 1 mg alpha-tocoferol.",
-      "0,6 µg là lượng beta-caroten (tiền vitamin A từ thực vật) tương đương 1 IU vitamin A, không phải lượng retinol.",
-      "0,025 µg là lượng cholecalciferol tương đương với 1 IU vitamin D (400 IU = 10 µg), không phải đơn vị quy đổi của vitamin A.",
-      "Hoạt tính vitamin A được quy đổi theo đơn vị quốc tế (IU): 1 IU tương đương 0,3 µg retinol (vitamin A tinh khiết) hoặc 0,6 µg beta-caroten (tiền vitamin A có hiệu lực quy đổi bằng một nửa retinol do hiệu suất hấp thu và phân cắt tại ruột). Việc nắm rõ hệ số quy đổi giúp tính đúng liều dự phòng, điều trị và tránh ngộ độc khi phối hợp nhiều chế phẩm."
+      "Yếu tố V tham gia ở giai đoạn cuối của sự tạo thành thrombokinase (cùng yếu tố X và Ca++), không phải yếu tố khởi phát đầu tiên của đường nội sinh.",
+      "Yếu tố VII là mắt xích thuộc con đường đông máu ngoại sinh, được hoạt hóa bởi thromboplastin mô (yếu tố III) và phospholipid mô cùng Ca++.",
+      "Yếu tố III (thromboplastin mô) do mô tổn thương giải phóng để khởi phát con đường đông máu ngoại sinh chứ không phải yếu tố được collagen hoạt hóa ở nhánh nội sinh.",
+      "Con đường đông máu nội sinh được khởi phát ngay trong lòng mạch khi lớp nội mạc bị tổn thương làm bộc lộ các sợi collagen dưới nội mạc. Collagen trực tiếp hoạt hóa yếu tố XII trong máu, kéo theo chuỗi hoạt hóa yếu tố XI, IX, VIII và X để tạo thrombokinase nội sinh."
     ]
   },
   {
     "id": 1676,
     "subject": "duocly2",
-    "chapter": "Vitamin",
-    "level": "Nhận biết",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Vitamin tan trong nước thuộc nhóm flavonoid, làm bền và giảm tính thấm thành mạch:",
+    "question": "Các thành phần sau tham gia trực tiếp con đường đông máu nội sinh tạo thrombokinase, TRỪ:",
     "options": [
-      "Vitamin P",
-      "Vitamin PP",
-      "Vitamin H",
-      "Vitamin B5"
+      "Thromboplastin mô",
+      "Yếu tố XII",
+      "Yếu tố XI",
+      "Yếu tố VIII"
     ],
     "correct": 0,
-    "explanation": "Vitamin P bao gồm các hợp chất nhóm flavonoid có nhiều trong hoa hòe (rutin), chè xanh và vỏ cam quýt. Cơ chế chính của vitamin P là làm giảm tính thấm thành mạch, giảm độ giòn mao mạch và tham gia phản ứng oxy hóa khử cùng vitamin C. Trên lâm sàng, vitamin P thường phối hợp với vitamin C để điều trị các tình trạng xuất huyết do tăng tính thấm thành mạch.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.11 Các vitamin tan trong nước khác",
+    "explanation": "Theo sơ đồ đông máu trong giáo trình, đường nội sinh gồm collagen hoạt hóa yếu tố XII, IX, VIII và phospholipid tiểu cầu hoạt hóa XI, X, V cùng Ca++. Ngược lại, thromboplastin mô (yếu tố III) chỉ được giải phóng từ mô tổn thương để khởi phát con đường đông máu ngoại sinh.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Đại cương cơ chế đông máu",
     "distractorExplanations": [
-      "Vitamin P bao gồm các hợp chất nhóm flavonoid có nhiều trong hoa hòe (rutin), chè xanh và vỏ cam quýt. Cơ chế chính của vitamin P là làm giảm tính thấm thành mạch, giảm độ giòn mao mạch và tham gia phản ứng oxy hóa khử cùng vitamin C. Trên lâm sàng, vitamin P thường phối hợp với vitamin C để điều trị các tình trạng xuất huyết do tăng tính thấm thành mạch.",
-      "Vitamin PP (niacin/nicotinamid) là thành phần của coenzym NAD và NADP tham gia oxy hóa khử và điều trị bệnh Pellagra, không thuộc nhóm flavonoid.",
-      "Vitamin H (biotin, vitamin B8) là đồng yếu tố của phản ứng carboxyl hóa, chống tiết bã nhờn ở da chứ không thuộc nhóm flavonoid.",
-      "Vitamin B5 (acid pantothenic) cấu tạo nên coenzym A tham gia chuyển hóa glucid và acid béo, không có tác dụng đặc hiệu làm bền thành mạch như flavonoid."
+      "Theo sơ đồ đông máu trong giáo trình, đường nội sinh gồm collagen hoạt hóa yếu tố XII, IX, VIII và phospholipid tiểu cầu hoạt hóa XI, X, V cùng Ca++. Ngược lại, thromboplastin mô (yếu tố III) chỉ được giải phóng từ mô tổn thương để khởi phát con đường đông máu ngoại sinh.",
+      "Yếu tố XII được sợi collagen hoạt hóa ngay khi thành mạch tổn thương, là yếu tố khởi đầu con đường đông máu nội sinh.",
+      "Yếu tố XI được hoạt hóa bởi phospholipid tiểu cầu trong đường nội sinh nhằm tiếp tục hoạt hóa yếu tố IX.",
+      "Yếu tố VIII là đồng yếu tố quan trọng của nhánh nội sinh giúp hoạt hóa yếu tố X để tạo thrombokinase."
     ]
   },
   {
     "id": 1677,
     "subject": "duocly2",
-    "chapter": "Vitamin",
+    "chapter": "Thuốc/QT đông cầm máu",
     "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Vitamin nào sau đây có thể thu nhận từ môi trường nuôi cấy Streptomyces griseus?",
+    "question": "Chế phẩm vitamin K tổng hợp tan trong nước, dùng linh hoạt cả đường uống, tiêm dưới da, tiêm bắp và tiêm tĩnh mạch:",
     "options": [
-      "Vitamin B2",
-      "Vitamin B12",
-      "Acid folic",
-      "Biotin"
+      "Phytomenadion",
+      "Menadiol",
+      "Carbazochrom",
+      "Dobesylat calci"
     ],
     "correct": 1,
-    "explanation": "Vitamin B12 (cobalamin) hầu như không có trong thực vật mà chủ yếu có trong thức ăn động vật (gan, thịt, cá, trứng) và do một số vi sinh vật tổng hợp. Trong công nghiệp dược, ngoài nguồn chiết xuất từ gan động vật, vitamin B12 thường được thu nhận từ môi trường lên men nuôi cấy xạ khuẩn Streptomyces griseus. Mẹo nhớ: người ăn chay trường dễ thiếu B12 vì thực vật không tổng hợp được.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.6 Vitamin B12",
+    "explanation": "Menadiol natri diphosphat (vitamin K4) là chế phẩm vitamin K tổng hợp dạng muối tan trong nước nên hấp thu thuận lợi mà không phụ thuộc dịch mật và dùng được qua tất cả các đường (uống, tiêm dưới da, tiêm bắp, tiêm tĩnh mạch) với liều trung bình 15 – 20 mg/ngày.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K (Chế phẩm)",
     "distractorExplanations": [
-      "Vitamin B2 (riboflavin) có trong sữa, cám, rau quả tươi và hiện nay chủ yếu được sản xuất bằng tổng hợp hóa học, không lấy từ Streptomyces griseus.",
-      "Vitamin B12 (cobalamin) hầu như không có trong thực vật mà chủ yếu có trong thức ăn động vật (gan, thịt, cá, trứng) và do một số vi sinh vật tổng hợp. Trong công nghiệp dược, ngoài nguồn chiết xuất từ gan động vật, vitamin B12 thường được thu nhận từ môi trường lên men nuôi cấy xạ khuẩn Streptomyces griseus. Mẹo nhớ: người ăn chay trường dễ thiếu B12 vì thực vật không tổng hợp được.",
-      "Acid folic (vitamin B9) có nhiều trong rau quả tươi, gan, thịt cá và được tổng hợp hóa học làm thuốc, không chiết xuất từ Streptomyces griseus.",
-      "Biotin (vitamin H) có trong lòng đỏ trứng, gan, sữa và được sản xuất bằng phương pháp tổng hợp hóa học."
+      "Phytomenadion (vitamin K1) là dạng tự nhiên tan trong dầu, cần acid mật nhũ hóa khi uống và không phải dạng muối tổng hợp tan trong nước như menadiol.",
+      "Menadiol natri diphosphat (vitamin K4) là chế phẩm vitamin K tổng hợp dạng muối tan trong nước nên hấp thu thuận lợi mà không phụ thuộc dịch mật và dùng được qua tất cả các đường (uống, tiêm dưới da, tiêm bắp, tiêm tĩnh mạch) với liều trung bình 15 – 20 mg/ngày.",
+      "Carbazochrom (Adrenoxyl) là thuốc cầm máu làm bền thành mao mạch, không phải chế phẩm thuộc nhóm vitamin K.",
+      "Dobesylat calci là thuốc làm đông máu toàn thân tác động tăng sức bền mao mạch tương tự adrenoxyl, không thuộc nhóm vitamin K."
     ]
   },
   {
     "id": 1678,
     "subject": "duocly2",
-    "chapter": "Vitamin",
+    "chapter": "Thuốc/QT đông cầm máu",
     "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Vitamin có tác dụng chống tiết mỡ và bã nhờn ở da, thường phối hợp điều trị hói đầu:",
+    "question": "Thuốc làm đông máu toàn thân có cơ chế tăng sức đề kháng mao mạch, giảm tính thấm thành mạch tương tự ethamsylat:",
     "options": [
-      "Niacin",
-      "Riboflavin",
-      "Biotin",
-      "Retinol"
+      "Thrombokinase",
+      "Hemocoagulen",
+      "Dobesylat calci",
+      "Calci clorid"
     ],
     "correct": 2,
-    "explanation": "Biotin (vitamin H/B8) là đồng yếu tố của các enzym carboxyl hóa giúp hoạt hóa, vận chuyển CO2 để chuyển hóa carbohydrat và tổng hợp acid béo ngoài ty thể. Nhờ điều hòa chuyển hóa lipid, biotin có chức năng chống tiết mỡ, bã nhờn ở da và dinh dưỡng da niêm mạc. Khi thiếu sẽ gây tăng tiết bã nhờn, rụng tóc, viêm da, nên được chỉ định trị trứng cá, tăng tiết bã nhờn và phối hợp trị hói đầu.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.10 Vitamin B8",
+    "explanation": "Theo giáo trình, ethamsylat và dobesylat calci có tác dụng và cơ chế tương tự adrenoxyl (carbazochrom): làm tăng sức đề kháng thành mao mạch và giảm tính thấm thành mạch. Nhờ đó thuốc giúp rút ngắn thời gian chảy máu và cầm máu ở các trường hợp mao mạch kém bền vững.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Ethamsylat và dobesylat calci",
     "distractorExplanations": [
-      "Niacin (vitamin PP) trị bệnh Pellagra và hạ lipid máu ở liều cao; thiếu niacin gây viêm da vùng hở nhạy cảm ánh sáng chứ không trị tăng tiết bã nhờn và hói đầu.",
-      "Riboflavin (vitamin B2) tham gia chuỗi hô hấp tế bào qua FMN, FAD; thiếu gây nứt kẽ mép, viêm lưỡi và viêm kết mạc mắt.",
-      "Biotin (vitamin H/B8) là đồng yếu tố của các enzym carboxyl hóa giúp hoạt hóa, vận chuyển CO2 để chuyển hóa carbohydrat và tổng hợp acid béo ngoài ty thể. Nhờ điều hòa chuyển hóa lipid, biotin có chức năng chống tiết mỡ, bã nhờn ở da và dinh dưỡng da niêm mạc. Khi thiếu sẽ gây tăng tiết bã nhờn, rụng tóc, viêm da, nên được chỉ định trị trứng cá, tăng tiết bã nhờn và phối hợp trị hói đầu.",
-      "Retinol (vitamin A) biệt hóa tế bào biểu mô, làm tăng tiết chất nhầy và ức chế sừng hóa (trị khô da, trứng cá, vảy nến) nhưng không dùng trị hói đầu và lạm dụng lại gây rụng tóc."
+      "Thrombokinase là enzym làm đông máu tại chỗ chiết xuất từ não và phổi động vật, không tác động theo cơ chế tăng sức bền mao mạch.",
+      "Hemocoagulen là tinh chất máu toàn phần và tiểu cầu dùng tiêm tĩnh mạch thúc đẩy đông máu, không phải dẫn xuất làm bền thành mao mạch.",
+      "Theo giáo trình, ethamsylat và dobesylat calci có tác dụng và cơ chế tương tự adrenoxyl (carbazochrom): làm tăng sức đề kháng thành mao mạch và giảm tính thấm thành mạch. Nhờ đó thuốc giúp rút ngắn thời gian chảy máu và cầm máu ở các trường hợp mao mạch kém bền vững.",
+      "Calci clorid cung cấp ion Ca++ để hoạt hóa các yếu tố đông máu VIII, IX, X và chuyển prothrombin thành thrombin."
     ]
   },
   {
     "id": 1679,
     "subject": "duocly2",
-    "chapter": "Vitamin",
+    "chapter": "Thuốc/QT đông cầm máu",
     "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thành phần cấu tạo coenzym A, khi thiếu gây thiểu năng thượng thận và dị cảm tay chân:",
+    "question": "Thuốc làm đông máu toàn thân cung cấp ion giúp hoạt hóa yếu tố VIII, IX, X, thường uống cách quãng 3 – 4 ngày/đợt:",
     "options": [
-      "Acid folic",
-      "Acid ascorbic",
-      "Acid nicotinic",
-      "Acid pantothenic"
+      "Thrombokinase",
+      "Natri citrat",
+      "Carbazochrom",
+      "Calci clorid"
     ],
     "correct": 3,
-    "explanation": "Acid pantothenic (vitamin B5) là thành phần cấu tạo của coenzym A – đồng yếu tố thiết yếu cho oxy hóa carbohydrat, phân hủy acid béo và tổng hợp sterol, hormon steroid, porphyrin. Thiếu hụt coenzym A biểu hiện bằng thoái hóa thần kinh và thiểu năng tuyến thượng thận với mệt mỏi, rối loạn giấc ngủ, dị cảm tay chân (hội chứng bàn chân bỏng rát) và co thắt cơ.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.9 Vitamin B5",
+    "explanation": "Calci clorid cung cấp ion Ca++ cần thiết để hoạt hóa các yếu tố đông máu (đặc biệt là yếu tố VIII, IX, X) và giúp chuyển prothrombin thành thrombin tham gia tạo cục máu đông. Theo giáo trình, liều trung bình là uống 2 – 4 g/ngày và thường dùng cách quãng 3 – 4 ngày mỗi đợt.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Calci clorid",
     "distractorExplanations": [
-      "Acid folic (vitamin B9) tạo coenzym tetrahydrofolat vận chuyển nhóm một carbon tổng hợp ADN; thiếu gây thiếu máu nguyên hồng cầu khổng lồ.",
-      "Acid ascorbic (vitamin C) tham gia tạo collagen và tổng hợp catecholamin nhưng không phải thành phần của coenzym A; thiếu gây bệnh Scorbut.",
-      "Acid nicotinic (vitamin PP) là thành phần của coenzym NAD và NADP; thiếu gây tam chứng Pellagra (viêm da, tiêu chảy, sa sút trí tuệ).",
-      "Acid pantothenic (vitamin B5) là thành phần cấu tạo của coenzym A – đồng yếu tố thiết yếu cho oxy hóa carbohydrat, phân hủy acid béo và tổng hợp sterol, hormon steroid, porphyrin. Thiếu hụt coenzym A biểu hiện bằng thoái hóa thần kinh và thiểu năng tuyến thượng thận với mệt mỏi, rối loạn giấc ngủ, dị cảm tay chân (hội chứng bàn chân bỏng rát) và co thắt cơ."
+      "Thrombokinase là chế phẩm làm đông máu tại chỗ dùng cho chảy máu cam hoặc răng miệng, không phải muối khoáng uống theo đợt.",
+      "Natri citrat là thuốc chống đông máu tại chỗ (tác dụng ngược lại) bằng cách gắn kết giữ lại ion Ca++ tự do trong máu.",
+      "Carbazochrom làm tăng sức đề kháng mao mạch và giảm tính thấm thành mạch, không cung cấp Ca++ cho thác đông máu.",
+      "Calci clorid cung cấp ion Ca++ cần thiết để hoạt hóa các yếu tố đông máu (đặc biệt là yếu tố VIII, IX, X) và giúp chuyển prothrombin thành thrombin tham gia tạo cục máu đông. Theo giáo trình, liều trung bình là uống 2 – 4 g/ngày và thường dùng cách quãng 3 – 4 ngày mỗi đợt."
     ]
   },
   {
     "id": 1680,
     "subject": "duocly2",
-    "chapter": "Vitamin",
+    "chapter": "Thuốc/QT đông cầm máu",
     "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Sau khi hấp thu vào máu, vitamin E liên kết chủ yếu với thành phần nào sau đây?",
+    "question": "Khi dùng vitamin K bằng đường uống, tác dụng cầm máu thường bắt đầu xuất hiện sau khoảng:",
     "options": [
-      "Lipoprotein huyết tương",
-      "Alpha-globulin huyết tương",
-      "Albumin huyết tương",
-      "Transcobalamin II"
+      "6 – 12 giờ",
+      "1 – 2 giờ",
+      "15 – 30 phút",
+      "24 – 36 giờ"
     ],
     "correct": 0,
-    "explanation": "Tương tự các vitamin tan trong dầu khác, vitamin E cần acid mật nhũ hóa để hấp thu qua ruột. Tuy nhiên, khác với vitamin A và D gắn chủ yếu với alpha-globulin, khi vào máu vitamin E liên kết với lipoprotein huyết tương để phân bố rộng rãi vào các mô và tích lũy nhiều ở gan, mô mỡ, bảo vệ màng tế bào khỏi sự peroxid hóa lipid.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.3 Vitamin E",
+    "explanation": "Khác với đường tiêm khởi phát sau 1 – 2 giờ, khi uống vitamin K cần thời gian nhũ hóa (với dạng tan trong dầu), hấp thu qua ruột vào tuần hoàn tới gan và kích thích carboxyl hóa các tiền yếu tố II, VII, IX, X. Do đó tác dụng chỉ xuất hiện sau uống 6 – 12 giờ và kéo dài 8 – 12 giờ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K (Dược động học)",
     "distractorExplanations": [
-      "Tương tự các vitamin tan trong dầu khác, vitamin E cần acid mật nhũ hóa để hấp thu qua ruột. Tuy nhiên, khác với vitamin A và D gắn chủ yếu với alpha-globulin, khi vào máu vitamin E liên kết với lipoprotein huyết tương để phân bố rộng rãi vào các mô và tích lũy nhiều ở gan, mô mỡ, bảo vệ màng tế bào khỏi sự peroxid hóa lipid.",
-      "Alpha-globulin là protein vận chuyển chủ yếu của vitamin A và vitamin D trong huyết tương, không phải chất mang chính của vitamin E.",
-      "Albumin gắn nhiều thuốc acid yếu trong huyết tương nhưng không phải protein vận chuyển đặc trưng của vitamin E.",
-      "Transcobalamin II là protein vận chuyển chuyên biệt của vitamin B12 trong máu để đưa tới các mô, không vận chuyển vitamin E."
+      "Khác với đường tiêm khởi phát sau 1 – 2 giờ, khi uống vitamin K cần thời gian nhũ hóa (với dạng tan trong dầu), hấp thu qua ruột vào tuần hoàn tới gan và kích thích carboxyl hóa các tiền yếu tố II, VII, IX, X. Do đó tác dụng chỉ xuất hiện sau uống 6 – 12 giờ và kéo dài 8 – 12 giờ.",
+      "Khoảng 1 – 2 giờ là thời gian xuất hiện tác dụng khi dùng vitamin K bằng đường tiêm chứ không phải đường uống.",
+      "Thời gian 15 – 30 phút là quá ngắn vì vitamin K phải đi vào gan để tổng hợp mới các yếu tố đông máu có hoạt tính.",
+      "Thời gian 24 – 36 giờ chậm hơn đáng kể so với mốc khởi phát thực tế 6 – 12 giờ sau uống theo giáo trình."
     ]
   },
   {
     "id": 1681,
     "subject": "duocly2",
-    "chapter": "Vitamin",
-    "level": "Thông hiểu",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Trong bóng tối, dạng nào của vitamin A kết hợp trực tiếp với opsin tạo sắc tố rhodopsin?",
+    "question": "BN truyền tĩnh mạch liên tục UFH liều 400 – 500 IU/kg/24 giờ, cần xét nghiệm kiểm tra đông máu để chỉnh liều tiếp theo sau:",
     "options": [
-      "Trans-retinal",
-      "Cis-retinal",
-      "Cis-retinol",
-      "Acid retinoic"
+      "30 – 60 phút",
+      "4 – 6 giờ",
+      "12 – 18 giờ",
+      "24 – 48 giờ"
     ],
     "correct": 1,
-    "explanation": "Tại tế bào que của võng mạc trong bóng tối, dạng đồng phân cis-retinal kết hợp với protein opsin tạo thành sắc tố thị giác rhodopsin rất nhạy với ánh sáng cường độ thấp. Khi gặp ánh sáng, rhodopsin phân hủy thành opsin và trans-retinal tạo xung động thị giác, sau đó trans-retinal được đồng phân hóa trở lại thành cis-retinal để khép kín chu trình nhìn.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.2 Vitamin A",
+    "explanation": "Heparin không phân đoạn có thời gian bán thải ngắn phụ thuộc liều (~1 – 2,5 giờ) và đáp ứng chống đông thay đổi giữa các cá thể. Theo giáo trình, sau khi bắt đầu truyền tĩnh mạch liên tục 4 – 6 giờ phải làm xét nghiệm kiểm tra tình hình đông máu (aPTT) để hiệu chỉnh liều duy trì tiếp theo.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin (Chế phẩm và liều dùng)",
     "distractorExplanations": [
-      "Trans-retinal là sản phẩm phân hủy của rhodopsin khi ra ánh sáng, phải chuyển ngược lại thành dạng cis-retinal mới gắn lại được với opsin.",
-      "Tại tế bào que của võng mạc trong bóng tối, dạng đồng phân cis-retinal kết hợp với protein opsin tạo thành sắc tố thị giác rhodopsin rất nhạy với ánh sáng cường độ thấp. Khi gặp ánh sáng, rhodopsin phân hủy thành opsin và trans-retinal tạo xung động thị giác, sau đó trans-retinal được đồng phân hóa trở lại thành cis-retinal để khép kín chu trình nhìn.",
-      "Cis-retinol là dạng alcol của vitamin A lưu hành hoặc dự trữ, cần được oxy hóa thành dạng aldehyd (cis-retinal) mới kết hợp với opsin.",
-      "Acid retinoic điều hòa biểu hiện gen qua thụ thể nhân để biệt hóa tế bào biểu mô và miễn dịch, không tạo sắc tố võng mạc rhodopsin."
+      "Mốc 30 – 60 phút sau khi khởi đầu truyền tĩnh mạch liên tục là quá sớm, nồng độ thuốc và đáp ứng aPTT chưa đạt trạng thái cân bằng ổn định.",
+      "Heparin không phân đoạn có thời gian bán thải ngắn phụ thuộc liều (~1 – 2,5 giờ) và đáp ứng chống đông thay đổi giữa các cá thể. Theo giáo trình, sau khi bắt đầu truyền tĩnh mạch liên tục 4 – 6 giờ phải làm xét nghiệm kiểm tra tình hình đông máu (aPTT) để hiệu chỉnh liều duy trì tiếp theo.",
+      "Chờ tới 12 – 18 giờ mới kiểm tra đông máu sẽ chậm trễ phát hiện tình trạng quá liều gây xuất huyết hoặc dưới liều gây tái tắc mạch.",
+      "Đợi 24 – 48 giờ là quá muộn đối với thuốc tiêm truyền tĩnh mạch có t1/2 ngắn và cửa sổ điều trị hẹp như heparin không phân đoạn."
     ]
   },
   {
     "id": 1682,
     "subject": "duocly2",
-    "chapter": "Vitamin",
-    "level": "Thông hiểu",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Trên thận, ngoài tổng hợp calcitriol, vitamin D còn tham gia điều hòa calci máu bằng cơ chế:",
+    "question": "Thai phụ béo phì đang tiêm dưới da enoxaparin liều điều trị, xét nghiệm chuyên biệt cần chỉ định để theo dõi hiệu quả là:",
     "options": [
-      "Tăng thải trừ Ca2+ ở ống lượn xa",
-      "Giảm tái hấp thu phosphat ở ống gần",
-      "Tăng tái hấp thu Ca2+ ở ống lượn gần",
-      "Ức chế tái hấp thu Ca2+ ở quai Henle"
+      "Chỉ số PT/INR",
+      "Thời gian máu chảy",
+      "Nồng độ Anti-Xa",
+      "Thời gian thrombin"
     ],
     "correct": 2,
-    "explanation": "Vitamin D (dạng hoạt tính calcitriol) giữ hằng định nồng độ calci máu qua nhiều cơ quan: tăng hấp thu calci và phosphat ở ruột non, tham gia calci hóa sụn tăng trưởng, đồng thời tăng tái hấp thu calci ở ống lượn gần của thận. Khi các cơ chế này vẫn không đủ bù calci máu giảm, vitamin D phối hợp với hormon cận giáp (PTH) huy động calci từ xương ra.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.2 Vitamin D",
+    "explanation": "LMWH (enoxaparin) không cần theo dõi xét nghiệm thường quy ở bệnh nhân thông thường. Tuy nhiên trên các đối tượng có thể tích phân bố hoặc thanh thải thay đổi mạnh như phụ nữ có thai, người béo phì hay suy thận, cần định lượng hoạt độ Anti-Xa để hiệu chỉnh liều chính xác.",
+    "reference": "Trọng tâm Dược lý 2 – Heparin trọng lượng phân tử thấp (LMWH)",
     "distractorExplanations": [
-      "Vitamin D làm giữ calci cho cơ thể để nâng hoặc ổn định calci máu chứ không làm tăng thải trừ Ca2+ qua thận.",
-      "Vitamin D có tác dụng giữ cả calci và phosphat để tạo xương (tăng hấp thu phosphat ở ruột), không làm tăng thải phosphat như PTH đơn thuần.",
-      "Vitamin D (dạng hoạt tính calcitriol) giữ hằng định nồng độ calci máu qua nhiều cơ quan: tăng hấp thu calci và phosphat ở ruột non, tham gia calci hóa sụn tăng trưởng, đồng thời tăng tái hấp thu calci ở ống lượn gần của thận. Khi các cơ chế này vẫn không đủ bù calci máu giảm, vitamin D phối hợp với hormon cận giáp (PTH) huy động calci từ xương ra.",
-      "Vitamin D thúc đẩy quá trình giữ lại calci tại thận chứ không ức chế tái hấp thu ion này ở quai Henle."
+      "PT/INR dùng để theo dõi thuốc chống đông đường uống kháng vitamin K (warfarin), không phản ánh hiệu lực ức chế yếu tố Xa của enoxaparin.",
+      "Thời gian máu chảy đánh giá chức năng tiểu cầu và sức bền mao mạch, không dùng theo dõi thuốc chống đông nhóm heparin.",
+      "LMWH (enoxaparin) không cần theo dõi xét nghiệm thường quy ở bệnh nhân thông thường. Tuy nhiên trên các đối tượng có thể tích phân bố hoặc thanh thải thay đổi mạnh như phụ nữ có thai, người béo phì hay suy thận, cần định lượng hoạt độ Anti-Xa để hiệu chỉnh liều chính xác.",
+      "Thời gian thrombin (TT) phản ánh ức chế trực tiếp yếu tố IIa, không nhạy với LMWH vốn ức chế ưu thế yếu tố Xa."
     ]
   },
   {
     "id": 1683,
     "subject": "duocly2",
-    "chapter": "Vitamin",
+    "chapter": "Thuốc/QT đông cầm máu",
     "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Dạng vitamin PP nào vừa điều trị bệnh Pellagra vừa hạ LDL, tăng HDL khi dùng liều cao?",
+    "question": "Trong hội chứng giảm tiểu cầu do heparin (HIT type II), kháng thể IgG gắn đặc hiệu vào phức hợp giữa heparin với:",
     "options": [
-      "Pyridoxin",
-      "Nicotinamid",
-      "Riboflavin",
-      "Acid nicotinic"
+      "Fibrinogen huyết tương",
+      "Antithrombin III",
+      "Lipoprotein lipase",
+      "Yếu tố 4 tiểu cầu"
     ],
     "correct": 3,
-    "explanation": "Vitamin PP gồm acid nicotinic (niacin) và nicotinamid đều là tiền chất tạo NAD/NADP giúp phòng và trị bệnh Pellagra. Tuy nhiên, chỉ có niacin (acid nicotinic) khi dùng liều cao mới có tác dụng làm giảm LDL, tăng HDL và gây giãn mạch ngoại vi (cơn bốc hỏa nửa trên cơ thể), nên được chỉ định phối hợp trị tăng lipid huyết, xơ vữa động mạch.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.8 Vitamin PP",
+    "explanation": "Cơ chế miễn dịch của HIT type II là sự hình thành kháng thể IgG kháng lại phức hợp cấu trúc mới tạo thành giữa heparin và yếu tố 4 tiểu cầu (PF4). Phức hợp miễn dịch này gắn lên thụ thể tiểu cầu gây hoạt hóa tiểu cầu ồ ạt, làm tiểu cầu kết tập tạo huyết khối và giảm mạnh số lượng tiểu cầu lưu hành.",
+    "reference": "Trọng tâm Dược lý 2 – Hội chứng Giảm tiểu cầu do Heparin (HIT type II)",
     "distractorExplanations": [
-      "Pyridoxin (vitamin B6) chuyển hóa acid amin qua pyridoxal phosphat, không có tác dụng hạ LDL và tăng HDL máu.",
-      "Nicotinamid là dạng vitamin PP hay dùng để tránh cơn bốc hỏa giãn mạch ở mặt, nhưng không có tác dụng hạ LDL và tăng HDL như acid nicotinic.",
-      "Riboflavin (vitamin B2) tạo FMN và FAD cho chuỗi hô hấp tế bào, không điều trị đặc hiệu Pellagra hay rối loạn lipid máu.",
-      "Vitamin PP gồm acid nicotinic (niacin) và nicotinamid đều là tiền chất tạo NAD/NADP giúp phòng và trị bệnh Pellagra. Tuy nhiên, chỉ có niacin (acid nicotinic) khi dùng liều cao mới có tác dụng làm giảm LDL, tăng HDL và gây giãn mạch ngoại vi (cơn bốc hỏa nửa trên cơ thể), nên được chỉ định phối hợp trị tăng lipid huyết, xơ vữa động mạch."
+      "Fibrinogen huyết tương là chất nền tạo fibrin và cầu nối kết tập tiểu cầu, không phải thành phần kết hợp với heparin tạo kháng nguyên HIT type II.",
+      "Antithrombin III là protein huyết tương gắn heparin để tạo tác dụng chống đông sinh lý chứ không phải kháng nguyên gây hội chứng HIT type II.",
+      "Lipoprotein lipase là enzym được heparin giải phóng khỏi nội mô mạch giúp hạ triglycerid, không liên quan đến cơ chế miễn dịch của HIT.",
+      "Cơ chế miễn dịch của HIT type II là sự hình thành kháng thể IgG kháng lại phức hợp cấu trúc mới tạo thành giữa heparin và yếu tố 4 tiểu cầu (PF4). Phức hợp miễn dịch này gắn lên thụ thể tiểu cầu gây hoạt hóa tiểu cầu ồ ạt, làm tiểu cầu kết tập tạo huyết khối và giảm mạnh số lượng tiểu cầu lưu hành."
     ]
   },
   {
     "id": 1684,
     "subject": "duocly2",
-    "chapter": "Vitamin",
+    "chapter": "Thuốc/QT đông cầm máu",
     "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Chất gần giống vitamin được tổng hợp ở gan và thận, vận chuyển acid béo vào ty thể:",
+    "question": "Các đặc điểm sau đúng với hội chứng giảm tiểu cầu do heparin (HIT type II), TRỪ:",
     "options": [
-      "Carnitin",
-      "Biotin",
-      "Riboflavin",
-      "Tocoferol"
+      "Giảm nhẹ tiểu cầu rồi tự hết sau 24 giờ",
+      "Khởi phát sau 5 – 10 ngày dùng thuốc",
+      "Tiểu cầu giảm > 50% kèm huyết khối",
+      "Tỷ lệ gặp ở LMWH thấp hơn so với UFH"
     ],
     "correct": 0,
-    "explanation": "Carnitin có trong thịt, sữa và được cơ thể tổng hợp từ gan, thận. Vai trò cốt lõi của carnitin là vận chuyển các acid béo tới ty thể để oxy hóa tạo năng lượng, đồng thời tạo thuận lợi cho chuyển hóa kị khí của glucid và kích thích thải trừ acid hữu cơ. Thiếu carnitin gây rối loạn chuyển hóa lipid, tổn thương cơ vân, cơ tim, rối loạn chức năng gan và hạ đường huyết khi đói.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.11 Các vitamin tan trong nước khác",
+    "explanation": "HIT type II là phản ứng miễn dịch qua kháng thể IgG xuất hiện muộn (sau 5 – 10 ngày dùng thuốc), gây tụt tiểu cầu > 50% kèm biến chứng nghịch lý huyết khối tắc mạch đe dọa hoại tử chi và tử vong. Hiện tượng giảm tiểu cầu nhẹ, thoáng qua không biến chứng chỉ gặp ở HIT type I không miễn dịch.",
+    "reference": "Trọng tâm Dược lý 2 – Hội chứng Giảm tiểu cầu do Heparin (HIT type II)",
     "distractorExplanations": [
-      "Carnitin có trong thịt, sữa và được cơ thể tổng hợp từ gan, thận. Vai trò cốt lõi của carnitin là vận chuyển các acid béo tới ty thể để oxy hóa tạo năng lượng, đồng thời tạo thuận lợi cho chuyển hóa kị khí của glucid và kích thích thải trừ acid hữu cơ. Thiếu carnitin gây rối loạn chuyển hóa lipid, tổn thương cơ vân, cơ tim, rối loạn chức năng gan và hạ đường huyết khi đói.",
-      "Biotin tham gia carboxyl hóa để tổng hợp acid béo ngoài ty thể, không đóng vai trò chất mang vận chuyển acid béo qua màng ty thể.",
-      "Riboflavin (vitamin B2) là tiền chất của FMN và FAD tham gia vận chuyển điện tử trong chuỗi hô hấp tế bào, không phải chất mang acid béo.",
-      "Tocoferol (vitamin E) là vitamin tan trong dầu chống oxy hóa màng tế bào, cơ thể động vật hầu như không tự tổng hợp được."
+      "HIT type II là phản ứng miễn dịch qua kháng thể IgG xuất hiện muộn (sau 5 – 10 ngày dùng thuốc), gây tụt tiểu cầu > 50% kèm biến chứng nghịch lý huyết khối tắc mạch đe dọa hoại tử chi và tử vong. Hiện tượng giảm tiểu cầu nhẹ, thoáng qua không biến chứng chỉ gặp ở HIT type I không miễn dịch.",
+      "Đúng với HIT type II: phản ứng miễn dịch qua trung gian IgG cần thời gian tạo kháng thể nên thường xảy ra sau 5 – 10 ngày điều trị heparin.",
+      "Đúng với HIT type II: tiểu cầu giảm sâu > 50% so với ban đầu đi kèm hoạt hóa tiểu cầu tạo cục huyết khối tắc mạch dữ dội.",
+      "Đúng: nhờ chuỗi polysaccharid ngắn và ít tương tác tiểu cầu, LMWH có tỷ lệ gây HIT type II thấp hơn rõ rệt so với heparin không phân đoạn."
     ]
   },
   {
     "id": 1685,
     "subject": "duocly2",
-    "chapter": "Vitamin",
+    "chapter": "Thuốc/QT đông cầm máu",
     "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Các đặc điểm sau đúng với nhóm vitamin tan trong dầu, TRỪ:",
+    "question": "Ngoài bất hoạt yếu tố đông máu qua antithrombin III, heparin góp phần chống huyết khối nhẹ nhờ bám nội mạc mạch kích thích tiết:",
     "options": [
-      "Cần acid mật nhũ hóa để hấp thu",
-      "Thải trừ nhanh qua thận khi quá liều",
-      "Tích lũy chủ yếu ở gan và mô mỡ",
-      "Tương đối bền vững khi nấu nướng"
+      "Plasminogen",
+      "Yếu tố tPA",
+      "Prostacyclin",
+      "Thromboxan"
     ],
     "correct": 1,
-    "explanation": "Nhóm vitamin tan trong dầu (A, D, E, K) hấp thu cùng lipid nhờ acid mật làm chất nhũ hóa, tương đối bền với nhiệt khi nấu nướng và triệu chứng thiếu xuất hiện chậm. Khi dùng quá liều, chúng không thải trừ hết qua thận mà tích lũy ở gan và mô mỡ, do đó dùng liều cao kéo dài dễ gây ngộ độc (đặc biệt là vitamin A và D). Thải nhanh qua thận là đặc điểm của vitamin tan trong nước.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.1 Đặc điểm chung vitamin tan trong dầu",
+    "explanation": "Theo giáo trình, heparin có thể bám vào thành tế bào nội mạc mạch máu để kích thích tổng hợp và bài tiết yếu tố hoạt hóa plasminogen của mô (tPA). Nhờ tăng phóng thích tPA thúc đẩy chuyển plasminogen thành plasmin, heparin có thêm khả năng chống huyết khối nhẹ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Heparin (Tác dụng và cơ chế)",
     "distractorExplanations": [
-      "Vì bản chất thân lipid không tan trong nước, các vitamin tan trong dầu bắt buộc cần acid mật nhũ hóa và nên uống trong hoặc sau bữa ăn.",
-      "Nhóm vitamin tan trong dầu (A, D, E, K) hấp thu cùng lipid nhờ acid mật làm chất nhũ hóa, tương đối bền với nhiệt khi nấu nướng và triệu chứng thiếu xuất hiện chậm. Khi dùng quá liều, chúng không thải trừ hết qua thận mà tích lũy ở gan và mô mỡ, do đó dùng liều cao kéo dài dễ gây ngộ độc (đặc biệt là vitamin A và D). Thải nhanh qua thận là đặc điểm của vitamin tan trong nước.",
-      "Khác với nhóm tan trong nước, vitamin tan trong dầu dự trữ chủ yếu tại gan và mô mỡ nên không cần bổ sung hàng ngày bằng thuốc.",
-      "Các vitamin tan trong dầu tương đối bền vững với nhiệt độ, ít bị phá hủy trong quá trình đun nấu thông thường như vitamin C hay acid folic."
+      "Plasminogen là tiền chất lưu hành sẵn trong huyết tương do gan tổng hợp chứ không phải yếu tố được heparin kích thích nội mạc mạch tiết ra.",
+      "Theo giáo trình, heparin có thể bám vào thành tế bào nội mạc mạch máu để kích thích tổng hợp và bài tiết yếu tố hoạt hóa plasminogen của mô (tPA). Nhờ tăng phóng thích tPA thúc đẩy chuyển plasminogen thành plasmin, heparin có thêm khả năng chống huyết khối nhẹ.",
+      "Prostacyclin (PGI2) do nội mạc mạch tổng hợp từ acid arachidonic giúp giãn mạch và chống kết tập tiểu cầu, không phải cơ chế bài tiết được nêu của heparin.",
+      "Thromboxan A2 do tiểu cầu tổng hợp và gây kết tập tiểu cầu – co mạch, hoàn toàn ngược với tác dụng chống huyết khối của heparin."
     ]
   },
   {
     "id": 1686,
     "subject": "duocly2",
-    "chapter": "Vitamin",
-    "level": "Thông hiểu",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Vitamin C tham gia vào tất cả các quá trình sau đây, TRỪ:",
+    "question": "BN có tiền sử giảm tiểu cầu do heparin (HIT) nay cần tiêm thuốc chống đông dự phòng huyết khối (CrCl 65 mL/phút), chọn:",
     "options": [
-      "Khử Fe3+ thành Fe2+ tại tá tràng",
-      "Tổng hợp catecholamin và corticoid",
-      "Carboxyl hóa yếu tố đông máu ở gan",
-      "Tăng tạo interferon, chống oxy hóa"
+      "Enoxaparin",
+      "Dalteparin",
+      "Fondaparinux",
+      "Nadroparin"
     ],
     "correct": 2,
-    "explanation": "Vitamin C (acid ascorbic) tham gia hydroxyl hóa prolin và lysin tạo collagen, tổng hợp catecholamin và hormon vỏ thượng thận, khử Fe3+ thành Fe2+ giúp hấp thu sắt ở tá tràng, tăng tạo interferon, giảm nhạy cảm với histamin và chống oxy hóa. Còn phản ứng gamma-carboxyl hóa hoạt hóa các yếu tố đông máu II, VII, IX, X ở gan là vai trò đặc hiệu của vitamin K.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.2 Vitamin C",
+    "explanation": "Fondaparinux là pentasaccharid tổng hợp gắn chọn lọc antithrombin III để ức chế hoàn toàn yếu tố Xa. Nhờ kích thước nhỏ và cấu trúc tổng hợp thuần nhất, thuốc tuyệt đối không tạo phản ứng chéo với kháng thể HIT nên dùng thay thế an toàn khi có tiền sử HIT và chức năng thận còn tốt (CrCl ≥ 30 mL/phút).",
+    "reference": "Trọng tâm Dược lý 2 – Fondaparinux",
     "distractorExplanations": [
-      "Vitamin C là chất khử mạnh xúc tác chuyển Fe3+ thành Fe2+ (dạng duy nhất được hấp thu ở tá tràng), nên thiếu vitamin C gây thiếu máu thiếu sắt.",
-      "Vitamin C phân bố nồng độ rất cao tại tuyến thượng thận để tham gia sinh tổng hợp các catecholamin và hormon vỏ thượng thận.",
-      "Vitamin C (acid ascorbic) tham gia hydroxyl hóa prolin và lysin tạo collagen, tổng hợp catecholamin và hormon vỏ thượng thận, khử Fe3+ thành Fe2+ giúp hấp thu sắt ở tá tràng, tăng tạo interferon, giảm nhạy cảm với histamin và chống oxy hóa. Còn phản ứng gamma-carboxyl hóa hoạt hóa các yếu tố đông máu II, VII, IX, X ở gan là vai trò đặc hiệu của vitamin K.",
-      "Vitamin C tăng tạo interferon, chống stress và trung hòa gốc tự do bảo vệ màng tế bào khi phối hợp cùng vitamin A và E."
+      "Enoxaparin thuộc nhóm heparin trọng lượng phân tử thấp vẫn có thể phản ứng chéo với kháng thể kháng phức hợp Heparin–PF4 ở người có tiền sử HIT.",
+      "Dalteparin là LMWH nguồn gốc heparin nên không được chọn khi bệnh nhân đã có tiền sử hội chứng giảm tiểu cầu do heparin.",
+      "Fondaparinux là pentasaccharid tổng hợp gắn chọn lọc antithrombin III để ức chế hoàn toàn yếu tố Xa. Nhờ kích thước nhỏ và cấu trúc tổng hợp thuần nhất, thuốc tuyệt đối không tạo phản ứng chéo với kháng thể HIT nên dùng thay thế an toàn khi có tiền sử HIT và chức năng thận còn tốt (CrCl ≥ 30 mL/phút).",
+      "Nadroparin cũng là heparin trọng lượng phân tử thấp, có nguy cơ tái kích hoạt phản ứng miễn dịch HIT ở bệnh nhân có tiền sử mẫn cảm."
     ]
   },
   {
     "id": 1687,
     "subject": "duocly2",
-    "chapter": "Vitamin",
+    "chapter": "Thuốc/QT đông cầm máu",
     "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Vitamin D chống chỉ định trong các trường hợp sau, TRỪ:",
+    "question": "Các tình trạng sau CHỐNG CHỈ ĐỊNH dùng dẫn xuất coumarin, TRỪ:",
     "options": [
-      "Bệnh cấp tính gan, thận",
-      "Tăng calci máu",
-      "Lao phổi đang tiến triển",
-      "Suy tuyến cận giáp"
+      "Loét dạ dày – tá tràng tiến triển",
+      "Bệnh nhân viêm tụy cấp",
+      "Người cao tuổi trên 70 tuổi",
+      "Huyết khối tĩnh mạch sâu ổn định"
     ],
     "correct": 3,
-    "explanation": "Suy tuyến cận giáp gây giảm tiết PTH dẫn đến hạ calci máu và cơn co giật (tetany), nên vitamin D liều thích hợp là một chỉ định điều trị quan trọng để nâng và duy trì calci huyết. Ngược lại, vitamin D chống chỉ định khi tăng calci máu (nguy cơ vôi hóa mô mềm, sỏi thận), bệnh cấp tính ở gan thận (giảm chuyển hóa, tăng độc tính), mẫn cảm và lao phổi đang tiến triển.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.2 Vitamin D (Chỉ định & Chống chỉ định)",
+    "explanation": "Dẫn xuất coumarin được chỉ định để phòng và điều trị các bệnh huyết khối tắc mạch như huyết khối tĩnh mạch sâu, rung nhĩ hay nghẽn mạch. Theo giáo trình, thuốc chống chỉ định ở người cao tuổi (> 70 tuổi), yếu, tăng huyết áp, loét dạ dày – tá tràng tiến triển, viêm tụy cấp, suy gan thận và thai phụ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Chống chỉ định)",
     "distractorExplanations": [
-      "Bệnh cấp tính ở gan hoặc thận là chống chỉ định của vitamin D do rối loạn quá trình hydroxyl hóa hoạt hóa và thải trừ thuốc.",
-      "Tăng calci máu là chống chỉ định tuyệt đối của vitamin D vì làm tăng hấp thu calci ở ruột, gây sỏi thận, vôi hóa mạch máu và tăng huyết áp.",
-      "Theo giáo trình Dược lý Bộ Y tế, lao phổi đang tiến triển là một chống chỉ định của vitamin D do nguy cơ tăng calci hóa và làm nặng tổn thương.",
-      "Suy tuyến cận giáp gây giảm tiết PTH dẫn đến hạ calci máu và cơn co giật (tetany), nên vitamin D liều thích hợp là một chỉ định điều trị quan trọng để nâng và duy trì calci huyết. Ngược lại, vitamin D chống chỉ định khi tăng calci máu (nguy cơ vôi hóa mô mềm, sỏi thận), bệnh cấp tính ở gan thận (giảm chuyển hóa, tăng độc tính), mẫn cảm và lao phổi đang tiến triển."
+      "Loét dạ dày – tá tràng tiến triển rất dễ bùng phát xuất huyết tiêu hóa nặng đe dọa tính mạng khi dùng thuốc kháng vitamin K.",
+      "Viêm tụy cấp là một trong những chống chỉ định cụ thể được liệt kê trong giáo trình đối với các thuốc chống đông kháng vitamin K.",
+      "Người cao tuổi trên 70 tuổi và thể trạng yếu có nguy cơ tai biến chảy máu cao nên thuộc nhóm chống chỉ định dùng coumarin trong giáo trình.",
+      "Dẫn xuất coumarin được chỉ định để phòng và điều trị các bệnh huyết khối tắc mạch như huyết khối tĩnh mạch sâu, rung nhĩ hay nghẽn mạch. Theo giáo trình, thuốc chống chỉ định ở người cao tuổi (> 70 tuổi), yếu, tăng huyết áp, loét dạ dày – tá tràng tiến triển, viêm tụy cấp, suy gan thận và thai phụ."
     ]
   },
   {
     "id": 1688,
     "subject": "duocly2",
-    "chapter": "Vitamin",
-    "level": "Vận dụng",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Phát biểu nào sau đây SAI khi nói về dược động học và sử dụng vitamin B12?",
+    "question": "BN lao đang uống đồng thời rifampicin và warfarin có INR ổn định 2,5; nếu ngừng rifampicin mà giữ nguyên liều warfarin, BN dễ gặp:",
     "options": [
-      "Thải trừ chậm qua thận sau nhiều tuần",
-      "Cần yếu tố nội dạ dày để hấp thu",
-      "Tích trữ khoảng 90% tại nhu mô gan",
-      "Chống chỉ định ở người đang bị ung thư"
+      "Tăng INR và xuất huyết nặng",
+      "Giảm INR và tái tắc mạch",
+      "Hoại tử da do thiếu protein C",
+      "Giảm hấp thu warfarin ở ruột"
     ],
     "correct": 0,
-    "explanation": "Dù lượng vitamin B12 dự trữ tại gan rất lớn (khoảng 90% tổng lượng cơ thể) giúp thời gian xuất hiện triệu chứng thiếu kéo dài, nhưng lượng thuốc đưa vào vượt quá khả năng gắn transcobalamin II sẽ được thải trừ nhanh qua nước tiểu, phần lớn trong 8 giờ đầu. Đồng thời, cần lưu ý chống chỉ định vitamin B12 ở người bị ung thư vì làm tăng tiến triển khối u.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.6 Vitamin B12",
+    "explanation": "Rifampicin cảm ứng mạnh enzym microsom gan làm tăng chuyển hóa warfarin nên trước đó bác sĩ phải tăng liều warfarin mới giữ được INR 2,5. Khi ngừng rifampicin mà không giảm liều warfarin theo, tác dụng cảm ứng enzym mất dần khiến warfarin chuyển hóa chậm lại, tích lũy gây tăng vọt INR và xuất huyết nặng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Tương tác thuốc)",
     "distractorExplanations": [
-      "Dù lượng vitamin B12 dự trữ tại gan rất lớn (khoảng 90% tổng lượng cơ thể) giúp thời gian xuất hiện triệu chứng thiếu kéo dài, nhưng lượng thuốc đưa vào vượt quá khả năng gắn transcobalamin II sẽ được thải trừ nhanh qua nước tiểu, phần lớn trong 8 giờ đầu. Đồng thời, cần lưu ý chống chỉ định vitamin B12 ở người bị ung thư vì làm tăng tiến triển khối u.",
-      "Vitamin B12 muốn hấp thu sinh lý qua đường tiêu hóa bắt buộc phải gắn với yếu tố nội (glycoprotein do tế bào niêm mạc dạ dày tiết ra).",
-      "Vitamin B12 sau khi vào máu gắn với transcobalamin II và tích trữ chủ yếu ở gan (khoảng 90%), ngoài ra còn ở thần kinh trung ương, tim và nhau thai.",
-      "Vì vitamin B12 thúc đẩy tổng hợp ADN và phân chia tế bào nhanh nên chống chỉ định cho bệnh nhân ung thư do nguy cơ làm khối u tiến triển."
+      "Rifampicin cảm ứng mạnh enzym microsom gan làm tăng chuyển hóa warfarin nên trước đó bác sĩ phải tăng liều warfarin mới giữ được INR 2,5. Khi ngừng rifampicin mà không giảm liều warfarin theo, tác dụng cảm ứng enzym mất dần khiến warfarin chuyển hóa chậm lại, tích lũy gây tăng vọt INR và xuất huyết nặng.",
+      "Giảm INR xảy ra khi mới bắt đầu thêm rifampicin (làm tăng chuyển hóa warfarin), ngược lại khi ngừng rifampicin nồng độ warfarin sẽ tăng vọt.",
+      "Hoại tử da do tụt protein C thường gặp ở 2 – 3 ngày đầu mới khởi trị warfarin khi chưa gối đầu heparin, không phải hậu quả của ngừng rifampicin.",
+      "Rifampicin không ảnh hưởng tới hấp thu warfarin tại ruột mà tương tác thông qua cảm ứng enzym chuyển hóa ở microsom gan."
     ]
   },
   {
     "id": 1689,
     "subject": "duocly2",
-    "chapter": "Vitamin",
-    "level": "Vận dụng",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Bệnh nhân xơ gan nguyên phát do tắc mật mạn tính cần ưu tiên bổ sung thêm vitamin nào?",
+    "question": "BN đang duy trì warfarin ổn định bỗng bị nhiễm độc thyroxin (cường giáp nặng) dễ xảy ra biến chứng xuất huyết vì thyroxin:",
     "options": [
-      "Vitamin B1",
-      "Vitamin A",
-      "Vitamin B6",
-      "Vitamin C"
+      "Ức chế tổng hợp vitamin K2 tại ruột",
+      "Tăng chuyển hóa các yếu tố đông máu",
+      "Giảm hấp thu vitamin K1 qua mật",
+      "Cảm ứng enzym chuyển hóa warfarin"
     ],
     "correct": 1,
-    "explanation": "Ở bệnh nhân xơ gan nguyên phát do tắc mật hoặc gan ứ mật mạn tính, lượng acid mật xuống ruột bị thiếu hụt nghiêm trọng làm giảm nhũ hóa lipid và các vitamin tan trong dầu. Do gan đồng thời là kho dự trữ chính của retinol và suy giảm hấp thu đường tiêu hóa, người bệnh rất dễ thiếu vitamin A (quáng gà, khô mắt, tổn thương biểu mô) nên được chỉ định bổ sung vitamin A.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.2 Vitamin A (Chỉ định)",
+    "explanation": "Theo giáo trình, tình trạng nhiễm độc thyroxin (cường giáp) làm tăng tốc độ dị hóa – chuyển hóa các yếu tố đông máu trong cơ thể. Khi các yếu tố đông máu II, VII, IX, X bị giáng hóa nhanh hơn trong lúc đang bị warfarin ức chế tổng hợp, hiệu lực chống đông tăng mạnh và gây xuất huyết.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Tương tác thuốc)",
     "distractorExplanations": [
-      "Vitamin B1 tan trong nước, hấp thu trực tiếp qua thành ruột không cần acid mật nhũ hóa nên ít bị ảnh hưởng trực tiếp bởi tắc mật.",
-      "Ở bệnh nhân xơ gan nguyên phát do tắc mật hoặc gan ứ mật mạn tính, lượng acid mật xuống ruột bị thiếu hụt nghiêm trọng làm giảm nhũ hóa lipid và các vitamin tan trong dầu. Do gan đồng thời là kho dự trữ chính của retinol và suy giảm hấp thu đường tiêu hóa, người bệnh rất dễ thiếu vitamin A (quáng gà, khô mắt, tổn thương biểu mô) nên được chỉ định bổ sung vitamin A.",
-      "Vitamin B6 tan trong nước, hấp thu dễ dàng qua đường tiêu hóa mà không phụ thuộc sự có mặt của muối mật.",
-      "Vitamin C tan trong nước, hấp thu trực tiếp ở ruột non không cần muối mật và không dự trữ ở gan."
+      "Ức chế tổng hợp vitamin K2 tại ruột là cơ chế tương tác của kháng sinh phổ rộng (neomycin, tetracyclin), không phải do hormon tuyến giáp thyroxin.",
+      "Theo giáo trình, tình trạng nhiễm độc thyroxin (cường giáp) làm tăng tốc độ dị hóa – chuyển hóa các yếu tố đông máu trong cơ thể. Khi các yếu tố đông máu II, VII, IX, X bị giáng hóa nhanh hơn trong lúc đang bị warfarin ức chế tổng hợp, hiệu lực chống đông tăng mạnh và gây xuất huyết.",
+      "Nhiễm độc thyroxin không ức chế bài tiết acid mật làm giảm hấp thu vitamin K1 tại ruột.",
+      "Nếu cảm ứng enzym chuyển hóa warfarin sẽ làm thuốc bị thải nhanh hơn và giảm nguy cơ xuất huyết, trái ngược với thực tế lâm sàng."
     ]
   },
   {
     "id": 1690,
     "subject": "duocly2",
-    "chapter": "Vitamin",
-    "level": "Vận dụng",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Bệnh nhân nam bị bệnh gút kèm thiếu men G6PD, KHÔNG NÊN dùng liều cao:",
+    "question": "BN đang duy trì acenocoumarol có INR 2,5; sau 1 tuần uống thêm allopurinol thấy INR tăng vọt lên 4,8 do allopurinol:",
     "options": [
-      "Vitamin B1",
-      "Vitamin B2",
-      "Vitamin C",
-      "Vitamin B5"
+      "Đẩy thuốc khỏi protein huyết tương",
+      "Diệt vi khuẩn tổng hợp vitamin K2",
+      "Ức chế chuyển hóa coumarin ở gan",
+      "Cảm ứng enzym microsom tại gan"
     ],
     "correct": 2,
-    "explanation": "Vitamin C không tích lũy nhưng khi dùng liều cao kéo dài (> 1 g/ngày) sẽ chuyển hóa mạnh tạo oxalat và urat thải qua nước tiểu, làm tăng nguy cơ sỏi thận và khởi phát bệnh gút do thuốc. Ngoài ra, tiêm tĩnh mạch vitamin C liều cao dễ làm giảm độ bền hồng cầu gây tan máu cấp, đặc biệt nguy hiểm trên người bệnh thiếu men G6PD.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.2 Vitamin C (Tác dụng không mong muốn)",
+    "explanation": "Theo giáo trình, allopurinol (cùng cloramphenicol, cimetidin, diazepam, metronidazol, nortriptylin) ức chế enzym microsom gan chịu trách nhiệm chuyển hóa các dẫn xuất coumarin. Phối hợp đồng thời làm chậm giáng hóa acenocoumarol, khiến INR tăng vọt và dễ gây chảy máu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Tương tác thuốc)",
     "distractorExplanations": [
-      "Vitamin B1 ít độc khi uống liều cao vì thải nhanh qua thận, chủ yếu chỉ thận trọng sốc phản vệ khi tiêm tĩnh mạch, không gây sỏi urat hay tan máu G6PD.",
-      "Vitamin B2 rất an toàn, không tích lũy gây độc cho bệnh nhân gút hay gây tan máu ở người thiếu G6PD (chỉ làm nước tiểu vàng sáng).",
-      "Vitamin C không tích lũy nhưng khi dùng liều cao kéo dài (> 1 g/ngày) sẽ chuyển hóa mạnh tạo oxalat và urat thải qua nước tiểu, làm tăng nguy cơ sỏi thận và khởi phát bệnh gút do thuốc. Ngoài ra, tiêm tĩnh mạch vitamin C liều cao dễ làm giảm độ bền hồng cầu gây tan máu cấp, đặc biệt nguy hiểm trên người bệnh thiếu men G6PD.",
-      "Vitamin B5 (acid pantothenic) hầu như không gây độc tính nghiêm trọng, không chuyển hóa thành oxalat/urat và không gây tan máu G6PD."
+      "Cơ chế đẩy coumarin khỏi protein huyết tương thuộc về phenylbutazon, salicylat, cloral hydrat, sulfamid và acid ethacrynic chứ không phải allopurinol.",
+      "Diệt vi khuẩn ruột tổng hợp vitamin K2 là cơ chế tương tác của kháng sinh đường uống (neomycin, tetracyclin), không phải của allopurinol trị gút.",
+      "Theo giáo trình, allopurinol (cùng cloramphenicol, cimetidin, diazepam, metronidazol, nortriptylin) ức chế enzym microsom gan chịu trách nhiệm chuyển hóa các dẫn xuất coumarin. Phối hợp đồng thời làm chậm giáng hóa acenocoumarol, khiến INR tăng vọt và dễ gây chảy máu.",
+      "Cảm ứng enzym microsom gan làm giảm INR chứ không làm tăng INR từ 2,5 lên 4,8."
     ]
   },
   {
     "id": 1691,
     "subject": "duocly2",
-    "chapter": "Vitamin",
+    "chapter": "Thuốc/QT đông cầm máu",
     "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Bệnh nhân Parkinson đang điều trị bằng L-Dopa đơn độc, tránh phối hợp cùng:",
+    "question": "Các thuốc sau làm giảm hấp thu dẫn xuất coumarin qua đường tiêu hóa khi dùng đồng thời, TRỪ:",
     "options": [
-      "Cyanocobalamin",
-      "Thiamin",
-      "Riboflavin",
-      "Pyridoxin"
+      "Thuốc nhuận tràng",
+      "Cholestyramin",
+      "Than hoạt",
+      "Metronidazol"
     ],
     "correct": 3,
-    "explanation": "Pyridoxin (vitamin B6) sau khi vào cơ thể chuyển thành pyridoxal phosphat – coenzym của enzym DOPA decarboxylase. Khi dùng chung với L-Dopa đơn độc (không kèm chất ức chế decarboxylase ngoại biên), vitamin B6 thúc đẩy chuyển L-Dopa thành dopamin ngay ở tuần hoàn ngoại biên (không qua được hàng rào máu não), làm mất hiệu lực trị Parkinson và tăng ADR ngoại vi.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.4 Vitamin B6",
+    "explanation": "Cholestyramin (tạo phức không tan), than hoạt (hấp phụ), thuốc nhuận tràng, thuốc tăng pH dạ dày và thuốc kháng cholinergic đều làm giảm hấp thu coumarin qua ruột nên giảm hiệu lực chống đông. Ngược lại, metronidazol ức chế chuyển hóa coumarin ở gan làm tăng mạnh tác dụng và độc tính.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Tương tác thuốc)",
     "distractorExplanations": [
-      "Cyanocobalamin (vitamin B12) xúc tác tổng hợp methionin và succinyl-CoA, không tương tác đối kháng với chuyển hóa L-Dopa.",
-      "Thiamin (vitamin B1) là coenzym chuyển hóa glucid (decarboxylase của acid alpha-cetonic và transketolase), không hoạt hóa DOPA decarboxylase ngoại biên.",
-      "Riboflavin (vitamin B2) tham gia tạo FMN và FAD cho chuỗi hô hấp mô, không làm giảm tác dụng trung ương của L-Dopa.",
-      "Pyridoxin (vitamin B6) sau khi vào cơ thể chuyển thành pyridoxal phosphat – coenzym của enzym DOPA decarboxylase. Khi dùng chung với L-Dopa đơn độc (không kèm chất ức chế decarboxylase ngoại biên), vitamin B6 thúc đẩy chuyển L-Dopa thành dopamin ngay ở tuần hoàn ngoại biên (không qua được hàng rào máu não), làm mất hiệu lực trị Parkinson và tăng ADR ngoại vi."
+      "Thuốc nhuận tràng làm tăng nhu động đẩy nhanh tốc độ vận chuyển qua ruột, rút ngắn thời gian tiếp xúc và làm giảm hấp thu coumarin.",
+      "Cholestyramin là nhựa trao đổi ion gắn kết trực tiếp tạo phức với dẫn xuất coumarin trong ống tiêu hóa làm giảm hấp thu thuốc.",
+      "Than hoạt có diện tích bề mặt hấp phụ lớn nên giữ chặt các phân tử coumarin trong lòng ruột và ngăn thuốc vào tuần hoàn.",
+      "Cholestyramin (tạo phức không tan), than hoạt (hấp phụ), thuốc nhuận tràng, thuốc tăng pH dạ dày và thuốc kháng cholinergic đều làm giảm hấp thu coumarin qua ruột nên giảm hiệu lực chống đông. Ngược lại, metronidazol ức chế chuyển hóa coumarin ở gan làm tăng mạnh tác dụng và độc tính."
     ]
   },
   {
     "id": 1692,
     "subject": "duocly2",
-    "chapter": "Vitamin",
-    "level": "Vận dụng",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Bệnh nhân động kinh điều trị kéo dài bằng phenytoin (nhóm hydantoin) dễ thiếu:",
+    "question": "Phát biểu nào sau đây SAI về dược động học của các dẫn xuất coumarin:",
     "options": [
-      "Acid folic",
-      "Vitamin B1",
-      "Vitamin B2",
-      "Vitamin E"
+      "Thải hoàn toàn dạng hoạt tính qua mật",
+      "Hấp thu tốt qua đường tiêu hóa",
+      "Liên kết rất mạnh với protein huyết tương",
+      "Có chu kỳ gan – ruột, qua được nhau thai"
     ],
     "correct": 0,
-    "explanation": "Các thuốc chống động kinh nhóm hydantoin (như phenytoin) làm giảm hấp thu và tăng tiêu thụ hoặc chuyển hóa folat, khiến bệnh nhân điều trị dài ngày dễ thiếu acid folic và mắc thiếu máu nguyên hồng cầu khổng lồ. Do đó, người đang dùng hydantoin, thuốc kháng acid folic (methotrexat) hoặc thuốc sốt rét được chỉ định bổ sung acid folic dự phòng.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.5 Acid folic",
+    "explanation": "Các dẫn xuất coumarin hấp thu tốt đường uống, gắn 90 – 99% protein huyết tương, có chu kỳ gan – ruột và qua được nhau thai, sữa mẹ. Tuy nhiên trước khi thải trừ (qua thận và một phần qua phân), thuốc được chuyển hóa qua hệ microsom gan để tạo chất chuyển hóa mất hoạt tính chứ không thải nguyên dạng còn hoạt tính qua mật.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các dẫn xuất coumarin và indandion (Dược động học)",
     "distractorExplanations": [
-      "Các thuốc chống động kinh nhóm hydantoin (như phenytoin) làm giảm hấp thu và tăng tiêu thụ hoặc chuyển hóa folat, khiến bệnh nhân điều trị dài ngày dễ thiếu acid folic và mắc thiếu máu nguyên hồng cầu khổng lồ. Do đó, người đang dùng hydantoin, thuốc kháng acid folic (methotrexat) hoặc thuốc sốt rét được chỉ định bổ sung acid folic dự phòng.",
-      "Vitamin B1 thường thiếu ở người nghiện rượu mạn tính hoặc ăn gạo xay xát kỹ, không phải thiếu hụt đặc trưng do thuốc chống động kinh hydantoin.",
-      "Vitamin B2 thiếu hụt chủ yếu do chế độ ăn thiếu sữa, thịt, rau quả tươi hoặc thiếu phối hợp nhiều vitamin nhóm B, không đặc hiệu cho phenytoin.",
-      "Vitamin E chỉ dễ thiếu ở trẻ sinh non hoặc người rối loạn hấp thu mỡ kéo dài, không phải chỉ định bổ sung đặc thù khi dùng hydantoin."
+      "Các dẫn xuất coumarin hấp thu tốt đường uống, gắn 90 – 99% protein huyết tương, có chu kỳ gan – ruột và qua được nhau thai, sữa mẹ. Tuy nhiên trước khi thải trừ (qua thận và một phần qua phân), thuốc được chuyển hóa qua hệ microsom gan để tạo chất chuyển hóa mất hoạt tính chứ không thải nguyên dạng còn hoạt tính qua mật.",
+      "Đúng theo giáo trình: các dẫn xuất coumarin và indandion đều hấp thu tốt qua đường tiêu hóa khi uống.",
+      "Đúng theo giáo trình: các thuốc gắn rất mạnh với protein huyết tương (dicoumarol và marcoumar 99%, warfarin 97%, tromexan 90%).",
+      "Đúng theo giáo trình: các dẫn xuất coumarin có chu kỳ gan – ruột giúp kéo dài tác dụng và qua được hàng rào nhau thai lẫn sữa mẹ."
     ]
   },
   {
     "id": 1693,
     "subject": "duocly2",
-    "chapter": "Vitamin",
+    "chapter": "Thuốc/QT đông cầm máu",
     "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Bệnh nhân tăng cholesterol dùng niacin liều cao bị cơn bốc hỏa đỏ mặt, thuốc phòng ngừa:",
+    "question": "Trong tình huống cấp cứu, xét nghiệm chuyên biệt dùng đánh giá mức độ chống đông của rivaroxaban và apixaban là:",
     "options": [
-      "Vitamin B6 uống cùng lúc",
-      "Aspirin uống trước 30 phút",
-      "Calci gluconat tiêm bắp",
-      "Vitamin C uống liều cao"
+      "Thời gian ecarin",
+      "Anti-Xa hiệu chuẩn",
+      "Chỉ số PT/INR",
+      "Thời gian máu chảy"
     ],
     "correct": 1,
-    "explanation": "Niacin (acid nicotinic) liều cao dùng hạ lipid máu kích thích giải phóng prostaglandin D2 gây giãn mạch mạnh ở vùng mặt và nửa trên cơ thể, tạo cơn bốc hỏa đỏ bừng mặt, ngứa và đánh trống ngực (tự hết sau 30–40 phút). Uống aspirin (khoảng 300 mg) trước 30 phút giúp ức chế tổng hợp prostaglandin, ngăn ngừa hiệu quả cơn đỏ bừng mặt mà vẫn giữ được tác dụng hạ lipid.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.8 Vitamin PP & Tóm tắt trọng tâm",
+    "explanation": "Rivaroxaban, apixaban và edoxaban ức chế trực tiếp yếu tố Xa nên không cần theo dõi thường quy. Tuy nhiên trong trường hợp cấp cứu (xuất huyết nặng, chuẩn bị mổ khẩn), có thể định lượng bằng xét nghiệm hoạt độ Anti-Xa đã được hiệu chuẩn riêng cho từng thuốc nhóm -xaban.",
+    "reference": "Trọng tâm Dược lý 2 – Thuốc ức chế trực tiếp yếu tố Xa",
     "distractorExplanations": [
-      "Vitamin B6 không ức chế tổng hợp prostaglandin nên không ngăn được cơn giãn mạch bốc hỏa do niacin gây ra.",
-      "Niacin (acid nicotinic) liều cao dùng hạ lipid máu kích thích giải phóng prostaglandin D2 gây giãn mạch mạnh ở vùng mặt và nửa trên cơ thể, tạo cơn bốc hỏa đỏ bừng mặt, ngứa và đánh trống ngực (tự hết sau 30–40 phút). Uống aspirin (khoảng 300 mg) trước 30 phút giúp ức chế tổng hợp prostaglandin, ngăn ngừa hiệu quả cơn đỏ bừng mặt mà vẫn giữ được tác dụng hạ lipid.",
-      "Calci gluconat dùng điều trị hạ calci máu cấp hoặc ngộ độc tăng kali máu, không phải thuốc dự phòng cơn đỏ bừng mặt do niacin.",
-      "Vitamin C liều cao không có tác dụng ức chế cyclooxygenase để ngăn giải phóng prostaglandin D2 gây giãn mạch."
+      "Thời gian đông máu ecarin (ECT) hoặc dTT là xét nghiệm cấp cứu dành riêng cho thuốc ức chế trực tiếp thrombin (dabigatran), không dùng cho nhóm -xaban.",
+      "Rivaroxaban, apixaban và edoxaban ức chế trực tiếp yếu tố Xa nên không cần theo dõi thường quy. Tuy nhiên trong trường hợp cấp cứu (xuất huyết nặng, chuẩn bị mổ khẩn), có thể định lượng bằng xét nghiệm hoạt độ Anti-Xa đã được hiệu chuẩn riêng cho từng thuốc nhóm -xaban.",
+      "PT/INR dùng để theo dõi nhóm kháng vitamin K (warfarin) và không phản ánh định lượng chính xác nồng độ rivaroxaban hay apixaban.",
+      "Thời gian máu chảy chỉ khảo sát độ bền thành mạch và chức năng tiểu cầu, không đánh giá được tác dụng ức chế yếu tố Xa."
     ]
   },
   {
     "id": 1694,
     "subject": "duocly2",
-    "chapter": "Vitamin",
-    "level": "Vận dụng cao",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Các dấu hiệu sau gặp trong ngộ độc mạn tính vitamin A ở trẻ em, TRỪ:",
+    "question": "Idarucizumab hóa giải tức thì tác dụng chống đông của dabigatran nhờ gắn vào thuốc này với ái lực mạnh hơn thrombin gấp:",
     "options": [
-      "Đầu xương cốt hóa sớm, chậm lớn",
-      "Tăng áp lực nội sọ, phồng thóp",
-      "Chậm kín thóp, chân vòng kiềng",
-      "Môi nứt nẻ, tóc móng khô giòn"
+      "35 lần",
+      "100 lần",
+      "350 lần",
+      "1.000 lần"
     ],
     "correct": 2,
-    "explanation": "Ngộ độc mạn vitamin A (> 100.000 IU/ngày liên tục 10–15 ngày) gây khô nứt môi, rụng tóc, móng giòn dễ gãy, gan lách to, tăng áp lực nội sọ (phồng thóp, ù tai) và đặc biệt làm các đầu xương cốt hóa quá sớm khiến xương dài ngừng phát triển gây chậm lớn. Ngược lại, chậm kín thóp và chân vòng kiềng là biểu hiện kinh điển của bệnh còi xương do thiếu vitamin D.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 2.2 Vitamin A & Vitamin D",
+    "explanation": "Idarucizumab (Praxbind) là mảnh kháng thể đơn dòng nhân hóa đặc hiệu giải độc cho dabigatran. Nhờ liên kết trực tiếp với dabigatran tự do và dabigatran đã gắn với ái lực cao gấp 350 lần so với ái lực của dabigatran với thrombin, thuốc nhanh chóng giải phóng thrombin để phục hồi đông máu.",
+    "reference": "Trọng tâm Dược lý 2 – Dabigatran",
     "distractorExplanations": [
-      "Thừa vitamin A mạn tính kích thích cốt hóa sụn tiếp hợp quá sớm nên trẻ bị ngừng phát triển xương dài và chậm lớn.",
-      "Tăng áp lực nội sọ giả u não (nhức đầu dữ dội, phù gai thị, phồng thóp ở trẻ nhỏ) là dấu hiệu nhiễm độc thần kinh đặc trưng của thừa vitamin A.",
-      "Ngộ độc mạn vitamin A (> 100.000 IU/ngày liên tục 10–15 ngày) gây khô nứt môi, rụng tóc, móng giòn dễ gãy, gan lách to, tăng áp lực nội sọ (phồng thóp, ù tai) và đặc biệt làm các đầu xương cốt hóa quá sớm khiến xương dài ngừng phát triển gây chậm lớn. Ngược lại, chậm kín thóp và chân vòng kiềng là biểu hiện kinh điển của bệnh còi xương do thiếu vitamin D.",
-      "Biến đổi da niêm mạc như môi nứt nẻ, da bong tróc, rụng tóc, tóc và móng khô giòn dễ gãy gặp rất điển hình khi ngộ độc mạn vitamin A."
+      "Ái lực gấp 35 lần thấp hơn thực tế 10 lần so với đặc tính liên kết siêu chặt của kháng thể đơn dòng idarucizumab.",
+      "Ái lực gấp 100 lần vẫn thấp hơn giá trị thực tế là 350 lần được thiết kế ở idarucizumab.",
+      "Idarucizumab (Praxbind) là mảnh kháng thể đơn dòng nhân hóa đặc hiệu giải độc cho dabigatran. Nhờ liên kết trực tiếp với dabigatran tự do và dabigatran đã gắn với ái lực cao gấp 350 lần so với ái lực của dabigatran với thrombin, thuốc nhanh chóng giải phóng thrombin để phục hồi đông máu.",
+      "Giá trị 1.000 lần là mức tăng hoạt tính của antithrombin III khi tạo phức với heparin, không phải ái lực gắn của idarucizumab."
     ]
   },
   {
     "id": 1695,
     "subject": "duocly2",
-    "chapter": "Vitamin",
-    "level": "Vận dụng cao",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Thiếu vitamin B6 thường kéo theo thiếu vitamin PP do B6 là coenzym của enzym:",
+    "question": "Ở trạng thái sinh lý bình thường, cấu trúc nào trên bề mặt tiểu cầu ngăn không cho tiểu cầu dính vào nội mạc mạch lành:",
     "options": [
-      "Pyridoxal kinase",
-      "Transaminase",
-      "Decarboxylase",
-      "Cynureninase"
+      "Chuỗi thromboxan A2",
+      "Phân tử serotonin",
+      "Sợi fibrin đơn phân",
+      "Lớp glycoprotein"
     ],
     "correct": 3,
-    "explanation": "Vitamin B6 dạng hoạt tính (pyridoxal phosphat) là coenzym của cynureninase – enzym xúc tác con đường chuyển hóa acid amin tryptophan thành acid nicotinic (vitamin PP). Vì vậy, khi cơ thể thiếu hụt vitamin B6 kéo dài, con đường tổng hợp niacin nội sinh từ tryptophan bị đình trệ, thường dẫn tới thiếu đồng thời vitamin PP.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.4 Vitamin B6",
+    "explanation": "Theo giáo trình, bình thường tiểu cầu lưu hành trong máu không bám dính vào thành mạch và không tự tập kết được là nhờ bề mặt tiểu cầu được phủ một lớp glycoprotein ngăn cản kết dính với nội mạc mạch máu bình thường. Chỉ khi thành mạch tổn thương bộc lộ collagen, tiểu cầu mới hoạt hóa và bám dính.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Hiện tượng tập kết tiểu cầu",
     "distractorExplanations": [
-      "Pyridoxal kinase là enzym sử dụng ATP để phosphoryl hóa 3 dạng vitamin B6 thành coenzym hoạt tính pyridoxal phosphat, không phải enzym chuyển tryptophan.",
-      "Transaminase (ALAT, ASAT) cần pyridoxal phosphat để chuyển nhóm NH2 của acid amin thành acid cetonic, không trực tiếp tổng hợp vitamin PP.",
-      "Decarboxylase phụ thuộc B6 xúc tác khử CO2 tạo các chất dẫn truyền thần kinh (GABA, histamin, serotonin), không tạo acid nicotinic.",
-      "Vitamin B6 dạng hoạt tính (pyridoxal phosphat) là coenzym của cynureninase – enzym xúc tác con đường chuyển hóa acid amin tryptophan thành acid nicotinic (vitamin PP). Vì vậy, khi cơ thể thiếu hụt vitamin B6 kéo dài, con đường tổng hợp niacin nội sinh từ tryptophan bị đình trệ, thường dẫn tới thiếu đồng thời vitamin PP."
+      "Thromboxan A2 là chất trung gian lipid thúc đẩy ngưng kết tiểu cầu và co mạch khi tiểu cầu được hoạt hóa.",
+      "Serotonin là chất trung gian được tiểu cầu giải phóng khi đã bị hoạt hóa nhằm thúc đẩy tăng Ca++ nội bào và kết tập tiểu cầu.",
+      "Fibrin đơn phân chỉ hình thành trong quá trình đông máu dưới tác dụng của thrombin để nối kết tiểu cầu thành cục đông chứ không bảo vệ bề mặt tiểu cầu lành.",
+      "Theo giáo trình, bình thường tiểu cầu lưu hành trong máu không bám dính vào thành mạch và không tự tập kết được là nhờ bề mặt tiểu cầu được phủ một lớp glycoprotein ngăn cản kết dính với nội mạc mạch máu bình thường. Chỉ khi thành mạch tổn thương bộc lộ collagen, tiểu cầu mới hoạt hóa và bám dính."
     ]
   },
   {
     "id": 1696,
     "subject": "duocly2",
-    "chapter": "Vitamin",
+    "chapter": "Thuốc/QT đông cầm máu",
     "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Người dùng vitamin C liều cao kéo dài khi ngừng đột ngột dễ gặp biến chứng gì?",
+    "question": "Ngoài ức chế tổng hợp TXA2, aspirin khi dùng liều cao kéo dài còn làm tăng nguy cơ chảy máu do cơ chế nào:",
     "options": [
-      "Hội chứng Scorbut dội ngược",
-      "Suy vỏ thượng thận cấp tính",
-      "Tan máu cấp do vỡ hồng cầu",
-      "Tăng thải oxalat gây sỏi thận"
+      "Đối kháng tác dụng với vitamin K",
+      "Hoạt hóa plasminogen thành plasmin",
+      "Phá hủy trực tiếp yếu tố VIII",
+      "Gắn chelat làm giảm Ca++ máu"
     ],
     "correct": 0,
-    "explanation": "Khi bổ sung thường xuyên vitamin C liều cao, cơ thể thích nghi bằng cách tăng cường chuyển hóa và phá hủy acid ascorbic để giữ cân bằng. Nếu ngừng cung cấp đột ngột trong khi tốc độ giáng hóa vẫn còn cao, nồng độ vitamin C giảm sâu gây ra hiện tượng 'bật lại' (hội chứng Scorbut dội ngược) với chảy máu nướu, xuất huyết dưới da. Do đó cần giảm liều từ từ khi ngừng.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.2 Vitamin C",
+    "explanation": "Theo giáo trình, aspirin liều cao còn làm giảm tổng hợp prothrombin tại gan, cơ chế được giải thích là do đối kháng cạnh tranh với vitamin K (tương tự nhóm coumarin). Vì vậy ngộ độc salicylat liều cao gây chảy máu do giảm prothrombin thứ phát là một trong các chỉ định điều trị bằng vitamin K.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Nhóm vitamin K và Aspirin",
     "distractorExplanations": [
-      "Khi bổ sung thường xuyên vitamin C liều cao, cơ thể thích nghi bằng cách tăng cường chuyển hóa và phá hủy acid ascorbic để giữ cân bằng. Nếu ngừng cung cấp đột ngột trong khi tốc độ giáng hóa vẫn còn cao, nồng độ vitamin C giảm sâu gây ra hiện tượng 'bật lại' (hội chứng Scorbut dội ngược) với chảy máu nướu, xuất huyết dưới da. Do đó cần giảm liều từ từ khi ngừng.",
-      "Vitamin C tham gia tổng hợp hormon vỏ thượng thận nhưng ngừng thuốc đột ngột không gây suy thượng thận cấp như ngừng corticoid ngoại sinh.",
-      "Tan máu cấp ở người thiếu G6PD xảy ra khi tiêm tĩnh mạch vitamin C liều cao, không phải hậu quả của việc ngừng uống thuốc.",
-      "Tăng thải oxalat gây sỏi thận là tác dụng phụ xảy ra trong thời gian đang dùng liên tục vitamin C liều cao, không phải khi ngừng thuốc."
+      "Theo giáo trình, aspirin liều cao còn làm giảm tổng hợp prothrombin tại gan, cơ chế được giải thích là do đối kháng cạnh tranh với vitamin K (tương tự nhóm coumarin). Vì vậy ngộ độc salicylat liều cao gây chảy máu do giảm prothrombin thứ phát là một trong các chỉ định điều trị bằng vitamin K.",
+      "Aspirin không hoạt hóa plasminogen thành plasmin như các thuốc tiêu sợi huyết (streptokinase, alteplase).",
+      "Aspirin không có tác dụng phân hủy hay bất hoạt trực tiếp yếu tố VIII trong huyết tương.",
+      "Aspirin không phải tác nhân gắn chelat Ca++ như natri citrat dùng chống đông máu ngoài cơ thể."
     ]
   },
   {
     "id": 1697,
     "subject": "duocly2",
-    "chapter": "Vitamin",
-    "level": "Vận dụng cao",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Phản ứng phụ thuộc riêng vitamin B12 để bảo vệ hệ thần kinh, không liên quan chuyển hóa acid folic:",
+    "question": "Đặc điểm của nhóm thuốc kháng thụ thể GP IIb/IIIa (abciximab, tirofiban, eptifibatide), TRỪ:",
     "options": [
-      "5-methyl-THF + homocystein → methionin",
-      "L-methylmalonyl-CoA → succinyl-CoA",
-      "Deoxyuridylat → thymidylat tạo ADN",
-      "Serin → glycin cùng vitamin B6"
+      "Phong bế gắn fibrinogen và yếu tố vWF",
+      "Cần chuyển hóa qua CYP2C19 để hoạt hóa",
+      "Tiêm tĩnh mạch trong can thiệp PCI",
+      "Nguy cơ xuất huyết nặng và giảm tiểu cầu"
     ],
     "correct": 1,
-    "explanation": "Cobalamin xúc tác 2 phản ứng cốt lõi: (1) chuyển homocystein + 5-methyl-THF thành methionin + THF (liên quan chặt chẽ acid folic để tổng hợp ADN hồng cầu) và (2) đồng phân hóa L-methylmalonyl-CoA thành succinyl-CoA đưa vào chu trình Krebs. Phản ứng thứ 2 độc lập với folat, cần cho chuyển hóa lipid và bao myelin; khi thiếu B12, ứ đọng methylmalonyl-CoA gây thoái hóa thần kinh dù đã bù acid folic.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 3.5 Acid folic & 3.6 Vitamin B12",
+    "explanation": "Các thuốc kháng thụ thể GP IIb/IIIa có hoạt tính trực tiếp qua đường tiêm tĩnh mạch trong can thiệp mạch vành qua da (PCI) cấp cứu nhằm ngăn fibrinogen và yếu tố von Willebrand nối các tiểu cầu, đi kèm nguy cơ xuất huyết nặng và giảm tiểu cầu cấp. Thuốc cần hoạt hóa qua CYP2C19 ở gan là clopidogrel chứ không phải nhóm này.",
+    "reference": "Trọng tâm Dược lý 2 – Thuốc kháng thụ thể Glycoprotein IIb/IIIa",
     "distractorExplanations": [
-      "Phản ứng chuyển homocystein thành methionin cần đồng thời methylcobalamin (B12) và 5-methyltetrahydrofolat (dẫn xuất acid folic) để tái tạo THF.",
-      "Cobalamin xúc tác 2 phản ứng cốt lõi: (1) chuyển homocystein + 5-methyl-THF thành methionin + THF (liên quan chặt chẽ acid folic để tổng hợp ADN hồng cầu) và (2) đồng phân hóa L-methylmalonyl-CoA thành succinyl-CoA đưa vào chu trình Krebs. Phản ứng thứ 2 độc lập với folat, cần cho chuyển hóa lipid và bao myelin; khi thiếu B12, ứ đọng methylmalonyl-CoA gây thoái hóa thần kinh dù đã bù acid folic.",
-      "Phản ứng chuyển deoxyuridylat thành thymidylat để tạo ADN-thymin sử dụng coenzym tetrahydrofolat của acid folic.",
-      "Phản ứng chuyển serin thành glycin cần coenzym tetrahydrofolat của acid folic cùng sự tham gia của vitamin B6."
+      "Đúng: nhóm này phong bế con đường chung cuối cùng là gắn kết giữa fibrinogen, yếu tố von Willebrand với thụ thể GP IIb/IIIa.",
+      "Các thuốc kháng thụ thể GP IIb/IIIa có hoạt tính trực tiếp qua đường tiêm tĩnh mạch trong can thiệp mạch vành qua da (PCI) cấp cứu nhằm ngăn fibrinogen và yếu tố von Willebrand nối các tiểu cầu, đi kèm nguy cơ xuất huyết nặng và giảm tiểu cầu cấp. Thuốc cần hoạt hóa qua CYP2C19 ở gan là clopidogrel chứ không phải nhóm này.",
+      "Đúng: abciximab, tirofiban và eptifibatide được dùng đường tiêm tĩnh mạch trong can thiệp mạch vành qua da (PCI) cấp cứu.",
+      "Đúng: vì ức chế kết tập tiểu cầu mạnh nhất trong các thuốc chống tiểu cầu nên biến chứng nổi bật là xuất huyết nặng và giảm tiểu cầu cấp."
     ]
   },
   {
     "id": 1698,
     "subject": "duocly2",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc chống kết tập tiểu cầu dẫn xuất thienopyridin, liều uống chuẩn thường dùng là 75 mg một lần mỗi ngày:",
+    "options": [
+      "Ticlopidin",
+      "Ticagrelor",
+      "Clopidogrel",
+      "Dipyridamol"
+    ],
+    "correct": 2,
+    "explanation": "Clopidogrel là dẫn xuất thienopyridin có cấu trúc và cơ chế ức chế không thuận nghịch gắn ADP vào thụ thể P2Y12 tương tự ticlopidin nhưng dung nạp tốt hơn nhiều. Theo giáo trình, liều chuẩn thường dùng là uống 75 mg một lần mỗi ngày (thay cho ticlopidin phải uống 250 mg chia 2 lần trong bữa ăn).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống kết tập tiểu cầu (Clopidogrel)",
+    "distractorExplanations": [
+      "Ticlopidin cũng là dẫn xuất thienopyridin nhưng chế phẩm viên 125 mg thường uống 2 viên/ngày (250 mg/ngày) trong bữa ăn.",
+      "Ticagrelor thuộc nhóm non-thienopyridin gắn thuận nghịch P2Y12, không phải dẫn xuất thienopyridin liều 75 mg/ngày.",
+      "Clopidogrel là dẫn xuất thienopyridin có cấu trúc và cơ chế ức chế không thuận nghịch gắn ADP vào thụ thể P2Y12 tương tự ticlopidin nhưng dung nạp tốt hơn nhiều. Theo giáo trình, liều chuẩn thường dùng là uống 75 mg một lần mỗi ngày (thay cho ticlopidin phải uống 250 mg chia 2 lần trong bữa ăn).",
+      "Dipyridamol không thuộc nhóm thienopyridin; liều dùng thường là 75 – 150 mg/ngày chia 2 lần để ức chế phosphodiesterase."
+    ]
+  },
+  {
+    "id": 1699,
+    "subject": "duocly2",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Hoạt chất nào sau đây thuộc nhóm thuốc làm tiêu sợi huyết dùng trong điều trị huyết khối tắc mạch cấp:",
+    "options": [
+      "Dabigatran",
+      "Aprotinin",
+      "Ethamsylat",
+      "Urokinase"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình và bảng tổng hợp Dược lý 2, nhóm thuốc làm tiêu fibrin (tiêu sợi huyết) gồm streptokinase, urokinase, anistreplase, alteplase và tenecteplase. Các thuốc này xúc tác chuyển plasminogen thành plasmin nhằm thủy phân lưới fibrin, giúp làm tan cục máu đông đang gây tắc mạch.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Các thuốc làm tiêu fibrin",
+    "distractorExplanations": [
+      "Dabigatran là thuốc chống đông uống ức chế trực tiếp thrombin nhằm ngăn tạo cục máu đông mới chứ không tiêu hủy cục fibrin đã hình thành.",
+      "Aprotinin là thuốc chống tiêu fibrin có nguồn gốc động vật (ức chế plasmin và các protease), tác dụng ngược với urokinase.",
+      "Ethamsylat là thuốc làm đông máu toàn thân giúp tăng sức bền mao mạch, không phải thuốc làm tan cục máu đông.",
+      "Theo giáo trình và bảng tổng hợp Dược lý 2, nhóm thuốc làm tiêu fibrin (tiêu sợi huyết) gồm streptokinase, urokinase, anistreplase, alteplase và tenecteplase. Các thuốc này xúc tác chuyển plasminogen thành plasmin nhằm thủy phân lưới fibrin, giúp làm tan cục máu đông đang gây tắc mạch."
+    ]
+  },
+  {
+    "id": 1700,
+    "subject": "duocly2",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các đặc điểm về nguồn gốc và cơ chế tác dụng của streptokinase đều đúng, TRỪ:",
+    "options": [
+      "Bất hoạt trực tiếp antithrombin III",
+      "Phân lập từ liên cầu tan máu nhóm A",
+      "Chuyển plasminogen thành plasmin",
+      "Thủy phân nucleoprotein tan sợi huyết"
+    ],
+    "correct": 0,
+    "explanation": "Streptokinase phân lập từ liên cầu khuẩn tan máu nhóm A, tạo phức với tiền chất plasminogen để chuyển thành plasmin làm tiêu fibrin, đồng thời xúc tác thủy phân nucleoprotein thành base purin tự do và pyrimidin nucleotid giúp tan sợi huyết. Thuốc hoàn toàn không tác động bất hoạt antithrombin III.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Streptokinase (Tác dụng và cơ chế)",
+    "distractorExplanations": [
+      "Streptokinase phân lập từ liên cầu khuẩn tan máu nhóm A, tạo phức với tiền chất plasminogen để chuyển thành plasmin làm tiêu fibrin, đồng thời xúc tác thủy phân nucleoprotein thành base purin tự do và pyrimidin nucleotid giúp tan sợi huyết. Thuốc hoàn toàn không tác động bất hoạt antithrombin III.",
+      "Đúng theo giáo trình: streptokinase được phân lập từ liên cầu khuẩn tan máu nhóm A nên mang tính kháng nguyên cao.",
+      "Đúng theo giáo trình: cơ chế chính của streptokinase là tạo phức hoạt hóa chuyển plasminogen thành plasmin phân hủy fibrin.",
+      "Đúng theo giáo trình: streptokinase còn xúc tác phản ứng thủy phân nucleoprotein thành base purin tự do và pyrimidin nucleotid hỗ trợ làm tan sợi huyết."
+    ]
+  },
+  {
+    "id": 1701,
+    "subject": "duocly2",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Dù không qua được hàng rào nhau thai, streptokinase vẫn CHỐNG CHỈ ĐỊNH cho phụ nữ mang thai vì nguy cơ:",
+    "options": [
+      "Dị tật xương và mũi thai nhi",
+      "Bong rau thai sớm và xuất huyết",
+      "Tăng bilirubin huyết ở thai nhi",
+      "Kháng vitamin K qua đường sữa mẹ"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình, streptokinase có phân tử lượng lớn nên không qua được nhau thai vào tuần hoàn thai nhi. Tuy nhiên thuốc vẫn chống chỉ định trong thai kỳ vì tác dụng tiêu sợi huyết mạnh dễ làm phá vỡ cục máu đông ở giường mạch rau thai, dẫn đến bong rau thai sớm và băng huyết nguy hiểm.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Streptokinase (Chống chỉ định)",
+    "distractorExplanations": [
+      "Dị tật mũi, mắt và xương bào thai (hội chứng warfarin bào thai) là tác dụng gây quái thai của thuốc kháng vitamin K qua được nhau thai, không phải streptokinase.",
+      "Theo giáo trình, streptokinase có phân tử lượng lớn nên không qua được nhau thai vào tuần hoàn thai nhi. Tuy nhiên thuốc vẫn chống chỉ định trong thai kỳ vì tác dụng tiêu sợi huyết mạnh dễ làm phá vỡ cục máu đông ở giường mạch rau thai, dẫn đến bong rau thai sớm và băng huyết nguy hiểm.",
+      "Tăng bilirubin huyết và thiếu máu tan máu ở trẻ sơ sinh thiếu tháng là tai biến của vitamin K liều cao (> 5 mg/kg/ngày).",
+      "Streptokinase không có cơ chế kháng vitamin K và là thuốc tiêm tác dụng ngắn không dùng đường uống trong thời kỳ cho con bú."
+    ]
+  },
+  {
+    "id": 1702,
+    "subject": "duocly2",
+    "chapter": "Thuốc/QT đông cầm máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN chảy máu kéo dài sau phẫu thuật đường tiết niệu do tăng tiêu sợi huyết tại chỗ, KHÔNG chọn aprotinin vì thuốc:",
+    "options": [
+      "Không qua được màng lọc cầu thận",
+      "Bị thủy phân ngay tại bàng quang",
+      "Thải qua thận dạng mất hoạt tính",
+      "Chuyển hóa tại thận thành plasmin"
+    ],
+    "correct": 2,
+    "explanation": "Aprotinin là đa peptid ức chế protease (plasmin, trypsin, kallikrein) dùng chống tiêu fibrin toàn thân hiệu quả. Tuy nhiên theo giáo trình, thuốc thải trừ qua thận hoàn toàn dưới dạng đã mất hoạt tính sinh học nên không còn tác dụng ức chế plasmin trong nước tiểu, do đó không dùng chống tiêu fibrin đường tiết niệu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống tiêu fibrin (Aprotinin)",
+    "distractorExplanations": [
+      "Aprotinin có thải trừ qua thận nhưng ở dạng đã bị chuyển hóa mất hoạt tính, không phải vì bị giữ lại hoàn toàn không lọc qua cầu thận.",
+      "Nguyên nhân mất hiệu quả ở đường tiết niệu là do aprotinin bài xuất qua thận đã ở dạng mất hoạt tính sẵn từ trước, không phải mới bị thủy phân tại bàng quang.",
+      "Aprotinin là đa peptid ức chế protease (plasmin, trypsin, kallikrein) dùng chống tiêu fibrin toàn thân hiệu quả. Tuy nhiên theo giáo trình, thuốc thải trừ qua thận hoàn toàn dưới dạng đã mất hoạt tính sinh học nên không còn tác dụng ức chế plasmin trong nước tiểu, do đó không dùng chống tiêu fibrin đường tiết niệu.",
+      "Aprotinin là chất ức chế plasmin chứ không bao giờ chuyển hóa thành plasmin gây tiêu sợi huyết thêm."
+    ]
+  },
+  {
+    "id": 1703,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Đặc điểm chung của các vitamin tan trong dầu, TRỪ:",
+    "options": [
+      "Cần acid mật để nhũ hóa khi hấp thu",
+      "Tích lũy chủ yếu ở gan và mô mỡ",
+      "Triệu chứng thiếu xuất hiện rất chậm",
+      "Thải trừ nhanh qua thận khi dùng thừa"
+    ],
+    "correct": 3,
+    "explanation": "Các vitamin tan trong dầu (A, D, E, K) hấp thu cùng lipid nhờ acid mật, tích lũy tại gan và mô mỡ chứ không lọc thải hết qua cầu thận khi dùng quá liều. Do dự trữ lâu nên triệu chứng thiếu xuất hiện chậm, nhưng dùng liều cao kéo dài dễ gây ngộ độc tích lũy. Thải trừ nhanh qua thận là đặc điểm của nhóm tan trong nước.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Đặc điểm chung các vitamin tan trong dầu",
+    "distractorExplanations": [
+      "Đúng với vitamin tan trong dầu: lipid không tan trong máu nên bắt buộc cần acid mật làm chất nhũ hóa khi hấp thu, nên uống trong hoặc sau bữa ăn.",
+      "Đúng với vitamin tan trong dầu: khi dư thừa chúng tích lũy chủ yếu ở gan và mô mỡ, dễ gây độc tính tích lũy (nhất là vitamin A và D).",
+      "Đúng với vitamin tan trong dầu: nhờ có dự trữ tại gan và mô mỡ nên biểu hiện thiếu hụt xuất hiện muộn, không cần bổ sung thuốc hàng ngày.",
+      "Các vitamin tan trong dầu (A, D, E, K) hấp thu cùng lipid nhờ acid mật, tích lũy tại gan và mô mỡ chứ không lọc thải hết qua cầu thận khi dùng quá liều. Do dự trữ lâu nên triệu chứng thiếu xuất hiện chậm, nhưng dùng liều cao kéo dài dễ gây ngộ độc tích lũy. Thải trừ nhanh qua thận là đặc điểm của nhóm tan trong nước."
+    ]
+  },
+  {
+    "id": 1704,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin A duy trì toàn vẹn biểu mô da và niêm mạc thông qua tác dụng nào?",
+    "options": [
+      "Tăng tiết chất nhầy, ức chế sừng hóa",
+      "Ức chế tiết chất nhầy, tăng sừng hóa",
+      "Tăng tổng hợp collagen, giảm keratin",
+      "Kích thích sản xuất melanin biểu bì"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin A đóng vai trò thiết yếu trong biệt hóa tế bào biểu mô, làm tăng bài tiết chất nhầy và ức chế quá trình sừng hóa ở da, niêm mạc và biểu mô trụ nhu mô mắt. Khi thiếu vitamin A, sự tiết chất nhầy giảm hoặc mất hẳn, tế bào biểu mô bị teo và thay thế bằng các lớp keratin dày lên khiến da khô, nứt nẻ, sần sùi và khô giác mạc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin A",
+    "distractorExplanations": [
+      "Vitamin A đóng vai trò thiết yếu trong biệt hóa tế bào biểu mô, làm tăng bài tiết chất nhầy và ức chế quá trình sừng hóa ở da, niêm mạc và biểu mô trụ nhu mô mắt. Khi thiếu vitamin A, sự tiết chất nhầy giảm hoặc mất hẳn, tế bào biểu mô bị teo và thay thế bằng các lớp keratin dày lên khiến da khô, nứt nẻ, sần sùi và khô giác mạc.",
+      "Đây là trạng thái ngược lại xảy ra khi cơ thể THIẾU vitamin A (giảm tiết nhầy, tăng sừng hóa biểu mô), không phải tác dụng sinh lý của retinol.",
+      "Tham gia hydroxyl hóa prolin và lysin để tổng hợp sợi collagen cho mô liên kết là vai trò đặc trưng của vitamin C, không phải cơ chế bảo vệ biểu mô của vitamin A.",
+      "Vitamin A không bảo vệ da niêm mạc bằng cách tăng tổng hợp sắc tố melanin biểu bì mà qua điều hòa biệt hóa biểu mô, tăng tiết nhầy và chống sừng hóa."
+    ]
+  },
+  {
+    "id": 1705,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trẻ 4 tuổi dùng vitamin A liều cao kéo dài có biểu hiện chậm tăng chiều cao chủ yếu do:",
+    "options": [
+      "Giảm tái hấp thu calci ở thận",
+      "Cốt hóa sớm các đầu xương dài",
+      "Ức chế tiết hormon tăng trưởng",
+      "Loãng xương và tiêu hủy sụn khớp"
+    ],
+    "correct": 1,
+    "explanation": "Ngộ độc mạn tính vitamin A (trên 100.000 IU/ngày liên tục 10–15 ngày) kích thích biệt hóa và cốt hóa quá sớm các sụn đầu xương dài ở trẻ em. Khi đĩa sụn tăng trưởng đóng sớm, xương dài ngừng phát triển dẫn đến trẻ chậm lớn, lùn đi, kèm tăng áp lực nội sọ, gan lách to, khô nứt môi và rụng tóc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin A (Tác dụng không mong muốn)",
+    "distractorExplanations": [
+      "Ngộ độc mạn vitamin A gây tăng calci máu chứ không làm mất calci qua thận theo cơ chế giảm tái hấp thu để gây chậm chiều cao.",
+      "Ngộ độc mạn tính vitamin A (trên 100.000 IU/ngày liên tục 10–15 ngày) kích thích biệt hóa và cốt hóa quá sớm các sụn đầu xương dài ở trẻ em. Khi đĩa sụn tăng trưởng đóng sớm, xương dài ngừng phát triển dẫn đến trẻ chậm lớn, lùn đi, kèm tăng áp lực nội sọ, gan lách to, khô nứt môi và rụng tóc.",
+      "Vitamin A liều cao không tác động lên tuyến yên để ức chế bài tiết hormon tăng trưởng (GH); nguyên nhân tại chỗ là ở đĩa sụn đầu xương.",
+      "Tiêu hủy sụn khớp không phải cơ chế đặc trưng gây ngừng tăng chiều cao do thừa vitamin A; tổn thương điển hình là cốt hóa sớm sụn đầu xương."
+    ]
+  },
+  {
+    "id": 1706,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các trường hợp sau chống chỉ định dùng vitamin D, TRỪ:",
+    "options": [
+      "Lao phổi đang tiến triển",
+      "Tăng calci máu mạn tính",
+      "Suy tuyến cận giáp gây co giật",
+      "Bệnh cấp tính ở gan và thận"
+    ],
+    "correct": 2,
+    "explanation": "Suy tuyến cận giáp làm giảm PTH dẫn tới hạ calci máu nặng và tạng dễ co giật (tetany), đây là một chỉ định điều trị quan trọng của vitamin D (liều cao hoặc calcitriol). Ngược lại, vitamin D chống chỉ định khi đang tăng calci máu, mắc bệnh cấp tính ở gan thận, lao phổi đang tiến triển hoặc mẫn cảm với thuốc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin D",
+    "distractorExplanations": [
+      "Lao phổi đang tiến triển là chống chỉ định kinh điển của vitamin D trong giáo trình (nguy cơ tăng calci máu và vôi hóa tổn thương lao).",
+      "Tăng calci máu là chống chỉ định tuyệt đối của vitamin D vì thuốc tiếp tục làm tăng hấp thu và huy động calci, gây vôi hóa mô mềm và sỏi thận.",
+      "Suy tuyến cận giáp làm giảm PTH dẫn tới hạ calci máu nặng và tạng dễ co giật (tetany), đây là một chỉ định điều trị quan trọng của vitamin D (liều cao hoặc calcitriol). Ngược lại, vitamin D chống chỉ định khi đang tăng calci máu, mắc bệnh cấp tính ở gan thận, lao phổi đang tiến triển hoặc mẫn cảm với thuốc.",
+      "Bệnh cấp tính ở gan và thận làm rối loạn quá trình hydroxyl hóa hoạt hóa vitamin D và tăng nguy cơ ngộ độc tích lũy nên bị chống chỉ định."
+    ]
+  },
+  {
+    "id": 1707,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Tại thận, calcitriol điều hòa cân bằng khoáng chất thông qua tác dụng trực tiếp nào?",
+    "options": [
+      "Tăng tạo sỏi oxalat ở đài bể thận",
+      "Tăng bài xuất phosphat ở quai Henle",
+      "Ức chế tái hấp thu calci ở ống góp",
+      "Tăng tái hấp thu calci ở ống lượn gần"
+    ],
+    "correct": 3,
+    "explanation": "Vitamin D sau khi chuyển hóa ở gan và thận thành calcitriol (1,25-dihydroxycholecalciferol) giúp duy trì hằng định calci máu thông qua ba đích: tăng hấp thu calci và phosphat ở ruột, huy động calci từ xương khi phối hợp PTH, và tăng tái hấp thu calci ở ống lượn gần tại thận, phục vụ quá trình calci hóa xương.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin D (Tác dụng và cơ chế)",
+    "distractorExplanations": [
+      "Tăng tạo sỏi oxalat do thải nhiều oxalat qua nước tiểu là tác dụng không mong muốn của vitamin C liều cao, không phải cơ chế sinh lý của calcitriol.",
+      "Calcitriol có xu hướng giữ lại cả calci và phosphat để tạo khoáng xương chứ không làm tăng thải trừ phosphat tại quai Henle.",
+      "Calcitriol làm tăng chứ không ức chế tái hấp thu calci tại thận; tác dụng giúp chống hạ calci máu.",
+      "Vitamin D sau khi chuyển hóa ở gan và thận thành calcitriol (1,25-dihydroxycholecalciferol) giúp duy trì hằng định calci máu thông qua ba đích: tăng hấp thu calci và phosphat ở ruột, huy động calci từ xương khi phối hợp PTH, và tăng tái hấp thu calci ở ống lượn gần tại thận, phục vụ quá trình calci hóa xương."
+    ]
+  },
+  {
+    "id": 1708,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin nào gắn với lipoprotein huyết tương khi vào máu và bảo vệ vitamin A khỏi bị oxy hóa?",
+    "options": [
+      "Vitamin E",
+      "Vitamin D",
+      "Vitamin K",
+      "Vitamin C"
+    ],
+    "correct": 0,
+    "explanation": "Sau khi hấp thu nhờ acid mật, vitamin E (tocoferol) đi vào máu gắn với lipoprotein huyết tương (khác với vitamin A và D gắn chủ yếu vào alpha-globulin) rồi tích lũy ở gan, mô mỡ và thải qua phân. Nhờ tính chống oxy hóa mạnh trong pha lipid, vitamin E hiệp đồng với selen, vitamin C và đặc biệt bảo vệ vitamin A bền vững khỏi bị oxy hóa.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin E",
+    "distractorExplanations": [
+      "Sau khi hấp thu nhờ acid mật, vitamin E (tocoferol) đi vào máu gắn với lipoprotein huyết tương (khác với vitamin A và D gắn chủ yếu vào alpha-globulin) rồi tích lũy ở gan, mô mỡ và thải qua phân. Nhờ tính chống oxy hóa mạnh trong pha lipid, vitamin E hiệp đồng với selen, vitamin C và đặc biệt bảo vệ vitamin A bền vững khỏi bị oxy hóa.",
+      "Vitamin D khi vào máu liên kết với alpha-globulin huyết tương và có vai trò điều hòa calci – phosphat, không bảo vệ vitamin A chống oxy hóa.",
+      "Vitamin K tham gia phản ứng gamma-carboxyl hóa hoạt hóa các yếu tố đông máu II, VII, IX, X ở gan, không phải chất chống oxy hóa gắn lipoprotein.",
+      "Vitamin C tan trong nước nên lưu hành tự do trong huyết tương chứ không gắn lipoprotein, và có tác dụng khử trong pha nước chứ không giữ bền trực tiếp pha lipid như vitamin E."
+    ]
+  },
+  {
+    "id": 1709,
+    "subject": "duocly2",
     "chapter": "Vitamin",
     "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Phát biểu nào sau đây SAI về chuyển hóa và tương tác các vitamin?",
+    "question": "Trẻ sơ sinh thiếu men G6PD dùng chế phẩm vitamin K tổng hợp tan trong nước dễ gặp tai biến nào?",
     "options": [
-      "Ăn nhiều glucid làm tăng nhu cầu B1",
-      "Ăn nhiều protid làm tăng nhu cầu B6",
-      "Thiếu B12 kích thích tổng hợp acid folic",
-      "Vitamin E bảo vệ vitamin A khỏi oxy hóa"
+      "Huyết khối tắc mạch ngoại vi",
+      "Tan máu và vàng da nhân",
+      "Phản vệ và co thắt phế quản",
+      "Xuất huyết não – màng não"
+    ],
+    "correct": 1,
+    "explanation": "Menadion (vitamin K3) là dẫn chất tổng hợp tan trong nước có tính oxy hóa mạnh. Ở trẻ sơ sinh, đặc biệt trẻ thiếu men G6PD không đủ NADPH để bảo vệ màng hồng cầu, menadion gây vỡ hồng cầu (tan máu cấp), tăng bilirubin tự do trong máu vượt quá khả năng liên hợp của gan chưa trưởng thành, dẫn đến vàng da nhân não rất nguy hiểm.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin K",
+    "distractorExplanations": [
+      "Vitamin K giúp tổng hợp đủ các yếu tố đông máu sinh lý ở gan chứ không tự gây huyết khối tắc mạch ngoại vi khi dùng ở trẻ sơ sinh.",
+      "Menadion (vitamin K3) là dẫn chất tổng hợp tan trong nước có tính oxy hóa mạnh. Ở trẻ sơ sinh, đặc biệt trẻ thiếu men G6PD không đủ NADPH để bảo vệ màng hồng cầu, menadion gây vỡ hồng cầu (tan máu cấp), tăng bilirubin tự do trong máu vượt quá khả năng liên hợp của gan chưa trưởng thành, dẫn đến vàng da nhân não rất nguy hiểm.",
+      "Phản ứng phản vệ, co thắt phế quản và tụt huyết áp là tai biến đặc trưng khi tiêm tĩnh mạch nhanh vitamin K1 (phytonadion), không phải độc tính đặc hiệu trên thiếu G6PD của K3.",
+      "Xuất huyết não – màng não là hậu quả của tình trạng thiếu vitamin K ở trẻ sơ sinh không được dự phòng, không phải tai biến do dùng quá liều menadion."
+    ]
+  },
+  {
+    "id": 1710,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN uống vitamin C liều 2 g/ngày kéo dài rồi ngừng đột ngột dễ xuất hiện dấu hiệu thiếu hụt do:",
+    "options": [
+      "Giảm hấp thu qua niêm mạc ruột",
+      "Tăng thải trừ qua mật và phân",
+      "Tăng tốc độ phá hủy vitamin C",
+      "Cạn kiệt dự trữ sẵn có ở gan"
     ],
     "correct": 2,
-    "explanation": "Các vitamin tác động qua lại mật thiết: vitamin B1 là coenzym chuyển hóa glucid nên ăn nhiều glucid làm tăng nhu cầu B1; vitamin B6 chuyển hóa acid amin nên ăn nhiều protid làm tăng nhu cầu B6; vitamin E hiệp đồng chống oxy hóa giúp bảo vệ và làm bền vitamin A. Ngược lại, khi thiếu vitamin B12, phản ứng tái tạo tetrahydrofolat bị tắc nghẽn ('bẫy folat'), khiến cơ thể không tổng hợp được dạng acid folic hoạt tính.",
-    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Vitamin, mục 1.2, 2.3, 3.3, 3.4",
+    "explanation": "Đây là hiện tượng 'bật lại' (rebound scorbut) khi lạm dụng vitamin C liều cao kéo dài (> 1 g/ngày). Cơ thể thích nghi với lượng đưa vào quá lớn bằng cách cảm ứng tăng chuyển hóa và phá hủy acid ascorbic; khi ngừng cung cấp đột ngột, tốc độ giáng hóa vẫn ở mức cao nên lượng ăn vào thông thường không đủ bù, gây triệu chứng thiếu hụt.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin C (Tác dụng không mong muốn)",
     "distractorExplanations": [
-      "Đúng theo giáo trình: nhu cầu vitamin B1 hàng ngày phụ thuộc chế độ ăn, ăn nhiều glucid làm tăng tiêu thụ B1 qua decarboxylase và transketolase.",
-      "Đúng theo giáo trình: vitamin B6 tham gia transaminase, decarboxylase chuyển hóa acid amin nên nhu cầu B6 tăng khi khẩu phần giàu protid.",
-      "Các vitamin tác động qua lại mật thiết: vitamin B1 là coenzym chuyển hóa glucid nên ăn nhiều glucid làm tăng nhu cầu B1; vitamin B6 chuyển hóa acid amin nên ăn nhiều protid làm tăng nhu cầu B6; vitamin E hiệp đồng chống oxy hóa giúp bảo vệ và làm bền vitamin A. Ngược lại, khi thiếu vitamin B12, phản ứng tái tạo tetrahydrofolat bị tắc nghẽn ('bẫy folat'), khiến cơ thể không tổng hợp được dạng acid folic hoạt tính.",
-      "Đúng theo giáo trình: vitamin E hiệp đồng với vitamin C, selen và caroten, đặc biệt bảo vệ vitamin A khỏi bị oxy hóa."
+      "Vitamin C vẫn được hấp thu dễ dàng qua niêm mạc ruột non; nguyên nhân thiếu dội ngược nằm ở sự gia tăng chuyển hóa giáng hóa trong cơ thể.",
+      "Vitamin C tan trong nước và thải trừ chủ yếu qua nước tiểu dưới dạng oxalat và urat, không thải trừ chủ yếu qua mật và phân.",
+      "Đây là hiện tượng 'bật lại' (rebound scorbut) khi lạm dụng vitamin C liều cao kéo dài (> 1 g/ngày). Cơ thể thích nghi với lượng đưa vào quá lớn bằng cách cảm ứng tăng chuyển hóa và phá hủy acid ascorbic; khi ngừng cung cấp đột ngột, tốc độ giáng hóa vẫn ở mức cao nên lượng ăn vào thông thường không đủ bù, gây triệu chứng thiếu hụt.",
+      "Vitamin C hầu như không tích lũy dự trữ đáng kể ở gan như nhóm tan trong dầu; cơ chế bật lại là do tăng phá hủy khi dùng liều cao."
+    ]
+  },
+  {
+    "id": 1711,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các phát biểu sau đây đúng về vai trò và tác dụng của acid ascorbic, TRỪ:",
+    "options": [
+      "Tăng tạo interferon và chống stress",
+      "Xúc tác tổng hợp các catecholamin",
+      "Gây bệnh gút khi dùng liều kéo dài",
+      "Oxy hóa Fe2+ thành Fe3+ ở tá tràng"
+    ],
+    "correct": 3,
+    "explanation": "Vitamin C là chất khử mạnh, xúc tác khử Fe3+ (dạng không hấp thu được) thành Fe2+ tại tá tràng để giúp cơ thể hấp thu sắt, nên thiếu vitamin C gây thiếu máu thiếu sắt — hoàn toàn ngược lại với oxy hóa Fe2+ thành Fe3+. Ngoài ra vitamin C tham gia tổng hợp catecholamin, hormon thượng thận, tăng interferon, và dùng liều cao dễ gây sỏi thận, bệnh gút do tăng thải urat và oxalat.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin C",
+    "distractorExplanations": [
+      "Đúng với vitamin C: thuốc làm tăng tạo interferon, giảm nhạy cảm của cơ thể với histamin và chống stress nên giúp nâng cao sức đề kháng.",
+      "Đúng với vitamin C: acid ascorbic là đồng yếu tố tham gia tổng hợp các catecholamin và hormon vỏ thượng thận.",
+      "Đúng với vitamin C: khi dùng liều cao kéo dài (> 1 g/ngày), vitamin C chuyển hóa và tăng thải nhiều oxalat, urat qua thận nên dễ gây sỏi thận và bệnh gút do thuốc.",
+      "Vitamin C là chất khử mạnh, xúc tác khử Fe3+ (dạng không hấp thu được) thành Fe2+ tại tá tràng để giúp cơ thể hấp thu sắt, nên thiếu vitamin C gây thiếu máu thiếu sắt — hoàn toàn ngược lại với oxy hóa Fe2+ thành Fe3+. Ngoài ra vitamin C tham gia tổng hợp catecholamin, hormon thượng thận, tăng interferon, và dùng liều cao dễ gây sỏi thận, bệnh gút do tăng thải urat và oxalat."
+    ]
+  },
+  {
+    "id": 1712,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin nào là coenzym của transketolase và có nhu cầu tăng lên rõ rệt khi ăn nhiều glucid?",
+    "options": [
+      "Vitamin B1",
+      "Vitamin B2",
+      "Vitamin PP",
+      "Vitamin B6"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin B1 (thiamin) dạng hoạt động thiamin pyrophosphat là coenzym của decarboxylase (khử carboxyl acid alpha-cetonic) và transketolase (gắn chu trình pentose vào chu trình hexose trong chuyển hóa glucid). Do giữ vai trò then chốt trong chuyển hóa đường, nhu cầu vitamin B1 (1–1,5 mg/ngày) tăng tỷ lệ thuận khi khẩu phần ăn nhiều glucid.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B1",
+    "distractorExplanations": [
+      "Vitamin B1 (thiamin) dạng hoạt động thiamin pyrophosphat là coenzym của decarboxylase (khử carboxyl acid alpha-cetonic) và transketolase (gắn chu trình pentose vào chu trình hexose trong chuyển hóa glucid). Do giữ vai trò then chốt trong chuyển hóa đường, nhu cầu vitamin B1 (1–1,5 mg/ngày) tăng tỷ lệ thuận khi khẩu phần ăn nhiều glucid.",
+      "Vitamin B2 (riboflavin) tạo coenzym FMN và FAD tham gia chuỗi hô hấp tế bào, không phải coenzym của transketolase.",
+      "Vitamin PP (niacin) tạo coenzym NAD và NADP vận chuyển hydro và điện tử trong phản ứng oxy hóa khử, không phải coenzym của transketolase.",
+      "Vitamin B6 (pyridoxin) là coenzym của transaminase, decarboxylase chuyển hóa acid amin, nên nhu cầu tăng khi ăn nhiều protid chứ không phải glucid."
+    ]
+  },
+  {
+    "id": 1713,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN đau dây thần kinh hông được kê vitamin nhóm B; hoạt chất nào cần tránh tiêm tĩnh mạch trừ khi tối cần?",
+    "options": [
+      "Pyridoxin",
+      "Thiamin",
+      "Acid folic",
+      "Riboflavin"
+    ],
+    "correct": 1,
+    "explanation": "Phác đồ điều trị đau dây thần kinh lưng, hông và dây thần kinh sinh ba thường phối hợp B1 – B6 – B12. Dù vitamin B1 (thiamin) dễ dung nạp đường uống và không tích lũy, chế phẩm tiêm tĩnh mạch lại dễ gây phản ứng dị ứng nặng và sốc phản vệ đe dọa tính mạng, nên khuyến cáo tránh tiêm tĩnh mạch trừ trường hợp thật sự cần thiết (như cấp cứu não Wernicke).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B1 (Tác dụng không mong muốn)",
+    "distractorExplanations": [
+      "Pyridoxin (vitamin B6) có chế phẩm tiêm 100 mg/mL và ít gây sốc phản vệ cấp khi tiêm tĩnh mạch như thiamin.",
+      "Phác đồ điều trị đau dây thần kinh lưng, hông và dây thần kinh sinh ba thường phối hợp B1 – B6 – B12. Dù vitamin B1 (thiamin) dễ dung nạp đường uống và không tích lũy, chế phẩm tiêm tĩnh mạch lại dễ gây phản ứng dị ứng nặng và sốc phản vệ đe dọa tính mạng, nên khuyến cáo tránh tiêm tĩnh mạch trừ trường hợp thật sự cần thiết (như cấp cứu não Wernicke).",
+      "Acid folic có dạng ống tiêm dưới da, tiêm bắp hoặc tiêm tĩnh mạch và dung nạp tốt, hiếm gặp sốc nặng.",
+      "Riboflavin (vitamin B2) rất an toàn, không có cảnh báo nguy cơ sốc phản vệ nghiêm trọng khi tiêm tĩnh mạch."
+    ]
+  },
+  {
+    "id": 1714,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN Parkinson đang điều trị bằng levodopa đơn độc, dùng phối hợp thêm vitamin nào sẽ làm mất hiệu quả thuốc?",
+    "options": [
+      "Vitamin B1",
+      "Vitamin B12",
+      "Vitamin B6",
+      "Vitamin E"
+    ],
+    "correct": 2,
+    "explanation": "Vitamin B6 (pyridoxin) chuyển thành pyridoxal phosphat là coenzym của enzym DOPA-decarboxylase. Khi dùng đồng thời với levodopa đơn độc (không có chất ức chế decarboxylase ngoại biên như carbidopa), vitamin B6 kích hoạt chuyển levodopa thành dopamin ngay ở ngoại biên; dopamin không qua được hàng rào máu não nên làm mất tác dụng chống Parkinson và tăng ADR ngoại vi.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B6",
+    "distractorExplanations": [
+      "Vitamin B1 tham gia chuyển hóa glucid qua transketolase và decarboxylase của acid alpha-cetonic, không hoạt hóa DOPA-decarboxylase ngoại biên.",
+      "Vitamin B12 tham gia phản ứng đồng vận chuyển nhóm methyl và đồng phân hóa methylmalonyl-CoA, không tương tác đối kháng với levodopa.",
+      "Vitamin B6 (pyridoxin) chuyển thành pyridoxal phosphat là coenzym của enzym DOPA-decarboxylase. Khi dùng đồng thời với levodopa đơn độc (không có chất ức chế decarboxylase ngoại biên như carbidopa), vitamin B6 kích hoạt chuyển levodopa thành dopamin ngay ở ngoại biên; dopamin không qua được hàng rào máu não nên làm mất tác dụng chống Parkinson và tăng ADR ngoại vi.",
+      "Vitamin E là chất chống oxy hóa bảo vệ màng tế bào khỏi gốc tự do, không ảnh hưởng tới chuyển hóa ngoại biên của levodopa."
+    ]
+  },
+  {
+    "id": 1715,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thiếu vitamin nào thường kéo theo thiếu vitamin PP do gián đoạn chuyển tryptophan thành acid nicotinic?",
+    "options": [
+      "Vitamin B2",
+      "Vitamin B12",
+      "Acid folic",
+      "Vitamin B6"
+    ],
+    "correct": 3,
+    "explanation": "Trong cơ thể, vitamin B6 (pyridoxal phosphat) là coenzym của enzym kynureninase xúc tác quá trình chuyển hóa acid amin tryptophan thành acid nicotinic (vitamin PP). Vì vậy, tình trạng thiếu vitamin B6 làm ngừng trệ con đường tổng hợp nội sinh này và thường dẫn tới thiếu hụt đồng thời vitamin PP với các biểu hiện viêm da, viêm lưỡi, tổn thương thần kinh.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B6 (Tác dụng)",
+    "distractorExplanations": [
+      "Thiếu vitamin B2 thường đi kèm thiếu sắt, PP, B1 trên lâm sàng do suy dinh dưỡng chung, nhưng không phải coenzym của kynureninase chuyển tryptophan.",
+      "Vitamin B12 liên quan đến tái sinh tetrahydrofolat từ 5-methyl-THF và chuyển methylmalonyl-CoA, không tham gia phản ứng của enzym kynureninase.",
+      "Acid folic vận chuyển đơn vị 1 carbon phục vụ tổng hợp purin, pyrimidin và ADN, không xúc tác chuyển tryptophan thành niacin.",
+      "Trong cơ thể, vitamin B6 (pyridoxal phosphat) là coenzym của enzym kynureninase xúc tác quá trình chuyển hóa acid amin tryptophan thành acid nicotinic (vitamin PP). Vì vậy, tình trạng thiếu vitamin B6 làm ngừng trệ con đường tổng hợp nội sinh này và thường dẫn tới thiếu hụt đồng thời vitamin PP với các biểu hiện viêm da, viêm lưỡi, tổn thương thần kinh."
+    ]
+  },
+  {
+    "id": 1716,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN động kinh dùng thuốc nhóm hydantoin kéo dài dễ bị thiếu máu hồng cầu to nên cần bổ sung:",
+    "options": [
+      "Acid folic",
+      "Pyridoxin",
+      "Riboflavin",
+      "Biotin"
+    ],
+    "correct": 0,
+    "explanation": "Các thuốc chống động kinh nhóm hydantoin (như phenytoin) làm giảm hấp thu và tăng chuyển hóa acid folic, gây thiếu hụt tetrahydrofolat (THF) cần cho phản ứng chuyển dUMP thành dTMP tổng hợp ADN. Hậu quả là rối loạn phân chia nguyên hồng cầu, dẫn đến thiếu máu nguyên hồng cầu khổng lồ, nên cần bổ sung acid folic cho người dùng hydantoin, methotrexat hoặc bệnh nhân sốt rét.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic (Chỉ định)",
+    "distractorExplanations": [
+      "Các thuốc chống động kinh nhóm hydantoin (như phenytoin) làm giảm hấp thu và tăng chuyển hóa acid folic, gây thiếu hụt tetrahydrofolat (THF) cần cho phản ứng chuyển dUMP thành dTMP tổng hợp ADN. Hậu quả là rối loạn phân chia nguyên hồng cầu, dẫn đến thiếu máu nguyên hồng cầu khổng lồ, nên cần bổ sung acid folic cho người dùng hydantoin, methotrexat hoặc bệnh nhân sốt rét.",
+      "Thiếu pyridoxin (vitamin B6) gây giảm tổng hợp hem dẫn đến thiếu máu nguyên bào sắt (hồng cầu nhỏ nhược sắc), không phải thiếu máu hồng cầu to.",
+      "Thiếu riboflavin (vitamin B2) chủ yếu gây tổn thương da và niêm mạc (nứt mép, viêm lưỡi, viêm giác mạc), không phải nguyên nhân thiếu máu hồng cầu to do hydantoin.",
+      "Biotin (vitamin H) tham gia các phản ứng carboxyl hóa chuyển hóa lipid và glucid, không dùng dự phòng thiếu máu hồng cầu to do thuốc chống động kinh."
+    ]
+  },
+  {
+    "id": 1717,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Acid folic tự nhiên dạng polyglutamat sau khi thủy phân ở ruột được khử và methyl hóa thành dạng nào để hấp thu?",
+    "options": [
+      "THF",
+      "MDHF",
+      "dTMP",
+      "DHF"
+    ],
+    "correct": 1,
+    "explanation": "Trong thức ăn, acid folic tồn tại dưới dạng polyglutamat không hấp thu trực tiếp được. Khi vào ruột, chất này bị thủy phân bởi carboxypeptidase, sau đó được khử nhờ enzym dihydrofolat (DHF) reductase ở niêm mạc ruột và methyl hóa tạo methyl-dihydrofolat (MDHF) — dạng thực sự được hấp thu vào vòng tuần hoàn rồi phân bố vào các mô, dịch não tủy và nhau thai.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic (Dược động học)",
+    "distractorExplanations": [
+      "Tetrahydrofolat (THF) là dạng coenzym hoạt động nội bào tham gia chuyển serin thành glycin và tổng hợp ADN, không phải dạng methyl hóa đặc hiệu hấp thu qua niêm mạc ruột.",
+      "Trong thức ăn, acid folic tồn tại dưới dạng polyglutamat không hấp thu trực tiếp được. Khi vào ruột, chất này bị thủy phân bởi carboxypeptidase, sau đó được khử nhờ enzym dihydrofolat (DHF) reductase ở niêm mạc ruột và methyl hóa tạo methyl-dihydrofolat (MDHF) — dạng thực sự được hấp thu vào vòng tuần hoàn rồi phân bố vào các mô, dịch não tủy và nhau thai.",
+      "Deoxythymidylat (dTMP) là nucleotid tạo ADN-thymin được tổng hợp nhờ coenzym THF từ deoxyuridylat, không phải dẫn chất của acid folic.",
+      "Dihydrofolat (DHF) là chất trung gian sau bước khử đầu tiên, cần tiếp tục được khử và methyl hóa thành MDHF theo mô tả dược động học trong giáo trình."
+    ]
+  },
+  {
+    "id": 1718,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các trường hợp sau đây đều có chỉ định dùng vitamin B12, TRỪ:",
+    "options": [
+      "BN sau phẫu thuật cắt dạ dày",
+      "BN thiếu máu ưu sắc hồng cầu to",
+      "BN đang mắc bệnh lý ung thư",
+      "BN viêm đau dây thần kinh ngoại biên"
+    ],
+    "correct": 2,
+    "explanation": "Vitamin B12 giữ vai trò thiết yếu trong tổng hợp ADN và phân chia tế bào nhanh. Vì đặc tính thúc đẩy tăng sinh tế bào, vitamin B12 bị chống chỉ định ở người đang mắc bệnh ung thư do có nguy cơ làm tăng tiến triển khối u. Ngược lại, cắt dạ dày (mất yếu tố nội), thiếu máu ưu sắc hồng cầu to và viêm đau dây thần kinh là các chỉ định chính của thuốc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12",
+    "distractorExplanations": [
+      "Người sau cắt dạ dày bị mất tế bào niêm mạc tiết yếu tố nội nên bắt buộc chỉ định tiêm vitamin B12 dự phòng thiếu máu và tổn thương thần kinh.",
+      "Thiếu máu ưu sắc hồng cầu to là chỉ định hàng đầu của vitamin B12 do thuốc phục hồi phản ứng tạo tetrahydrofolat phục vụ tổng hợp ADN tạo hồng cầu.",
+      "Vitamin B12 giữ vai trò thiết yếu trong tổng hợp ADN và phân chia tế bào nhanh. Vì đặc tính thúc đẩy tăng sinh tế bào, vitamin B12 bị chống chỉ định ở người đang mắc bệnh ung thư do có nguy cơ làm tăng tiến triển khối u. Ngược lại, cắt dạ dày (mất yếu tố nội), thiếu máu ưu sắc hồng cầu to và viêm đau dây thần kinh là các chỉ định chính của thuốc.",
+      "Viêm đau dây thần kinh là chỉ định phổ biến của vitamin B12 liều cao đường tiêm (500–5000 µg/ngày) nhằm bảo vệ bao myelin và dẫn truyền thần kinh."
+    ]
+  },
+  {
+    "id": 1719,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Phát biểu nào SAI về dược động học của vitamin B12?",
+    "options": [
+      "Hấp thu qua ruột cần yếu tố nội từ dạ dày",
+      "Vào máu gắn transcobalamin II tới các mô",
+      "Phần lớn lượng dư thừa thải trong 8 giờ đầu",
+      "Không tích trữ nên phải bổ sung hàng ngày"
+    ],
+    "correct": 3,
+    "explanation": "Khác với đa số vitamin tan trong nước hầu như không tích lũy, vitamin B12 được dự trữ một lượng rất lớn trong cơ thể, đặc biệt khoảng 90% tích trữ tại gan (cùng thần kinh trung ương, tim và nhau thai) đủ dùng trong thời gian dài. Khi đưa lượng thừa vượt quá khả năng gắn kết, phần lớn lượng dư được thải nhanh qua nước tiểu trong 8 giờ đầu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12 (Dược động học)",
+    "distractorExplanations": [
+      "Đúng với dược động học của vitamin B12: hấp thu qua niêm mạc ruột đòi hỏi phải có yếu tố nội (glycoprotein do tế bào niêm mạc dạ dày bài tiết).",
+      "Đúng với dược động học của vitamin B12: sau khi vào máu, cobalamin gắn với protein vận chuyển transcobalamin II để đi tới các mô đích.",
+      "Đúng với dược động học của vitamin B12: lượng không gắn vào kho dự trữ và protein vận chuyển sẽ thải trừ nhanh qua nước tiểu, phần lớn trong 8 giờ đầu.",
+      "Khác với đa số vitamin tan trong nước hầu như không tích lũy, vitamin B12 được dự trữ một lượng rất lớn trong cơ thể, đặc biệt khoảng 90% tích trữ tại gan (cùng thần kinh trung ương, tim và nhau thai) đủ dùng trong thời gian dài. Khi đưa lượng thừa vượt quá khả năng gắn kết, phần lớn lượng dư được thải nhanh qua nước tiểu trong 8 giờ đầu."
+    ]
+  },
+  {
+    "id": 1720,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin nào tạo coenzym FMN, FAD trong chuỗi hô hấp tế bào và làm nước tiểu có màu vàng huỳnh quang?",
+    "options": [
+      "Riboflavin",
+      "Thiamin",
+      "Pyridoxin",
+      "Biotin"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin B2 (riboflavin) là tiền chất tạo hai coenzym hoạt động quan trọng là FMN (flavin mononucleotid) và FAD (flavin adenin dinucleotid), tham gia vận chuyển điện tử trong chuỗi hô hấp tế bào và chuyển hóa glucid, protid, lipid. Thuốc rất an toàn; khi dùng liều cao thải qua thận sẽ làm nước tiểu có màu vàng huỳnh quang sáng (vô hại).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B2",
+    "distractorExplanations": [
+      "Vitamin B2 (riboflavin) là tiền chất tạo hai coenzym hoạt động quan trọng là FMN (flavin mononucleotid) và FAD (flavin adenin dinucleotid), tham gia vận chuyển điện tử trong chuỗi hô hấp tế bào và chuyển hóa glucid, protid, lipid. Thuốc rất an toàn; khi dùng liều cao thải qua thận sẽ làm nước tiểu có màu vàng huỳnh quang sáng (vô hại).",
+      "Thiamin (vitamin B1) tạo coenzym thiamin pyrophosphat (TPP) xúc tác cho decarboxylase và transketolase, không tạo FMN/FAD và không nhuộm vàng nước tiểu.",
+      "Pyridoxin (vitamin B6) chuyển thành pyridoxal phosphat (PLP) tham gia chuyển hóa acid amin, không tạo FMN/FAD.",
+      "Biotin (vitamin H) là đồng yếu tố cho các phản ứng carboxyl hóa phụ thuộc ATP, không liên quan đến FMN/FAD."
+    ]
+  },
+  {
+    "id": 1721,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chế phẩm nào của vitamin PP làm giảm LDL, tăng HDL nhưng dễ gây cơn bốc hỏa ở mặt và nửa trên cơ thể?",
+    "options": [
+      "Nicotinamid",
+      "Acid nicotinic",
+      "Acid pantothenic",
+      "Hydroxocobalamin"
+    ],
+    "correct": 1,
+    "explanation": "Vitamin PP gồm hai dạng chính là acid nicotinic (niacin) và nicotinamid. Dù cả hai đều tạo NAD/NADP dùng phòng và trị bệnh Pellagra, chỉ có acid nicotinic liều cao mới có tác dụng điều chỉnh lipid máu (giảm LDL, tăng HDL) để phối hợp trị tăng cholesterol và xơ vữa động mạch, đồng thời gây giãn mạch mặt và nửa trên cơ thể (bốc hỏa, đánh trống ngực); nicotinamid không có các tác dụng này.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin PP",
+    "distractorExplanations": [
+      "Nicotinamid là dạng thường dùng trị bệnh Pellagra nhưng không gây giãn mạch bốc hỏa và không có tác dụng hạ LDL/tăng HDL như acid nicotinic.",
+      "Vitamin PP gồm hai dạng chính là acid nicotinic (niacin) và nicotinamid. Dù cả hai đều tạo NAD/NADP dùng phòng và trị bệnh Pellagra, chỉ có acid nicotinic liều cao mới có tác dụng điều chỉnh lipid máu (giảm LDL, tăng HDL) để phối hợp trị tăng cholesterol và xơ vữa động mạch, đồng thời gây giãn mạch mặt và nửa trên cơ thể (bốc hỏa, đánh trống ngực); nicotinamid không có các tác dụng này.",
+      "Acid pantothenic là vitamin B5 cấu tạo nên coenzym A, không thuộc nhóm vitamin PP và không dùng hạ lipid máu.",
+      "Hydroxocobalamin là một dạng hoạt động của vitamin B12 dùng điều trị thiếu máu hồng cầu to và đau dây thần kinh."
+    ]
+  },
+  {
+    "id": 1722,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN rối loạn lipid máu dùng niacin bị đỏ bừng mặt kèm ngứa; cơ chế của phản ứng này và cách dự phòng là:",
+    "options": [
+      "Kích thích beta-2; uống propranolol trước 30 phút",
+      "Giải phóng histamin; uống loratadin trước 30 phút",
+      "Giải phóng PGD2; uống aspirin trước 30 phút",
+      "Hoạt hóa bradykinin; uống captopril trước 30 phút"
+    ],
+    "correct": 2,
+    "explanation": "Cơn đỏ bừng mặt (flushing), nóng rát kèm ngứa nửa trên cơ thể khi dùng niacin (acid nicotinic) là do thuốc kích thích giải phóng Prostaglandin D2 (PGD2) gây giãn mạch ngoại vi, thường tự hết sau 30–40 phút. Để ngăn ngừa phản ứng qua trung gian prostaglandin này, cho bệnh nhân uống aspirin (liều khoảng 300 mg) trước khi dùng niacin 30 phút để ức chế COX.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin PP",
+    "distractorExplanations": [
+      "Niacin không gây giãn mạch qua cơ chế cường thụ thể beta-2 adrenergic, nên chẹn beta như propranolol không phải thuốc dự phòng đặc hiệu.",
+      "Phản ứng đỏ bừng mặt do niacin không phải dị ứng qua trung gian histamin (kháng H1 ít hiệu quả bằng thuốc ức chế tổng hợp prostaglandin).",
+      "Cơn đỏ bừng mặt (flushing), nóng rát kèm ngứa nửa trên cơ thể khi dùng niacin (acid nicotinic) là do thuốc kích thích giải phóng Prostaglandin D2 (PGD2) gây giãn mạch ngoại vi, thường tự hết sau 30–40 phút. Để ngăn ngừa phản ứng qua trung gian prostaglandin này, cho bệnh nhân uống aspirin (liều khoảng 300 mg) trước khi dùng niacin 30 phút để ức chế COX.",
+      "Bradykinin là cơ chế gây ho khan và phù mạch của thuốc ức chế men chuyển (captopril), không phải cơ chế cơn bốc hỏa của niacin."
+    ]
+  },
+  {
+    "id": 1723,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin nào là thành phần của coenzym A và khi thiếu gây hội chứng bàn chân bỏng rát?",
+    "options": [
+      "Acid folic",
+      "Acid nicotinic",
+      "Acid ascorbic",
+      "Acid pantothenic"
+    ],
+    "correct": 3,
+    "explanation": "Vitamin B5 (acid pantothenic) là thành phần cấu tạo thiết yếu của coenzym A (CoA) và protein vận chuyển acyl, tham gia oxy hóa carbohydrat, phân hủy acid béo, tổng hợp sterol và hormon steroid. Thuốc không bị phân hủy trong cơ thể và thải qua nước tiểu; khi thiếu hụt CoA sẽ gây thoái hóa thần kinh, dị cảm tay chân và hội chứng 'bàn chân bỏng rát'.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B5",
+    "distractorExplanations": [
+      "Acid folic (vitamin B9) tạo tetrahydrofolat tham gia tổng hợp purin, pyrimidin và ADN, thiếu gây thiếu máu hồng cầu to chứ không cấu tạo nên CoA.",
+      "Acid nicotinic (vitamin PP) là thành phần của coenzym NAD/NADP, thiếu gây bệnh Pellagra với tam chứng 3D.",
+      "Acid ascorbic (vitamin C) tham gia hydroxyl hóa tạo collagen và khử sắt, thiếu gây bệnh Scorbut với chảy máu chân răng.",
+      "Vitamin B5 (acid pantothenic) là thành phần cấu tạo thiết yếu của coenzym A (CoA) và protein vận chuyển acyl, tham gia oxy hóa carbohydrat, phân hủy acid béo, tổng hợp sterol và hormon steroid. Thuốc không bị phân hủy trong cơ thể và thải qua nước tiểu; khi thiếu hụt CoA sẽ gây thoái hóa thần kinh, dị cảm tay chân và hội chứng 'bàn chân bỏng rát'."
+    ]
+  },
+  {
+    "id": 1724,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Nhận định nào SAI về biotin?",
+    "options": [
+      "Liều cao gây tăng tiết bã nhờn và rụng tóc",
+      "Chỉ định điều trị trứng cá, tăng tiết bã nhờn",
+      "Là đồng yếu tố cho các phản ứng carboxyl hóa",
+      "Có thể làm sai lệch xét nghiệm troponin, TSH"
+    ],
+    "correct": 0,
+    "explanation": "Biotin (vitamin B8 hay vitamin H) tham gia phản ứng carboxyl hóa pyruvat, acetyl-CoA, giúp chuyển hóa lipid, chống tiết mỡ và bã nhờn ở da. Vì vậy tăng tiết bã nhờn, rụng tóc, viêm da là biểu hiện khi THIẾU biotin, còn bản thân biotin lại được chỉ định để trị tăng tiết bã nhờn, trứng cá và hói đầu; liều cao chủ yếu lưu ý gây nhiễu các xét nghiệm miễn dịch (troponin, TSH, FT4).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B8 (Biotin)",
+    "distractorExplanations": [
+      "Biotin (vitamin B8 hay vitamin H) tham gia phản ứng carboxyl hóa pyruvat, acetyl-CoA, giúp chuyển hóa lipid, chống tiết mỡ và bã nhờn ở da. Vì vậy tăng tiết bã nhờn, rụng tóc, viêm da là biểu hiện khi THIẾU biotin, còn bản thân biotin lại được chỉ định để trị tăng tiết bã nhờn, trứng cá và hói đầu; liều cao chủ yếu lưu ý gây nhiễu các xét nghiệm miễn dịch (troponin, TSH, FT4).",
+      "Đúng với biotin: nhờ chức năng chống tiết mỡ và bã nhờn, dinh dưỡng da niêm mạc nên được chỉ định trị trứng cá, tăng tiết bã nhờn và hói đầu.",
+      "Đúng với biotin: đóng vai trò đồng yếu tố hoạt hóa và vận chuyển CO2 cho các enzym carboxyl hóa như pyruvat carboxylase, acetyl-CoA carboxylase.",
+      "Đúng với biotin: nhiều xét nghiệm miễn dịch dùng hệ streptavidin–biotin nên bổ sung biotin liều cao có thể làm sai lệch kết quả troponin tim và hormon tuyến giáp."
+    ]
+  },
+  {
+    "id": 1725,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chất nào được tổng hợp ở gan, thận giúp vận chuyển acid béo vào ty thể tạo năng lượng, thiếu gây hạ đường huyết khi đói?",
+    "options": [
+      "Flavonoid",
+      "Carnitin",
+      "Biotin",
+      "Thiamin"
+    ],
+    "correct": 1,
+    "explanation": "Carnitin (có nhiều trong thịt, sữa và được tổng hợp tại gan, thận) có tác dụng vận chuyển các acid béo tới ty thể để oxy hóa tạo năng lượng, tạo thuận lợi cho chuyển hóa kỵ khí glucid và thải trừ acid hữu cơ. Thiếu carnitin gây rối loạn chuyển hóa lipid, tổn thương cơ vân, cơ tim, rối loạn chức năng gan và hạ đường huyết khi đói.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Các vitamin tan trong nước khác (Carnitin)",
+    "distractorExplanations": [
+      "Flavonoid (vitamin P) chủ yếu có nguồn gốc thực vật (hoa hòe, chè xanh) với tác dụng làm bền và giảm tính thấm thành mạch.",
+      "Carnitin (có nhiều trong thịt, sữa và được tổng hợp tại gan, thận) có tác dụng vận chuyển các acid béo tới ty thể để oxy hóa tạo năng lượng, tạo thuận lợi cho chuyển hóa kỵ khí glucid và thải trừ acid hữu cơ. Thiếu carnitin gây rối loạn chuyển hóa lipid, tổn thương cơ vân, cơ tim, rối loạn chức năng gan và hạ đường huyết khi đói.",
+      "Biotin được tổng hợp một phần bởi vi khuẩn ruột và tham gia phản ứng carboxyl hóa tổng hợp acid béo ngoài ty thể, không phải chất mang acid béo vào ty thể.",
+      "Thiamin (vitamin B1) không tự tổng hợp ở gan thận mà phải đưa từ ngoài vào, tác dụng chính là coenzym chuyển hóa glucid."
+    ]
+  },
+  {
+    "id": 1726,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Nhóm hoạt chất có nhiều trong hoa hòe, chè xanh giúp giảm tính thấm thành mạch và thường phối hợp với vitamin C là:",
+    "options": [
+      "Vitamin K",
+      "Vitamin E",
+      "Vitamin P",
+      "Vitamin D"
+    ],
+    "correct": 2,
+    "explanation": "Vitamin P bao gồm nhiều hoạt chất thuộc nhóm flavonoid (như rutin), có nhiều trong hoa hòe, chè xanh và các loại cam quýt. Tác dụng cơ bản của vitamin P là làm giảm tính thấm thành mạch và giảm độ giòn của mao mạch; thuốc cũng tham gia phản ứng oxy hóa khử cùng vitamin C nên thường phối hợp hai chất này điều trị các bệnh tăng tính thấm thành mạch.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Các vitamin tan trong nước khác (Vitamin P)",
+    "distractorExplanations": [
+      "Vitamin K giúp gan tổng hợp các yếu tố đông máu II, VII, IX, X để cầm máu qua cơ chế đông máu, không phải flavonoid chiết từ hoa hòe.",
+      "Vitamin E là chất chống oxy hóa tan trong dầu có nhiều trong dầu thực vật và hạt nảy mầm, không phải nhóm flavonoid giảm tính thấm thành mạch.",
+      "Vitamin P bao gồm nhiều hoạt chất thuộc nhóm flavonoid (như rutin), có nhiều trong hoa hòe, chè xanh và các loại cam quýt. Tác dụng cơ bản của vitamin P là làm giảm tính thấm thành mạch và giảm độ giòn của mao mạch; thuốc cũng tham gia phản ứng oxy hóa khử cùng vitamin C nên thường phối hợp hai chất này điều trị các bệnh tăng tính thấm thành mạch.",
+      "Vitamin D điều hòa chuyển hóa calci – phosphat để tạo xương, có nguồn gốc động vật hoặc tổng hợp từ tiền chất dưới da nhờ tia tử ngoại."
+    ]
+  },
+  {
+    "id": 1727,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN thiếu vitamin nặng do hội chứng kém hấp thu và tiêu chảy mạn tính; nguyên tắc bổ sung đúng nhất là:",
+    "options": [
+      "Phối hợp uống kèm muối mật",
+      "Uống liều cao gấp đôi lúc đói",
+      "Chỉ điều chỉnh bằng thực phẩm",
+      "Dùng vitamin bằng đường tiêm"
+    ],
+    "correct": 3,
+    "explanation": "Khi thiếu vitamin xuất phát từ rối loạn hấp thu tại ruột (viêm loét, tiêu chảy mạn, cắt dạ dày, bệnh gan tụy) hoặc thiếu yếu tố cần cho hấp thu qua ruột (như yếu tố nội), thuốc dùng đường uống sẽ không vào được tuần hoàn. Trường hợp này bắt buộc phải bổ sung vitamin bằng đường tiêm để đảm bảo sinh khả dụng và hiệu quả điều trị.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Đại cương (Nhu cầu và nguyên nhân thiếu vitamin)",
+    "distractorExplanations": [
+      "Muối mật chỉ hỗ trợ nhũ hóa nhóm vitamin tan trong dầu chứ không giải quyết được tình trạng niêm mạc ruột kém hấp thu hay thiếu yếu tố nội cho vitamin B12.",
+      "Đường tiêu hóa đang rối loạn hấp thu nên uống liều cao lúc đói vẫn không hấp thu hiệu quả, thậm chí nhóm tan trong dầu còn cần bữa ăn có mỡ và muối mật.",
+      "Chế độ ăn giàu vitamin chỉ áp dụng khi thiếu nhẹ và đường tiêu hóa hấp thu bình thường; thiếu nặng do kém hấp thu không thể khắc phục chỉ bằng thực phẩm.",
+      "Khi thiếu vitamin xuất phát từ rối loạn hấp thu tại ruột (viêm loét, tiêu chảy mạn, cắt dạ dày, bệnh gan tụy) hoặc thiếu yếu tố cần cho hấp thu qua ruột (như yếu tố nội), thuốc dùng đường uống sẽ không vào được tuần hoàn. Trường hợp này bắt buộc phải bổ sung vitamin bằng đường tiêm để đảm bảo sinh khả dụng và hiệu quả điều trị."
+    ]
+  },
+  {
+    "id": 1728,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các nguyên nhân sau đều dễ dẫn đến thiếu hụt vitamin trong cơ thể, TRỪ:",
+    "options": [
+      "Thường xuyên bổ sung đa sinh tố liều chuẩn",
+      "Phẫu thuật cắt đoạn dạ dày hay bệnh gan",
+      "Khiếm khuyết yếu tố nội hay enzym hấp thu",
+      "Dùng kháng sinh phổ rộng diệt khuẩn ruột"
+    ],
+    "correct": 0,
+    "explanation": "Nguyên nhân thiếu vitamin gồm ăn uống thiếu hoặc tăng nhu cầu (mang thai, cho con bú, mới ốm dậy), rối loạn hấp thu (cắt dạ dày, bệnh gan tụy, tiêu chảy), khuyết tật di truyền thiếu enzym/yếu tố nội, và dùng kháng sinh diệt vi khuẩn tổng hợp vitamin ở ruột (như K2, B2, B12, biotin). Bổ sung đa sinh tố liều chuẩn không gây thiếu hụt mà còn dự phòng thiếu vitamin.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Đại cương (Nguyên nhân thiếu vitamin)",
+    "distractorExplanations": [
+      "Nguyên nhân thiếu vitamin gồm ăn uống thiếu hoặc tăng nhu cầu (mang thai, cho con bú, mới ốm dậy), rối loạn hấp thu (cắt dạ dày, bệnh gan tụy, tiêu chảy), khuyết tật di truyền thiếu enzym/yếu tố nội, và dùng kháng sinh diệt vi khuẩn tổng hợp vitamin ở ruột (như K2, B2, B12, biotin). Bổ sung đa sinh tố liều chuẩn không gây thiếu hụt mà còn dự phòng thiếu vitamin.",
+      "Đúng là nguyên nhân gây thiếu: cắt dạ dày làm mất yếu tố nội hấp thu B12, còn bệnh gan mật làm thiếu acid mật để hấp thu vitamin tan trong dầu.",
+      "Đúng là nguyên nhân gây thiếu: khuyết tật di truyền gây thiếu yếu tố nội hoặc enzym chuyển hóa khiến vitamin không hấp thu hoặc không hoạt hóa được.",
+      "Đúng là nguyên nhân gây thiếu: kháng sinh phổ rộng kéo dài tiêu diệt hệ vi khuẩn cộng sinh ở ruột vốn tổng hợp vitamin K2, biotin, B1, B2, B12."
+    ]
+  },
+  {
+    "id": 1729,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Theo quy ước hoạt tính sinh học, 1 đơn vị quốc tế (IU) vitamin A tương ứng với lượng nào sau đây?",
+    "options": [
+      "0,6 µg retinol hoặc 0,3 µg beta-caroten",
+      "0,3 µg retinol hoặc 0,6 µg beta-caroten",
+      "0,025 µg retinol hoặc 0,3 µg beta-caroten",
+      "1,0 mg retinol hoặc 0,6 µg beta-caroten"
+    ],
+    "correct": 1,
+    "explanation": "Hoạt tính của vitamin A được chuẩn hóa bằng đơn vị quốc tế (IU): 1 IU bằng 0,3 µg vitamin A (retinol) hoặc 0,6 µg beta-caroten. Tiền chất beta-caroten có hoạt tính mạnh nhất trong các caroten thực vật nhưng khi vào cơ thể cần enzym carotenase phân cắt chuyển hóa nên hiệu suất quy đổi chỉ bằng một nửa theo khối lượng so với retinol.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin A (Nguồn gốc)",
+    "distractorExplanations": [
+      "Con số này bị đảo ngược tỷ lệ: beta-caroten là tiền chất nên cần khối lượng gấp đôi (0,6 µg) mới cho hoạt tính bằng 0,3 µg retinol.",
+      "Hoạt tính của vitamin A được chuẩn hóa bằng đơn vị quốc tế (IU): 1 IU bằng 0,3 µg vitamin A (retinol) hoặc 0,6 µg beta-caroten. Tiền chất beta-caroten có hoạt tính mạnh nhất trong các caroten thực vật nhưng khi vào cơ thể cần enzym carotenase phân cắt chuyển hóa nên hiệu suất quy đổi chỉ bằng một nửa theo khối lượng so với retinol.",
+      "0,025 µg là mức quy đổi của 1 IU cholecalciferol (vitamin D3), không phải đơn vị quy đổi của retinol.",
+      "1,0 mg là giá trị quy đổi cho 1 đơn vị hoạt tính của alpha-tocoferol (vitamin E), lớn hơn rất nhiều so với đơn vị của retinol."
+    ]
+  },
+  {
+    "id": 1730,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trẻ 2 tuổi uống nhầm nhiều viên nang vitamin A, sau 5 giờ xuất hiện nôn, co giật và phồng thóp; ngưỡng liều gây ngộ độc cấp ở trẻ em là:",
+    "options": [
+      "Trên 100.000 IU/ngày",
+      "Trên 600.000 IU/ngày",
+      "Trên 300.000 IU/ngày",
+      "Trên 1.500.000 IU/ngày"
+    ],
+    "correct": 2,
+    "explanation": "Ngộ độc cấp tính vitamin A xảy ra khi dùng liều rất cao: ở trẻ em ngưỡng là trên 300.000 IU/ngày (người lớn là trên 1.500.000 IU/ngày). Triệu chứng xuất hiện sau uống 4–6 giờ gồm buồn nôn, nôn, kích thích, nhức đầu, mê sảng, tiêu chảy, đặc biệt ở trẻ nhỏ có dấu hiệu phồng thóp và co giật do tăng áp lực nội sọ cấp.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin A (Tác dụng không mong muốn)",
+    "distractorExplanations": [
+      "Liều trên 100.000 IU/ngày dùng liên tục 10–15 ngày là ngưỡng gây ngộ độc mạn tính vitamin A ở người dùng kéo dài, không phải ngưỡng ngộ độc cấp ở trẻ em.",
+      "600.000 IU là hàm lượng ống tiêm hoặc dung dịch uống liều cao của vitamin D (calciferol) trị loãng xương, không phải ngưỡng ngộ độc cấp vitamin A ở trẻ.",
+      "Ngộ độc cấp tính vitamin A xảy ra khi dùng liều rất cao: ở trẻ em ngưỡng là trên 300.000 IU/ngày (người lớn là trên 1.500.000 IU/ngày). Triệu chứng xuất hiện sau uống 4–6 giờ gồm buồn nôn, nôn, kích thích, nhức đầu, mê sảng, tiêu chảy, đặc biệt ở trẻ nhỏ có dấu hiệu phồng thóp và co giật do tăng áp lực nội sọ cấp.",
+      "Trên 1.500.000 IU/ngày là ngưỡng liều gây ngộ độc cấp tính vitamin A đối với người lớn, cao gấp 5 lần ngưỡng ở trẻ em."
+    ]
+  },
+  {
+    "id": 1731,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Phụ nữ trong độ tuổi sinh đẻ điều trị vảy nến bằng acitretin cần tránh thai tối thiểu bao lâu sau khi ngừng thuốc?",
+    "options": [
+      "1 tháng",
+      "6 tháng",
+      "1 năm",
+      "3 năm"
+    ],
+    "correct": 3,
+    "explanation": "Các dẫn chất retinoid đường uống (isotretinoin, acitretin) gây quái thai cực mạnh (dị tật sọ mặt, tai, tim mạch). Riêng acitretin rất thân lipid, tích lũy lâu trong mô mỡ và có thể chuyển hóa ngược thành etretinat tồn lưu kéo dài, nên bắt buộc thực hiện biện pháp ngừa thai nghiêm ngặt trong suốt thời gian điều trị và kéo dài tối thiểu 3 năm sau khi ngừng thuốc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin A (Cảnh báo quái thai retinoid)",
+    "distractorExplanations": [
+      "Ngừa thai 1 tháng trước khi khởi trị và sau khi ngừng thuốc là thời gian áp dụng cho isotretinoin, không đủ an toàn đối với acitretin.",
+      "6 tháng vẫn chưa đủ để thải trừ hết lượng acitretin và chất chuyển hóa tích lũy sâu trong mô mỡ cơ thể.",
+      "Sau 1 năm nồng độ acitretin dự trữ trong mô mỡ vẫn có thể gây quái thai nếu bệnh nhân mang thai.",
+      "Các dẫn chất retinoid đường uống (isotretinoin, acitretin) gây quái thai cực mạnh (dị tật sọ mặt, tai, tim mạch). Riêng acitretin rất thân lipid, tích lũy lâu trong mô mỡ và có thể chuyển hóa ngược thành etretinat tồn lưu kéo dài, nên bắt buộc thực hiện biện pháp ngừa thai nghiêm ngặt trong suốt thời gian điều trị và kéo dài tối thiểu 3 năm sau khi ngừng thuốc."
+    ]
+  },
+  {
+    "id": 1732,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Tiền chất tại da người chuyển hóa thành cholecalciferol dưới tác dụng của tia tử ngoại là:",
+    "options": [
+      "7-dehydrocholesterol",
+      "Ergosterol nấm men",
+      "Beta-caroten thực vật",
+      "25-OH-cholecalciferol"
+    ],
+    "correct": 0,
+    "explanation": "Trong cơ thể người, vitamin D3 (cholecalciferol) được tổng hợp nội sinh từ tiền chất 7-dehydrocholesterol tại các tế bào dưới da nhờ ánh sáng tử ngoại (UVB) của mặt trời. Khi tiếp xúc đủ ánh nắng, lượng vitamin D3 tạo ra ở da có thể đáp ứng đủ nhu cầu hàng ngày (400 IU) cho cơ thể trước khi qua gan và thận hoạt hóa.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin D (Nguồn gốc)",
+    "distractorExplanations": [
+      "Trong cơ thể người, vitamin D3 (cholecalciferol) được tổng hợp nội sinh từ tiền chất 7-dehydrocholesterol tại các tế bào dưới da nhờ ánh sáng tử ngoại (UVB) của mặt trời. Khi tiếp xúc đủ ánh nắng, lượng vitamin D3 tạo ra ở da có thể đáp ứng đủ nhu cầu hàng ngày (400 IU) cho cơ thể trước khi qua gan và thận hoạt hóa.",
+      "Ergosterol là tiền chất có trong nấm và men bia; dưới tác dụng của tia tử ngoại nó chuyển thành vitamin D2 (ergocalciferol) chứ không phải tiền chất tự nhiên dưới da người.",
+      "Beta-caroten là tiền vitamin A có nguồn gốc thực vật, được enzym carotenase chuyển hóa thành vitamin A chứ không tạo vitamin D3.",
+      "Calcifediol (25-hydroxycholecalciferol) là sản phẩm chuyển hóa đầu tiên của vitamin D3 tại gan, không phải tiền chất nằm ở tế bào dưới da."
+    ]
+  },
+  {
+    "id": 1733,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Phát biểu nào SAI về dược động học và chỉ định của vitamin D?",
+    "options": [
+      "Gắn alpha-globulin huyết tương, chủ yếu thải qua phân",
+      "Thải trừ chủ yếu qua nước tiểu với bán thải vài phút",
+      "Chỉ định hỗ trợ điều trị một số bệnh da như xơ cứng bì",
+      "Khi calci máu giảm, phối hợp PTH huy động từ xương"
+    ],
+    "correct": 1,
+    "explanation": "Vitamin D là vitamin tan trong dầu, vào máu gắn với alpha-globulin huyết tương, tích lũy tại gan, mỡ, xương, cơ và niêm mạc ruột, thải trừ chủ yếu qua phân (chỉ một phần nhỏ qua nước tiểu) với thời gian bán thải kéo dài 19–48 giờ. Ngoài còi xương và loãng xương, thuốc còn chỉ định hạ calci máu, co giật do suy cận giáp và chứng xơ cứng bì.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin D",
+    "distractorExplanations": [
+      "Đúng với dược động học của vitamin D: thuốc liên kết với alpha-globulin huyết tương và thải trừ chủ yếu qua phân.",
+      "Vitamin D là vitamin tan trong dầu, vào máu gắn với alpha-globulin huyết tương, tích lũy tại gan, mỡ, xương, cơ và niêm mạc ruột, thải trừ chủ yếu qua phân (chỉ một phần nhỏ qua nước tiểu) với thời gian bán thải kéo dài 19–48 giờ. Ngoài còi xương và loãng xương, thuốc còn chỉ định hạ calci máu, co giật do suy cận giáp và chứng xơ cứng bì.",
+      "Đúng với chỉ định trong giáo trình: ngoài bệnh lý xương và hạ calci máu, vitamin D còn dùng trong một số bệnh ngoài da như chứng xơ cứng bì.",
+      "Đúng với cơ chế điều hòa calci máu: khi hấp thu ở ruột chưa đủ làm calci máu hạ, vitamin D phối hợp hormon cận giáp (PTH) huy động calci từ xương."
+    ]
+  },
+  {
+    "id": 1734,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Dạng tocoferol có hoạt tính sinh học mạnh nhất, với 1 mg tương đương 1 đơn vị vitamin E là:",
+    "options": [
+      "Beta-tocoferol",
+      "Gamma-tocoferol",
+      "Alpha-tocoferol",
+      "Delta-tocoferol"
+    ],
+    "correct": 2,
+    "explanation": "Vitamin E gồm bốn đồng phân tự nhiên có hoạt tính sinh học tương tự nhau là alpha, beta, gamma và delta-tocoferol, có nhiều trong dầu thực vật (như dầu cám, dầu bột lúa mì, dầu đậu nành) và hạt nảy mầm. Trong đó alpha-tocoferol sở hữu hoạt tính sinh học mạnh nhất và được chọn làm chuẩn quy đổi: 1 mg alpha-tocoferol bằng 1 đơn vị vitamin E.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin E",
+    "distractorExplanations": [
+      "Beta-tocoferol có hoạt tính sinh học yếu hơn đáng kể so với đồng phân alpha-tocoferol và không dùng làm chuẩn quy đổi 1 mg = 1 đơn vị.",
+      "Gamma-tocoferol phổ biến trong một số dầu thực vật nhưng hoạt tính vitamin E thấp hơn alpha-tocoferol.",
+      "Vitamin E gồm bốn đồng phân tự nhiên có hoạt tính sinh học tương tự nhau là alpha, beta, gamma và delta-tocoferol, có nhiều trong dầu thực vật (như dầu cám, dầu bột lúa mì, dầu đậu nành) và hạt nảy mầm. Trong đó alpha-tocoferol sở hữu hoạt tính sinh học mạnh nhất và được chọn làm chuẩn quy đổi: 1 mg alpha-tocoferol bằng 1 đơn vị vitamin E.",
+      "Delta-tocoferol là đồng phân có hoạt tính sinh học thấp nhất trong bốn dạng tocoferol tự nhiên."
+    ]
+  },
+  {
+    "id": 1735,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN rung nhĩ đang dùng warfarin tự ý bổ sung vitamin E liều cao kéo dài có nguy cơ cao nhất gặp tai biến nào?",
+    "options": [
+      "Tăng áp lực nội sọ cấp",
+      "Huyết khối tắc mạch phổi",
+      "Sỏi thận calci oxalat",
+      "Xuất huyết chảy máu nặng"
+    ],
+    "correct": 3,
+    "explanation": "Dù ít độc hơn vitamin A và D, vitamin E dùng liều cao kéo dài có khả năng ức chế enzym phụ thuộc vitamin K và cản trở tổng hợp các yếu tố đông máu II, VII, IX, X. Trên bệnh nhân đang điều trị thuốc chống đông kháng vitamin K như warfarin, tương tác hiệp đồng bất lợi này làm INR tăng vọt và gây xuất huyết chảy máu trầm trọng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin E",
+    "distractorExplanations": [
+      "Tăng áp lực nội sọ cấp (giả u não) là biểu hiện ngộ độc vitamin A liều cao, không phải tai biến do phối hợp vitamin E với warfarin.",
+      "Vitamin E liều cao không làm tăng đông máu hay đối kháng làm mất tác dụng của warfarin; ngược lại nó làm tăng mạnh nguy cơ chảy máu.",
+      "Sỏi thận calci oxalat là biến chứng đặc trưng khi lạm dụng vitamin C liều cao kéo dài, không phải tương tác giữa vitamin E và warfarin.",
+      "Dù ít độc hơn vitamin A và D, vitamin E dùng liều cao kéo dài có khả năng ức chế enzym phụ thuộc vitamin K và cản trở tổng hợp các yếu tố đông máu II, VII, IX, X. Trên bệnh nhân đang điều trị thuốc chống đông kháng vitamin K như warfarin, tương tác hiệp đồng bất lợi này làm INR tăng vọt và gây xuất huyết chảy máu trầm trọng."
+    ]
+  },
+  {
+    "id": 1736,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin K đóng vai trò đồng yếu tố cho enzym gamma-glutamyl carboxylase để hoạt hóa nhóm yếu tố đông máu nào ở gan?",
+    "options": [
+      "II, VII, IX, X",
+      "I, V, VIII, XI",
+      "II, V, IX, XII",
+      "VII, VIII, X, XIII"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin K là đồng yếu tố bắt buộc của enzym gamma-glutamyl carboxylase tại gan nhằm carboxyl hóa các gốc glutamat trên tiền chất của các yếu tố đông máu II (prothrombin), VII, IX và X (cùng protein C, S và osteocalcin ở xương). Nhờ nhóm gamma-carboxyglutamat, các yếu tố này gắn được Ca2+ để tham gia dòng thác đông máu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin K",
+    "distractorExplanations": [
+      "Vitamin K là đồng yếu tố bắt buộc của enzym gamma-glutamyl carboxylase tại gan nhằm carboxyl hóa các gốc glutamat trên tiền chất của các yếu tố đông máu II (prothrombin), VII, IX và X (cùng protein C, S và osteocalcin ở xương). Nhờ nhóm gamma-carboxyglutamat, các yếu tố này gắn được Ca2+ để tham gia dòng thác đông máu.",
+      "Các yếu tố I (fibrinogen), V, VIII và XI đều không phụ thuộc vào quá trình gamma-carboxyl hóa của vitamin K để hoạt hóa.",
+      "Yếu tố V và XII không phải yếu tố đông máu phụ thuộc vitamin K (chỉ có II, VII, IX, X thuộc nhóm phụ thuộc vitamin K).",
+      "Yếu tố VIII và XIII không chịu sự carboxyl hóa phụ thuộc vitamin K; tập hợp đúng chỉ gồm II, VII, IX và X."
+    ]
+  },
+  {
+    "id": 1737,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Nhận định nào SAI về vitamin K trong lâm sàng?",
+    "options": [
+      "Trẻ sơ sinh dễ thiếu do ruột vô khuẩn và sữa mẹ nghèo K",
+      "Nên tiêm tĩnh mạch nhanh menadion thay K1 cho trẻ sơ sinh",
+      "K1 có nguồn gốc thực vật, K2 do vi khuẩn đường ruột tạo ra",
+      "Tiêm tĩnh mạch nhanh K1 có thể gây phản vệ, tụt huyết áp"
+    ],
+    "correct": 1,
+    "explanation": "Trẻ sơ sinh cần tiêm bắp dự phòng vitamin K1 (phytonadion) ngay sau sinh vì đường ruột trẻ còn vô khuẩn chưa tạo được K2 và sữa mẹ chứa rất ít vitamin K, dễ gây xuất huyết não – màng não. Không được dùng menadion (K3) cho trẻ sơ sinh vì thuốc gây tan máu, vàng da nhân (nhất là trẻ thiếu G6PD), và cũng tránh tiêm tĩnh mạch nhanh K1 vì nguy cơ sốc phản vệ, co thắt phế quản.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin K",
+    "distractorExplanations": [
+      "Đúng với đặc điểm sinh lý trẻ sơ sinh: hệ vi khuẩn ruột chưa phát triển và nguồn vitamin K trong sữa mẹ thấp nên trẻ rất dễ bị hội chứng xuất huyết.",
+      "Trẻ sơ sinh cần tiêm bắp dự phòng vitamin K1 (phytonadion) ngay sau sinh vì đường ruột trẻ còn vô khuẩn chưa tạo được K2 và sữa mẹ chứa rất ít vitamin K, dễ gây xuất huyết não – màng não. Không được dùng menadion (K3) cho trẻ sơ sinh vì thuốc gây tan máu, vàng da nhân (nhất là trẻ thiếu G6PD), và cũng tránh tiêm tĩnh mạch nhanh K1 vì nguy cơ sốc phản vệ, co thắt phế quản.",
+      "Đúng với phân loại tự nhiên: K1 (phytonadion) có trong thực vật, còn K2 (menaquinon) được tổng hợp bởi vi khuẩn đường ruột.",
+      "Đúng với cảnh báo an toàn của vitamin K1 (phytonadion): tiêm tĩnh mạch nhanh dễ gây phản ứng phản vệ, co thắt phế quản và tụt huyết áp nặng."
+    ]
+  },
+  {
+    "id": 1738,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN nam thiếu men G6PD nhập viện được tiêm tĩnh mạch vitamin C liều rất cao dễ xảy ra biến chứng cấp nào?",
+    "options": [
+      "Cơn bốc hỏa đỏ bừng nửa trên cơ thể",
+      "Co cứng cơ do tăng calci huyết cấp",
+      "Tan máu và giảm độ bền hồng cầu",
+      "Hoại tử tế bào gan cấp tính"
+    ],
+    "correct": 2,
+    "explanation": "Mặc dù vitamin C đường uống liều thấp khá an toàn, khi tiêm tĩnh mạch liều rất cao chất này có thể làm giảm độ bền màng hồng cầu và gây tan máu cấp, đặc biệt nghiêm trọng trên cơ địa người thiếu men G6PD (vốn thiếu hụt glutathion dạng khử bảo vệ hồng cầu trước stress oxy hóa). Ngoài ra tiêm tĩnh mạch vitamin C còn có nguy cơ sốc phản vệ do chất bảo quản.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin C (Tác dụng không mong muốn)",
+    "distractorExplanations": [
+      "Cơn bốc hỏa đỏ bừng mặt và nửa trên cơ thể do giải phóng PGD2 là tác dụng phụ đặc trưng của niacin (acid nicotinic), không phải của vitamin C.",
+      "Co cứng cơ (tetany) xảy ra khi hạ calci máu chứ không phải tăng calci huyết, và tiêm vitamin C không gây tăng calci huyết cấp.",
+      "Mặc dù vitamin C đường uống liều thấp khá an toàn, khi tiêm tĩnh mạch liều rất cao chất này có thể làm giảm độ bền màng hồng cầu và gây tan máu cấp, đặc biệt nghiêm trọng trên cơ địa người thiếu men G6PD (vốn thiếu hụt glutathion dạng khử bảo vệ hồng cầu trước stress oxy hóa). Ngoài ra tiêm tĩnh mạch vitamin C còn có nguy cơ sốc phản vệ do chất bảo quản.",
+      "Hoại tử tế bào gan cấp tính không phải tai biến đặc trưng khi tiêm tĩnh mạch vitamin C ở bệnh nhân thiếu men G6PD."
+    ]
+  },
+  {
+    "id": 1739,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các đặc điểm sau đây đúng với acid ascorbic, TRỪ:",
+    "options": [
+      "Phân bố cao ở tuyến yên, thượng thận, não, bạch cầu",
+      "Phối hợp thuốc chống dị ứng do giảm nhạy cảm histamin",
+      "Thải trừ chủ yếu qua nước tiểu dạng oxalat và urat",
+      "Thường nên duy trì liều uống dự phòng trên 2 g/ngày"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình, liều dự phòng thiếu vitamin C chỉ cần 50–100 mg/24 giờ, liều điều trị 200–500 mg/24 giờ và nói chung không nên dùng quá 1 g/24 giờ. Duy trì trên 1–2 g/ngày kéo dài dễ gây loét dạ dày tá tràng, tiêu chảy, sỏi thận oxalat, bệnh gút và hiện tượng bật lại khi ngừng thuốc. Các ý còn lại đều đúng với dược động học và tác dụng của acid ascorbic.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin C (Liều dùng)",
+    "distractorExplanations": [
+      "Đúng với dược động học của vitamin C: hấp thu dễ qua ruột non và tập trung nồng độ cao đặc biệt tại tuyến yên, tuyến thượng thận, não và bạch cầu.",
+      "Đúng với chỉ định trong giáo trình: vitamin C làm giảm nhạy cảm của cơ thể với histamin nên được phối hợp cùng các thuốc chống dị ứng.",
+      "Đúng với thải trừ của vitamin C: thuốc không tích lũy mà thải chủ yếu qua nước tiểu dưới dạng chất chuyển hóa là oxalat và urat.",
+      "Theo giáo trình, liều dự phòng thiếu vitamin C chỉ cần 50–100 mg/24 giờ, liều điều trị 200–500 mg/24 giờ và nói chung không nên dùng quá 1 g/24 giờ. Duy trì trên 1–2 g/ngày kéo dài dễ gây loét dạ dày tá tràng, tiêu chảy, sỏi thận oxalat, bệnh gút và hiện tượng bật lại khi ngừng thuốc. Các ý còn lại đều đúng với dược động học và tác dụng của acid ascorbic."
+    ]
+  },
+  {
+    "id": 1740,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thiếu vitamin nào gây ứ đọng các chất cetonic trong máu dẫn đến rối loạn chuyển hóa, suy tim và viêm dây thần kinh ngoại biên?",
+    "options": [
+      "Vitamin B1",
+      "Vitamin B2",
+      "Vitamin B6",
+      "Vitamin B5"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin B1 (thiamin) là coenzym của enzym decarboxylase xúc tác khử nhóm carboxyl của các acid alpha-cetonic (như pyruvat, alpha-cetoglutarat) và transketolase. Khi thiếu vitamin B1, phản ứng khử carboxyl bị đình trệ gây ứ đọng các chất cetonic trong máu, dẫn đến rối loạn chuyển hóa năng lượng với bệnh cảnh Beriberi (suy tim, giãn mạch ngoại biên, phù và viêm dây thần kinh ngoại biên).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B1 (Tác dụng)",
+    "distractorExplanations": [
+      "Vitamin B1 (thiamin) là coenzym của enzym decarboxylase xúc tác khử nhóm carboxyl của các acid alpha-cetonic (như pyruvat, alpha-cetoglutarat) và transketolase. Khi thiếu vitamin B1, phản ứng khử carboxyl bị đình trệ gây ứ đọng các chất cetonic trong máu, dẫn đến rối loạn chuyển hóa năng lượng với bệnh cảnh Beriberi (suy tim, giãn mạch ngoại biên, phù và viêm dây thần kinh ngoại biên).",
+      "Thiếu vitamin B2 (riboflavin) gây rối loạn hô hấp mô với biểu hiện chủ yếu ở da và niêm mạc (nứt mép, viêm lưỡi, tổn thương mắt), không gây ứ đọng acid cetonic và Beriberi.",
+      "Vitamin B6 tham gia chuyển hóa acid amin (transaminase, decarboxylase acid amin); thiếu B6 gây viêm da, thiếu máu và co giật, không phải bệnh tê phù suy tim do ứ cetonic.",
+      "Vitamin B5 cấu tạo coenzym A; thiếu CoA gây thoái hóa thần kinh và hội chứng bàn chân bỏng rát, không đặc trưng bởi ứ đọng acid alpha-cetonic và Beriberi."
+    ]
+  },
+  {
+    "id": 1741,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trẻ sơ sinh thiếu hụt vitamin nào dễ xuất hiện cơn co giật do giảm tổng hợp chất dẫn truyền thần kinh ức chế GABA?",
+    "options": [
+      "Thiamin",
+      "Pyridoxin",
+      "Biotin",
+      "Acid folic"
+    ],
+    "correct": 1,
+    "explanation": "Vitamin B6 (pyridoxin) dạng pyridoxal phosphat là coenzym của enzym decarboxylase xúc tác khử nhóm CO2 để chuyển acid glutamic thành acid gamma-aminobutyric (GABA) — chất dẫn truyền thần kinh ức chế chủ yếu của hệ thần kinh trung ương. Khi thiếu B6 nặng (nhất là ở trẻ nhỏ), lượng GABA sụt giảm gây mất cân bằng hưng phấn – ức chế dẫn tới kích thích và co giật.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B6 (Tác dụng)",
+    "distractorExplanations": [
+      "Thiamin (vitamin B1) tham gia khử carboxyl của acid alpha-cetonic trong chuyển hóa glucid, không phải coenzym của glutamat decarboxylase tổng hợp GABA.",
+      "Vitamin B6 (pyridoxin) dạng pyridoxal phosphat là coenzym của enzym decarboxylase xúc tác khử nhóm CO2 để chuyển acid glutamic thành acid gamma-aminobutyric (GABA) — chất dẫn truyền thần kinh ức chế chủ yếu của hệ thần kinh trung ương. Khi thiếu B6 nặng (nhất là ở trẻ nhỏ), lượng GABA sụt giảm gây mất cân bằng hưng phấn – ức chế dẫn tới kích thích và co giật.",
+      "Biotin là đồng yếu tố cho các phản ứng carboxyl hóa (gắn CO2) trong tổng hợp acid béo và tân tạo đường, không tổng hợp GABA.",
+      "Acid folic tham gia vận chuyển mảnh 1 carbon tạo purin, pyrimidin và ADN; thiếu gây thiếu máu hồng cầu to chứ không gây co giật do thiếu GABA."
+    ]
+  },
+  {
+    "id": 1742,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin B6 là coenzym trực tiếp tham gia xúc tác các phản ứng sau, TRỪ:",
+    "options": [
+      "Chuyển nhóm NH2 của acid amin qua transaminase",
+      "Khử carboxyl chuyển histidin thành histamin",
+      "Hydroxyl hóa prolin và lysin tạo sợi collagen",
+      "Chuyển acid glutamic thành GABA tại thần kinh"
+    ],
+    "correct": 2,
+    "explanation": "Pyridoxal phosphat (dạng hoạt tính của vitamin B6) là coenzym cho 4 nhóm enzym chính trong chuyển hóa acid amin: transaminase (ALAT, ASAT), decarboxylase (tổng hợp GABA, histamin, serotonin), kynureninase (tổng hợp acid nicotinic) và racemase (tổng hợp hem, acid arachidonic). Phản ứng hydroxyl hóa prolin và lysin tạo sợi collagen cần vitamin C, không phải vitamin B6.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B6 (Tác dụng)",
+    "distractorExplanations": [
+      "Đúng với vitamin B6: pyridoxal phosphat là coenzym của ALAT và ASAT giúp chuyển nhóm NH2 từ acid amin tạo thành acid cetonic.",
+      "Đúng với vitamin B6: enzym decarboxylase phụ thuộc B6 xúc tác chuyển histidin thành histamin và tryptophan thành serotonin.",
+      "Pyridoxal phosphat (dạng hoạt tính của vitamin B6) là coenzym cho 4 nhóm enzym chính trong chuyển hóa acid amin: transaminase (ALAT, ASAT), decarboxylase (tổng hợp GABA, histamin, serotonin), kynureninase (tổng hợp acid nicotinic) và racemase (tổng hợp hem, acid arachidonic). Phản ứng hydroxyl hóa prolin và lysin tạo sợi collagen cần vitamin C, không phải vitamin B6.",
+      "Đúng với vitamin B6: decarboxylase phụ thuộc B6 chuyển acid glutamic thành chất dẫn truyền thần kinh ức chế GABA."
+    ]
+  },
+  {
+    "id": 1743,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc nào cần bổ sung thường quy cho người đang điều trị bằng methotrexat để phòng thiếu máu nguyên hồng cầu khổng lồ?",
+    "options": [
+      "Vitamin C",
+      "Vitamin B12",
+      "Vitamin B6",
+      "Acid folic"
+    ],
+    "correct": 3,
+    "explanation": "Methotrexat là thuốc kháng acid folic ức chế mạnh enzym dihydrofolat (DHF) reductase, làm cạn kiệt coenzym tetrahydrofolat (THF) cần thiết cho phản ứng chuyển deoxyuridylat thành thymidylat tạo ADN. Do đó bệnh nhân điều trị methotrexat (hoặc thuốc chống động kinh hydantoin, bệnh nhân sốt rét) cần được bổ sung acid folic hoặc dạng khử hoạt tính để phòng thiếu máu nguyên hồng cầu khổng lồ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic (Chỉ định)",
+    "distractorExplanations": [
+      "Vitamin C giúp hấp thu sắt ở tá tràng phòng thiếu máu thiếu sắt, không giải quyết thiếu máu hồng cầu to do thuốc kháng acid folic.",
+      "Vitamin B12 không bù trừ được sự ức chế DHF reductase trực tiếp của methotrexat trên con đường tổng hợp thymidylat của folat.",
+      "Vitamin B6 tham gia tổng hợp nhân hem và chuyển hóa acid amin, không khắc phục tình trạng kháng folat do methotrexat.",
+      "Methotrexat là thuốc kháng acid folic ức chế mạnh enzym dihydrofolat (DHF) reductase, làm cạn kiệt coenzym tetrahydrofolat (THF) cần thiết cho phản ứng chuyển deoxyuridylat thành thymidylat tạo ADN. Do đó bệnh nhân điều trị methotrexat (hoặc thuốc chống động kinh hydantoin, bệnh nhân sốt rét) cần được bổ sung acid folic hoặc dạng khử hoạt tính để phòng thiếu máu nguyên hồng cầu khổng lồ."
+    ]
+  },
+  {
+    "id": 1744,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN bệnh Crohn vừa phẫu thuật cắt đoạn cuối hồi tràng; vitamin nào cần tiêm bổ sung định kỳ suốt đời?",
+    "options": [
+      "Vitamin B12",
+      "Acid folic",
+      "Vitamin B6",
+      "Vitamin B1"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin B12 sau khi tách khỏi protein thức ăn nhờ acid dịch vị và pepsin sẽ gắn haptocorrin, xuống tá tràng kết hợp với yếu tố nội do tế bào viền dạ dày tiết ra, rồi được hấp thu đặc hiệu qua thụ thể tại hồi tràng tận cùng. Khi cắt đoạn cuối hồi tràng (hoặc cắt dạ dày), con đường hấp thu qua ruột mất hoàn toàn nên bệnh nhân phải tiêm B12 định kỳ suốt đời.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12 (Dược động học & Chỉ định)",
+    "distractorExplanations": [
+      "Vitamin B12 sau khi tách khỏi protein thức ăn nhờ acid dịch vị và pepsin sẽ gắn haptocorrin, xuống tá tràng kết hợp với yếu tố nội do tế bào viền dạ dày tiết ra, rồi được hấp thu đặc hiệu qua thụ thể tại hồi tràng tận cùng. Khi cắt đoạn cuối hồi tràng (hoặc cắt dạ dày), con đường hấp thu qua ruột mất hoàn toàn nên bệnh nhân phải tiêm B12 định kỳ suốt đời.",
+      "Acid folic hấp thu chủ yếu tại phần đầu ruột non (tá tràng và hỗng tràng trên) nhờ DHF reductase niêm mạc ruột, không phụ thuộc hồi tràng tận cùng.",
+      "Vitamin B6 hấp thu thụ động nhanh chóng ở phần trên ruột non, không đòi hỏi vị trí đặc hiệu ở hồi tràng tận cùng hay yếu tố nội.",
+      "Vitamin B1 hấp thu dễ dàng ở đoạn đầu ruột non (tá tràng, hỗng tràng), không cần yếu tố nội hay hồi tràng tận cùng để hấp thu."
+    ]
+  },
+  {
+    "id": 1745,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin nào là coenzym đồng thời của phản ứng tái sinh tetrahydrofolat từ 5-methyl-THF và chuyển L-methylmalonyl-CoA thành succinyl-CoA?",
+    "options": [
+      "Vitamin B6",
+      "Vitamin B12",
+      "Vitamin B9",
+      "Vitamin B2"
+    ],
+    "correct": 1,
+    "explanation": "Các cobalamin (vitamin B12) xúc tác hai phản ứng then chốt trong cơ thể: (1) methylcobalamin giúp 5-methyltetrahydrofolat chuyển nhóm methyl cho homocystein tạo methionin và giải phóng tetrahydrofolat tự do phục vụ tổng hợp ADN hồng cầu; (2) adenosylcobalamin đồng phân hóa L-methylmalonyl-CoA thành succinyl-CoA đi vào chu trình Krebs, bảo vệ chuyển hóa lipid và bao myelin thần kinh.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12 (Tác dụng và cơ chế)",
+    "distractorExplanations": [
+      "Vitamin B6 tham gia chuyển serin thành glycin cùng tetrahydrofolat nhưng không xúc tác phản ứng đồng phân hóa L-methylmalonyl-CoA thành succinyl-CoA.",
+      "Các cobalamin (vitamin B12) xúc tác hai phản ứng then chốt trong cơ thể: (1) methylcobalamin giúp 5-methyltetrahydrofolat chuyển nhóm methyl cho homocystein tạo methionin và giải phóng tetrahydrofolat tự do phục vụ tổng hợp ADN hồng cầu; (2) adenosylcobalamin đồng phân hóa L-methylmalonyl-CoA thành succinyl-CoA đi vào chu trình Krebs, bảo vệ chuyển hóa lipid và bao myelin thần kinh.",
+      "Vitamin B9 (acid folic) cung cấp khung 5-methyl-THF làm cơ chất, nhưng cần coenzym vitamin B12 để chuyển hóa thành THF và không tham gia chuyển L-methylmalonyl-CoA.",
+      "Vitamin B2 tạo coenzym FMN và FAD cho các phản ứng oxy hóa khử chuỗi hô hấp tế bào, không xúc tác hai phản ứng chuyển hóa đặc hiệu này."
+    ]
+  },
+  {
+    "id": 1746,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin nào trong công nghiệp dược có thể thu nhận từ môi trường nuôi cấy vi khuẩn Streptomyces griseus?",
+    "options": [
+      "Vitamin B2",
+      "Vitamin B5",
+      "Vitamin B12",
+      "Vitamin K1"
+    ],
+    "correct": 2,
+    "explanation": "Trong tự nhiên, vitamin B12 (cobalamin) hầu như chỉ có trong nguồn gốc động vật (thịt, cá, trứng, gan) và được một lượng nhỏ vi khuẩn đường ruột tổng hợp. Về mặt sản xuất nguyên liệu làm thuốc, vitamin B12 có thể thu nhận từ môi trường nuôi cấy vi sinh vật Streptomyces griseus để bào chế các dạng cyanocobalamin và hydroxocobalamin.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12 (Nguồn gốc)",
+    "distractorExplanations": [
+      "Vitamin B2 (riboflavin) hiện nay chủ yếu được sản xuất bằng phương pháp tổng hợp hóa học, không phải chiết từ Streptomyces griseus.",
+      "Vitamin B5 (acid pantothenic) có trong lòng đỏ trứng, gan, thận và sản xuất tổng hợp, không thu từ môi trường nuôi cấy Streptomyces griseus.",
+      "Trong tự nhiên, vitamin B12 (cobalamin) hầu như chỉ có trong nguồn gốc động vật (thịt, cá, trứng, gan) và được một lượng nhỏ vi khuẩn đường ruột tổng hợp. Về mặt sản xuất nguyên liệu làm thuốc, vitamin B12 có thể thu nhận từ môi trường nuôi cấy vi sinh vật Streptomyces griseus để bào chế các dạng cyanocobalamin và hydroxocobalamin.",
+      "Vitamin K1 (phytonadion) có nguồn gốc từ thực vật hoặc tổng hợp hóa học, không thu nhận từ Streptomyces griseus."
+    ]
+  },
+  {
+    "id": 1747,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN rối loạn lipid máu dùng niacin liều cao kéo dài có thể gặp các tác dụng không mong muốn sau, TRỪ:",
+    "options": [
+      "Cơn đỏ bừng mặt kèm nóng rát ngứa",
+      "Tăng acid uric máu khởi phát cơn gút",
+      "Tăng men gan và gây độc tế bào gan",
+      "Hạ đường huyết nặng do tăng tiết insulin"
+    ],
+    "correct": 3,
+    "explanation": "Niacin (acid nicotinic) liều cao trị rối loạn lipid máu thường gây giãn mạch mặt và nửa trên cơ thể (cơn bốc hỏa, đỏ bừng mặt kèm ngứa do PGD2), tăng acid uric máu do cạnh tranh bài tiết ở ống thận dẫn tới khởi phát cơn gút, và tăng men gan gây độc gan. Ngược lại, niacin không gây hạ đường huyết mà có xu hướng làm tăng nhẹ đường huyết.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin PP",
+    "distractorExplanations": [
+      "Đúng là ADR điển hình của niacin: giãn mạch mặt và nửa trên cơ thể gây cơn bốc hỏa, đỏ bừng kèm ngứa do giải phóng Prostaglandin D2.",
+      "Đúng là ADR của niacin liều cao: thuốc làm tăng acid uric máu, dễ khởi phát cơn gút cấp ở người có cơ địa tăng acid uric.",
+      "Đúng là ADR của niacin liều cao kéo dài: có thể gây tăng men gan và tổn thương độc tế bào gan, cần theo dõi chức năng gan.",
+      "Niacin (acid nicotinic) liều cao trị rối loạn lipid máu thường gây giãn mạch mặt và nửa trên cơ thể (cơn bốc hỏa, đỏ bừng mặt kèm ngứa do PGD2), tăng acid uric máu do cạnh tranh bài tiết ở ống thận dẫn tới khởi phát cơn gút, và tăng men gan gây độc gan. Ngược lại, niacin không gây hạ đường huyết mà có xu hướng làm tăng nhẹ đường huyết."
+    ]
+  },
+  {
+    "id": 1748,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin tan trong nước nào phân phối tới mọi mô, KHÔNG bị phân hủy trong cơ thể và thải trừ qua nước tiểu?",
+    "options": [
+      "Acid pantothenic",
+      "Pyridoxin",
+      "Acid ascorbic",
+      "Thiamin"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin B5 (acid pantothenic) dễ hấp thu qua đường tiêu hóa, phân phối tới tất cả các mô để tham gia cấu tạo coenzym A, đặc biệt không bị phân hủy chuyển hóa thành chất bất hoạt trong cơ thể mà thải trừ qua nước tiểu. Khi thiếu coenzym A sẽ gây thoái hóa thần kinh, thiểu năng tuyến thượng thận, dị cảm tay chân và hội chứng bàn chân bỏng rát.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B5",
+    "distractorExplanations": [
+      "Vitamin B5 (acid pantothenic) dễ hấp thu qua đường tiêu hóa, phân phối tới tất cả các mô để tham gia cấu tạo coenzym A, đặc biệt không bị phân hủy chuyển hóa thành chất bất hoạt trong cơ thể mà thải trừ qua nước tiểu. Khi thiếu coenzym A sẽ gây thoái hóa thần kinh, thiểu năng tuyến thượng thận, dị cảm tay chân và hội chứng bàn chân bỏng rát.",
+      "Pyridoxin (vitamin B6) chuyển hóa ở gan tạo chất chuyển hóa không còn hoạt tính rồi mới thải trừ chủ yếu qua nước tiểu.",
+      "Acid ascorbic (vitamin C) bị chuyển hóa trong cơ thể thành oxalat và urat trước khi thải trừ qua nước tiểu, không giữ nguyên vẹn.",
+      "Thiamin (vitamin B1) khi vào cơ thể được sử dụng khoảng 1 mg mỗi ngày và trải qua quá trình chuyển hóa trước khi thải trừ qua nước tiểu."
+    ]
+  },
+  {
+    "id": 1749,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin nào xúc tác tổng hợp acid béo ngoài ty thể, tạo điều kiện tích lũy mỡ ở gan và chống tiết bã nhờn ở da?",
+    "options": [
+      "Carnitin",
+      "Biotin",
+      "Riboflavin",
+      "Nicotinamid"
+    ],
+    "correct": 1,
+    "explanation": "Biotin (vitamin B8 hay vitamin H) là đồng yếu tố cho các phản ứng carboxyl hóa (pyruvat, acetyl-CoA) thông qua phức hợp CO2–biotin–enzym, thúc đẩy tổng hợp acid béo ngoài ty thể và tích lũy mỡ ở gan. Do điều hòa chuyển hóa lipid tại da, biotin chống tiết mỡ và bã nhờn, giúp phân biệt rõ với carnitin (vận chuyển acid béo VÀO ty thể để oxy hóa sinh năng lượng).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B8 (Biotin)",
+    "distractorExplanations": [
+      "Carnitin đóng vai trò ngược lại trong chuyển hóa lipid: vận chuyển các acid béo VÀO bên trong ty thể để oxy hóa tạo năng lượng chứ không tổng hợp acid béo ngoài ty thể.",
+      "Biotin (vitamin B8 hay vitamin H) là đồng yếu tố cho các phản ứng carboxyl hóa (pyruvat, acetyl-CoA) thông qua phức hợp CO2–biotin–enzym, thúc đẩy tổng hợp acid béo ngoài ty thể và tích lũy mỡ ở gan. Do điều hòa chuyển hóa lipid tại da, biotin chống tiết mỡ và bã nhờn, giúp phân biệt rõ với carnitin (vận chuyển acid béo VÀO ty thể để oxy hóa sinh năng lượng).",
+      "Riboflavin (vitamin B2) tham gia tạo FMN, FAD trong chuỗi hô hấp tế bào tại ty thể; thiếu B2 gây viêm da tiết bã chứ không xúc tác carboxyl hóa tổng hợp acid béo ngoài ty thể.",
+      "Nicotinamid (vitamin PP) tạo NAD/NADP cho các phản ứng oxy hóa khử tế bào, không tham gia phức hợp vận chuyển CO2 tổng hợp acid béo ngoài ty thể."
+    ]
+  },
+  {
+    "id": 1750,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các phát biểu sau đây đúng về vai trò và đặc điểm các vitamin, TRỪ:",
+    "options": [
+      "Vitamin tan trong dầu bền hơn khi nấu nướng",
+      "Vitamin C tương tác với hormon thượng thận",
+      "Vitamin nhóm B tích lũy lâu tại mô mỡ",
+      "Thừa vitamin cấp gặp khi ăn gan gấu trắng"
+    ],
+    "correct": 2,
+    "explanation": "Các vitamin nhóm B thuộc nhóm tan trong nước, hấp thu trực tiếp vào máu và thải trừ nhanh qua cầu thận khi dư thừa nên hầu như không tích lũy tại mô mỡ (trừ B12 tích trữ chủ yếu ở gan). Ngược lại, nhóm tan trong dầu bền hơn với nhiệt khi nấu nướng, dễ gây thừa cấp khi ăn thức ăn giàu dự trữ (gan gấu trắng, gan cá thu), và vitamin C có tương tác qua lại với hormon tuyến thượng thận.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Đại cương",
+    "distractorExplanations": [
+      "Đúng với vitamin tan trong dầu (A, D, E, K): tương đối bền vững với nhiệt, ít bị phá hủy trong quá trình nấu nướng thông thường.",
+      "Đúng với vai trò tương tác hormon của vitamin: vitamin C liên quan mật thiết với hormon tuyến thượng thận (cũng như nhóm B với hormon sinh dục, D với cận giáp).",
+      "Các vitamin nhóm B thuộc nhóm tan trong nước, hấp thu trực tiếp vào máu và thải trừ nhanh qua cầu thận khi dư thừa nên hầu như không tích lũy tại mô mỡ (trừ B12 tích trữ chủ yếu ở gan). Ngược lại, nhóm tan trong dầu bền hơn với nhiệt khi nấu nướng, dễ gây thừa cấp khi ăn thức ăn giàu dự trữ (gan gấu trắng, gan cá thu), và vitamin C có tương tác qua lại với hormon tuyến thượng thận.",
+      "Đúng với nguyên nhân thừa vitamin cấp tính hiếm gặp từ thực phẩm: ăn gan gấu trắng hoặc gan cá thu chứa lượng rất lớn vitamin tan trong dầu."
+    ]
+  },
+  {
+    "id": 1751,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Theo bảng nhu cầu hàng ngày của FDA trong giáo trình, vitamin nào giữ nguyên mức 10 µg (400 IU) cho cả trẻ em, người lớn, phụ nữ mang thai và cho con bú?",
+    "options": [
+      "Vitamin A",
+      "Acid folic",
+      "Vitamin E",
+      "Vitamin D"
+    ],
+    "correct": 3,
+    "explanation": "Theo bảng nhu cầu hàng ngày (FDA) trong giáo trình, vitamin D là chất duy nhất có khuyến cáo ổn định ở mức 10 µg (tương đương 400 IU/ngày) đồng nhất cho cả trẻ em, nam, nữ trưởng thành, phụ nữ có thai và phụ nữ cho con bú. Trong khi đó nhu cầu vitamin A, E, C và các vitamin nhóm B đều thay đổi tăng dần theo lứa tuổi, thai kỳ và giai đoạn tiết sữa.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Bảng 17.1 Nhu cầu hàng ngày",
+    "distractorExplanations": [
+      "Nhu cầu vitamin A thay đổi rõ rệt theo đối tượng: trẻ em 375–700 µg, nam 1000 µg, nữ và phụ nữ có thai 800 µg, phụ nữ cho con bú 1300 µg.",
+      "Nhu cầu acid folic biến động mạnh theo đối tượng: trẻ em 20–100 µg, người lớn 180–200 µg, phụ nữ mang thai tăng gấp đôi lên 400 µg.",
+      "Nhu cầu vitamin E tăng theo từng nhóm: trẻ em 3–7 mg, nữ 8 mg, nam và phụ nữ có thai 10 mg, phụ nữ cho con bú 12 mg.",
+      "Theo bảng nhu cầu hàng ngày (FDA) trong giáo trình, vitamin D là chất duy nhất có khuyến cáo ổn định ở mức 10 µg (tương đương 400 IU/ngày) đồng nhất cho cả trẻ em, nam, nữ trưởng thành, phụ nữ có thai và phụ nữ cho con bú. Trong khi đó nhu cầu vitamin A, E, C và các vitamin nhóm B đều thay đổi tăng dần theo lứa tuổi, thai kỳ và giai đoạn tiết sữa."
+    ]
+  },
+  {
+    "id": 1752,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thiếu hụt vitamin A kéo dài có thể dẫn đến các hậu quả lâm sàng sau, TRỪ:",
+    "options": [
+      "Thiếu máu hồng cầu to và thoái hóa tủy",
+      "Suy giảm phát triển lách và tuyến ức",
+      "Tổn thương biểu mô hô hấp và tiết niệu",
+      "Thiếu máu nhược sắc và trẻ em chậm lớn"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin A tham gia phát triển lách và tuyến ức (tạo lympho bào miễn dịch), bảo vệ tính toàn vẹn biểu mô đường hô hấp, tiết niệu, sinh dục, phối hợp vitamin D giúp phát triển xương; thiếu vitamin A gây khô mắt, còi xương chậm lớn và thiếu máu nhược sắc. Thiếu máu hồng cầu to kèm thoái hóa tủy sống là biểu hiện đặc trưng của thiếu vitamin B12.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin A (Tác dụng và cơ chế)",
+    "distractorExplanations": [
+      "Vitamin A tham gia phát triển lách và tuyến ức (tạo lympho bào miễn dịch), bảo vệ tính toàn vẹn biểu mô đường hô hấp, tiết niệu, sinh dục, phối hợp vitamin D giúp phát triển xương; thiếu vitamin A gây khô mắt, còi xương chậm lớn và thiếu máu nhược sắc. Thiếu máu hồng cầu to kèm thoái hóa tủy sống là biểu hiện đặc trưng của thiếu vitamin B12.",
+      "Đúng với vai trò miễn dịch của vitamin A: giúp phát triển lách và tuyến ức tạo lympho bào, nên khi thiếu cơ thể giảm sức đề kháng và dễ nhiễm khuẩn.",
+      "Đúng với giáo trình: thiếu vitamin A làm teo và sừng hóa biểu mô nên dễ tổn thương đường hô hấp, tiết niệu và sinh dục.",
+      "Đúng với giáo trình: thiếu vitamin A ảnh hưởng phát triển xương trẻ em gây còi xương chậm lớn và có thể gây thiếu máu nhược sắc."
+    ]
+  },
+  {
+    "id": 1753,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trong chiến dịch dự phòng thiếu vitamin A liều cao cách quãng mỗi 3–6 tháng, liều uống một lần cho trẻ dưới 1 tuổi theo giáo trình là:",
+    "options": [
+      "50.000 IU",
+      "100.000 IU",
+      "200.000 IU",
+      "300.000 IU"
+    ],
+    "correct": 1,
+    "explanation": "Vì vitamin A tan trong dầu và tích lũy lâu dài tại gan nên có thể bổ sung dự phòng bằng liều cao cách quãng 3–6 tháng một lần. Theo giáo trình, liều uống dự phòng chuẩn mỗi 3–6 tháng là 200.000 IU, còn đối với trẻ dưới 1 tuổi chỉ dùng 1/2 liều trên tức 100.000 IU để đảm bảo hiệu quả dự phòng mà vẫn tránh nguy cơ ngộ độc cấp.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin A (Chế phẩm và liều dùng)",
+    "distractorExplanations": [
+      "50.000 IU là hàm lượng một số viên nang cứng/mềm lưu hành trên thị trường, không phải mức 1/2 liều chuẩn (100.000 IU) cho trẻ dưới 1 tuổi.",
+      "Vì vitamin A tan trong dầu và tích lũy lâu dài tại gan nên có thể bổ sung dự phòng bằng liều cao cách quãng 3–6 tháng một lần. Theo giáo trình, liều uống dự phòng chuẩn mỗi 3–6 tháng là 200.000 IU, còn đối với trẻ dưới 1 tuổi chỉ dùng 1/2 liều trên tức 100.000 IU để đảm bảo hiệu quả dự phòng mà vẫn tránh nguy cơ ngộ độc cấp.",
+      "200.000 IU mỗi 3–6 tháng là liều dự phòng cách quãng áp dụng cho trẻ từ 1 tuổi trở lên (trẻ dưới 1 tuổi chỉ uống một nửa liều này).",
+      "Trên 300.000 IU/ngày là ngưỡng liều gây ngộ độc cấp tính vitamin A ở trẻ em với biểu hiện nôn, phồng thóp và co giật."
+    ]
+  },
+  {
+    "id": 1754,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN uống một loại vitamin liều trên 100.000 IU/ngày liên tục 15 ngày xuất hiện môi nứt nẻ, rụng tóc, gan lách to, tăng calci máu và đau xương khớp; đây là ngộ độc mạn của:",
+    "options": [
+      "Vitamin E",
+      "Vitamin D",
+      "Vitamin A",
+      "Vitamin K"
+    ],
+    "correct": 2,
+    "explanation": "Ngộ độc mạn tính vitamin A xảy ra khi dùng trên 100.000 IU/ngày liên tục 10–15 ngày, gây hội chứng đặc trưng gồm mệt mỏi, chán ăn, môi nứt nẻ, rụng tóc, tóc móng khô giòn, gan to, lách to, tăng calci máu, phù nề và đau nhức xương khớp. Dù vitamin D cũng gây tăng calci máu và đau xương, vitamin D không gây gan lách to, rụng tóc hay nứt nẻ môi.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin A (Tác dụng không mong muốn)",
+    "distractorExplanations": [
+      "Vitamin E ít độc tính hơn nhiều so với A và D; quá liều chủ yếu gây rối loạn tiêu hóa nhẹ hoặc tăng nguy cơ xuất huyết do kháng vitamin K.",
+      "Ngộ độc vitamin D chủ yếu gây tăng calci huyết, tăng calci niệu, vôi hóa mô mềm, sỏi thận và đau xương khớp, không gây rụng tóc, môi nứt nẻ hay gan lách to.",
+      "Ngộ độc mạn tính vitamin A xảy ra khi dùng trên 100.000 IU/ngày liên tục 10–15 ngày, gây hội chứng đặc trưng gồm mệt mỏi, chán ăn, môi nứt nẻ, rụng tóc, tóc móng khô giòn, gan to, lách to, tăng calci máu, phù nề và đau nhức xương khớp. Dù vitamin D cũng gây tăng calci máu và đau xương, vitamin D không gây gan lách to, rụng tóc hay nứt nẻ môi.",
+      "Vitamin K không có biểu hiện ngộ độc mạn tính với liều tính theo IU như vitamin A; độc tính đáng ngại nhất là tan máu ở trẻ sơ sinh khi dùng menadion."
+    ]
+  },
+  {
+    "id": 1755,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin D2 hình thành từ tiền chất trong nấm và men bia dưới tác dụng của tia tử ngoại có tên gọi là:",
+    "options": [
+      "Calcitriol",
+      "Cholecalciferol",
+      "Calcifediol",
+      "Ergocalciferol"
+    ],
+    "correct": 3,
+    "explanation": "Trong nhóm vitamin D (D2–D7), hai dạng có hoạt tính mạnh nhất và tương đương nhau là D2 và D3. Vitamin D2 (ergocalciferol) được tổng hợp từ tiền chất ergosterol có trong nấm và men bia nhờ chiếu tia tử ngoại, dùng phổ biến dưới dạng viên uống hoặc dung dịch dầu tiêm và uống.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin D (Nguồn gốc)",
+    "distractorExplanations": [
+      "Calcitriol (1,25-dihydroxycholecalciferol) là dạng chuyển hóa có hoạt tính sinh học mạnh nhất được tạo thành tại thận.",
+      "Cholecalciferol là tên gọi của vitamin D3, được tổng hợp ở người từ 7-dehydrocholesterol tại các tế bào dưới da nhờ ánh sáng mặt trời.",
+      "Calcifediol (25-hydroxycholecalciferol) là chất chuyển hóa trung gian tại gan của vitamin D3, không phải vitamin D2 từ nấm và men bia.",
+      "Trong nhóm vitamin D (D2–D7), hai dạng có hoạt tính mạnh nhất và tương đương nhau là D2 và D3. Vitamin D2 (ergocalciferol) được tổng hợp từ tiền chất ergosterol có trong nấm và men bia nhờ chiếu tia tử ngoại, dùng phổ biến dưới dạng viên uống hoặc dung dịch dầu tiêm và uống."
+    ]
+  },
+  {
+    "id": 1756,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Theo phác đồ trong giáo trình, liều điều trị loãng xương bằng vitamin D đường tiêm cách quãng là:",
+    "options": [
+      "600.000 IU mỗi 6 tháng",
+      "300.000 IU mỗi 12 tháng",
+      "100.000 IU mỗi 3 tháng",
+      "200.000 IU mỗi 1 tháng"
+    ],
+    "correct": 0,
+    "explanation": "Giáo trình Dược lý 2 quy định các phác đồ liều cao cách quãng với vitamin D tan trong dầu tích lũy tốt: để phòng còi xương cho uống hoặc tiêm bắp 1 ống 300.000 IU mỗi 6 tháng, còn để điều trị loãng xương dùng liều 600.000 IU cứ 6 tháng tiêm 1 lần (tương đương 15 mg ergocalciferol).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin D (Liều dùng)",
+    "distractorExplanations": [
+      "Giáo trình Dược lý 2 quy định các phác đồ liều cao cách quãng với vitamin D tan trong dầu tích lũy tốt: để phòng còi xương cho uống hoặc tiêm bắp 1 ống 300.000 IU mỗi 6 tháng, còn để điều trị loãng xương dùng liều 600.000 IU cứ 6 tháng tiêm 1 lần (tương đương 15 mg ergocalciferol).",
+      "Phác đồ dự phòng còi xương cách quãng dùng 300.000 IU mỗi 6 tháng chứ không phải 12 tháng và không dùng cho điều trị loãng xương.",
+      "100.000 IU mỗi 3 tháng không phải phác đồ chuẩn cho loãng xương trong giáo trình (dự phòng vitamin A cho trẻ dưới 1 tuổi dùng 100.000 IU mỗi 3–6 tháng).",
+      "200.000 IU mỗi tháng dễ gây tích lũy quá liều vitamin D nếu kéo dài và không phải phác đồ điều trị loãng xương trong giáo trình."
+    ]
+  },
+  {
+    "id": 1757,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trẻ sinh non nhập viện có biểu hiện thiếu máu tan máu do dễ vỡ hồng cầu, yếu cơ và rung giật nhãn cầu; tình trạng này liên quan đến thiếu hụt:",
+    "options": [
+      "Vitamin K",
+      "Vitamin E",
+      "Vitamin B1",
+      "Vitamin B2"
+    ],
+    "correct": 1,
+    "explanation": "Vitamin E (tocoferol) là chất chống oxy hóa bảo vệ acid béo không no của màng tế bào khỏi peroxid hóa bởi gốc tự do. Trẻ sinh non dự trữ lipid và vitamin E rất thấp nên khi thiếu hụt dễ bị vỡ hồng cầu (thiếu máu tan máu) kèm rối loạn thần kinh – cơ như thất điều, yếu cơ, rung giật nhãn cầu và giảm nhạy cảm xúc giác.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin E",
+    "distractorExplanations": [
+      "Thiếu vitamin K ở trẻ sơ sinh biểu hiện bằng hội chứng xuất huyết chảy máu (như xuất huyết não – màng não), không phải thiếu máu tan máu kèm thất điều và rung giật nhãn cầu.",
+      "Vitamin E (tocoferol) là chất chống oxy hóa bảo vệ acid béo không no của màng tế bào khỏi peroxid hóa bởi gốc tự do. Trẻ sinh non dự trữ lipid và vitamin E rất thấp nên khi thiếu hụt dễ bị vỡ hồng cầu (thiếu máu tan máu) kèm rối loạn thần kinh – cơ như thất điều, yếu cơ, rung giật nhãn cầu và giảm nhạy cảm xúc giác.",
+      "Thiếu vitamin B1 gây bệnh Beriberi với suy tim, phù hoặc viêm đa dây thần kinh đối xứng, không gây vỡ hồng cầu ở trẻ sinh non.",
+      "Thiếu vitamin B2 biểu hiện chủ yếu qua tổn thương da và niêm mạc như nứt kẽ mép, viêm lưỡi bóng đỏ và viêm kết mạc."
+    ]
+  },
+  {
+    "id": 1758,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Nhận định nào SAI về vitamin E theo giáo trình?",
+    "options": [
+      "Có nhiều trong dầu cám, dầu bột lúa mì, đậu nành",
+      "Có thể dùng ngoài để ngăn tác hại của tia cực tím",
+      "Động vật hầu như tự tổng hợp được lượng lớn mỗi ngày",
+      "Chưa có bằng chứng chắc chắn về hiệu quả trị vô sinh"
+    ],
+    "correct": 2,
+    "explanation": "Vitamin E có rất nhiều trong dầu thực vật (dầu cám 3,2 mg/g, dầu bột lúa mì 2,55 mg/g, dầu đậu nành 1,18 mg/g) và hạt nảy mầm, còn động vật hầu như không tổng hợp được vitamin E mà chỉ có một lượng nhỏ trong lòng đỏ trứng, gan. Dù hay phối hợp trị vô sinh, dọa sẩy thai nhưng giáo trình lưu ý chưa có bằng chứng chắc chắn chứng minh hiệu quả điều trị trên các bệnh này.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin E",
+    "distractorExplanations": [
+      "Đúng với nguồn gốc vitamin E: dầu thực vật như dầu cám, dầu bột lúa mì, dầu lạc và dầu đậu nành chứa hàm lượng tocoferol cao nhất.",
+      "Đúng với chỉ định dùng ngoài của vitamin E: kem hoặc thuốc mỡ chứa vitamin E dùng bôi ngoài giúp ngăn tác hại của tia cực tím.",
+      "Vitamin E có rất nhiều trong dầu thực vật (dầu cám 3,2 mg/g, dầu bột lúa mì 2,55 mg/g, dầu đậu nành 1,18 mg/g) và hạt nảy mầm, còn động vật hầu như không tổng hợp được vitamin E mà chỉ có một lượng nhỏ trong lòng đỏ trứng, gan. Dù hay phối hợp trị vô sinh, dọa sẩy thai nhưng giáo trình lưu ý chưa có bằng chứng chắc chắn chứng minh hiệu quả điều trị trên các bệnh này.",
+      "Đúng với nhận xét khách quan trong giáo trình: chưa có bằng chứng rõ ràng chứng minh tổn thương sinh dục ở người chỉ do thiếu vitamin E hay chứng minh hiệu quả điều trị vô sinh."
+    ]
+  },
+  {
+    "id": 1759,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Tên gọi của vitamin K1 có nguồn gốc tự nhiên từ thực vật dùng tiêm dự phòng xuất huyết ở trẻ sơ sinh là:",
+    "options": [
+      "Menadion",
+      "Menaquinon",
+      "Tocotrienol",
+      "Phytonadion"
+    ],
+    "correct": 3,
+    "explanation": "Vitamin K tồn tại ở ba dạng chính: vitamin K1 là phytonadion (phylloquinon) có nguồn gốc từ thực vật, vitamin K2 là menaquinon do vi khuẩn đường ruột tổng hợp và vitamin K3 là menadion tổng hợp tan trong nước. Để dự phòng xuất huyết não – màng não ở trẻ sơ sinh, bắt buộc dùng K1 (phytonadion) tiêm bắp vì an toàn và không gây tan máu như K3.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin K",
+    "distractorExplanations": [
+      "Menadion là tên gọi của vitamin K3 tổng hợp tan trong nước, chống chỉ định ở trẻ sơ sinh vì gây tan máu và vàng da nhân.",
+      "Menaquinon là tên gọi của vitamin K2 được tổng hợp bởi hệ vi khuẩn cộng sinh ở ruột già, không phải tên vitamin K1 thực vật.",
+      "Tocotrienol là một phân nhóm hợp chất thuộc họ vitamin E chống oxy hóa, không thuộc nhóm vitamin K.",
+      "Vitamin K tồn tại ở ba dạng chính: vitamin K1 là phytonadion (phylloquinon) có nguồn gốc từ thực vật, vitamin K2 là menaquinon do vi khuẩn đường ruột tổng hợp và vitamin K3 là menadion tổng hợp tan trong nước. Để dự phòng xuất huyết não – màng não ở trẻ sơ sinh, bắt buộc dùng K1 (phytonadion) tiêm bắp vì an toàn và không gây tan máu như K3."
+    ]
+  },
+  {
+    "id": 1760,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN thiếu máu thiếu sắt uống chế phẩm sắt; nên phối hợp thêm vitamin nào để tăng hấp thu sắt tại tá tràng?",
+    "options": [
+      "Acid ascorbic",
+      "Cyanocobalamin",
+      "Acid folic",
+      "Alpha-tocoferol"
+    ],
+    "correct": 0,
+    "explanation": "Tại tá tràng, niêm mạc ruột chỉ hấp thu được sắt ở dạng hóa trị II (Fe2+). Vitamin C (acid ascorbic) là chất khử mạnh xúc tác quá trình chuyển Fe3+ thành Fe2+, qua đó tăng đáng kể sinh khả dụng của sắt đường uống; ngược lại thiếu vitamin C cũng dẫn tới thiếu máu thiếu sắt.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin C (Tác dụng và cơ chế)",
+    "distractorExplanations": [
+      "Tại tá tràng, niêm mạc ruột chỉ hấp thu được sắt ở dạng hóa trị II (Fe2+). Vitamin C (acid ascorbic) là chất khử mạnh xúc tác quá trình chuyển Fe3+ thành Fe2+, qua đó tăng đáng kể sinh khả dụng của sắt đường uống; ngược lại thiếu vitamin C cũng dẫn tới thiếu máu thiếu sắt.",
+      "Cyanocobalamin (vitamin B12) cần cho tổng hợp ADN tạo hồng cầu để trị thiếu máu hồng cầu to, không làm tăng hấp thu sắt tại tá tràng.",
+      "Acid folic (vitamin B9) thường phối hợp điều trị thiếu máu hồng cầu to hoặc phụ nữ mang thai, không có vai trò khử Fe3+ thành Fe2+.",
+      "Alpha-tocoferol (vitamin E) là chất chống oxy hóa pha lipid, không xúc tác khử sắt vô cơ ở lòng ruột non."
+    ]
+  },
+  {
+    "id": 1761,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN tự ý uống vitamin C liều 3 g/ngày kéo dài có thể gặp các biến chứng sau, TRỪ:",
+    "options": [
+      "Loét dạ dày tá tràng và tiêu chảy",
+      "Vôi hóa mô mềm do tăng calci huyết",
+      "Hội chứng bật lại khi ngừng đột ngột",
+      "Viêm bàng quang và sỏi thận oxalat"
+    ],
+    "correct": 1,
+    "explanation": "Dù vitamin C ít tích lũy, dùng liên tục liều cao (> 1–2 g/ngày) có thể gây kích ứng loét dạ dày tá tràng, tiêu chảy, viêm bàng quang, tăng thải oxalat và urat gây sỏi thận và bệnh gút, đồng thời gây hiện tượng bật lại khi ngừng đột ngột. Vôi hóa mô mềm do tăng calci huyết là độc tính đặc trưng của quá liều vitamin D (hoặc A), không do vitamin C.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin C (Tác dụng không mong muốn)",
+    "distractorExplanations": [
+      "Đúng là ADR của vitamin C liều cao kéo dài: tính acid và kích ứng tại chỗ dễ gây loét dạ dày tá tràng và tiêu chảy thẩm thấu.",
+      "Dù vitamin C ít tích lũy, dùng liên tục liều cao (> 1–2 g/ngày) có thể gây kích ứng loét dạ dày tá tràng, tiêu chảy, viêm bàng quang, tăng thải oxalat và urat gây sỏi thận và bệnh gút, đồng thời gây hiện tượng bật lại khi ngừng đột ngột. Vôi hóa mô mềm do tăng calci huyết là độc tính đặc trưng của quá liều vitamin D (hoặc A), không do vitamin C.",
+      "Đúng là ADR của vitamin C liều cao kéo dài: cơ thể tăng tốc độ phá hủy thuốc nên khi ngừng đột ngột dễ xuất hiện thiếu hụt dội ngược.",
+      "Đúng là ADR của vitamin C liều cao: tăng thải chất chuyển hóa oxalat làm toan hóa nước tiểu, kích ứng gây viêm bàng quang và tạo sỏi thận oxalat."
+    ]
+  },
+  {
+    "id": 1762,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trong bệnh cảnh thiếu vitamin B1, biểu hiện đặc trưng của thể Beriberi khô là:",
+    "options": [
+      "Viêm lưỡi bóng đỏ và nứt mép",
+      "Suy tim cung lượng cao kèm phù",
+      "Viêm đa dây thần kinh đối xứng",
+      "Xuất huyết dưới da quanh nang lông"
+    ],
+    "correct": 2,
+    "explanation": "Thiếu vitamin B1 (thiamin) gây bệnh Beriberi với hai thể lâm sàng chính: thể ướt nổi bật bởi giãn mạch ngoại biên, suy tim cung lượng cao và phù to toàn thân; còn thể khô đặc trưng bởi tổn thương hệ thần kinh ngoại biên dạng viêm đa dây thần kinh đối xứng (yếu cơ, teo cơ, mất phản xạ gân xương, dị cảm ngọn chi).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B1",
+    "distractorExplanations": [
+      "Viêm lưỡi bóng đỏ và nứt kẽ mép (cheilosis) là triệu chứng đặc trưng khi thiếu vitamin B2 (riboflavin).",
+      "Suy tim cung lượng cao kèm phù to toàn thân là biểu hiện kinh điển của bệnh Beriberi thể ướt, không phải thể khô.",
+      "Thiếu vitamin B1 (thiamin) gây bệnh Beriberi với hai thể lâm sàng chính: thể ướt nổi bật bởi giãn mạch ngoại biên, suy tim cung lượng cao và phù to toàn thân; còn thể khô đặc trưng bởi tổn thương hệ thần kinh ngoại biên dạng viêm đa dây thần kinh đối xứng (yếu cơ, teo cơ, mất phản xạ gân xương, dị cảm ngọn chi).",
+      "Xuất huyết quanh nang lông kèm chảy máu chân răng là biểu hiện kinh điển của bệnh Scorbut do thiếu vitamin C."
+    ]
+  },
+  {
+    "id": 1763,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Cả ba dạng tự nhiên của vitamin B6 khi vào cơ thể đều được hoạt hóa thành coenzym có hoạt tính nhờ enzym nào?",
+    "options": [
+      "Kynureninase",
+      "Transaminase gan",
+      "DOPA decarboxylase",
+      "Pyridoxal kinase"
+    ],
+    "correct": 3,
+    "explanation": "Vitamin B6 tồn tại dưới 3 dạng tự nhiên có thể chuyển đổi qua lại gồm pyridoxin, pyridoxal và pyridoxamin. Khi vào trong cơ thể, cả 3 dạng đều được phosphoryl hóa nhờ enzym pyridoxal kinase để tạo thành pyridoxal phosphat (PLP) — dạng coenzym hoạt động duy nhất tham gia chuyển hóa acid amin.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B6",
+    "distractorExplanations": [
+      "Kynureninase là enzym phụ thuộc PLP tham gia chuyển tryptophan thành acid nicotinic (vitamin PP), không phải enzym hoạt hóa vitamin B6.",
+      "Transaminase (ALAT, ASAT) là enzym đích sử dụng pyridoxal phosphat làm coenzym để chuyển nhóm amin, không phải enzym hoạt hóa B6.",
+      "DOPA decarboxylase là enzym sử dụng coenzym PLP để chuyển L-Dopa thành dopamin, không phải enzym phosphoryl hóa hoạt hóa vitamin B6.",
+      "Vitamin B6 tồn tại dưới 3 dạng tự nhiên có thể chuyển đổi qua lại gồm pyridoxin, pyridoxal và pyridoxamin. Khi vào trong cơ thể, cả 3 dạng đều được phosphoryl hóa nhờ enzym pyridoxal kinase để tạo thành pyridoxal phosphat (PLP) — dạng coenzym hoạt động duy nhất tham gia chuyển hóa acid amin."
+    ]
+  },
+  {
+    "id": 1764,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thiếu vitamin nào gây rối loạn bước tổng hợp nhân Hem dẫn đến bệnh cảnh thiếu máu nguyên bào sắt?",
+    "options": [
+      "Vitamin B6",
+      "Vitamin B9",
+      "Vitamin B12",
+      "Vitamin C"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin B6 (pyridoxal phosphat) là coenzym thiết yếu cho bước tổng hợp acid delta-aminolevulinic (ALA synthase) và các enzym chuyển hóa acid amin để tổng hợp nhân Hem (giáo trình đề cập tổng hợp Hem cùng acid arachidonic). Khi thiếu B6, sắt không gắn được vào protoporphyrin để tạo hemoglobin mà ứ đọng trong ty thể nguyên hồng cầu, gây thiếu máu nguyên bào sắt.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B6 (Tác dụng)",
+    "distractorExplanations": [
+      "Vitamin B6 (pyridoxal phosphat) là coenzym thiết yếu cho bước tổng hợp acid delta-aminolevulinic (ALA synthase) và các enzym chuyển hóa acid amin để tổng hợp nhân Hem (giáo trình đề cập tổng hợp Hem cùng acid arachidonic). Khi thiếu B6, sắt không gắn được vào protoporphyrin để tạo hemoglobin mà ứ đọng trong ty thể nguyên hồng cầu, gây thiếu máu nguyên bào sắt.",
+      "Thiếu vitamin B9 (acid folic) làm giảm tổng hợp thymidylat và ADN gây thiếu máu nguyên hồng cầu khổng lồ (hồng cầu to), không phải thiếu máu nguyên bào sắt.",
+      "Thiếu vitamin B12 gây bẫy methylfolat làm rối loạn tổng hợp ADN dẫn đến thiếu máu ưu sắc hồng cầu to kèm thoái hóa thần kinh.",
+      "Thiếu vitamin C làm giảm khử Fe3+ thành Fe2+ tại tá tràng nên gây thiếu máu do thiếu sắt thực sự, không gây ứ sắt tạo nguyên bào sắt vòng."
+    ]
+  },
+  {
+    "id": 1765,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin nào ở dạng khử hoạt tính xúc tác chuyển deoxyuridylat thành thymidylat tạo ADN và phối hợp với pyridoxin chuyển serin thành glycin?",
+    "options": [
+      "Cyanocobalamin",
+      "Acid folic",
+      "Riboflavin",
+      "Acid pantothenic"
+    ],
+    "correct": 1,
+    "explanation": "Trong cơ thể, acid folic được khử thành tetrahydrofolat (THF) — coenzym vận chuyển mảnh 1 carbon cho hai phản ứng trọng yếu: chuyển serin thành glycin (có sự tham gia của vitamin B6) và chuyển deoxyuridylat (dUMP) thành thymidylat (dTMP) để tổng hợp ADN-thymin cùng các nucleotid purin, pyrimidin. Thiếu folat làm ngừng tổng hợp ADN và gây thiếu máu hồng cầu to.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic (Tác dụng và cơ chế)",
+    "distractorExplanations": [
+      "Cyanocobalamin (vitamin B12) giúp tái sinh THF từ 5-methyl-THF, chứ không trực tiếp làm coenzym chuyển dUMP thành dTMP hay chuyển serin thành glycin.",
+      "Trong cơ thể, acid folic được khử thành tetrahydrofolat (THF) — coenzym vận chuyển mảnh 1 carbon cho hai phản ứng trọng yếu: chuyển serin thành glycin (có sự tham gia của vitamin B6) và chuyển deoxyuridylat (dUMP) thành thymidylat (dTMP) để tổng hợp ADN-thymin cùng các nucleotid purin, pyrimidin. Thiếu folat làm ngừng tổng hợp ADN và gây thiếu máu hồng cầu to.",
+      "Riboflavin (vitamin B2) tạo FMN và FAD phục vụ chuỗi hô hấp tế bào, không vận chuyển mảnh 1 carbon tổng hợp thymidylat.",
+      "Acid pantothenic (vitamin B5) cấu tạo coenzym A tham gia chuyển hóa acyl trong chu trình năng lượng, không tham gia tổng hợp dTMP."
+    ]
+  },
+  {
+    "id": 1766,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Người lớn được chẩn đoán thiếu máu hồng cầu to do thiếu folat (đã loại trừ thiếu B12); liều điều trị acid folic đường uống hàng ngày theo giáo trình là:",
+    "options": [
+      "400 µg/24 giờ",
+      "1 mg/24 giờ",
+      "5 mg/24 giờ",
+      "50 mg/24 giờ"
+    ],
+    "correct": 2,
+    "explanation": "Theo mục Chế phẩm và liều dùng trong giáo trình, liều bổ sung dự phòng cho phụ nữ mang thai chỉ là 200–400 µg/24 giờ, nhưng để điều trị bệnh lý thiếu máu hồng cầu to ở người lớn và trẻ em trên 1 tuổi cần dùng liều cao hơn hẳn là 5 mg/24 giờ (trẻ em dưới 1 tuổi dùng 500 µg/kg/24 giờ).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic (Liều dùng)",
+    "distractorExplanations": [
+      "400 µg/24 giờ là liều bổ sung dự phòng dị tật ống thần kinh cho phụ nữ mang thai (nhu cầu sinh lý thai kỳ), không đủ cho điều trị thiếu máu hồng cầu to đã biểu hiện.",
+      "1 mg/24 giờ là một hàm lượng viên bào chế thông dụng trên thị trường, chưa đạt mức liều điều trị 5 mg/24 giờ được nêu trong giáo trình.",
+      "Theo mục Chế phẩm và liều dùng trong giáo trình, liều bổ sung dự phòng cho phụ nữ mang thai chỉ là 200–400 µg/24 giờ, nhưng để điều trị bệnh lý thiếu máu hồng cầu to ở người lớn và trẻ em trên 1 tuổi cần dùng liều cao hơn hẳn là 5 mg/24 giờ (trẻ em dưới 1 tuổi dùng 500 µg/kg/24 giờ).",
+      "50 mg/24 giờ vượt xa liều điều trị quy định trong giáo trình và không cần thiết cho thiếu máu hồng cầu to."
+    ]
+  },
+  {
+    "id": 1767,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trong quá trình hấp thu vitamin B12, protein nào do tế bào niêm mạc dạ dày tiết ra gắn với cobalamin tại tá tràng để đưa xuống hồi tràng?",
+    "options": [
+      "Transcobalamin II",
+      "Haptocorrin",
+      "Carboxypeptidase",
+      "Yếu tố nội"
+    ],
+    "correct": 3,
+    "explanation": "Tại dạ dày, acid và pepsin giải phóng B12 khỏi thức ăn để gắn với haptocorrin. Khi xuống tá tràng, enzym tụy cắt haptocorrin để cobalamin kết hợp với yếu tố nội (một glycoprotein do tế bào viền niêm mạc dạ dày tiết ra); phức hợp này bảo vệ B12 và gắn vào thụ thể hấp thu đặc hiệu ở hồi tràng tận cùng trước khi vào máu gắn transcobalamin II.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12 (Dược động học)",
+    "distractorExplanations": [
+      "Transcobalamin II là protein vận chuyển vitamin B12 ở trong MÁU để đưa cobalamin từ hệ tuần hoàn tới gan và các mô, không phải protein tiết từ dạ dày xuống tá tràng.",
+      "Haptocorrin (từ nước bọt và dịch vị) gắn B12 ở dạ dày rồi bị enzym tụy phân hủy tại tá tràng để nhường chỗ cho yếu tố nội, không đưa B12 hấp thu ở hồi tràng.",
+      "Carboxypeptidase là enzym ở ruột thủy phân chuỗi polyglutamat của acid folic tự nhiên, không liên quan đến hấp thu vitamin B12.",
+      "Tại dạ dày, acid và pepsin giải phóng B12 khỏi thức ăn để gắn với haptocorrin. Khi xuống tá tràng, enzym tụy cắt haptocorrin để cobalamin kết hợp với yếu tố nội (một glycoprotein do tế bào viền niêm mạc dạ dày tiết ra); phức hợp này bảo vệ B12 và gắn vào thụ thể hấp thu đặc hiệu ở hồi tràng tận cùng trước khi vào máu gắn transcobalamin II."
+    ]
+  },
+  {
+    "id": 1768,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN thiếu máu hồng cầu to kèm mất cảm giác rung âm thoa, đi lại mất thăng bằng và dị cảm hai chi dưới; biểu hiện thần kinh này đặc trưng cho thiếu:",
+    "options": [
+      "Vitamin B12",
+      "Vitamin B9",
+      "Vitamin B2",
+      "Vitamin C"
+    ],
+    "correct": 0,
+    "explanation": "Thiếu vitamin B12 gây rối loạn đồng phân hóa L-methylmalonyl-CoA thành succinyl-CoA, tích tụ acid béo bất thường làm hủy bao myelin của cột sau và bó tháp tủy sống (thoái hóa tủy sống kết hợp bán cấp). Hậu quả là bệnh nhân vừa có thiếu máu hồng cầu to vừa mất cảm giác rung âm thoa, mất thăng bằng, dị cảm chi — giúp phân biệt với thiếu vitamin B9 vốn chỉ gây thiếu máu không tổn thương thần kinh.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12 (Tác dụng và cơ chế)",
+    "distractorExplanations": [
+      "Thiếu vitamin B12 gây rối loạn đồng phân hóa L-methylmalonyl-CoA thành succinyl-CoA, tích tụ acid béo bất thường làm hủy bao myelin của cột sau và bó tháp tủy sống (thoái hóa tủy sống kết hợp bán cấp). Hậu quả là bệnh nhân vừa có thiếu máu hồng cầu to vừa mất cảm giác rung âm thoa, mất thăng bằng, dị cảm chi — giúp phân biệt với thiếu vitamin B9 vốn chỉ gây thiếu máu không tổn thương thần kinh.",
+      "Thiếu vitamin B9 (acid folic) cũng gây thiếu máu nguyên hồng cầu khổng lồ (hồng cầu to) trên huyết đồ nhưng KHÔNG gây thoái hóa tủy sống và triệu chứng thần kinh.",
+      "Thiếu vitamin B2 gây tổn thương da, niêm mạc và giác mạc mắt, không gây thiếu máu hồng cầu to kèm thoái hóa cột sau tủy sống.",
+      "Thiếu vitamin C gây xuất huyết dưới da, chảy máu chân răng (bệnh Scorbut) và thiếu máu thiếu sắt, không gây mất cảm giác rung âm thoa."
+    ]
+  },
+  {
+    "id": 1769,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Phát biểu nào SAI về vitamin B2 (riboflavin)?",
+    "options": [
+      "Thường dùng phối hợp với vitamin PP trong điều trị",
+      "Gây cơn bốc hỏa đỏ bừng mặt sau uống khoảng 30 phút",
+      "Liều cao có thể làm nước tiểu màu vàng huỳnh quang",
+      "Thiếu thường đi kèm thiếu sắt, vitamin PP và vitamin B1"
+    ],
+    "correct": 1,
+    "explanation": "Vitamin B2 (riboflavin) rất an toàn, không gây giãn mạch bốc hỏa; khi dùng liều cao chỉ làm nước tiểu có màu vàng huỳnh quang sáng vô hại. Các triệu chứng thiếu B2 (tổn thương da, niêm mạc, viêm giác mạc) thường không điển hình do hay thiếu đồng thời sắt, vitamin PP và B1, nên trên lâm sàng thường phối hợp với vitamin PP. Cơn bốc hỏa đỏ bừng mặt là ADR của niacin (acid nicotinic).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B2",
+    "distractorExplanations": [
+      "Đúng với giáo trình: vitamin B2 thường được dùng phối hợp với vitamin PP để điều trị loét miệng, viêm da niêm mạc và suy nhược.",
+      "Vitamin B2 (riboflavin) rất an toàn, không gây giãn mạch bốc hỏa; khi dùng liều cao chỉ làm nước tiểu có màu vàng huỳnh quang sáng vô hại. Các triệu chứng thiếu B2 (tổn thương da, niêm mạc, viêm giác mạc) thường không điển hình do hay thiếu đồng thời sắt, vitamin PP và B1, nên trên lâm sàng thường phối hợp với vitamin PP. Cơn bốc hỏa đỏ bừng mặt là ADR của niacin (acid nicotinic).",
+      "Đúng với đặc điểm lâm sàng của B2: thuốc rất ít độc tính, liều cao thải qua thận làm nước tiểu vàng huỳnh quang (cần giải thích để bệnh nhân yên tâm).",
+      "Đúng với giáo trình: biểu hiện thiếu B2 thường không điển hình vì hay xảy ra đồng thời với thiếu sắt, vitamin PP và vitamin B1."
+    ]
+  },
+  {
+    "id": 1770,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Tên gọi PP của vitamin B3 bắt nguồn từ cụm từ nào gắn liền với công dụng phòng ngừa bệnh lý thiếu hụt đặc hiệu của nó?",
+    "options": [
+      "Pyridoxal phosphate",
+      "Pernicious protection",
+      "Pellagra prevention",
+      "Prothrombin precursor"
+    ],
+    "correct": 2,
+    "explanation": "Vitamin PP (vitamin B3) viết tắt của cụm từ Pellagra prevention (phòng ngừa bệnh Pellagra). Khi thiếu hụt trầm trọng vitamin PP sẽ xuất hiện tam chứng kinh điển của bệnh Pellagra gồm viêm da vùng hở (nhạy cảm ánh sáng), tiêu chảy và rối loạn thần kinh – tâm thần (sa sút trí tuệ).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin PP",
+    "distractorExplanations": [
+      "Pyridoxal phosphate là tên dạng coenzym hoạt động của vitamin B6 (pyridoxin), không phải nguồn gốc chữ PP của vitamin B3.",
+      "Thuật ngữ pernicious anemia (thiếu máu ác tính) gắn liền với bệnh lý thiếu hụt vitamin B12 do thiếu yếu tố nội, không phải nguồn gốc tên gọi vitamin PP.",
+      "Vitamin PP (vitamin B3) viết tắt của cụm từ Pellagra prevention (phòng ngừa bệnh Pellagra). Khi thiếu hụt trầm trọng vitamin PP sẽ xuất hiện tam chứng kinh điển của bệnh Pellagra gồm viêm da vùng hở (nhạy cảm ánh sáng), tiêu chảy và rối loạn thần kinh – tâm thần (sa sút trí tuệ).",
+      "Tổng hợp tiền chất prothrombin (yếu tố II) là vai trò của vitamin K tại gan, không liên quan đến vitamin PP."
+    ]
+  },
+  {
+    "id": 1771,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Khi cơ thể thiếu hụt coenzym A (liên quan vitamin B5) có thể gặp các biểu hiện sau, TRỪ:",
+    "options": [
+      "Thoái hóa thần kinh, dị cảm tay chân",
+      "Thiểu năng tuyến thượng thận, mệt mỏi",
+      "Đau bụng, đầy hơi, rối loạn giấc ngủ",
+      "Xuất huyết não – màng não và rụng răng"
+    ],
+    "correct": 3,
+    "explanation": "Acid pantothenic (vitamin B5) cấu tạo coenzym A tham gia tổng hợp hormon steroid, sterol và chuyển hóa năng lượng. Khi thiếu coenzym A sẽ xuất hiện thoái hóa thần kinh, thiểu năng tuyến thượng thận với mệt mỏi, nhức đầu, rối loạn giấc ngủ, đau bụng, đầy hơi, dị cảm tay chân (bàn chân bỏng rát) và co thắt cơ. Xuất huyết não thuộc thiếu vitamin K, còn rụng răng thuộc thiếu vitamin C.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B5",
+    "distractorExplanations": [
+      "Đúng với triệu chứng thiếu CoA trong giáo trình: gây thoái hóa thần kinh, dị cảm tay chân và co thắt cơ.",
+      "Đúng với giáo trình: do CoA cần cho tổng hợp hormon steroid nên thiếu CoA gây thiểu năng tuyến thượng thận kèm mệt mỏi, nhức đầu.",
+      "Đúng với giáo trình: người thiếu coenzym A có thể biểu hiện rối loạn giấc ngủ, đau bụng và đầy hơi.",
+      "Acid pantothenic (vitamin B5) cấu tạo coenzym A tham gia tổng hợp hormon steroid, sterol và chuyển hóa năng lượng. Khi thiếu coenzym A sẽ xuất hiện thoái hóa thần kinh, thiểu năng tuyến thượng thận với mệt mỏi, nhức đầu, rối loạn giấc ngủ, đau bụng, đầy hơi, dị cảm tay chân (bàn chân bỏng rát) và co thắt cơ. Xuất huyết não thuộc thiếu vitamin K, còn rụng răng thuộc thiếu vitamin C."
+    ]
+  },
+  {
+    "id": 1772,
+    "subject": "duocly2",
+    "chapter": "Vitamin",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Hoạt chất nào vừa thúc đẩy oxy hóa acid béo tại ty thể, vừa làm dễ dàng chuyển hóa kỵ khí glucid và kích thích thải trừ các acid hữu cơ?",
+    "options": [
+      "Carnitin",
+      "Biotin",
+      "Vitamin P",
+      "Riboflavin"
+    ],
+    "correct": 0,
+    "explanation": "Carnitin (được tổng hợp ở gan, thận và có nhiều trong thịt, sữa) giữ vai trò vận chuyển các acid béo qua màng ty thể để oxy hóa tạo năng lượng. Ngoài ra theo giáo trình, carnitin còn làm dễ dàng quá trình chuyển hóa kỵ khí của glucid, tăng khả năng phosphoryl hóa và kích thích thải trừ các acid hữu cơ; thiếu hụt gây rối loạn cơ vân, cơ tim, gan và hạ đường huyết khi đói.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Các vitamin tan trong nước khác (Carnitin)",
+    "distractorExplanations": [
+      "Carnitin (được tổng hợp ở gan, thận và có nhiều trong thịt, sữa) giữ vai trò vận chuyển các acid béo qua màng ty thể để oxy hóa tạo năng lượng. Ngoài ra theo giáo trình, carnitin còn làm dễ dàng quá trình chuyển hóa kỵ khí của glucid, tăng khả năng phosphoryl hóa và kích thích thải trừ các acid hữu cơ; thiếu hụt gây rối loạn cơ vân, cơ tim, gan và hạ đường huyết khi đói.",
+      "Biotin (vitamin H) là đồng yếu tố của phản ứng carboxyl hóa tổng hợp acid béo ngoài ty thể, không thúc đẩy thải acid hữu cơ hay vận chuyển acid béo vào ty thể.",
+      "Vitamin P là nhóm flavonoid (có nhiều trong hoa hòe, chè xanh) có tác dụng giảm tính thấm và giảm độ giòn mao mạch, không vận chuyển acid béo vào ty thể.",
+      "Riboflavin (vitamin B2) tạo FMN và FAD tham gia chuỗi hô hấp tế bào, không phải chất mang acid béo qua màng ty thể."
+    ]
+  },
+  {
+    "id": 1773,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Nhu cầu sắt hằng ngày của phụ nữ mang thai theo giáo trình:",
+    "options": [
+      "0,5–1 mg/24 giờ",
+      "5–6 mg/24 giờ",
+      "1–2 mg/24 giờ",
+      "10–12 mg/24 giờ"
+    ],
+    "correct": 1,
+    "explanation": "Giáo trình nêu: người bình thường cần khoảng 0,5–1 mg sắt/24 giờ; người hành kinh cần cao hơn, khoảng 1–2 mg; phụ nữ mang thai cần khoảng 5–6 mg/24 giờ do tăng thể tích máu mẹ, tạo hồng cầu và cung cấp sắt cho thai, nhau. Vì vậy người mang thai, cho con bú bị thiếu máu do thiếu sắt là một chỉ định kinh điển của chế phẩm sắt. Mẹo nhớ: bình thường 1 – hành kinh 2 – mang thai 5–6.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt: vai trò và nhu cầu",
+    "distractorExplanations": [
+      "0,5–1 mg/24 giờ là nhu cầu sắt của người bình thường, chưa tính tăng nhu cầu khi mang thai.",
+      "Giáo trình nêu: người bình thường cần khoảng 0,5–1 mg sắt/24 giờ; người hành kinh cần cao hơn, khoảng 1–2 mg; phụ nữ mang thai cần khoảng 5–6 mg/24 giờ do tăng thể tích máu mẹ, tạo hồng cầu và cung cấp sắt cho thai, nhau. Vì vậy người mang thai, cho con bú bị thiếu máu do thiếu sắt là một chỉ định kinh điển của chế phẩm sắt. Mẹo nhớ: bình thường 1 – hành kinh 2 – mang thai 5–6.",
+      "1–2 mg/24 giờ là nhu cầu của người đang hành kinh, thấp hơn nhiều so với khi mang thai.",
+      "10–12 mg/24 giờ vượt xa con số giáo trình đưa ra cho mọi đối tượng; đây là mức nhiễu không có trong tài liệu."
+    ]
+  },
+  {
+    "id": 1774,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chất mang sắt ở tế bào niêm mạc ruột, đưa sắt vào máu rồi quay lại niêm mạc vận chuyển tiếp:",
+    "options": [
+      "Hemosiderin",
+      "Transferrin",
+      "Apoferritin",
+      "Transcobalamin II"
+    ],
+    "correct": 2,
+    "explanation": "Tại ruột, Fe2+ gắn với apoferritin (một albumin của tế bào niêm mạc ruột) tạo ferritin đi vào máu. Apoferritin là chất mang sắt: đưa sắt vào máu xong quay trở lại niêm mạc ruột để vận chuyển tiếp. Số lượng apoferritin tăng khi cơ thể thiếu sắt (tăng hấp thu) và giảm khi thừa sắt – đây là cơ chế tự điều hòa hấp thu sắt ngay tại ruột. Trong máu, sắt mới chuyển sang gắn transferrin để tới mô.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Động học của sắt",
+    "distractorExplanations": [
+      "Hemosiderin là dạng sắt lắng đọng dự trữ trong mô (nhiễm hemosiderin khi thừa sắt), không có chức năng vận chuyển sắt qua niêm mạc.",
+      "Transferrin là β-glycoprotein vận chuyển sắt đặc hiệu trong máu tới tủy xương và các mô, không phải chất mang ở niêm mạc ruột.",
+      "Tại ruột, Fe2+ gắn với apoferritin (một albumin của tế bào niêm mạc ruột) tạo ferritin đi vào máu. Apoferritin là chất mang sắt: đưa sắt vào máu xong quay trở lại niêm mạc ruột để vận chuyển tiếp. Số lượng apoferritin tăng khi cơ thể thiếu sắt (tăng hấp thu) và giảm khi thừa sắt – đây là cơ chế tự điều hòa hấp thu sắt ngay tại ruột. Trong máu, sắt mới chuyển sang gắn transferrin để tới mô.",
+      "Transcobalamin II là protein vận chuyển vitamin B12 trong máu tới mô, không liên quan đến sắt."
+    ]
+  },
+  {
+    "id": 1775,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trình tự chất mang sắt từ ruột đến tế bào tủy xương đúng:",
+    "options": [
+      "Transferrin → ferritin → apoferritin niêm mạc",
+      "Transferrin → apoferritin → thụ thể transferrin",
+      "Apoferritin → transcobalamin II → thụ thể transferrin",
+      "Apoferritin → transferrin → thụ thể transferrin"
+    ],
+    "correct": 3,
+    "explanation": "Fe2+ vào tế bào niêm mạc ruột gắn apoferritin tạo ferritin đi vào máu; trong máu ferritin giải phóng sắt cho transferrin (β-glycoprotein vận chuyển đặc hiệu) đưa đến tủy xương và các mô; tại mô, sắt vào tế bào nhờ thụ thể transferrin trên màng để tổng hợp hem, myoglobin, enzym. Nắm trình tự này giúp hiểu vì sao điều hòa sắt diễn ra ở 2 điểm: số lượng apoferritin ở ruột và số lượng thụ thể transferrin ở mô.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Động học của sắt",
+    "distractorExplanations": [
+      "Sai hướng: apoferritin là chất mang ở ruột (đầu chuỗi), còn ferritin dạng dự trữ không đứng sau transferrin để quay về niêm mạc.",
+      "Đảo ngược vị trí: transferrin hoạt động trong máu, còn apoferritin hoạt động ở niêm mạc ruột nên phải đứng trước.",
+      "Transcobalamin II vận chuyển vitamin B12 chứ không vận chuyển sắt; khâu trong máu phải là transferrin.",
+      "Fe2+ vào tế bào niêm mạc ruột gắn apoferritin tạo ferritin đi vào máu; trong máu ferritin giải phóng sắt cho transferrin (β-glycoprotein vận chuyển đặc hiệu) đưa đến tủy xương và các mô; tại mô, sắt vào tế bào nhờ thụ thể transferrin trên màng để tổng hợp hem, myoglobin, enzym. Nắm trình tự này giúp hiểu vì sao điều hòa sắt diễn ra ở 2 điểm: số lượng apoferritin ở ruột và số lượng thụ thể transferrin ở mô."
+    ]
+  },
+  {
+    "id": 1776,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN sau cắt đoạn dạ dày bị thiếu máu nhược sắc; cơ chế chính giảm hấp thu sắt thức ăn:",
+    "options": [
+      "Thiếu HCl chuyển Fe3+ thành Fe2+",
+      "Thiếu yếu tố nội của dạ dày",
+      "Thiếu transferrin huyết tương",
+      "Thừa apoferritin niêm mạc ruột"
+    ],
+    "correct": 0,
+    "explanation": "Sắt thức ăn có thể ở dạng Fe2+ hoặc Fe3+. Fe2+ hấp thu dễ, còn Fe3+ kết hợp albumin niêm mạc tiêu hóa nên không hấp thu được; muốn hấp thu, Fe3+ phải được acid hydroclorid dạ dày chuyển thành Fe2+. Cắt đoạn dạ dày, viêm teo niêm mạc dạ dày làm mất HCl → giảm hấp thu sắt → thiếu máu nhược sắc; đây chính là chỉ định 'cơ thể kém hấp thu sắt' của chế phẩm sắt. Vitamin C, protein chứa -SH cũng khử Fe3+ thành Fe2+.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt: động học và chỉ định",
+    "distractorExplanations": [
+      "Sắt thức ăn có thể ở dạng Fe2+ hoặc Fe3+. Fe2+ hấp thu dễ, còn Fe3+ kết hợp albumin niêm mạc tiêu hóa nên không hấp thu được; muốn hấp thu, Fe3+ phải được acid hydroclorid dạ dày chuyển thành Fe2+. Cắt đoạn dạ dày, viêm teo niêm mạc dạ dày làm mất HCl → giảm hấp thu sắt → thiếu máu nhược sắc; đây chính là chỉ định 'cơ thể kém hấp thu sắt' của chế phẩm sắt. Vitamin C, protein chứa -SH cũng khử Fe3+ thành Fe2+.",
+      "Yếu tố nội cần cho hấp thu vitamin B12; thiếu yếu tố nội gây thiếu máu ưu sắc hồng cầu to chứ không phải nhược sắc do sắt.",
+      "Transferrin là protein vận chuyển sắt trong máu do cơ thể tổng hợp, không bị mất do cắt dạ dày và không quyết định bước hấp thu tại lòng ống tiêu hóa.",
+      "Apoferritin tăng khi thiếu sắt nhằm tăng hấp thu; thừa apoferritin không làm giảm hấp thu, và cắt dạ dày không gây hiện tượng này."
+    ]
+  },
+  {
+    "id": 1777,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Khi lượng sắt trong cơ thể tăng cao, thay đổi nào ĐÚNG?",
+    "options": [
+      "Tăng apoferritin ở niêm mạc ruột",
+      "Giảm thụ thể transferrin ở màng tế bào",
+      "Giảm dự trữ sắt dạng ferritin",
+      "Giảm thải sắt qua phân, mồ hôi"
+    ],
+    "correct": 1,
+    "explanation": "Cơ thể tự bảo vệ khỏi thừa sắt bằng nhiều mắt xích: ở mô, số lượng thụ thể transferrin trên màng tế bào giảm xuống → hạn chế sắt vào nội bào; đồng thời tăng dạng dự trữ ferritin và tăng thải sắt qua phân, mồ hôi, nước tiểu; ở ruột, apoferritin giảm → giảm hấp thu. Ngược lại khi thiếu sắt thì apoferritin tăng để tăng hấp thu. Hiểu cơ chế 'đối nghịch' này để không nhầm hướng thay đổi của từng chất.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Động học của sắt trong mô",
+    "distractorExplanations": [
+      "Apoferritin tăng là đáp ứng khi THIẾU sắt để tăng hấp thu; khi thừa sắt apoferritin giảm.",
+      "Cơ thể tự bảo vệ khỏi thừa sắt bằng nhiều mắt xích: ở mô, số lượng thụ thể transferrin trên màng tế bào giảm xuống → hạn chế sắt vào nội bào; đồng thời tăng dạng dự trữ ferritin và tăng thải sắt qua phân, mồ hôi, nước tiểu; ở ruột, apoferritin giảm → giảm hấp thu. Ngược lại khi thiếu sắt thì apoferritin tăng để tăng hấp thu. Hiểu cơ chế 'đối nghịch' này để không nhầm hướng thay đổi của từng chất.",
+      "Sai hướng: thừa sắt làm TĂNG dạng dự trữ ferritin chứ không giảm.",
+      "Sai hướng: thừa sắt làm TĂNG thải trừ sắt qua phân, mồ hôi và nước tiểu."
+    ]
+  },
+  {
+    "id": 1778,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các chất sau cản trở hấp thu sắt, TRỪ:",
+    "options": [
+      "Acid phytic",
+      "Muối phosphat",
+      "Acid ascorbic",
+      "Acid nucleic"
+    ],
+    "correct": 2,
+    "explanation": "Vitamin C (acid ascorbic) và protein chứa nhóm -SH có tính khử, chuyển Fe3+ thành Fe2+ dễ hấp thu nên làm TĂNG hấp thu sắt. Ngược lại, acid phytic (ngũ cốc), muối phosphat và acid nucleic tạo phức khó tan với sắt trong lòng ruột → cản trở hấp thu. Ứng dụng: uống sắt cùng vitamin C, tránh thức ăn/thuốc giàu phosphat, phytat, nước chè, chất kiềm.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Động học của sắt",
+    "distractorExplanations": [
+      "Acid phytic (ngũ cốc) tạo phức không tan với sắt, được giáo trình liệt kê là chất cản trở hấp thu.",
+      "Muối phosphat tạo sắt phosphat khó tan, là chất cản trở hấp thu sắt theo giáo trình.",
+      "Vitamin C (acid ascorbic) và protein chứa nhóm -SH có tính khử, chuyển Fe3+ thành Fe2+ dễ hấp thu nên làm TĂNG hấp thu sắt. Ngược lại, acid phytic (ngũ cốc), muối phosphat và acid nucleic tạo phức khó tan với sắt trong lòng ruột → cản trở hấp thu. Ứng dụng: uống sắt cùng vitamin C, tránh thức ăn/thuốc giàu phosphat, phytat, nước chè, chất kiềm.",
+      "Acid nucleic cũng được giáo trình xếp vào nhóm chất cản trở hấp thu sắt."
+    ]
+  },
+  {
+    "id": 1779,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thiếu máu thuộc trường hợp CHỐNG CHỈ ĐỊNH bổ sung sắt:",
+    "options": [
+      "Trĩ chảy máu mạn",
+      "Rong kinh kéo dài",
+      "Nhiễm giun móc",
+      "Thiếu máu tan máu"
+    ],
+    "correct": 3,
+    "explanation": "Trong tan máu, hồng cầu bị phá hủy nhưng sắt không mất ra ngoài mà được giữ lại trong cơ thể để tái sử dụng; bổ sung thêm sắt dễ gây ứ đọng, nhiễm mô hemosiderin. Vì vậy giáo trình xếp thiếu máu tan máu và nhiễm hemosiderin vào chống chỉ định của sắt. Ngược lại rong kinh, trĩ, giun móc gây mất máu mạn → mất sắt thật sự → thiếu máu nhược sắc, là chỉ định điển hình.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt: chỉ định và chống chỉ định",
+    "distractorExplanations": [
+      "Trĩ chảy máu kéo dài làm mất sắt, gây thiếu máu nhược sắc – chỉ định bổ sung sắt.",
+      "Rong kinh gây mất máu mạn, mất sắt ra ngoài → thiếu máu nhược sắc do thiếu sắt, là chỉ định của sắt.",
+      "Giun móc hút máu gây mất sắt mạn tính, là ví dụ chỉ định sắt được giáo trình nêu.",
+      "Trong tan máu, hồng cầu bị phá hủy nhưng sắt không mất ra ngoài mà được giữ lại trong cơ thể để tái sử dụng; bổ sung thêm sắt dễ gây ứ đọng, nhiễm mô hemosiderin. Vì vậy giáo trình xếp thiếu máu tan máu và nhiễm hemosiderin vào chống chỉ định của sắt. Ngược lại rong kinh, trĩ, giun móc gây mất máu mạn → mất sắt thật sự → thiếu máu nhược sắc, là chỉ định điển hình."
+    ]
+  },
+  {
+    "id": 1780,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trẻ 8 tuổi thiếu máu thiếu sắt, dạng chế phẩm phù hợp:",
+    "options": [
+      "Siro sắt (II) sulfat",
+      "Viên nén sắt gluconat",
+      "Viên nang sắt sulfat",
+      "Viên nén sắt oxalat"
+    ],
+    "correct": 0,
+    "explanation": "Giáo trình quy định trẻ dưới 12 tuổi và người cao tuổi không được dùng viên sắt mà chỉ dùng dạng siro hoặc thuốc giọt (nguy cơ viên sắt đọng gây kích ứng, loét thực quản, khó nuốt, khó chỉnh liều và ngộ độc khi trẻ nuốt nhiều viên). Sắt (II) sulfat có dạng siro 90 mg/5 mL và thuốc giọt 75 mg/0,6 mL dành cho trẻ em. Bẫy thi: cùng hoạt chất nhưng khác dạng bào chế.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt: chống chỉ định và chế phẩm",
+    "distractorExplanations": [
+      "Giáo trình quy định trẻ dưới 12 tuổi và người cao tuổi không được dùng viên sắt mà chỉ dùng dạng siro hoặc thuốc giọt (nguy cơ viên sắt đọng gây kích ứng, loét thực quản, khó nuốt, khó chỉnh liều và ngộ độc khi trẻ nuốt nhiều viên). Sắt (II) sulfat có dạng siro 90 mg/5 mL và thuốc giọt 75 mg/0,6 mL dành cho trẻ em. Bẫy thi: cùng hoạt chất nhưng khác dạng bào chế.",
+      "Sắt gluconat viên nén 0,3 g là dạng viên – không dùng cho trẻ dưới 12 tuổi.",
+      "Viên nang sắt sulfat (giải phóng chậm) vẫn là dạng viên, không phù hợp cho trẻ dưới 12 tuổi dù đúng hoạt chất.",
+      "Sắt oxalat viên nén 50 mg cũng là dạng viên, bị loại cho trẻ em dưới 12 tuổi."
+    ]
+  },
+  {
+    "id": 1781,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chế phẩm sắt dùng tiêm bắp hoặc tĩnh mạch chậm:",
+    "options": [
+      "Sắt gluconat",
+      "Sắt dextran",
+      "Sắt sulfat",
+      "Sắt oxalat"
+    ],
+    "correct": 1,
+    "explanation": "Sắt dextran (ống 100 mg/2 mL, 50 mg/10 mL) là chế phẩm sắt tiêm, dùng tiêm bắp hoặc tĩnh mạch chậm 1–2 ống/ngày, dành cho BN không uống được hoặc kém hấp thu sắt. Do có thể gây sốc kiểu phản vệ khi tiêm tĩnh mạch nên phải tiêm thật chậm. Sắt gluconat, sulfat, oxalat đều là muối sắt dạng uống (viên, siro, giọt).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt: chế phẩm và liều dùng",
+    "distractorExplanations": [
+      "Sắt gluconat (Fergon) là viên nén 0,3 g dùng đường uống.",
+      "Sắt dextran (ống 100 mg/2 mL, 50 mg/10 mL) là chế phẩm sắt tiêm, dùng tiêm bắp hoặc tĩnh mạch chậm 1–2 ống/ngày, dành cho BN không uống được hoặc kém hấp thu sắt. Do có thể gây sốc kiểu phản vệ khi tiêm tĩnh mạch nên phải tiêm thật chậm. Sắt gluconat, sulfat, oxalat đều là muối sắt dạng uống (viên, siro, giọt).",
+      "Sắt sulfat có dạng viên bao phim, viên nang giải phóng chậm, siro, thuốc giọt – đều dùng đường uống.",
+      "Sắt oxalat (Feroxalat) là viên nén 50 mg dùng đường uống."
+    ]
+  },
+  {
+    "id": 1782,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Tác dụng không mong muốn của sắt đường uống, TRỪ:",
+    "options": [
+      "Táo bón",
+      "Buồn nôn, lợm giọng",
+      "Sốc kiểu phản vệ",
+      "Kích ứng niêm mạc dạ dày"
+    ],
+    "correct": 2,
+    "explanation": "Sắt đường uống chủ yếu gây kích ứng niêm mạc tiêu hóa (lợm giọng, buồn nôn, nôn) và táo bón – do muối sắt tại chỗ kích ứng và làm se niêm mạc ruột. Sốc kiểu phản vệ là ADR nguy hiểm của sắt dạng TIÊM, đặc biệt khi tiêm tĩnh mạch, nên phải tiêm tĩnh mạch chậm; dạng tiêm còn gây nhức đầu, sốt, buồn nôn. Mẹo: uống → tiêu hóa; tiêm → phản vệ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt: tác dụng không mong muốn",
+    "distractorExplanations": [
+      "Táo bón là ADR thường gặp của sắt uống được giáo trình nêu rõ.",
+      "Lợm giọng, buồn nôn là biểu hiện kích ứng tiêu hóa thường gặp khi uống sắt.",
+      "Sắt đường uống chủ yếu gây kích ứng niêm mạc tiêu hóa (lợm giọng, buồn nôn, nôn) và táo bón – do muối sắt tại chỗ kích ứng và làm se niêm mạc ruột. Sốc kiểu phản vệ là ADR nguy hiểm của sắt dạng TIÊM, đặc biệt khi tiêm tĩnh mạch, nên phải tiêm tĩnh mạch chậm; dạng tiêm còn gây nhức đầu, sốt, buồn nôn. Mẹo: uống → tiêu hóa; tiêm → phản vệ.",
+      "Kích ứng niêm mạc đường tiêu hóa là ADR chủ yếu của sắt đường uống."
+    ]
+  },
+  {
+    "id": 1783,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Ngộ độc sắt: chỉ định tiêm deferoxamin khi sắt huyết thanh vượt ngưỡng:",
+    "options": [
+      "150 µg/100 mL",
+      "300 µg/100 mL",
+      "1000 µg/100 mL",
+      "500 µg/100 mL"
+    ],
+    "correct": 3,
+    "explanation": "Quá liều sắt có thể gây tử vong với biểu hiện buồn nôn, nôn, chảy máu dạ dày, tụt huyết áp. Khi nghi ngộ độc phải định lượng sắt huyết thanh; nếu trên 500 µg/100 mL thì dùng deferoxamin tiêm tĩnh mạch, liều tối đa không quá 6 g/24 giờ. Deferoxamin tạo phức chelat với sắt tự do, thải qua thận. Con số đắt giá: 500 µg/100 mL – 6 g/24 giờ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt: quá liều và xử trí",
+    "distractorExplanations": [
+      "150 µg/100 mL nằm trong khoảng sắt huyết thanh bình thường, không phải ngưỡng ngộ độc cần thải sắt.",
+      "300 µg/100 mL tuy đã cao nhưng chưa đạt ngưỡng giáo trình chỉ định deferoxamin.",
+      "1000 µg/100 mL quá cao; chờ đến mức này mới điều trị là muộn, giáo trình lấy ngưỡng 500 µg/100 mL.",
+      "Quá liều sắt có thể gây tử vong với biểu hiện buồn nôn, nôn, chảy máu dạ dày, tụt huyết áp. Khi nghi ngộ độc phải định lượng sắt huyết thanh; nếu trên 500 µg/100 mL thì dùng deferoxamin tiêm tĩnh mạch, liều tối đa không quá 6 g/24 giờ. Deferoxamin tạo phức chelat với sắt tự do, thải qua thận. Con số đắt giá: 500 µg/100 mL – 6 g/24 giờ."
+    ]
+  },
+  {
+    "id": 1784,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trẻ nuốt nhiều viên sắt, nôn ra máu, tụt huyết áp, sắt huyết thanh 650 µg/100 mL. Xử trí đúng:",
+    "options": [
+      "Deferoxamin TM, tối đa 6 g/24 giờ",
+      "Deferoxamin TM, tối đa 16 g/24 giờ",
+      "Dimercaprol TB, tối đa 6 g/24 giờ",
+      "Calci EDTA TM, tối đa 6 g/24 giờ"
+    ],
+    "correct": 0,
+    "explanation": "Sắt huyết thanh vượt 500 µg/100 mL kèm dấu hiệu ngộ độc (nôn, chảy máu dạ dày, tụt huyết áp) là chỉ định dùng deferoxamin tiêm tĩnh mạch – chất tạo phức chelat đặc hiệu với sắt, đào thải qua thận. Giáo trình giới hạn liều tối đa không vượt quá 6 g trong 24 giờ để tránh độc tính của chính deferoxamin (tụt huyết áp khi truyền nhanh). Cần phân biệt với các chất gắp kim loại nặng khác.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt: quá liều và xử trí",
+    "distractorExplanations": [
+      "Sắt huyết thanh vượt 500 µg/100 mL kèm dấu hiệu ngộ độc (nôn, chảy máu dạ dày, tụt huyết áp) là chỉ định dùng deferoxamin tiêm tĩnh mạch – chất tạo phức chelat đặc hiệu với sắt, đào thải qua thận. Giáo trình giới hạn liều tối đa không vượt quá 6 g trong 24 giờ để tránh độc tính của chính deferoxamin (tụt huyết áp khi truyền nhanh). Cần phân biệt với các chất gắp kim loại nặng khác.",
+      "Đúng thuốc, đúng đường nhưng sai liều: giáo trình quy định tối đa 6 g/24 giờ, 16 g vượt quá giới hạn an toàn.",
+      "Dimercaprol (BAL) là chất giải độc arsen, thủy ngân, vàng; không phải thuốc giải độc sắt.",
+      "Calci EDTA dùng giải độc chì, không phải thuốc gắp sắt đặc hiệu theo giáo trình."
+    ]
+  },
+  {
+    "id": 1785,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Khi dùng sắt đường uống cần tránh, TRỪ:",
+    "options": [
+      "Uống kèm nước chè",
+      "Uống sau bữa ăn",
+      "Dùng khi suy gan, thận",
+      "Uống cùng thuốc kiềm"
+    ],
+    "correct": 1,
+    "explanation": "Giáo trình hướng dẫn uống sắt sau bữa ăn để giảm kích ứng niêm mạc dạ dày (buồn nôn, đau thượng vị), giúp BN tuân thủ điều trị. Cần tránh uống cùng nước chè (tanin tạo tủa với sắt) và các chất kiềm (làm giảm acid, khó giữ dạng Fe2+, tạo hydroxyd sắt khó tan); không dùng khi suy gan, suy thận. Vì vậy 'uống sau bữa ăn' là khuyến cáo, không phải điều cần tránh.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt: chế phẩm và liều dùng",
+    "distractorExplanations": [
+      "Nước chè chứa tanin tạo phức không tan với sắt, làm giảm hấp thu – giáo trình khuyên tránh.",
+      "Giáo trình hướng dẫn uống sắt sau bữa ăn để giảm kích ứng niêm mạc dạ dày (buồn nôn, đau thượng vị), giúp BN tuân thủ điều trị. Cần tránh uống cùng nước chè (tanin tạo tủa với sắt) và các chất kiềm (làm giảm acid, khó giữ dạng Fe2+, tạo hydroxyd sắt khó tan); không dùng khi suy gan, suy thận. Vì vậy 'uống sau bữa ăn' là khuyến cáo, không phải điều cần tránh.",
+      "Giáo trình ghi rõ không dùng sắt khi suy gan, thận.",
+      "Chất kiềm làm giảm môi trường acid cần cho hấp thu sắt, giáo trình khuyến cáo không dùng kèm."
+    ]
+  },
+  {
+    "id": 1786,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Folat thức ăn được hấp thu qua niêm mạc ruột vào máu chủ yếu ở dạng:",
+    "options": [
+      "Polyglutamat nguyên dạng",
+      "Acid folic tự do",
+      "Dạng methyl hóa MDHF",
+      "Phức với yếu tố nội"
+    ],
+    "correct": 2,
+    "explanation": "Acid folic tự nhiên tồn tại dạng polyglutamat; vào ruột được carboxypeptidase thủy phân, sau đó bị khử nhờ DHF reductase ở niêm mạc ruột và methyl hóa tạo MDHF – chất này được hấp thu vào máu. Sau hấp thu, thuốc phân bố nhanh vào mô, qua được dịch não tủy, nhau thai, sữa mẹ và thải qua nước tiểu. Lưu ý: folat không cần yếu tố nội, khác vitamin B12.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic: dược động học",
+    "distractorExplanations": [
+      "Polyglutamat là dạng tồn tại trong thực phẩm, phải được carboxypeptidase thủy phân trước, không hấp thu nguyên dạng.",
+      "Theo giáo trình, folat còn được khử và methyl hóa tại niêm mạc ruột trước khi vào máu, không đi vào ở dạng acid folic tự do.",
+      "Acid folic tự nhiên tồn tại dạng polyglutamat; vào ruột được carboxypeptidase thủy phân, sau đó bị khử nhờ DHF reductase ở niêm mạc ruột và methyl hóa tạo MDHF – chất này được hấp thu vào máu. Sau hấp thu, thuốc phân bố nhanh vào mô, qua được dịch não tủy, nhau thai, sữa mẹ và thải qua nước tiểu. Lưu ý: folat không cần yếu tố nội, khác vitamin B12.",
+      "Phức với yếu tố nội là cơ chế hấp thu của vitamin B12, không phải của acid folic."
+    ]
+  },
+  {
+    "id": 1787,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các phản ứng cần tetrahydrofolat làm coenzym, TRỪ:",
+    "options": [
+      "Serin → glycin",
+      "Deoxyuridylat → thymidylat",
+      "Tổng hợp nucleotid purin",
+      "Methylmalonyl-CoA → succinyl-CoA"
+    ],
+    "correct": 3,
+    "explanation": "Acid folic được khử thành tetrahydrofolat – coenzym vận chuyển đơn vị 1 carbon: chuyển serin thành glycin (cần thêm B6), chuyển deoxyuridylat thành thymidylat để tạo ADN-thymin, tham gia tổng hợp nucleotid purin và pyrimidin → thiếu folat gây thiếu máu nguyên hồng cầu khổng lồ. Phản ứng methylmalonyl-CoA → succinyl-CoA chỉ cần vitamin B12, liên quan chuyển hóa lipid và chức năng thần kinh – lý do thiếu B12 có tổn thương thần kinh còn thiếu folat thì không.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic: tác dụng và cơ chế",
+    "distractorExplanations": [
+      "Chuyển serin thành glycin cần tetrahydrofolat với sự tham gia của vitamin B6.",
+      "Chuyển deoxyuridylat thành thymidylat là phản ứng then chốt cần folat để tổng hợp ADN-thymin.",
+      "Giáo trình nêu tetrahydrofolat tham gia tổng hợp nucleotid nhân purin và pyrimidin.",
+      "Acid folic được khử thành tetrahydrofolat – coenzym vận chuyển đơn vị 1 carbon: chuyển serin thành glycin (cần thêm B6), chuyển deoxyuridylat thành thymidylat để tạo ADN-thymin, tham gia tổng hợp nucleotid purin và pyrimidin → thiếu folat gây thiếu máu nguyên hồng cầu khổng lồ. Phản ứng methylmalonyl-CoA → succinyl-CoA chỉ cần vitamin B12, liên quan chuyển hóa lipid và chức năng thần kinh – lý do thiếu B12 có tổn thương thần kinh còn thiếu folat thì không."
+    ]
+  },
+  {
+    "id": 1788,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Nhu cầu acid folic hằng ngày của phụ nữ có thai:",
+    "options": [
+      "400 µg/ngày",
+      "180–200 µg/ngày",
+      "2 µg/ngày",
+      "5 mg/ngày"
+    ],
+    "correct": 0,
+    "explanation": "Giáo trình: nhu cầu acid folic người lớn 180–200 µg/ngày, phụ nữ có thai cần khoảng 400 µg/ngày (liều bổ sung 200–400 µg/24 giờ) vì nhu cầu tổng hợp ADN tăng mạnh cho thai và nhau. Folat rất dễ bị phân hủy khi chế biến thức ăn nên dễ thiếu. Không nhầm với nhu cầu B12 (~2 µg) hay liều điều trị thiếu máu hồng cầu to (5 mg/24 giờ).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic: nguồn gốc và nhu cầu",
+    "distractorExplanations": [
+      "Giáo trình: nhu cầu acid folic người lớn 180–200 µg/ngày, phụ nữ có thai cần khoảng 400 µg/ngày (liều bổ sung 200–400 µg/24 giờ) vì nhu cầu tổng hợp ADN tăng mạnh cho thai và nhau. Folat rất dễ bị phân hủy khi chế biến thức ăn nên dễ thiếu. Không nhầm với nhu cầu B12 (~2 µg) hay liều điều trị thiếu máu hồng cầu to (5 mg/24 giờ).",
+      "180–200 µg/ngày là nhu cầu acid folic của người lớn bình thường, chưa tính tăng khi mang thai.",
+      "2 µg/ngày là nhu cầu vitamin B12 của người lớn, không phải acid folic.",
+      "5 mg/ngày là liều ĐIỀU TRỊ thiếu máu hồng cầu to ở người lớn, không phải nhu cầu sinh lý."
+    ]
+  },
+  {
+    "id": 1789,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN động kinh dùng phenytoin lâu năm, xuất hiện thiếu máu hồng cầu to. Nên bổ sung:",
+    "options": [
+      "Vitamin B6",
+      "Acid folic",
+      "Sắt sulfat",
+      "Vitamin B2"
+    ],
+    "correct": 1,
+    "explanation": "Thuốc chống động kinh nhóm hydantoin (phenytoin) làm giảm hấp thu và tăng tiêu thụ folat, lâu ngày gây thiếu máu hồng cầu to. Giáo trình xếp 'người đang điều trị thuốc chống động kinh hydantoin' (cùng methotrexat, sốt rét, mang thai) vào chỉ định bổ sung acid folic. Acid folic → tetrahydrofolat cần cho tổng hợp ADN, phục hồi sinh hồng cầu bình thường.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic: chỉ định",
+    "distractorExplanations": [
+      "Vitamin B6 được bổ sung khi dùng isoniazid để phòng viêm thần kinh; thiếu B6 không gây thiếu máu hồng cầu to.",
+      "Thuốc chống động kinh nhóm hydantoin (phenytoin) làm giảm hấp thu và tăng tiêu thụ folat, lâu ngày gây thiếu máu hồng cầu to. Giáo trình xếp 'người đang điều trị thuốc chống động kinh hydantoin' (cùng methotrexat, sốt rét, mang thai) vào chỉ định bổ sung acid folic. Acid folic → tetrahydrofolat cần cho tổng hợp ADN, phục hồi sinh hồng cầu bình thường.",
+      "Sắt sulfat dùng cho thiếu máu nhược sắc (hồng cầu nhỏ) do thiếu sắt, không điều trị thiếu máu hồng cầu to do phenytoin.",
+      "Vitamin B2 dùng trong tổn thương da, niêm mạc, viêm giác mạc; không phải chỉ định cho thiếu máu hồng cầu to."
+    ]
+  },
+  {
+    "id": 1790,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Người lớn thiếu máu hồng cầu to do thiếu folat, liều acid folic điều trị:",
+    "options": [
+      "0,2 mg/24 giờ",
+      "0,4 mg/24 giờ",
+      "5 mg/24 giờ",
+      "50 mg/24 giờ"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình, điều trị thiếu máu hồng cầu to: người lớn và trẻ trên 1 tuổi dùng acid folic 5 mg/24 giờ; trẻ dưới 1 tuổi 500 µg/kg/24 giờ. Liều 200–400 µg/24 giờ chỉ dùng bổ sung dự phòng cho phụ nữ mang thai. Chế phẩm có viên 0,4; 0,8; 1 và 5 mg, ống tiêm 2,5 và 5 mg/mL. Phân biệt rõ liều 'dự phòng' (µg) và liều 'điều trị' (mg).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic: chế phẩm và liều dùng",
+    "distractorExplanations": [
+      "0,2 mg/24 giờ là mức bổ sung dự phòng (gần nhu cầu sinh lý), quá thấp để điều trị thiếu máu.",
+      "0,4 mg/24 giờ là liều bổ sung cho phụ nữ mang thai, không phải liều điều trị thiếu máu hồng cầu to.",
+      "Theo giáo trình, điều trị thiếu máu hồng cầu to: người lớn và trẻ trên 1 tuổi dùng acid folic 5 mg/24 giờ; trẻ dưới 1 tuổi 500 µg/kg/24 giờ. Liều 200–400 µg/24 giờ chỉ dùng bổ sung dự phòng cho phụ nữ mang thai. Chế phẩm có viên 0,4; 0,8; 1 và 5 mg, ống tiêm 2,5 và 5 mg/mL. Phân biệt rõ liều 'dự phòng' (µg) và liều 'điều trị' (mg).",
+      "50 mg/24 giờ gấp 10 lần liều giáo trình, không có trong khuyến cáo (đây là mức liều điều trị của vitamin B6)."
+    ]
+  },
+  {
+    "id": 1791,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Sau hấp thu, cobalamin được vận chuyển trong máu tới mô nhờ:",
+    "options": [
+      "Apoferritin",
+      "Transferrin",
+      "Yếu tố nội",
+      "Transcobalamin II"
+    ],
+    "correct": 3,
+    "explanation": "Vitamin B12 muốn hấp thu qua tiêu hóa cần yếu tố nội (glycoprotein do niêm mạc dạ dày tiết). Vào máu, B12 gắn transcobalamin II để chuyển tới các mô; tích trữ nhiều ở gan (~90%), thần kinh trung ương, tim, nhau thai; thải nhanh qua nước tiểu, phần lớn trong 8 giờ đầu. Phân biệt: yếu tố nội = hấp thu tại ruột; transcobalamin II = vận chuyển trong máu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12: dược động học",
+    "distractorExplanations": [
+      "Apoferritin là chất mang sắt ở niêm mạc ruột, không liên quan vitamin B12.",
+      "Transferrin là protein vận chuyển sắt trong máu, không vận chuyển vitamin B12.",
+      "Yếu tố nội cần cho bước hấp thu B12 ở ruột, không phải chất vận chuyển B12 trong máu.",
+      "Vitamin B12 muốn hấp thu qua tiêu hóa cần yếu tố nội (glycoprotein do niêm mạc dạ dày tiết). Vào máu, B12 gắn transcobalamin II để chuyển tới các mô; tích trữ nhiều ở gan (~90%), thần kinh trung ương, tim, nhau thai; thải nhanh qua nước tiểu, phần lớn trong 8 giờ đầu. Phân biệt: yếu tố nội = hấp thu tại ruột; transcobalamin II = vận chuyển trong máu."
+    ]
+  },
+  {
+    "id": 1792,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN ung thư đang hóa trị, thiếu máu. Thuốc CHỐNG CHỈ ĐỊNH theo giáo trình:",
+    "options": [
+      "Vitamin B12",
+      "Epoetin alfa",
+      "Sắt sulfat",
+      "Sắt dextran"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin B12 là coenzym cần cho tổng hợp ADN và sinh sản tế bào; ở người ung thư, B12 có thể làm tăng tiến triển khối u nên giáo trình xếp 'người bị ung thư' vào chống chỉ định của B12 (cùng mẫn cảm). Ngược lại erythropoietin được giáo trình chỉ định hỗ trợ thiếu máu do dùng thuốc chống ung thư; sắt không có chống chỉ định ung thư.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12: chống chỉ định",
+    "distractorExplanations": [
+      "Vitamin B12 là coenzym cần cho tổng hợp ADN và sinh sản tế bào; ở người ung thư, B12 có thể làm tăng tiến triển khối u nên giáo trình xếp 'người bị ung thư' vào chống chỉ định của B12 (cùng mẫn cảm). Ngược lại erythropoietin được giáo trình chỉ định hỗ trợ thiếu máu do dùng thuốc chống ung thư; sắt không có chống chỉ định ung thư.",
+      "Epoetin alfa được giáo trình chỉ định trong thiếu máu do dùng thuốc chống ung thư, không phải chống chỉ định.",
+      "Sắt sulfat chống chỉ định trong mẫn cảm, tan máu, nhiễm hemosiderin – không phải trong ung thư.",
+      "Sắt dextran có thể dùng khi thiếu sắt mà không uống được; chống chỉ định của sắt không bao gồm ung thư."
+    ]
+  },
+  {
+    "id": 1793,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thiếu máu hồng cầu to kèm tê bì, rối loạn cảm giác hai chân, giảm trí nhớ; nghĩ đến thiếu:",
+    "options": [
+      "Acid folic",
+      "Vitamin B12",
+      "Sắt",
+      "Vitamin B2"
+    ],
+    "correct": 1,
+    "explanation": "Cả thiếu B12 và thiếu folat đều gây thiếu máu hồng cầu to (do rối loạn tổng hợp ADN). Nhưng chỉ B12 xúc tác thêm phản ứng methylmalonyl-CoA → succinyl-CoA cần cho chuyển hóa lipid và hoạt động bình thường của hệ thần kinh; vì vậy thiếu B12 còn gây viêm nhiều dây thần kinh, rối loạn cảm giác, vận động ở chân tay, rối loạn trí nhớ, tâm thần. Dấu hiệu thần kinh là chìa khóa phân biệt.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12: tác dụng và cơ chế",
+    "distractorExplanations": [
+      "Thiếu acid folic gây thiếu máu nguyên hồng cầu khổng lồ nhưng không kèm tổn thương thần kinh vì folat không tham gia phản ứng methylmalonyl-CoA.",
+      "Cả thiếu B12 và thiếu folat đều gây thiếu máu hồng cầu to (do rối loạn tổng hợp ADN). Nhưng chỉ B12 xúc tác thêm phản ứng methylmalonyl-CoA → succinyl-CoA cần cho chuyển hóa lipid và hoạt động bình thường của hệ thần kinh; vì vậy thiếu B12 còn gây viêm nhiều dây thần kinh, rối loạn cảm giác, vận động ở chân tay, rối loạn trí nhớ, tâm thần. Dấu hiệu thần kinh là chìa khóa phân biệt.",
+      "Thiếu sắt gây thiếu máu nhược sắc hồng cầu nhỏ, không phải hồng cầu to.",
+      "Thiếu vitamin B2 gây tổn thương da, niêm mạc (lưỡi, miệng, mắt), không gây thiếu máu hồng cầu to kèm viêm đa dây thần kinh."
+    ]
+  },
+  {
+    "id": 1794,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin B12 góp phần tạo hồng cầu thông qua phản ứng:",
+    "options": [
+      "Chuyển serin thành glycin",
+      "Methylmalonyl-CoA → succinyl-CoA",
+      "5-methyl-THF → THF + methionin",
+      "Deoxyuridylat → thymidylat"
+    ],
+    "correct": 2,
+    "explanation": "B12 xúc tác phản ứng chuyển nhóm methyl từ 5-methyltetrahydrofolat sang homocystein tạo methionin và giải phóng tetrahydrofolat. Nhờ đó folat được tái tạo dạng hoạt động để tổng hợp ADN → cần cho sinh sản hồng cầu; thiếu B12 làm folat bị 'kẹt' ở dạng methyl → thiếu máu hồng cầu to. Phản ứng methylmalonyl-CoA → succinyl-CoA của B12 lại liên quan chuyển hóa lipid và thần kinh.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12: tác dụng và cơ chế",
+    "distractorExplanations": [
+      "Chuyển serin thành glycin là phản ứng của tetrahydrofolat với sự tham gia của vitamin B6, không do B12 xúc tác.",
+      "Methylmalonyl-CoA → succinyl-CoA cũng cần B12 nhưng phục vụ chuyển hóa lipid và hoạt động thần kinh, không trực tiếp liên quan tạo hồng cầu.",
+      "B12 xúc tác phản ứng chuyển nhóm methyl từ 5-methyltetrahydrofolat sang homocystein tạo methionin và giải phóng tetrahydrofolat. Nhờ đó folat được tái tạo dạng hoạt động để tổng hợp ADN → cần cho sinh sản hồng cầu; thiếu B12 làm folat bị 'kẹt' ở dạng methyl → thiếu máu hồng cầu to. Phản ứng methylmalonyl-CoA → succinyl-CoA của B12 lại liên quan chuyển hóa lipid và thần kinh.",
+      "Deoxyuridylat → thymidylat do tetrahydrofolat đảm nhận trực tiếp; B12 chỉ gián tiếp tái tạo folat."
+    ]
+  },
+  {
+    "id": 1795,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chỉ định của vitamin B12, TRỪ:",
+    "options": [
+      "Thiếu máu ưu sắc hồng cầu to",
+      "Viêm, đau dây thần kinh",
+      "Dự phòng thiếu máu sau cắt dạ dày",
+      "Thiếu máu nhược sắc do giun móc"
+    ],
+    "correct": 3,
+    "explanation": "Vitamin B12 chỉ định: thiếu máu ưu sắc hồng cầu to; viêm, đau dây thần kinh (liều cao, tiêm 500–5000 µg/ngày); dự phòng thiếu máu hoặc tổn thương thần kinh ở người cắt dạ dày, viêm ruột mạn (mất yếu tố nội/kém hấp thu); phối hợp vitamin khác khi suy nhược. Thiếu máu nhược sắc do giun móc là mất sắt mạn → phải bổ sung sắt, B12 không có tác dụng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12: chỉ định",
+    "distractorExplanations": [
+      "Thiếu máu ưu sắc hồng cầu to là chỉ định kinh điển của vitamin B12.",
+      "Viêm, đau dây thần kinh là chỉ định của B12, thường dùng liều cao đường tiêm.",
+      "Cắt dạ dày làm mất yếu tố nội → giáo trình chỉ định B12 dự phòng thiếu máu và tổn thương thần kinh.",
+      "Vitamin B12 chỉ định: thiếu máu ưu sắc hồng cầu to; viêm, đau dây thần kinh (liều cao, tiêm 500–5000 µg/ngày); dự phòng thiếu máu hoặc tổn thương thần kinh ở người cắt dạ dày, viêm ruột mạn (mất yếu tố nội/kém hấp thu); phối hợp vitamin khác khi suy nhược. Thiếu máu nhược sắc do giun móc là mất sắt mạn → phải bổ sung sắt, B12 không có tác dụng."
+    ]
+  },
+  {
+    "id": 1796,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Liều epoetin alfa tiêm tĩnh mạch hoặc dưới da theo giáo trình:",
+    "options": [
+      "50–100 đơn vị/kg/24 giờ",
+      "5–10 đơn vị/kg/24 giờ",
+      "500–1000 đơn vị/kg/24 giờ",
+      "2000–4000 đơn vị/kg/24 giờ"
+    ],
+    "correct": 0,
+    "explanation": "Erythropoietin chủ yếu do tế bào cạnh cầu thận tiết, kích thích tủy xương sinh sản hồng cầu. Chế phẩm epoetin alfa (Epogen, Eprex) lọ 2000, 4000 và 10000 đơn vị, tiêm tĩnh mạch hoặc dưới da 50–100 đơn vị/kg/24 giờ. Bẫy: con số 2000–10000 là hàm lượng lọ thuốc, không phải liều theo cân nặng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Erythropoietin",
+    "distractorExplanations": [
+      "Erythropoietin chủ yếu do tế bào cạnh cầu thận tiết, kích thích tủy xương sinh sản hồng cầu. Chế phẩm epoetin alfa (Epogen, Eprex) lọ 2000, 4000 và 10000 đơn vị, tiêm tĩnh mạch hoặc dưới da 50–100 đơn vị/kg/24 giờ. Bẫy: con số 2000–10000 là hàm lượng lọ thuốc, không phải liều theo cân nặng.",
+      "5–10 đơn vị/kg/24 giờ thấp hơn 10 lần liều giáo trình, không đủ kích thích tạo hồng cầu.",
+      "500–1000 đơn vị/kg/24 giờ cao gấp 10 lần liều giáo trình, dễ tăng hồng cầu quá mức.",
+      "2000–4000 là hàm lượng lọ chế phẩm (đơn vị/lọ), không phải liều tính theo kg cân nặng."
+    ]
+  },
+  {
+    "id": 1797,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chỉ định của erythropoietin theo giáo trình, TRỪ:",
+    "options": [
+      "Thiếu máu do viêm thận",
+      "Thiếu máu ác tính Biermer",
+      "Thiếu máu do thuốc chống ung thư",
+      "Thiếu máu do AIDS"
+    ],
+    "correct": 1,
+    "explanation": "Erythropoietin kích thích tủy xương sinh hồng cầu, được dùng trong thiếu máu do viêm thận (giảm tiết EPO nội sinh), tổn thương tủy xương, thiếu sắt, AIDS, hỗ trợ thiếu máu do mất máu sau phẫu thuật và do thuốc chống ung thư. Thiếu máu ác tính Biermer do thiếu yếu tố nội → không hấp thu B12 → rối loạn tổng hợp ADN; điều trị bằng tiêm vitamin B12 chứ không phải EPO.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Erythropoietin",
+    "distractorExplanations": [
+      "Viêm thận làm giảm tiết EPO nội sinh từ tế bào cạnh cầu thận – chỉ định điển hình của erythropoietin.",
+      "Erythropoietin kích thích tủy xương sinh hồng cầu, được dùng trong thiếu máu do viêm thận (giảm tiết EPO nội sinh), tổn thương tủy xương, thiếu sắt, AIDS, hỗ trợ thiếu máu do mất máu sau phẫu thuật và do thuốc chống ung thư. Thiếu máu ác tính Biermer do thiếu yếu tố nội → không hấp thu B12 → rối loạn tổng hợp ADN; điều trị bằng tiêm vitamin B12 chứ không phải EPO.",
+      "Erythropoietin hỗ trợ điều trị thiếu máu do dùng thuốc chống ung thư theo giáo trình.",
+      "Giáo trình nêu rõ erythropoietin được dùng trong thiếu máu do AIDS."
+    ]
+  },
+  {
+    "id": 1798,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các chất được giáo trình xếp vào thuốc chống thiếu máu khác, TRỪ:",
+    "options": [
+      "Cobalt clorid",
+      "Đồng",
+      "Vitamin K",
+      "Vitamin B6"
+    ],
+    "correct": 2,
+    "explanation": "Ngoài sắt, B12, acid folic, erythropoietin, giáo trình liệt kê thêm đồng, cobalt clorid, vitamin B6, vitamin B2 là các chất chống thiếu máu khác: đồng cần cho sử dụng sắt, cobalt là thành phần cấu trúc cobalamin và kích thích tạo hồng cầu, B6 tham gia tổng hợp hem. Vitamin K là vitamin cầm máu (tổng hợp yếu tố đông máu II, VII, IX, X), không thuộc nhóm chống thiếu máu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Các thuốc chống thiếu máu khác",
+    "distractorExplanations": [
+      "Cobalt clorid được giáo trình liệt kê trong nhóm thuốc chống thiếu máu khác.",
+      "Đồng được giáo trình nêu là chất hỗ trợ chống thiếu máu.",
+      "Ngoài sắt, B12, acid folic, erythropoietin, giáo trình liệt kê thêm đồng, cobalt clorid, vitamin B6, vitamin B2 là các chất chống thiếu máu khác: đồng cần cho sử dụng sắt, cobalt là thành phần cấu trúc cobalamin và kích thích tạo hồng cầu, B6 tham gia tổng hợp hem. Vitamin K là vitamin cầm máu (tổng hợp yếu tố đông máu II, VII, IX, X), không thuộc nhóm chống thiếu máu.",
+      "Vitamin B6 tham gia tổng hợp hem, được giáo trình xếp vào nhóm chống thiếu máu khác."
+    ]
+  },
+  {
+    "id": 1799,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN suy thận mạn lọc máu dùng epoetin 8 tuần, Hb không tăng, ferritin huyết thanh thấp. Xử trí hợp lý:",
+    "options": [
+      "Thêm vitamin B12",
+      "Tăng gấp đôi liều epoetin",
+      "Thêm acid folic",
+      "Bổ sung sắt"
+    ],
+    "correct": 3,
+    "explanation": "Erythropoietin kích thích tủy sản xuất ồ ạt hồng cầu mới, tiêu thụ lượng sắt rất lớn để tổng hợp hem. Ferritin thấp chứng tỏ kho sắt dự trữ cạn → tủy 'thiếu nguyên liệu', BN trơ với EPO. Xử trí đúng là bổ sung sắt (nguyên tắc 'sắt đi trước, EPO đi sau'), không phải tăng liều EPO. Giáo trình cũng nêu EPO dùng trong thiếu máu do thiếu sắt – tức phối hợp với bù sắt.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Erythropoietin và Sắt",
+    "distractorExplanations": [
+      "Vitamin B12 dùng cho thiếu máu hồng cầu to do thiếu B12; không giải quyết tình trạng cạn kho sắt.",
+      "Tăng liều epoetin không hiệu quả khi thiếu nguyên liệu sắt, lại tăng nguy cơ tăng huyết áp, huyết khối.",
+      "Acid folic dùng khi thiếu máu hồng cầu to do thiếu folat; dữ kiện ferritin thấp chỉ ra thiếu sắt.",
+      "Erythropoietin kích thích tủy sản xuất ồ ạt hồng cầu mới, tiêu thụ lượng sắt rất lớn để tổng hợp hem. Ferritin thấp chứng tỏ kho sắt dự trữ cạn → tủy 'thiếu nguyên liệu', BN trơ với EPO. Xử trí đúng là bổ sung sắt (nguyên tắc 'sắt đi trước, EPO đi sau'), không phải tăng liều EPO. Giáo trình cũng nêu EPO dùng trong thiếu máu do thiếu sắt – tức phối hợp với bù sắt."
+    ]
+  },
+  {
+    "id": 1800,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin nhóm B tham gia tổng hợp hem; thiếu nặng gây viêm dây thần kinh ngoại biên, thiếu máu, co giật:",
+    "options": [
+      "Vitamin B6",
+      "Vitamin B12",
+      "Vitamin B2",
+      "Acid folic"
+    ],
+    "correct": 0,
+    "explanation": "Vitamin B6 (pyridoxin) là coenzym của nhiều enzym, trong đó tham gia tổng hợp hem, chuyển tryptophan thành acid nicotinic. Thiếu B6 gây viêm da, lưỡi, khô môi; thiếu nặng gây viêm dây thần kinh ngoại biên, thiếu máu, co giật. Vì vậy B6 được xếp vào 'thuốc chống thiếu máu khác' và dùng phòng viêm thần kinh do isoniazid; không dùng cùng L-dopa.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B6",
+    "distractorExplanations": [
+      "Vitamin B6 (pyridoxin) là coenzym của nhiều enzym, trong đó tham gia tổng hợp hem, chuyển tryptophan thành acid nicotinic. Thiếu B6 gây viêm da, lưỡi, khô môi; thiếu nặng gây viêm dây thần kinh ngoại biên, thiếu máu, co giật. Vì vậy B6 được xếp vào 'thuốc chống thiếu máu khác' và dùng phòng viêm thần kinh do isoniazid; không dùng cùng L-dopa.",
+      "Vitamin B12 gây thiếu máu hồng cầu to và viêm đa dây thần kinh nhưng qua chuyển hóa folat và methylmalonyl-CoA, không tham gia tổng hợp hem; co giật không phải dấu hiệu điển hình.",
+      "Vitamin B2 là thành phần FMN, FAD; thiếu gây tổn thương da, niêm mạc, mắt, không gây co giật.",
+      "Acid folic tham gia tổng hợp ADN, thiếu gây thiếu máu hồng cầu to, không tham gia tổng hợp hem và không gây viêm thần kinh."
+    ]
+  },
+  {
+    "id": 1801,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Muối sắt đường uống có hàm lượng sắt nguyên tố cao nhất (~33%):",
+    "options": [
+      "Sắt sulfat khô",
+      "Sắt fumarat",
+      "Sắt sulfat ngậm nước",
+      "Sắt gluconat"
+    ],
+    "correct": 1,
+    "explanation": "Các muối sắt hóa trị II đường uống chứa tỷ lệ sắt nguyên tố khác nhau: sắt fumarat cao nhất (~33%), tiếp đến sắt sulfat khô (~30%), sắt sulfat ngậm nước (~20%) và thấp nhất là sắt gluconat (~12%). Khi quy đổi liều điều trị thiếu máu (tính theo sắt nguyên tố, thường ~200 mg/ngày ở người lớn), cần chọn số viên phù hợp từng muối để tránh thiếu hoặc quá liều.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt đường uống",
+    "distractorExplanations": [
+      "Sắt sulfat dạng khô chứa khoảng 30% sắt nguyên tố, đứng thứ hai sau sắt fumarat.",
+      "Các muối sắt hóa trị II đường uống chứa tỷ lệ sắt nguyên tố khác nhau: sắt fumarat cao nhất (~33%), tiếp đến sắt sulfat khô (~30%), sắt sulfat ngậm nước (~20%) và thấp nhất là sắt gluconat (~12%). Khi quy đổi liều điều trị thiếu máu (tính theo sắt nguyên tố, thường ~200 mg/ngày ở người lớn), cần chọn số viên phù hợp từng muối để tránh thiếu hoặc quá liều.",
+      "Sắt sulfat ngậm nước (heptahydrat) chỉ chứa khoảng 20% sắt nguyên tố, thấp hơn fumarat và sulfat khô.",
+      "Sắt gluconat chỉ chứa khoảng 12% sắt nguyên tố, thấp nhất trong các muối sắt uống phổ biến."
+    ]
+  },
+  {
+    "id": 1802,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chế phẩm sắt tiêm tĩnh mạch thế hệ mới ít nguy cơ sốc phản vệ hơn sắt dextran:",
+    "options": [
+      "Sắt oxalat",
+      "Sắt fumarat",
+      "Sắt sucrose",
+      "Sắt gluconat"
+    ],
+    "correct": 2,
+    "explanation": "Sắt dextran (thế hệ cũ) mang phức hợp cao phân tử dextran dễ kích hoạt phản ứng quá mẫn và sốc phản vệ chết người nên bắt buộc tiêm liều thử nghiệm. Các chế phẩm sắt tiêm thế hệ mới như sắt sucrose và ferric carboxymaltose giải phóng sắt ổn định hơn, không chứa gốc dextran nên an toàn hơn hẳn. Các muối oxalat, fumarat, gluconat chỉ dùng đường uống.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt đường tiêm tĩnh mạch",
+    "distractorExplanations": [
+      "Sắt oxalat (Feroxalat) là viên nén 50 mg dùng đường uống, không phải chế phẩm tiêm tĩnh mạch.",
+      "Sắt fumarat là muối sắt đường uống (~33% sắt nguyên tố), không dùng tiêm tĩnh mạch.",
+      "Sắt dextran (thế hệ cũ) mang phức hợp cao phân tử dextran dễ kích hoạt phản ứng quá mẫn và sốc phản vệ chết người nên bắt buộc tiêm liều thử nghiệm. Các chế phẩm sắt tiêm thế hệ mới như sắt sucrose và ferric carboxymaltose giải phóng sắt ổn định hơn, không chứa gốc dextran nên an toàn hơn hẳn. Các muối oxalat, fumarat, gluconat chỉ dùng đường uống.",
+      "Sắt gluconat (Fergon) là viên nén 0,3 g dùng đường uống, không phải dạng tiêm tĩnh mạch."
+    ]
+  },
+  {
+    "id": 1803,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Protein thuộc nhóm β-glycoprotein vận chuyển sắt đặc hiệu trong huyết tương:",
+    "options": [
+      "Apoferritin",
+      "Hemosiderin",
+      "Ferroportin",
+      "Transferrin"
+    ],
+    "correct": 3,
+    "explanation": "Sau khi vào máu từ ferritin niêm mạc ruột, sắt gắn với β-glycoprotein huyết tương gọi là transferrin để vận chuyển đặc hiệu tới tủy xương (tạo hồng cầu), mô (tạo enzym, myoglobin) hoặc nơi dự trữ. Sắt đi vào nội bào nhờ gắn thụ thể transferrin trên màng tế bào. Mẹo nhớ: apoferritin vận chuyển ở ruột, transferrin vận chuyển trong máu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Động học của sắt",
+    "distractorExplanations": [
+      "Apoferritin là albumin ở tế bào niêm mạc ruột mang sắt vào máu rồi quay lại niêm mạc, không phải β-glycoprotein huyết tương.",
+      "Hemosiderin là dạng sắt dự trữ lắng đọng không hòa tan trong mô khi thừa sắt, không làm nhiệm vụ vận chuyển.",
+      "Ferroportin là kênh xuất sắt trên màng đáy tế bào ruột và đại thực bào, chịu sự điều hòa ức chế của hepcidin.",
+      "Sau khi vào máu từ ferritin niêm mạc ruột, sắt gắn với β-glycoprotein huyết tương gọi là transferrin để vận chuyển đặc hiệu tới tủy xương (tạo hồng cầu), mô (tạo enzym, myoglobin) hoặc nơi dự trữ. Sắt đi vào nội bào nhờ gắn thụ thể transferrin trên màng tế bào. Mẹo nhớ: apoferritin vận chuyển ở ruột, transferrin vận chuyển trong máu."
+    ]
+  },
+  {
+    "id": 1804,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Tổng lượng sắt trong cơ thể và liều sắt uống trung bình ở người lớn theo giáo trình:",
+    "options": [
+      "3–5 g; 200 mg/ngày",
+      "3–5 g; 50 mg/ngày",
+      "10–15 g; 200 mg/ngày",
+      "1–2 g; 50 mg/ngày"
+    ],
+    "correct": 0,
+    "explanation": "Cơ thể người trưởng thành chứa khoảng 3–5 gam sắt, phân bố chủ yếu trong hemoglobin hồng cầu, myoglobin cơ, một số enzym và dự trữ ở gan, lách, tủy xương. Khi điều trị thiếu máu thiếu sắt ở người lớn, liều trung bình là 200 mg/ngày (hoặc 2–3 mg/kg/24 giờ), uống sau bữa ăn để giảm kích ứng tiêu hóa. Không nhầm 50 mg (hàm lượng viên sắt oxalat) với liều ngày.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt: vai trò và liều dùng",
+    "distractorExplanations": [
+      "Cơ thể người trưởng thành chứa khoảng 3–5 gam sắt, phân bố chủ yếu trong hemoglobin hồng cầu, myoglobin cơ, một số enzym và dự trữ ở gan, lách, tủy xương. Khi điều trị thiếu máu thiếu sắt ở người lớn, liều trung bình là 200 mg/ngày (hoặc 2–3 mg/kg/24 giờ), uống sau bữa ăn để giảm kích ứng tiêu hóa. Không nhầm 50 mg (hàm lượng viên sắt oxalat) với liều ngày.",
+      "3–5 g đúng là tổng lượng sắt cơ thể, nhưng liều uống trung bình ở người lớn là 200 mg/ngày chứ không phải 50 mg/ngày.",
+      "10–15 g gấp 2–3 lần lượng sắt sinh lý của người trưởng thành, dễ gây nhiễm mô hemosiderin.",
+      "1–2 g quá thấp so với tổng lượng sắt cơ thể (3–5 g), còn 50 mg/ngày là hàm lượng một viên sắt oxalat chứ không phải liều trung bình."
+    ]
+  },
+  {
+    "id": 1805,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Quy định dùng chế phẩm sắt đường uống theo giáo trình ĐÚNG, TRỪ:",
+    "options": [
+      "Trẻ dưới 12 tuổi dùng siro",
+      "Người cao tuổi dùng viên nén",
+      "Uống sau bữa ăn giảm kích ứng",
+      "Liều người lớn 2–3 mg/kg/ngày"
+    ],
+    "correct": 1,
+    "explanation": "Giáo trình quy định rõ: trẻ dưới 12 tuổi VÀ người cao tuổi không được dùng viên sắt mà chỉ dùng dạng siro hoặc thuốc giọt (do khó nuốt, nguy cơ mắc kẹt viên gây loét thực quản, kích ứng niêm mạc tiêu hóa nặng). Dạng lỏng giúp dễ chia liều và dung nạp tốt hơn ở hai nhóm tuổi nhạy cảm này. Bẫy thi: sinh viên hay quên đối tượng người cao tuổi cũng bị cấm dùng dạng viên.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt: chống chỉ định và liều dùng",
+    "distractorExplanations": [
+      "Trẻ dưới 12 tuổi chỉ dùng dạng siro hoặc thuốc giọt là quy định đúng trong giáo trình.",
+      "Giáo trình quy định rõ: trẻ dưới 12 tuổi VÀ người cao tuổi không được dùng viên sắt mà chỉ dùng dạng siro hoặc thuốc giọt (do khó nuốt, nguy cơ mắc kẹt viên gây loét thực quản, kích ứng niêm mạc tiêu hóa nặng). Dạng lỏng giúp dễ chia liều và dung nạp tốt hơn ở hai nhóm tuổi nhạy cảm này. Bẫy thi: sinh viên hay quên đối tượng người cao tuổi cũng bị cấm dùng dạng viên.",
+      "Giáo trình khuyến cáo uống sắt sau bữa ăn để giảm kích ứng niêm mạc dạ dày – ruột.",
+      "Liều trung bình cho người lớn theo giáo trình là 200 mg/ngày hoặc 2–3 mg/kg/24 giờ."
+    ]
+  },
+  {
+    "id": 1806,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN 28 tuổi thiếu máu tan máu mạn do hồng cầu hình cầu, nên bổ sung thuốc nào?",
+    "options": [
+      "Sắt sulfat",
+      "Sắt dextran",
+      "Acid folic",
+      "Vitamin B6"
+    ],
+    "correct": 2,
+    "explanation": "Trong thiếu máu tan máu mạn, tủy xương phải tăng sinh hồng cầu bù trừ liên tục nên tiêu thụ rất nhiều folat để tổng hợp ADN → dễ thiếu folat thứ phát; vì vậy giáo trình xếp thiếu máu tan máu vào chỉ định của acid folic. Ngược lại, sắt giải phóng từ hồng cầu vỡ được giữ lại trong cơ thể, bổ sung thêm sắt dễ gây nhiễm hemosiderin nên sắt bị chống chỉ định.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Sắt và Acid folic",
+    "distractorExplanations": [
+      "Sắt sulfat chống chỉ định trong thiếu máu tan máu vì cơ thể không mất sắt ra ngoài, bổ sung thêm gây ứ sắt mô.",
+      "Sắt dextran cũng chống chỉ định trong thiếu máu tan máu do làm tăng nguy cơ nhiễm hemosiderin.",
+      "Trong thiếu máu tan máu mạn, tủy xương phải tăng sinh hồng cầu bù trừ liên tục nên tiêu thụ rất nhiều folat để tổng hợp ADN → dễ thiếu folat thứ phát; vì vậy giáo trình xếp thiếu máu tan máu vào chỉ định của acid folic. Ngược lại, sắt giải phóng từ hồng cầu vỡ được giữ lại trong cơ thể, bổ sung thêm sắt dễ gây nhiễm hemosiderin nên sắt bị chống chỉ định.",
+      "Vitamin B6 chỉ tham gia tổng hợp hem và dùng trong thiếu B6 hoặc phòng viêm thần kinh do isoniazid, không phải thuốc bù chính trong tan máu."
+    ]
+  },
+  {
+    "id": 1807,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc gắp sắt đường uống thải trừ qua nước tiểu dùng trong ứ sắt mạn, ngoài deferasirox:",
+    "options": [
+      "Deferoxamin",
+      "Dimercaprol",
+      "Calci EDTA",
+      "Deferiprone"
+    ],
+    "correct": 3,
+    "explanation": "BN truyền máu nhiều lần (như Thalassemia) bị ứ đọng sắt mạn ở gan và cơ tim; ngoài deferasirox (thải chủ yếu qua phân), deferiprone cũng là thuốc gắp sắt đường uống tiện dụng, tạo chelat thải sắt qua nước tiểu. Deferoxamin hấp thu kém qua tiêu hóa nên phải tiêm/truyền (chủ yếu dùng trong ngộ độc sắt cấp). Dimercaprol và calci EDTA dùng gắp kim loại nặng khác.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Ứ đọng sắt mạn tính",
+    "distractorExplanations": [
+      "Deferoxamin không dùng đường uống để thải sắt toàn thân vì hấp thu rất kém, phải tiêm truyền tĩnh mạch hoặc dưới da.",
+      "Dimercaprol (BAL) là chất giải độc arsen, thủy ngân, vàng; không phải thuốc gắp sắt điều trị ứ sắt mạn.",
+      "Calci EDTA dùng giải độc chì, không dùng thải sắt mạn tính.",
+      "BN truyền máu nhiều lần (như Thalassemia) bị ứ đọng sắt mạn ở gan và cơ tim; ngoài deferasirox (thải chủ yếu qua phân), deferiprone cũng là thuốc gắp sắt đường uống tiện dụng, tạo chelat thải sắt qua nước tiểu. Deferoxamin hấp thu kém qua tiêu hóa nên phải tiêm/truyền (chủ yếu dùng trong ngộ độc sắt cấp). Dimercaprol và calci EDTA dùng gắp kim loại nặng khác."
+    ]
+  },
+  {
+    "id": 1808,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trẻ ngộ độc sắt cấp đang truyền deferoxamin, dấu hiệu nước tiểu gợi ý đã dọn sạch sắt tự do:",
+    "options": [
+      "Nước tiểu nhạt màu dần",
+      "Nước tiểu đục trắng như sữa",
+      "Nước tiểu xanh lục trở lại",
+      "Nước tiểu đỏ cam đậm dần"
+    ],
+    "correct": 0,
+    "explanation": "Deferoxamin gắn đặc hiệu với ion Fe3+ tự do tạo phức hợp chelat ferrioxamin bền vững đào thải qua thận, làm nước tiểu chuyển màu đỏ cam/rượu vang hồng (vin rose) đặc trưng. Theo dõi lâm sàng thấy nước tiểu nhạt màu dần chứng tỏ lượng sắt tự do gây độc trong tuần hoàn đã giảm mạnh và được dọn sạch, là cơ sở cân nhắc giảm liều hoặc ngừng truyền.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Ngộ độc sắt và Deferoxamin",
+    "distractorExplanations": [
+      "Deferoxamin gắn đặc hiệu với ion Fe3+ tự do tạo phức hợp chelat ferrioxamin bền vững đào thải qua thận, làm nước tiểu chuyển màu đỏ cam/rượu vang hồng (vin rose) đặc trưng. Theo dõi lâm sàng thấy nước tiểu nhạt màu dần chứng tỏ lượng sắt tự do gây độc trong tuần hoàn đã giảm mạnh và được dọn sạch, là cơ sở cân nhắc giảm liều hoặc ngừng truyền.",
+      "Nước tiểu đục trắng như sữa gợi ý tiểu dưỡng chấp hoặc nhiễm khuẩn, không liên quan đến phức hợp ferrioxamin.",
+      "Màu xanh lục không phải màu của phức chelat sắt – deferoxamin (đặc trưng của phức này là đỏ cam/rượu vang hồng).",
+      "Nước tiểu đỏ cam đậm chứng tỏ phức hợp ferrioxamin vẫn đang được tạo thành nhiều do còn nhiều sắt tự do trong máu."
+    ]
+  },
+  {
+    "id": 1809,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Enzym ở ruột thủy phân folat dạng polyglutamat từ thức ăn trước khi khử và hấp thu:",
+    "options": [
+      "DHF reductase",
+      "Carboxypeptidase",
+      "Cynureninase",
+      "Ferrochelatase"
+    ],
+    "correct": 1,
+    "explanation": "Acid folic tự nhiên trong thực phẩm tồn tại dưới dạng chuỗi polyglutamat không qua được màng ruột. Vào ống tiêu hóa, chuỗi này phải được thủy phân cắt bớt gốc glutamat nhờ enzym carboxypeptidase, sau đó mới bị khử nhờ dihydrofolat (DHF) reductase ở niêm mạc ruột và methyl hóa tạo MDHF để hấp thu vào máu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic: dược động học",
+    "distractorExplanations": [
+      "DHF reductase là enzym khử folat ở bước sau thủy phân chứ không cắt liên kết polyglutamat.",
+      "Acid folic tự nhiên trong thực phẩm tồn tại dưới dạng chuỗi polyglutamat không qua được màng ruột. Vào ống tiêu hóa, chuỗi này phải được thủy phân cắt bớt gốc glutamat nhờ enzym carboxypeptidase, sau đó mới bị khử nhờ dihydrofolat (DHF) reductase ở niêm mạc ruột và methyl hóa tạo MDHF để hấp thu vào máu.",
+      "Cynureninase là enzym phụ thuộc vitamin B6 chuyển tryptophan thành acid nicotinic, không liên quan hấp thu folat.",
+      "Ferrochelatase là enzym gắn sắt vào protoporphyrin IX tạo hem, không tham gia chuyển hóa folat."
+    ]
+  },
+  {
+    "id": 1810,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN viêm khớp dạng thấp dùng methotrexat kéo dài, thuốc phối hợp giảm độc tính huyết học:",
+    "options": [
+      "Vitamin B12",
+      "Sắt fumarat",
+      "Acid folic",
+      "Epoetin alfa"
+    ],
+    "correct": 2,
+    "explanation": "Methotrexat là thuốc kháng acid folic (ức chế enzym dihydrofolat reductase), ngăn tạo tetrahydrofolat dẫn đến thiếu folat, ức chế tổng hợp ADN và gây thiếu máu hồng cầu to, giảm tế bào máu. Giáo trình chỉ định bổ sung acid folic cho người đang điều trị thuốc kháng acid folic (methotrexat) để phục hồi kho folat cho tế bào lành.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic: chỉ định",
+    "distractorExplanations": [
+      "Vitamin B12 không bù trực tiếp được tình trạng ức chế DHF reductase do methotrexat gây ra; phải bổ sung acid folic (hoặc acid folinic).",
+      "Sắt fumarat dùng cho thiếu máu thiếu sắt nhược sắc, không giải quyết thiếu máu hồng cầu to do thuốc kháng folat.",
+      "Methotrexat là thuốc kháng acid folic (ức chế enzym dihydrofolat reductase), ngăn tạo tetrahydrofolat dẫn đến thiếu folat, ức chế tổng hợp ADN và gây thiếu máu hồng cầu to, giảm tế bào máu. Giáo trình chỉ định bổ sung acid folic cho người đang điều trị thuốc kháng acid folic (methotrexat) để phục hồi kho folat cho tế bào lành.",
+      "Epoetin alfa kích thích tiền thân hồng cầu nhưng không khắc phục được khâu tổng hợp ADN bị methotrexat phong bế."
+    ]
+  },
+  {
+    "id": 1811,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Liều acid folic điều trị thiếu máu hồng cầu to cho trẻ dưới 1 tuổi theo giáo trình:",
+    "options": [
+      "50 µg/kg/24 giờ",
+      "200 µg/kg/24 giờ",
+      "5 mg/kg/24 giờ",
+      "500 µg/kg/24 giờ"
+    ],
+    "correct": 3,
+    "explanation": "Giáo trình phân chia liều điều trị thiếu máu hồng cầu to theo tuổi: người lớn và trẻ em trên 1 tuổi dùng 5 mg/24 giờ; trẻ em dưới 1 tuổi dùng 500 µg/kg/24 giờ (tức 0,5 mg/kg/24 giờ). Mức 200–400 µg/24 giờ là liều bổ sung cho phụ nữ mang thai (không tính theo kg). Không nhầm 5 mg/ngày của người lớn thành 5 mg/kg ở trẻ nhỏ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic: chế phẩm và liều dùng",
+    "distractorExplanations": [
+      "50 µg/kg/24 giờ quá thấp so với liều điều trị thiếu máu hồng cầu to của giáo trình.",
+      "200 µg/24 giờ (không theo kg) là mức cận dưới bổ sung cho phụ nữ mang thai, không phải liều điều trị cho trẻ dưới 1 tuổi.",
+      "5 mg/24 giờ là liều cố định cho người lớn và trẻ trên 1 tuổi, nếu tính 5 mg/kg cho trẻ nhỏ sẽ quá liều gấp 10 lần.",
+      "Giáo trình phân chia liều điều trị thiếu máu hồng cầu to theo tuổi: người lớn và trẻ em trên 1 tuổi dùng 5 mg/24 giờ; trẻ em dưới 1 tuổi dùng 500 µg/kg/24 giờ (tức 0,5 mg/kg/24 giờ). Mức 200–400 µg/24 giờ là liều bổ sung cho phụ nữ mang thai (không tính theo kg). Không nhầm 5 mg/ngày của người lớn thành 5 mg/kg ở trẻ nhỏ."
+    ]
+  },
+  {
+    "id": 1812,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các đối tượng sau được giáo trình chỉ định bổ sung acid folic, TRỪ:",
+    "options": [
+      "Thiếu máu nhược sắc",
+      "Dùng thuốc hydantoin",
+      "Thiếu máu tan máu",
+      "Người bệnh sốt rét"
+    ],
+    "correct": 0,
+    "explanation": "Giáo trình chỉ định acid folic cho thiếu máu hồng cầu to, thiếu máu tan máu (do tăng sinh hồng cầu tiêu thụ folat), người dùng methotrexat, người dùng thuốc chống động kinh nhóm hydantoin, bệnh nhân sốt rét (ký sinh trùng và thuốc sốt rét ảnh hưởng chuyển hóa folat) và phụ nữ mang thai. Thiếu máu nhược sắc là đặc trưng của thiếu sắt, điều trị bằng sắt.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Acid folic: chỉ định",
+    "distractorExplanations": [
+      "Giáo trình chỉ định acid folic cho thiếu máu hồng cầu to, thiếu máu tan máu (do tăng sinh hồng cầu tiêu thụ folat), người dùng methotrexat, người dùng thuốc chống động kinh nhóm hydantoin, bệnh nhân sốt rét (ký sinh trùng và thuốc sốt rét ảnh hưởng chuyển hóa folat) và phụ nữ mang thai. Thiếu máu nhược sắc là đặc trưng của thiếu sắt, điều trị bằng sắt.",
+      "Thuốc chống động kinh hydantoin (phenytoin) gây thiếu folat nên là chỉ định của acid folic.",
+      "Thiếu máu tan máu làm tăng nhu cầu folat cho tạo máu nên thuộc chỉ định bổ sung acid folic.",
+      "Bệnh nhân sốt rét được giáo trình liệt kê rõ vào nhóm đối tượng cần bổ sung acid folic."
+    ]
+  },
+  {
+    "id": 1813,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vi sinh vật được dùng để nuôi cấy sản xuất vitamin B12:",
+    "options": [
+      "Escherichia coli",
+      "Streptomyces griseus",
+      "Saccharomyces cerevisiae",
+      "Bacillus subtilis"
+    ],
+    "correct": 1,
+    "explanation": "Trong tự nhiên, vitamin B12 có chủ yếu trong thực phẩm nguồn gốc động vật (thịt, cá, trứng, gan) và được một số vi khuẩn ruột tổng hợp lượng nhỏ. Trong sản xuất công nghiệp, người ta thu nhận vitamin B12 từ môi trường nuôi cấy xạ khuẩn Streptomyces griseus (vi sinh vật nổi tiếng cũng sinh streptomycin). Thực vật hầu như không chứa vitamin B12.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12: nguồn gốc và nhu cầu",
+    "distractorExplanations": [
+      "Escherichia coli sống ở ruột chỉ tổng hợp một lượng rất nhỏ B12, không phải nguồn nuôi cấy sản xuất nêu trong giáo trình.",
+      "Trong tự nhiên, vitamin B12 có chủ yếu trong thực phẩm nguồn gốc động vật (thịt, cá, trứng, gan) và được một số vi khuẩn ruột tổng hợp lượng nhỏ. Trong sản xuất công nghiệp, người ta thu nhận vitamin B12 từ môi trường nuôi cấy xạ khuẩn Streptomyces griseus (vi sinh vật nổi tiếng cũng sinh streptomycin). Thực vật hầu như không chứa vitamin B12.",
+      "Saccharomyces cerevisiae (men bia) giàu vitamin nhóm B khác như B1, B2, PP nhưng không phải nguồn tổng hợp B12.",
+      "Bacillus subtilis là vi khuẩn dùng trong chế phẩm men vi sinh tiêu hóa, không dùng nuôi cấy thu B12."
+    ]
+  },
+  {
+    "id": 1814,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Đặc điểm dược động học của vitamin B12 sau đây ĐÚNG, TRỪ:",
+    "options": [
+      "Tích trữ ~90% lượng thuốc ở gan",
+      "Cần yếu tố nội để hấp thu đường uống",
+      "Thải trừ chậm chủ yếu qua mật",
+      "Vận chuyển trong máu nhờ transcobalamin II"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình, vitamin B12 hấp thu qua đường tiêu hóa nhờ yếu tố nội của niêm mạc dạ dày, vào máu gắn transcobalamin II tới mô, tích trữ nhiều ở gan (~90%), thần kinh trung ương, tim và nhau thai. Tuy nhiên lượng dư thừa không gắn protein được thải trừ NHANH qua nước tiểu, phần lớn trong 8 giờ đầu – không phải thải trừ chậm qua mật.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12: dược động học",
+    "distractorExplanations": [
+      "Giáo trình nêu rõ vitamin B12 tích trữ nhiều nhất ở gan (khoảng 90% tổng lượng dự trữ cơ thể).",
+      "Muốn hấp thu B12 qua đường tiêu hóa bắt buộc phải có yếu tố nội (glycoprotein dạ dày).",
+      "Theo giáo trình, vitamin B12 hấp thu qua đường tiêu hóa nhờ yếu tố nội của niêm mạc dạ dày, vào máu gắn transcobalamin II tới mô, tích trữ nhiều ở gan (~90%), thần kinh trung ương, tim và nhau thai. Tuy nhiên lượng dư thừa không gắn protein được thải trừ NHANH qua nước tiểu, phần lớn trong 8 giờ đầu – không phải thải trừ chậm qua mật.",
+      "Vào máu, vitamin B12 gắn với transcobalamin II để vận chuyển tới các mô."
+    ]
+  },
+  {
+    "id": 1815,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chế phẩm cobalamin có cả dạng viên uống và ống tiêm hàm lượng đến 5000 µg theo giáo trình:",
+    "options": [
+      "Cyanocobalamin",
+      "Deoxyadenosylcobalamin",
+      "Methylcobalamin",
+      "Hydroxocobalamin"
+    ],
+    "correct": 3,
+    "explanation": "Trong các cobalamin hoạt động, giáo trình nhấn mạnh hai chế phẩm chính là cyanocobalamin (Redisol, ống 30, 100, 500 và 1000 µg) và hydroxocobalamin (Codroxomin, ống tiêm hàm lượng 50–5000 µg kèm dạng viên 200, 500 và 1000 µg). Hydroxocobalamin gắn protein huyết tương bền hơn nên duy trì nồng độ lâu hơn cyanocobalamin.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12: chế phẩm và liều dùng",
+    "distractorExplanations": [
+      "Theo giáo trình, cyanocobalamin (Redisol) được nêu ở dạng ống 30, 100, 500 và 1000 µg.",
+      "5-deoxyadenosylcobalamin là dạng coenzym nội sinh trong ty thể, không có chế phẩm điều trị phổ biến như hydroxocobalamin.",
+      "Methylcobalamin là một dạng coenzym nội sinh của B12 nhưng không phải chế phẩm Codroxomin ống 50–5000 µg nêu trong giáo trình.",
+      "Trong các cobalamin hoạt động, giáo trình nhấn mạnh hai chế phẩm chính là cyanocobalamin (Redisol, ống 30, 100, 500 và 1000 µg) và hydroxocobalamin (Codroxomin, ống tiêm hàm lượng 50–5000 µg kèm dạng viên 200, 500 và 1000 µg). Hydroxocobalamin gắn protein huyết tương bền hơn nên duy trì nồng độ lâu hơn cyanocobalamin."
+    ]
+  },
+  {
+    "id": 1816,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN thiếu máu hồng cầu to do thiếu B12 nhưng chỉ uống acid folic liều cao; nguy cơ xảy ra:",
+    "options": [
+      "Hết thiếu máu nhưng nặng tổn thương thần kinh",
+      "Gây ứ đọng sắt và nhiễm hemosiderin tại gan",
+      "Làm nặng thêm tình trạng thiếu máu hồng cầu to",
+      "Gây tăng huyết áp và thuyên tắc mạch huyết khối"
+    ],
+    "correct": 0,
+    "explanation": "Acid folic liều cao đi thẳng vào con đường tổng hợp ADN, giúp tủy xương tạo lại hồng cầu bình thường nên che lấp triệu chứng thiếu máu. Tuy nhiên acid folic không thay thế được B12 trong phản ứng L-methylmalonyl-CoA → succinyl-CoA cần cho chuyển hóa lipid bao myelin thần kinh. Hậu quả là tổn thương đa dây thần kinh tiếp tục tiến triển nặng, dễ bỏ sót chẩn đoán.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12 và Acid folic",
+    "distractorExplanations": [
+      "Acid folic liều cao đi thẳng vào con đường tổng hợp ADN, giúp tủy xương tạo lại hồng cầu bình thường nên che lấp triệu chứng thiếu máu. Tuy nhiên acid folic không thay thế được B12 trong phản ứng L-methylmalonyl-CoA → succinyl-CoA cần cho chuyển hóa lipid bao myelin thần kinh. Hậu quả là tổn thương đa dây thần kinh tiếp tục tiến triển nặng, dễ bỏ sót chẩn đoán.",
+      "Acid folic không gây ứ đọng sắt hay nhiễm hemosiderin (đó là hậu quả của thừa sắt hoặc tan máu).",
+      "Acid folic liều cao tạm thời cải thiện dòng hồng cầu chứ không làm nặng thêm tình trạng thiếu máu trên xét nghiệm.",
+      "Tăng huyết áp và thuyên tắc mạch huyết khối là biến chứng quá liều hoặc vượt ngưỡng Hb của erythropoietin."
+    ]
+  },
+  {
+    "id": 1817,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN viêm đa dây thần kinh cần điều trị bằng vitamin B12; đường dùng và liều theo giáo trình:",
+    "options": [
+      "Uống 500–5000 µg/ngày",
+      "Tiêm 500–5000 µg/ngày",
+      "Uống 2–10 µg/ngày",
+      "Tiêm 100–1000 µg/tháng"
+    ],
+    "correct": 1,
+    "explanation": "Giáo trình tách hai phác đồ liều B12: điều trị thiếu máu khởi đầu 100–1000 µg/24 giờ trong 1–2 tuần rồi duy trì 100–1000 µg/lần/tháng; còn điều trị viêm dây thần kinh phải dùng liều cao và bắt buộc dạng tiêm 500–5000 µg/ngày để đạt nồng độ cao thấm vào mô thần kinh. Lưu ý theo dõi phản ứng dị ứng nặng khi tiêm liều cao.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12: chế phẩm và liều dùng",
+    "distractorExplanations": [
+      "Đường uống hấp thu phụ thuộc yếu tố nội và hạn chế liều tối đa, giáo trình yêu cầu dùng dạng tiêm cho viêm dây thần kinh.",
+      "Giáo trình tách hai phác đồ liều B12: điều trị thiếu máu khởi đầu 100–1000 µg/24 giờ trong 1–2 tuần rồi duy trì 100–1000 µg/lần/tháng; còn điều trị viêm dây thần kinh phải dùng liều cao và bắt buộc dạng tiêm 500–5000 µg/ngày để đạt nồng độ cao thấm vào mô thần kinh. Lưu ý theo dõi phản ứng dị ứng nặng khi tiêm liều cao.",
+      "2 µg/ngày chỉ là nhu cầu sinh lý hằng ngày của người bình thường, không có tác dụng điều trị viêm thần kinh.",
+      "100–1000 µg/lần/tháng là liều DUY TRÌ trong điều trị thiếu máu, quá thấp cho viêm dây thần kinh."
+    ]
+  },
+  {
+    "id": 1818,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Mối liên quan sinh hóa giữa vitamin B12 và acid folic sau đây ĐÚNG, TRỪ:",
+    "options": [
+      "Folat cần tạo ADN-thymin",
+      "B12 tái tạo tetrahydrofolat",
+      "Folat tham gia tạo succinyl-CoA",
+      "Thiếu B12 gây tăng homocystein"
+    ],
+    "correct": 2,
+    "explanation": "Phản ứng chuyển L-methylmalonyl-CoA thành succinyl-CoA chỉ cần vitamin B12 làm coenzym (không cần acid folic), phục vụ chuyển hóa ceton, lipid và hệ thần kinh. Còn B12 và folat giao nhau tại phản ứng 5-methyl-THF + homocystein → methionin + THF: nhờ B12 mà folat được tái tạo để tạo ADN-thymin, nên thiếu B12 làm tăng homocystein và acid methylmalonic máu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B12 và Acid folic",
+    "distractorExplanations": [
+      "Tetrahydrofolat chuyển deoxyuridylat thành thymidylat để tổng hợp ADN-thymin.",
+      "B12 chuyển nhóm methyl từ 5-methyl-THF sang homocystein, giải phóng tetrahydrofolat dạng hoạt động.",
+      "Phản ứng chuyển L-methylmalonyl-CoA thành succinyl-CoA chỉ cần vitamin B12 làm coenzym (không cần acid folic), phục vụ chuyển hóa ceton, lipid và hệ thần kinh. Còn B12 và folat giao nhau tại phản ứng 5-methyl-THF + homocystein → methionin + THF: nhờ B12 mà folat được tái tạo để tạo ADN-thymin, nên thiếu B12 làm tăng homocystein và acid methylmalonic máu.",
+      "Thiếu B12 làm ứ cơ chất homocystein do phản ứng tạo methionin bị ngừng trệ."
+    ]
+  },
+  {
+    "id": 1819,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chế phẩm erythropoietin được gắn thêm chuỗi acid sialic giúp kéo dài thời gian bán thải:",
+    "options": [
+      "Epoetin alfa",
+      "Romiplostim",
+      "Filgrastim",
+      "Darbepoetin alfa"
+    ],
+    "correct": 3,
+    "explanation": "Darbepoetin alfa là chế phẩm tái tổ hợp thế hệ mới của erythropoietin, được bổ sung thêm chuỗi acid sialic chứa nhiều carbohydrate nên làm chậm thanh thải qua thận và kéo dài thời gian bán thải gấp ~3 lần so với epoetin alfa. Nhờ vậy bệnh nhân suy thận mạn chỉ cần tiêm thưa hơn (mỗi tuần hoặc mỗi 2 tuần một lần) mà vẫn giữ cùng cảnh báo mục tiêu Hb.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Erythropoietin",
+    "distractorExplanations": [
+      "Epoetin alfa có cấu trúc giống erythropoietin nội sinh, không gắn thêm chuỗi acid sialic nên t1/2 ngắn hơn, phải tiêm nhiều lần/tuần.",
+      "Romiplostim là chất chủ vận thụ thể thrombopoietin kích thích tạo tiểu cầu, không liên quan đến erythropoietin.",
+      "Filgrastim là yếu tố kích thích dòng bạch cầu hạt (G-CSF), không phải erythropoietin.",
+      "Darbepoetin alfa là chế phẩm tái tổ hợp thế hệ mới của erythropoietin, được bổ sung thêm chuỗi acid sialic chứa nhiều carbohydrate nên làm chậm thanh thải qua thận và kéo dài thời gian bán thải gấp ~3 lần so với epoetin alfa. Nhờ vậy bệnh nhân suy thận mạn chỉ cần tiêm thưa hơn (mỗi tuần hoặc mỗi 2 tuần một lần) mà vẫn giữ cùng cảnh báo mục tiêu Hb."
+    ]
+  },
+  {
+    "id": 1820,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN suy thận mạn đang tiêm epoetin alfa có Hb 12,6 g/dL. Xử trí an toàn nhất:",
+    "options": [
+      "Giảm liều hoặc tạm ngừng epoetin",
+      "Tăng liều kèm truyền sắt tĩnh mạch",
+      "Duy trì liều để đạt Hb 14 g/dL",
+      "Chuyển sang tiêm pegfilgrastim"
+    ],
+    "correct": 0,
+    "explanation": "Theo cảnh báo an toàn hộp đen, không được nâng Hb vượt quá 11,5–12 g/dL khi dùng EPO (mục tiêu chuẩn 10–11,5 g/dL). Hb > 12 g/dL làm tăng độ nhớt máu, dẫn tới tăng đột biến biến cố tử vong tim mạch, nhồi máu cơ tim, đột quỵ và huyết khối tĩnh mạch sâu. Khi Hb đã đạt 12,6 g/dL, phải giảm liều hoặc tạm ngừng epoetin ngay.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Erythropoietin: cảnh báo an toàn",
+    "distractorExplanations": [
+      "Theo cảnh báo an toàn hộp đen, không được nâng Hb vượt quá 11,5–12 g/dL khi dùng EPO (mục tiêu chuẩn 10–11,5 g/dL). Hb > 12 g/dL làm tăng độ nhớt máu, dẫn tới tăng đột biến biến cố tử vong tim mạch, nhồi máu cơ tim, đột quỵ và huyết khối tĩnh mạch sâu. Khi Hb đã đạt 12,6 g/dL, phải giảm liều hoặc tạm ngừng epoetin ngay.",
+      "Tăng liều EPO và truyền thêm sắt khi Hb đã vượt 12 g/dL sẽ đẩy Hb tăng cao hơn nữa, gây nguy cơ tắc mạch nguy hiểm.",
+      "Nâng Hb lên mức người khỏe mạnh (14 g/dL) bị nghiêm cấm khi dùng EPO vì làm tăng mạnh tỷ lệ tử vong tim mạch và đột quỵ.",
+      "Pegfilgrastim kích thích dòng bạch cầu hạt (G-CSF), không thay thế epoetin và không phải cách xử trí quá ngưỡng Hb."
+    ]
+  },
+  {
+    "id": 1821,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vị trí thụ thể đích mà erythropoietin gắn kết để kích thích tạo hồng cầu tại tủy xương:",
+    "options": [
+      "Thụ thể c-Mpl mẫu tiểu cầu",
+      "Thụ thể trên tế bào CFU-E",
+      "Thụ thể trên tiền thân bạch cầu",
+      "Thụ thể transferrin màng tế bào"
+    ],
+    "correct": 1,
+    "explanation": "Erythropoietin nội sinh (từ tế bào cạnh cầu thận) hoặc tái tổ hợp gắn trực tiếp lên thụ thể EPO trên bề mặt tế bào tiền thân dòng hồng cầu (CFU-E: Colony-Forming Unit – Erythroid) trong tủy xương. Hoạt hóa thụ thể thúc đẩy tăng sinh, biệt hóa và giải phóng hồng cầu lưới ra máu ngoại vi sau vài ngày, đòi hỏi tủy xương phải có đủ sắt dự trữ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Erythropoietin: cơ chế",
+    "distractorExplanations": [
+      "Thụ thể c-Mpl là thụ thể của thrombopoietin trên mẫu tiểu cầu, là đích tác dụng của romiplostim và eltrombopag.",
+      "Erythropoietin nội sinh (từ tế bào cạnh cầu thận) hoặc tái tổ hợp gắn trực tiếp lên thụ thể EPO trên bề mặt tế bào tiền thân dòng hồng cầu (CFU-E: Colony-Forming Unit – Erythroid) trong tủy xương. Hoạt hóa thụ thể thúc đẩy tăng sinh, biệt hóa và giải phóng hồng cầu lưới ra máu ngoại vi sau vài ngày, đòi hỏi tủy xương phải có đủ sắt dự trữ.",
+      "Thụ thể trên tiền thân dòng bạch cầu hạt là đích của G-CSF (filgrastim) và GM-CSF (sargramostim).",
+      "Thụ thể transferrin giúp đưa phức sắt – transferrin vào nội bào chứ không phải thụ thể tín hiệu của erythropoietin."
+    ]
+  },
+  {
+    "id": 1822,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN nhiễm HIV bị thiếu máu nặng do dùng zidovudin; thuốc kích thích tạo máu phù hợp:",
+    "options": [
+      "Filgrastim",
+      "Romiplostim",
+      "Epoetin alfa",
+      "Sargramostim"
+    ],
+    "correct": 2,
+    "explanation": "Zidovudin (AZT) ức chế tủy xương gây thiếu máu rõ rệt ở BN HIV/AIDS. Giáo trình nêu EPO được dùng trong thiếu máu do AIDS, và hướng dẫn lâm sàng chỉ định epoetin alfa để kích thích tiền thân dòng hồng cầu (CFU-E) khắc phục thiếu máu do zidovudin, giảm nhu cầu truyền máu cho người bệnh. Cần kiểm tra đủ kho sắt dự trữ trước khi dùng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Erythropoietin",
+    "distractorExplanations": [
+      "Filgrastim kích thích dòng bạch cầu hạt trung tính (G-CSF), không điều trị thiếu máu giảm hồng cầu do zidovudin.",
+      "Romiplostim kích thích tạo tiểu cầu (chủ vận c-Mpl), không tăng sinh dòng hồng cầu.",
+      "Zidovudin (AZT) ức chế tủy xương gây thiếu máu rõ rệt ở BN HIV/AIDS. Giáo trình nêu EPO được dùng trong thiếu máu do AIDS, và hướng dẫn lâm sàng chỉ định epoetin alfa để kích thích tiền thân dòng hồng cầu (CFU-E) khắc phục thiếu máu do zidovudin, giảm nhu cầu truyền máu cho người bệnh. Cần kiểm tra đủ kho sắt dự trữ trước khi dùng.",
+      "Sargramostim kích thích dòng hạt – đại thực bào (GM-CSF), không phải lựa chọn điều trị thiếu máu hồng cầu do zidovudin."
+    ]
+  },
+  {
+    "id": 1823,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Đặc điểm của nhóm kích thích dòng bạch cầu hạt (G-CSF) sau đây ĐÚNG, TRỪ:",
+    "options": [
+      "Có nguy cơ hiếm gặp là vỡ lách",
+      "Tăng giải phóng bạch cầu trung tính",
+      "Thường gây đau nhức xương dữ dội",
+      "Gây hội chứng rò rỉ mao mạch nổi bật"
+    ],
+    "correct": 3,
+    "explanation": "Filgrastim và pegfilgrastim (gắn PEG kéo dài tác dụng) chọn lọc trên thụ thể tiền thân bạch cầu hạt, đẩy nhanh sinh sản bạch cầu trung tính và huy động tế bào gốc ra máu ngoại vi; ADR thường gặp là đau nhức xương do tủy tăng sinh mạnh, hiếm nhưng nguy hiểm là vỡ lách. Hội chứng rò rỉ mao mạch phù nề nổi bật là đặc trưng của sargramostim (GM-CSF).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Yếu tố kích thích tạo máu",
+    "distractorExplanations": [
+      "Vỡ lách là biến chứng hiếm gặp nhưng đe dọa tính mạng đã được cảnh báo ở người dùng G-CSF.",
+      "G-CSF kích thích đặc hiệu tiền thân dòng bạch cầu hạt, làm tăng nhanh bạch cầu trung tính (neutrophil).",
+      "Đau nhức xương vùng chậu, xương ức là ADR hay gặp nhất của filgrastim do tủy xương tăng sinh ồ ạt.",
+      "Filgrastim và pegfilgrastim (gắn PEG kéo dài tác dụng) chọn lọc trên thụ thể tiền thân bạch cầu hạt, đẩy nhanh sinh sản bạch cầu trung tính và huy động tế bào gốc ra máu ngoại vi; ADR thường gặp là đau nhức xương do tủy tăng sinh mạnh, hiếm nhưng nguy hiểm là vỡ lách. Hội chứng rò rỉ mao mạch phù nề nổi bật là đặc trưng của sargramostim (GM-CSF)."
+    ]
+  },
+  {
+    "id": 1824,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Yếu tố kích thích tạo máu phổ rộng trên bạch cầu trung tính, ái toan và monocyte:",
+    "options": [
+      "Sargramostim",
+      "Filgrastim",
+      "Pegfilgrastim",
+      "Epoetin alfa"
+    ],
+    "correct": 0,
+    "explanation": "Sargramostim là yếu tố kích thích dòng hạt – đại thực bào tái tổ hợp (GM-CSF). Khác với G-CSF chỉ chọn lọc trên bạch cầu trung tính, sargramostim tác động phổ rộng lên cả tiền thân bạch cầu trung tính, bạch cầu ái toan và đại thực bào monocyte, dùng phục hồi tủy sau ghép tủy xương tự thân hoặc đồng loại. Thuốc gây sốt và rò rỉ mao mạch nhiều hơn G-CSF.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, GM-CSF",
+    "distractorExplanations": [
+      "Sargramostim là yếu tố kích thích dòng hạt – đại thực bào tái tổ hợp (GM-CSF). Khác với G-CSF chỉ chọn lọc trên bạch cầu trung tính, sargramostim tác động phổ rộng lên cả tiền thân bạch cầu trung tính, bạch cầu ái toan và đại thực bào monocyte, dùng phục hồi tủy sau ghép tủy xương tự thân hoặc đồng loại. Thuốc gây sốt và rò rỉ mao mạch nhiều hơn G-CSF.",
+      "Filgrastim (G-CSF) tác động chọn lọc trên dòng tiền thân bạch cầu hạt trung tính, không kích thích rộng lên ái toan và monocyte.",
+      "Pegfilgrastim là dạng gắn PEG kéo dài tác dụng của filgrastim (G-CSF), cũng chọn lọc trên bạch cầu trung tính.",
+      "Epoetin alfa kích thích tiền thân dòng hồng cầu (CFU-E), không kích thích các dòng bạch cầu."
+    ]
+  },
+  {
+    "id": 1825,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chất chủ vận thụ thể thrombopoietin đường uống điều trị giảm tiểu cầu miễn dịch mạn:",
+    "options": [
+      "Romiplostim",
+      "Eltrombopag",
+      "Oprelvekin",
+      "Sargramostim"
+    ],
+    "correct": 1,
+    "explanation": "Eltrombopag là phân tử nhỏ dùng ĐƯỜNG UỐNG, kích hoạt trực tiếp thụ thể thrombopoietin (c-Mpl) trên bề mặt mẫu tiểu cầu trong tủy xương để tăng tạo tiểu cầu. Thuốc chỉ định trong xuất huyết giảm tiểu cầu miễn dịch vô căn (ITP) mạn kháng corticoid/cắt lách và giảm tiểu cầu ở BN viêm gan C mạn cần dùng interferon. Romiplostim cũng chủ vận c-Mpl nhưng là peptibody tiêm dưới da.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị thiếu máu, Chất chủ vận TPO",
+    "distractorExplanations": [
+      "Romiplostim kích hoạt thụ thể c-Mpl tương tự nhưng là peptibody dùng đường tiêm dưới da, không uống được.",
+      "Eltrombopag là phân tử nhỏ dùng ĐƯỜNG UỐNG, kích hoạt trực tiếp thụ thể thrombopoietin (c-Mpl) trên bề mặt mẫu tiểu cầu trong tủy xương để tăng tạo tiểu cầu. Thuốc chỉ định trong xuất huyết giảm tiểu cầu miễn dịch vô căn (ITP) mạn kháng corticoid/cắt lách và giảm tiểu cầu ở BN viêm gan C mạn cần dùng interferon. Romiplostim cũng chủ vận c-Mpl nhưng là peptibody tiêm dưới da.",
+      "Oprelvekin là interleukin-11 tái tổ hợp dùng đường tiêm dưới da để kích thích tạo tiểu cầu.",
+      "Sargramostim là GM-CSF đường tiêm kích thích bạch cầu dòng hạt và đại thực bào, không phải chủ vận thụ thể tiểu cầu."
+    ]
+  },
+  {
+    "id": 1826,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN lao đang dùng isoniazid được kê thêm vitamin B6; BN cũng mắc Parkinson dùng L-dopa. Nguy cơ:",
+    "options": [
+      "Tăng độc tính trên gan của isoniazid",
+      "Gây thiếu máu tan máu cấp tính",
+      "Giảm hiệu quả điều trị của L-dopa",
+      "Gây ức chế tủy xương giảm tiểu cầu"
+    ],
+    "correct": 2,
+    "explanation": "Vitamin B6 (pyridoxin) là coenzym của enzym dopa-decarboxylase; khi dùng đồng thời với L-dopa (chế phẩm đơn độc không có chất ức chế decarboxylase ngoại vi), B6 làm tăng chuyển L-dopa thành dopamin ngay tại ngoại vi (không qua được hàng rào máu não) → giảm tác dụng trị Parkinson của L-dopa. Giáo trình chống phối hợp đồng thời B6 với L-dopa.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B6: tương tác thuốc",
+    "distractorExplanations": [
+      "Vitamin B6 giúp phòng viêm dây thần kinh ngoại biên do isoniazid, không làm tăng độc tính gan của thuốc này.",
+      "Vitamin B6 tham gia tổng hợp hem và không gây tan máu cấp khi phối hợp L-dopa.",
+      "Vitamin B6 (pyridoxin) là coenzym của enzym dopa-decarboxylase; khi dùng đồng thời với L-dopa (chế phẩm đơn độc không có chất ức chế decarboxylase ngoại vi), B6 làm tăng chuyển L-dopa thành dopamin ngay tại ngoại vi (không qua được hàng rào máu não) → giảm tác dụng trị Parkinson của L-dopa. Giáo trình chống phối hợp đồng thời B6 với L-dopa.",
+      "Vitamin B6 là vitamin nhóm hỗ trợ tạo máu, không gây ức chế tủy xương hay giảm tiểu cầu."
+    ]
+  },
+  {
+    "id": 1827,
+    "subject": "duocly2",
+    "chapter": "Thuốc chữa thiếu máu",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vitamin B2 và vitamin B6 trong nhóm hỗ trợ tạo máu có đặc điểm sau, TRỪ:",
+    "options": [
+      "Thiếu B2 gây loét miệng, viêm giác mạc",
+      "Vitamin B2 là coenzym của FMN và FAD",
+      "Thiếu B6 thường kèm thiếu vitamin PP",
+      "Thiếu B6 không ảnh hưởng tổng hợp hem"
+    ],
+    "correct": 3,
+    "explanation": "Vitamin B6 là coenzym cần cho tổng hợp hem (nên thiếu B6 nặng gây thiếu máu) và tham gia phản ứng của cynureninase chuyển tryptophan thành acid nicotinic (nên thiếu B6 thường kèm thiếu vitamin PP). Vitamin B2 (riboflavin) tạo thành hai coenzym FMN và FAD tham gia hô hấp tế bào, thiếu B2 gây lưỡi đỏ, loét miệng, viêm giác mạc – kết mạc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Vitamin, Vitamin B6 và Vitamin B2",
+    "distractorExplanations": [
+      "Thiếu vitamin B2 gây tổn thương da, niêm mạc, lưỡi đỏ sẫm, nứt loét miệng, viêm giác mạc và kết mạc mắt.",
+      "Vitamin B2 tạo FMN (flavin mononucleotid) và FAD (flavin adenin dinucleotid) cần cho hô hấp mô.",
+      "Do B6 cần cho enzym cynureninase chuyển tryptophan thành acid nicotinic nên thiếu B6 thường kéo theo thiếu vitamin PP.",
+      "Vitamin B6 là coenzym cần cho tổng hợp hem (nên thiếu B6 nặng gây thiếu máu) và tham gia phản ứng của cynureninase chuyển tryptophan thành acid nicotinic (nên thiếu B6 thường kèm thiếu vitamin PP). Vitamin B2 (riboflavin) tạo thành hai coenzym FMN và FAD tham gia hô hấp tế bào, thiếu B2 gây lưỡi đỏ, loét miệng, viêm giác mạc – kết mạc."
+    ]
+  },
+  {
+    "id": 1828,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Virus nào sau đây có nhân chứa acid nucleic dạng ADN theo phân loại trong giáo trình:",
+    "options": [
+      "Virus viêm gan B",
+      "Virus viêm gan A",
+      "Orthomyxovirus",
+      "Rhabdovirus"
+    ],
+    "correct": 0,
+    "explanation": "Mỗi hạt virus chỉ mang một loại acid nucleic là ADN hoặc ARN. Virus viêm gan B (HBV), Herpes, Adenovirus và Poxvirus thuộc nhóm virus ADN nên sao mã trong nhân tế bào chủ nhờ ARN polymerase vật chủ rồi phiên mã ngược qua HBV polymerase. Việc phân biệt nhóm ADN/ARN quyết định cơ chế và vị trí đích của thuốc kháng virus.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 1.1",
+    "distractorExplanations": [
+      "Mỗi hạt virus chỉ mang một loại acid nucleic là ADN hoặc ARN. Virus viêm gan B (HBV), Herpes, Adenovirus và Poxvirus thuộc nhóm virus ADN nên sao mã trong nhân tế bào chủ nhờ ARN polymerase vật chủ rồi phiên mã ngược qua HBV polymerase. Việc phân biệt nhóm ADN/ARN quyết định cơ chế và vị trí đích của thuốc kháng virus.",
+      "Virus viêm gan A (HAV) là virus mang nhân ARN gây bệnh viêm gan A cấp, khác với virus viêm gan B mang nhân ADN.",
+      "Orthomyxovirus (virus cúm Influenza) thuộc nhóm virus có cấu trúc nhân ARN.",
+      "Rhabdovirus (virus gây bệnh dại) thuộc nhóm virus có nhân acid nucleic dạng ARN."
+    ]
+  },
+  {
+    "id": 1829,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chất điều hòa miễn dịch gắn receptor màng tế bào, ức chế enzym dịch mã ARNm của virus:",
+    "options": [
+      "Globulin miễn dịch",
+      "Interferon",
+      "Palivizumab",
+      "Ribavirin"
+    ],
+    "correct": 1,
+    "explanation": "Interferon là thuốc điều hòa miễn dịch không tác động trực tiếp lên hạt virus mà gắn đặc hiệu vào receptor trên màng tế bào vật chủ. Quá trình này cảm ứng tạo các protein ức chế enzym tham gia dịch mã ARNm virus thành protein cấu trúc và enzym virus, qua đó chấm dứt sự nhân lên của virus hô hấp và virus viêm gan.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 1.3.1",
+    "distractorExplanations": [
+      "Globulin miễn dịch (gamma-globulin) chứa kháng thể tác động trực tiếp lên lớp vỏ envelop để bất hoạt virus ngoài tế bào, không gắn receptor điều hòa dịch mã.",
+      "Interferon là thuốc điều hòa miễn dịch không tác động trực tiếp lên hạt virus mà gắn đặc hiệu vào receptor trên màng tế bào vật chủ. Quá trình này cảm ứng tạo các protein ức chế enzym tham gia dịch mã ARNm virus thành protein cấu trúc và enzym virus, qua đó chấm dứt sự nhân lên của virus hô hấp và virus viêm gan.",
+      "Palivizumab là kháng thể đơn dòng gắn trực tiếp vào protein bề mặt của virus hợp bào hô hấp (RSV) để trung hòa virus.",
+      "Ribavirin là dẫn xuất guanosin ức chế tạo GTP và ARN polymerase của virus, không phải chất điều hòa miễn dịch gắn receptor màng tế bào."
+    ]
+  },
+  {
+    "id": 1830,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc ức chế protein M2 ngăn thoát vỏ virus cúm A nhưng KHÔNG qua hàng rào máu não:",
+    "options": [
+      "Amantadin",
+      "Oseltamivir",
+      "Rimantadin",
+      "Zanamivir"
+    ],
+    "correct": 2,
+    "explanation": "Rimantadin là dẫn xuất alpha-methyl của amantadin, ức chế protein M2 của virus Influenza A nên ngăn hòa tan vỏ và giải phóng vật liệu di truyền, hoạt tính mạnh gấp 4–10 lần amantadin. Do không qua được hàng rào máu não và chuyển hóa ở gan (t1/2 24–36 giờ), rimantadin ít gây rối loạn thần kinh trung ương hơn hẳn amantadin.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3.1",
+    "distractorExplanations": [
+      "Amantadin cùng cơ chế ức chế protein M2 nhưng xâm nhập nhanh vào hệ thần kinh trung ương qua hàng rào máu não nên hay gây mất ngủ, ảo giác.",
+      "Oseltamivir ức chế enzym neuraminidase ngăn virus cúm A và B nảy chồi, không ức chế protein M2.",
+      "Rimantadin là dẫn xuất alpha-methyl của amantadin, ức chế protein M2 của virus Influenza A nên ngăn hòa tan vỏ và giải phóng vật liệu di truyền, hoạt tính mạnh gấp 4–10 lần amantadin. Do không qua được hàng rào máu não và chuyển hóa ở gan (t1/2 24–36 giờ), rimantadin ít gây rối loạn thần kinh trung ương hơn hẳn amantadin.",
+      "Zanamivir là thuốc dạng bột hít ức chế enzym neuraminidase ở khâu giải phóng virus, không tác động lên protein M2."
+    ]
+  },
+  {
+    "id": 1831,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Phát biểu nào sau đây KHÔNG đúng về amantadin:",
+    "options": [
+      "Hấp thu tốt qua đường uống, ít chuyển hóa ở gan",
+      "Có tác dụng trên virus cúm A và virus Rubella",
+      "Thận trọng ở người có tiền sử rối loạn tâm thần",
+      "Ức chế chọn lọc enzym neuraminidase của virus cúm"
+    ],
+    "correct": 3,
+    "explanation": "Amantadin không ức chế neuraminidase mà ức chế protein kênh ion M2 ở màng virus, ngăn cản sự thoát vỏ nên virus không giải phóng ARN vào bào tương. Thuốc hấp thu tốt đường uống, ít chuyển hóa, thải qua thận (t1/2 12–18 giờ), chỉ tác dụng trên Influenza A và Rubella, qua hàng rào máu não nhanh nên cần thận trọng ở người rối loạn tâm thần.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3.1",
+    "distractorExplanations": [
+      "Đúng với amantadin: thuốc hấp thu tốt qua đường tiêu hóa, ít chuyển hóa ở gan và thải trừ chủ yếu qua thận.",
+      "Đúng với amantadin: thuốc ức chế đặc hiệu sự sao chép của virus Influenza A và Rubella ở nồng độ 0,03–1 mcg/mL.",
+      "Đúng với amantadin: thuốc vào thần kinh trung ương nhanh gây chóng mặt, ảo giác, động kinh nên phải thận trọng ở người rối loạn tâm thần.",
+      "Amantadin không ức chế neuraminidase mà ức chế protein kênh ion M2 ở màng virus, ngăn cản sự thoát vỏ nên virus không giải phóng ARN vào bào tương. Thuốc hấp thu tốt đường uống, ít chuyển hóa, thải qua thận (t1/2 12–18 giờ), chỉ tác dụng trên Influenza A và Rubella, qua hàng rào máu não nhanh nên cần thận trọng ở người rối loạn tâm thần."
+    ]
+  },
+  {
+    "id": 1832,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN hen phế quản mới khởi phát cúm A dưới 48 giờ, thuốc kháng virus nào cần TRÁNH dùng:",
+    "options": [
+      "Zanamivir",
+      "Oseltamivir",
+      "Rimantadin",
+      "Amantadin"
+    ],
+    "correct": 0,
+    "explanation": "Zanamivir bào chế dưới dạng bột hít qua đường miệng để tác động tại chỗ trên niêm mạc hô hấp, do đó có thể kích thích đường thở gây co thắt phế quản cấp nặng ở người bệnh hen phế quản hoặc COPD. Trong trường hợp này nên chọn oseltamivir đường uống để ức chế neuraminidase mà không gây kích ứng đường hô hấp.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3",
+    "distractorExplanations": [
+      "Zanamivir bào chế dưới dạng bột hít qua đường miệng để tác động tại chỗ trên niêm mạc hô hấp, do đó có thể kích thích đường thở gây co thắt phế quản cấp nặng ở người bệnh hen phế quản hoặc COPD. Trong trường hợp này nên chọn oseltamivir đường uống để ức chế neuraminidase mà không gây kích ứng đường hô hấp.",
+      "Oseltamivir dùng đường uống, không gây kích thích phế quản tại chỗ nên là lựa chọn phù hợp cho bệnh nhân hen bị cúm trong 48 giờ đầu.",
+      "Rimantadin dùng đường uống, không gây co thắt phế quản ở bệnh nhân hen hoặc COPD.",
+      "Amantadin dùng đường uống, không chống chỉ định do co thắt phế quản ở bệnh nhân hen phế quản."
+    ]
+  },
+  {
+    "id": 1833,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các virus sau đây nhạy cảm với ribavirin, TRỪ:",
+    "options": [
+      "Virus hợp bào hô hấp",
+      "Rhinovirus",
+      "Influenza typ A và B",
+      "Virus viêm gan A, B cấp"
+    ],
+    "correct": 1,
+    "explanation": "Ribavirin ức chế tạo guanosin triphosphat (GTP), từ đó gián tiếp ức chế tổng hợp ARNm và enzym ARN polymerase của virus. Những virus không tổng hợp ARNm trong tế bào vật chủ như Rhinovirus và Enterovirus không phụ thuộc vào cơ chế này nên thường kháng ribavirin. Ngược lại, RSV, Influenza A/B và virus viêm gan A/B cấp nằm trong phổ chỉ định.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3.2",
+    "distractorExplanations": [
+      "Virus hợp bào hô hấp (RSV) là chỉ định kinh điển của ribavirin dạng phun mù ở trẻ nhỏ.",
+      "Ribavirin ức chế tạo guanosin triphosphat (GTP), từ đó gián tiếp ức chế tổng hợp ARNm và enzym ARN polymerase của virus. Những virus không tổng hợp ARNm trong tế bào vật chủ như Rhinovirus và Enterovirus không phụ thuộc vào cơ chế này nên thường kháng ribavirin. Ngược lại, RSV, Influenza A/B và virus viêm gan A/B cấp nằm trong phổ chỉ định.",
+      "Virus cúm Influenza typ A và B đều nhạy cảm với ribavirin thông qua ức chế tổng hợp ARNm.",
+      "Giáo trình ghi nhận ribavirin có phổ tác dụng và chỉ định trên bệnh nhân viêm gan A, B cấp."
+    ]
+  },
+  {
+    "id": 1834,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Cơ chế kháng virus chính của ribavirin trên virus cúm là:",
+    "options": [
+      "Ức chế protein M2 màng virus, ngăn cản thoát vỏ",
+      "Ức chế neuraminidase, ngăn virus nảy chồi ra ngoài",
+      "Ức chế tạo GTP, gián tiếp ức chế ARNm và ARN polymerase",
+      "Gắn trực tiếp vào vị trí pyrophosphat của ADN polymerase"
+    ],
+    "correct": 2,
+    "explanation": "Ribavirin là dẫn xuất guanosin tổng hợp. Sau khi vào tế bào, thuốc ức chế enzym tổng hợp guanosin triphosphat (GTP), dẫn đến thiếu hụt cơ chất nên gián tiếp ức chế tổng hợp ARNm của virus đồng thời ức chế enzym ARN polymerase. Do cơ chế liên quan đến ARNm và ARN polymerase, thuốc có phổ rộng trên nhiều virus hô hấp và viêm gan nhưng chống chỉ định ở thai phụ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3.2",
+    "distractorExplanations": [
+      "Ức chế protein M2 ngăn cản thoát vỏ là cơ chế của amantadin và rimantadin trên virus cúm A.",
+      "Ức chế enzym neuraminidase ngăn nảy chồi và giải phóng virus là cơ chế của oseltamivir và zanamivir.",
+      "Ribavirin là dẫn xuất guanosin tổng hợp. Sau khi vào tế bào, thuốc ức chế enzym tổng hợp guanosin triphosphat (GTP), dẫn đến thiếu hụt cơ chất nên gián tiếp ức chế tổng hợp ARNm của virus đồng thời ức chế enzym ARN polymerase. Do cơ chế liên quan đến ARNm và ARN polymerase, thuốc có phổ rộng trên nhiều virus hô hấp và viêm gan nhưng chống chỉ định ở thai phụ.",
+      "Gắn trực tiếp vào vị trí liên kết pyrophosphat của ADN polymerase virus là cơ chế của foscarnet."
+    ]
+  },
+  {
+    "id": 1835,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thông số dược động học đúng của acyclovir khi dùng đường toàn thân:",
+    "options": [
+      "Sinh khả dụng uống 60–70%, gắn protein huyết tương ~90%",
+      "Sinh khả dụng uống >90%, thức ăn làm giảm hấp thu rõ",
+      "Thải trừ chủ yếu qua phân dạng còn hoạt tính, t1/2 ~24 giờ",
+      "Sinh khả dụng uống 15–30%, dịch não tủy đạt ~50% huyết thanh"
+    ],
+    "correct": 3,
+    "explanation": "Acyclovir hấp thu kém và không hoàn toàn qua đường tiêu hóa với sinh khả dụng uống chỉ 15–30% (không bị thức ăn ảnh hưởng), gắn protein huyết tương thấp (~20%). Thuốc phân bố rộng, nồng độ trong dịch não tủy xấp xỉ 50% nồng độ huyết thanh nên hiệu quả trong viêm não do HSV, thải trừ qua thận với t1/2 khoảng 3–4 giờ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.1",
+    "distractorExplanations": [
+      "Acyclovir gắn protein huyết tương rất thấp (~20%), còn sinh khả dụng uống 60–70% là của tiền chất valacyclovir (hoặc zidovudin).",
+      "Sinh khả dụng uống >90% và không bị thức ăn ảnh hưởng là đặc điểm của nevirapin; acyclovir hấp thu kém hơn nhiều.",
+      "Acyclovir thải trừ chủ yếu qua thận với t1/2 khoảng 3–4 giờ, không phải thải qua phân với t1/2 24 giờ.",
+      "Acyclovir hấp thu kém và không hoàn toàn qua đường tiêu hóa với sinh khả dụng uống chỉ 15–30% (không bị thức ăn ảnh hưởng), gắn protein huyết tương thấp (~20%). Thuốc phân bố rộng, nồng độ trong dịch não tủy xấp xỉ 50% nồng độ huyết thanh nên hiệu quả trong viêm não do HSV, thải trừ qua thận với t1/2 khoảng 3–4 giờ."
+    ]
+  },
+  {
+    "id": 1836,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc kháng Herpes dẫn xuất thymidin, độc tính toàn thân cao nên chỉ dùng tại chỗ trị viêm giác mạc và miệng:",
+    "options": [
+      "Idoxuridin",
+      "Vidarabin",
+      "Sorivudin",
+      "Trifluridin"
+    ],
+    "correct": 0,
+    "explanation": "Idoxuridin là dẫn xuất thymidin có tác dụng kháng virus Herpes và Poxvirus. Vì thuốc tích hợp không chọn lọc vào cả ADN tế bào vật chủ nên có độc tính toàn thân rất cao (độc tủy, độc gan), không được dùng đường uống hay tiêm mà chủ yếu dùng tại chỗ điều trị viêm giác mạc, miệng, sinh dục do HSV và zona.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.3",
+    "distractorExplanations": [
+      "Idoxuridin là dẫn xuất thymidin có tác dụng kháng virus Herpes và Poxvirus. Vì thuốc tích hợp không chọn lọc vào cả ADN tế bào vật chủ nên có độc tính toàn thân rất cao (độc tủy, độc gan), không được dùng đường uống hay tiêm mà chủ yếu dùng tại chỗ điều trị viêm giác mạc, miệng, sinh dục do HSV và zona.",
+      "Vidarabin là dẫn xuất adenosin, có thể dùng điều trị viêm não do Herpes và không có tác dụng trên Herpes sinh dục.",
+      "Sorivudin là dẫn xuất pyrimidin (không phải dẫn xuất thymidin), có thể dùng cả đường uống, tiêm và tại chỗ.",
+      "Trifluridin là dẫn xuất pyrimidin gắn nhóm trifluoromethyl, chủ yếu nhỏ mắt trị viêm giác mạc và kết mạc do Herpes."
+    ]
+  },
+  {
+    "id": 1837,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Về các thuốc kháng virus Herpes ngoài acyclovir, phát biểu nào sau đây SAI:",
+    "options": [
+      "Sorivudin mạnh hơn acyclovir nhưng không diệt HSV2 và CMV",
+      "Vidarabin hiệu lực tốt trên cả Herpes não và Herpes sinh dục",
+      "Trifluridin là dẫn xuất pyrimidin trị viêm giác mạc do Herpes",
+      "Idoxuridin độc tính toàn thân cao nên chỉ dùng đường tại chỗ"
+    ],
+    "correct": 1,
+    "explanation": "Vidarabin là dẫn xuất adenosin có phổ trên virus Herpes (kể cả chủng kháng acyclovir), Poxvirus và Rhabdovirus; thuốc được dùng trị viêm não, viêm loét da, giác mạc và kết mạc do Herpes nhưng KHÔNG có tác dụng đối với Herpes sinh dục. Các nhận định về phổ sorivudin, chỉ định tại chỗ của trifluridin và độc tính của idoxuridin đều đúng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.3",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: sorivudin là dẫn xuất pyrimidin tác dụng trên HSV1, EBV, VZV mạnh hơn acyclovir nhưng không tác dụng trên HSV2 và CMV.",
+      "Vidarabin là dẫn xuất adenosin có phổ trên virus Herpes (kể cả chủng kháng acyclovir), Poxvirus và Rhabdovirus; thuốc được dùng trị viêm não, viêm loét da, giác mạc và kết mạc do Herpes nhưng KHÔNG có tác dụng đối với Herpes sinh dục. Các nhận định về phổ sorivudin, chỉ định tại chỗ của trifluridin và độc tính của idoxuridin đều đúng.",
+      "Đúng theo giáo trình: trifluridin là dẫn xuất pyrimidin chống HSV1, HSV2, CMV và chủ yếu dùng tại chỗ điều trị viêm giác mạc, kết mạc.",
+      "Đúng theo giáo trình: idoxuridin có độc tính toàn thân cao nên chỉ dùng tại chỗ điều trị viêm giác mạc, miệng, sinh dục do HSV và zona."
+    ]
+  },
+  {
+    "id": 1838,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN AIDS viêm võng mạc CMV kháng ganciclovir, chuyển sang foscarnet truyền nhanh bị co giật và loạn nhịp tim do:",
+    "options": [
+      "Tăng kali máu và toan chuyển hóa",
+      "Thiếu máu cấp và giảm tiểu cầu",
+      "Hạ calci máu và hạ magie máu",
+      "Kéo dài khoảng QT do ức chế CYP3A4"
+    ],
+    "correct": 2,
+    "explanation": "Foscarnet là dẫn xuất pyrophosphat vô cơ có khả năng tạo phức chelat trực tiếp với các ion hóa trị hai trong huyết tương, đặc biệt gây hạ calci máu và hạ magie máu nặng (nồng độ tự do giảm mạnh khi truyền tĩnh mạch nhanh). Rối loạn điện giải cấp này làm tăng kích thích thần kinh cơ gây co giật, dị cảm và dễ khởi phát loạn nhịp tim nguy hiểm.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.2",
+    "distractorExplanations": [
+      "Foscarnet gây độc ống thận và hoại tử ống thận cấp, nhưng biến chứng co giật và loạn nhịp cấp khi truyền nhanh đặc trưng bởi hạ Ca2+ và Mg2+ máu, không phải tăng K+ máu.",
+      "Foscarnet có thể gây thiếu máu hoặc giảm bạch cầu khi dùng kéo dài, nhưng các triệu chứng thần kinh – tim mạch cấp này do rối loạn điện giải Ca2+/Mg2+.",
+      "Foscarnet là dẫn xuất pyrophosphat vô cơ có khả năng tạo phức chelat trực tiếp với các ion hóa trị hai trong huyết tương, đặc biệt gây hạ calci máu và hạ magie máu nặng (nồng độ tự do giảm mạnh khi truyền tĩnh mạch nhanh). Rối loạn điện giải cấp này làm tăng kích thích thần kinh cơ gây co giật, dị cảm và dễ khởi phát loạn nhịp tim nguy hiểm.",
+      "Foscarnet thải trừ nguyên vẹn qua thận, không chuyển hóa qua CYP3A4 và không gây tương tác ức chế enzym gan."
+    ]
+  },
+  {
+    "id": 1839,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc kháng Herpes dẫn xuất pyrophosphat vô cơ, KHÔNG cần kinase hoạt hóa và ức chế được cả HIV:",
+    "options": [
+      "Ganciclovir",
+      "Valacyclovir",
+      "Sorivudin",
+      "Foscarnet"
+    ],
+    "correct": 3,
+    "explanation": "Foscarnet là chất tương tự pyrophosphat vô cơ, khác với các chất tương tự nucleosid ở chỗ nó gắn trực tiếp vào vị trí liên kết pyrophosphat trên ADN polymerase của virus Herpes và enzym sao chép ngược (RT) của HIV mà không cần bất kỳ enzym kinase nào hoạt hóa. Do hấp thu uống kém nên foscarnet phải tiêm truyền tĩnh mạch, dùng trị CMV kháng ganciclovir và HSV kháng acyclovir.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.2",
+    "distractorExplanations": [
+      "Ganciclovir là dẫn xuất guanosin, bắt buộc phải được phosphoryl hóa bước đầu bởi UL97 kinase của CMV mới có hoạt tính.",
+      "Valacyclovir là tiền dược của acyclovir, vẫn cần enzym thymidin kinase của virus Herpes hoạt hóa bước một.",
+      "Sorivudin là dẫn xuất pyrimidin kháng HSV1, EBV, VZV nhưng không phải chất tương tự pyrophosphat và không ức chế HIV.",
+      "Foscarnet là chất tương tự pyrophosphat vô cơ, khác với các chất tương tự nucleosid ở chỗ nó gắn trực tiếp vào vị trí liên kết pyrophosphat trên ADN polymerase của virus Herpes và enzym sao chép ngược (RT) của HIV mà không cần bất kỳ enzym kinase nào hoạt hóa. Do hấp thu uống kém nên foscarnet phải tiêm truyền tĩnh mạch, dùng trị CMV kháng ganciclovir và HSV kháng acyclovir."
+    ]
+  },
+  {
+    "id": 1840,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN nhiễm HIV đang dùng zidovudin bị zona cấp, khi phối hợp thêm acyclovir cần theo dõi tương tác nào:",
+    "options": [
+      "Tăng trạng thái ngủ lơ mơ",
+      "Giảm hấp thu acyclovir ở ruột",
+      "Tăng chuyển hóa zidovudin ở gan",
+      "Hội chứng Stevens-Johnson bạo phát"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình, khi kết hợp acyclovir với zidovudin ở bệnh nhân HIV/AIDS sẽ làm tăng rõ rệt trạng thái ngủ lơ mơ và ức chế thần kinh trung ương (thường do hiệp đồng tác dụng bất lợi trên TKTW và cạnh tranh thải trừ/độc tính tủy xương cần theo dõi sát). Do đó cần giám sát tri giác và công thức máu trong thời gian phối hợp hai thuốc này.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.1",
+    "distractorExplanations": [
+      "Theo giáo trình, khi kết hợp acyclovir với zidovudin ở bệnh nhân HIV/AIDS sẽ làm tăng rõ rệt trạng thái ngủ lơ mơ và ức chế thần kinh trung ương (thường do hiệp đồng tác dụng bất lợi trên TKTW và cạnh tranh thải trừ/độc tính tủy xương cần theo dõi sát). Do đó cần giám sát tri giác và công thức máu trong thời gian phối hợp hai thuốc này.",
+      "Zidovudin không làm giảm hấp thu acyclovir tại niêm mạc ruột.",
+      "Zidovudin chuyển hóa liên hợp glucuronid ở gan; acyclovir thải qua thận và không cảm ứng chuyển hóa zidovudin.",
+      "Hội chứng Stevens-Johnson bạo phát là đặc trưng dị ứng da nặng của nevirapin, không phải tương tác acyclovir – zidovudin."
+    ]
+  },
+  {
+    "id": 1841,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN viêm gan B mạn tính có tiền sử kháng lamivudin, thuốc nào có nguy cơ kháng thuốc cao nên TRÁNH chọn:",
+    "options": [
+      "Tenofovir disoproxil",
+      "Entecavir",
+      "Tenofovir alafenamid",
+      "Interferon"
+    ],
+    "correct": 1,
+    "explanation": "Entecavir là đồng phân guanosin có hàng rào kháng thuốc rất cao ở bệnh nhân chưa từng điều trị. Tuy nhiên, các đột biến kháng lamivudin trên gen HBV polymerase gây kháng chéo một phần và tạo nền để virus tích lũy nhanh đột biến kháng entecavir, dẫn đến tỷ lệ kháng thuốc tăng cao. Do đó ở bệnh nhân đã kháng lamivudin nên ưu tiên chuyển sang tenofovir (TDF hoặc TAF).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan B",
+    "distractorExplanations": [
+      "Tenofovir disoproxil (TDF) là chất tương tự nucleotid có hàng rào kháng thuốc rất cao và không bị kháng chéo với lamivudin.",
+      "Entecavir là đồng phân guanosin có hàng rào kháng thuốc rất cao ở bệnh nhân chưa từng điều trị. Tuy nhiên, các đột biến kháng lamivudin trên gen HBV polymerase gây kháng chéo một phần và tạo nền để virus tích lũy nhanh đột biến kháng entecavir, dẫn đến tỷ lệ kháng thuốc tăng cao. Do đó ở bệnh nhân đã kháng lamivudin nên ưu tiên chuyển sang tenofovir (TDF hoặc TAF).",
+      "Tenofovir alafenamid (TAF) giữ nguyên phổ và rào cản kháng thuốc cao như TDF, có hiệu lực tốt trên HBV đã kháng lamivudin.",
+      "Interferon tác động điều hòa miễn dịch lên tế bào chủ để ức chế dịch mã virus nên không bị kháng chéo bởi đột biến kháng lamivudin."
+    ]
+  },
+  {
+    "id": 1842,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Đặc điểm tác dụng lên HBV polymerase của entecavir là:",
+    "options": [
+      "Gắn vị trí dị lập thể làm biến đổi phức hợp NS5A",
+      "Cần thymidin kinase của HBV để phosphoryl hóa bước 1",
+      "Ức chế cả mồi chuỗi, phiên mã ngược âm và tổng hợp dương",
+      "Ức chế giải phóng virion qua bất hoạt men neuraminidase"
+    ],
+    "correct": 2,
+    "explanation": "Entecavir là đồng phân guanosin được phosphoryl hóa bởi enzym tế bào chủ thành dạng triphosphat hoạt tính, cạnh tranh với deoxyguanosin triphosphat tự nhiên để ức chế đồng thời cả 3 giai đoạn hoạt động của HBV polymerase: mồi chuỗi (priming), phiên mã ngược chuỗi ADN âm và tổng hợp chuỗi ADN dương. Nhờ đánh vào cả 3 khâu nên entecavir giảm tải lượng HBV-DNA rất mạnh.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan B",
+    "distractorExplanations": [
+      "Ức chế phức hợp nhân lên NS5A là cơ chế của nhóm thuốc trị viêm gan C như velpatasvir, không phải entecavir.",
+      "Entecavir được hoạt hóa bởi các kinase của tế bào gan vật chủ, không phụ thuộc thymidin kinase của virus như acyclovir.",
+      "Entecavir là đồng phân guanosin được phosphoryl hóa bởi enzym tế bào chủ thành dạng triphosphat hoạt tính, cạnh tranh với deoxyguanosin triphosphat tự nhiên để ức chế đồng thời cả 3 giai đoạn hoạt động của HBV polymerase: mồi chuỗi (priming), phiên mã ngược chuỗi ADN âm và tổng hợp chuỗi ADN dương. Nhờ đánh vào cả 3 khâu nên entecavir giảm tải lượng HBV-DNA rất mạnh.",
+      "Ức chế enzym neuraminidase ngăn giải phóng virion là cơ chế của thuốc trị cúm như oseltamivir và zanamivir."
+    ]
+  },
+  {
+    "id": 1843,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN viêm gan C mạn đang dùng amiodaron chống loạn nhịp, phối hợp phác đồ DAA chứa sofosbuvir có nguy cơ gây:",
+    "options": [
+      "Hoại tử thượng bì Stevens-Johnson",
+      "Suy tủy cấp giảm bạch cầu hạt",
+      "Hội chứng Fanconi và loãng xương",
+      "Nhịp tim chậm nặng và ngừng tim"
+    ],
+    "correct": 3,
+    "explanation": "Phác đồ thuốc kháng virus tác động trực tiếp (DAA) chứa sofosbuvir (ức chế RNA polymerase NS5B của HCV) có tương tác chống chỉ định với thuốc chống loạn nhịp amiodaron. Phối hợp này có thể gây chậm nhịp tim nặng có triệu chứng, block nhĩ thất và ngừng tim nguy kịch, đặc biệt ở người bệnh có dùng kèm thuốc chẹn beta hoặc có bệnh tim cấu trúc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan C",
+    "distractorExplanations": [
+      "Hội chứng Stevens-Johnson và hoại tử thượng bì nhiễm độc là phản ứng quá mẫn đặc trưng của nevirapin, không phải tương tác sofosbuvir – amiodaron.",
+      "Suy tủy giảm bạch cầu hạt nặng là độc tính đặc trưng của ganciclovir và zidovudin, không phải biến cố do phối hợp sofosbuvir với amiodaron.",
+      "Hội chứng Fanconi (tổn thương ống lượn gần) và giảm mật độ xương là độc tính của tenofovir disoproxil (TDF).",
+      "Phác đồ thuốc kháng virus tác động trực tiếp (DAA) chứa sofosbuvir (ức chế RNA polymerase NS5B của HCV) có tương tác chống chỉ định với thuốc chống loạn nhịp amiodaron. Phối hợp này có thể gây chậm nhịp tim nặng có triệu chứng, block nhĩ thất và ngừng tim nguy kịch, đặc biệt ở người bệnh có dùng kèm thuốc chẹn beta hoặc có bệnh tim cấu trúc."
+    ]
+  },
+  {
+    "id": 1844,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trước khi khởi trị viêm gan C mạn bằng sofosbuvir + velpatasvir, xét nghiệm nào BẮT BUỘC phải tầm soát:",
+    "options": [
+      "HBsAg (viêm gan B)",
+      "Alen HLA-B*5701",
+      "Kiểu hướng thụ thể CCR5",
+      "Đột biến gen UL97"
+    ],
+    "correct": 0,
+    "explanation": "Ở bệnh nhân đồng nhiễm HCV và HBV, khi phác đồ DAA (sofosbuvir + velpatasvir) quét sạch nhanh chóng HCV thường làm mất sự ức chế miễn dịch – cạnh tranh của HCV đối với HBV, dẫn đến nguy cơ bùng phát viêm gan B tái hoạt nặng, thậm chí suy gan tối cấp. Vì vậy bắt buộc xét nghiệm tầm soát HBsAg (và anti-HBc) trước khi bắt đầu điều trị DAA.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan C",
+    "distractorExplanations": [
+      "Ở bệnh nhân đồng nhiễm HCV và HBV, khi phác đồ DAA (sofosbuvir + velpatasvir) quét sạch nhanh chóng HCV thường làm mất sự ức chế miễn dịch – cạnh tranh của HCV đối với HBV, dẫn đến nguy cơ bùng phát viêm gan B tái hoạt nặng, thậm chí suy gan tối cấp. Vì vậy bắt buộc xét nghiệm tầm soát HBsAg (và anti-HBc) trước khi bắt đầu điều trị DAA.",
+      "Xét nghiệm alen HLA-B*5701 bắt buộc trước khi dùng abacavir điều trị HIV để phòng phản ứng quá mẫn toàn thân.",
+      "Xét nghiệm kiểu hướng thụ thể (tropism test) CCR5 bắt buộc trước khi chỉ định maraviroc điều trị HIV.",
+      "Đột biến gen UL97 liên quan đến tính kháng ganciclovir của virus CMV, không dùng để sàng lọc trước khi trị HCV."
+    ]
+  },
+  {
+    "id": 1845,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "So với tenofovir disoproxil (TDF), tenofovir alafenamid (TAF) có các ưu điểm sau, TRỪ:",
+    "options": [
+      "Ít gây độc tính ống thận và hội chứng Fanconi",
+      "Làm giảm rõ rệt cholesterol và LDL-C máu",
+      "Giảm nguy cơ giảm mật độ khoáng xương, loãng xương",
+      "Dùng liều 25 mg thấp hơn nhiều nhưng tập trung vào gan"
+    ],
+    "correct": 1,
+    "explanation": "TAF là tiền chất thế hệ mới phân phối chọn lọc vào tế bào gan và tế bào lympho nên chỉ cần liều 25 mg (bằng 1/12 liều TDF 300 mg), giúp nồng độ tenofovir huyết tương thấp hơn hẳn (~90%), từ đó giảm độc tính trên ống thận và xương. Tuy nhiên TAF không làm giảm lipid máu mà ngược lại có thể gây tăng nhẹ cholesterol toàn phần và LDL-C.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan B",
+    "distractorExplanations": [
+      "Đúng là ưu điểm của TAF: nồng độ tenofovir lưu hành trong huyết tương thấp hơn nhiều so với TDF nên ít gây tổn thương ống lượn gần và hội chứng Fanconi.",
+      "TAF là tiền chất thế hệ mới phân phối chọn lọc vào tế bào gan và tế bào lympho nên chỉ cần liều 25 mg (bằng 1/12 liều TDF 300 mg), giúp nồng độ tenofovir huyết tương thấp hơn hẳn (~90%), từ đó giảm độc tính trên ống thận và xương. Tuy nhiên TAF không làm giảm lipid máu mà ngược lại có thể gây tăng nhẹ cholesterol toàn phần và LDL-C.",
+      "Đúng là ưu điểm của TAF: thuốc giảm đáng kể nguy cơ giảm mật độ khoáng xương và loãng xương ở người cao tuổi so với TDF.",
+      "Đúng là ưu điểm của TAF: nhờ ổn định hơn trong huyết tương và hoạt hóa tại mô đích, liều chỉ 25 mg/ngày thay vì 300 mg/ngày như TDF."
+    ]
+  },
+  {
+    "id": 1846,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chủng HSV đột biến thiếu hụt hoàn toàn enzym thymidin kinase sẽ có kiểu nhạy cảm thuốc như thế nào:",
+    "options": [
+      "Kháng foscarnet, còn nhạy acyclovir",
+      "Kháng cả acyclovir và foscarnet",
+      "Kháng acyclovir, còn nhạy foscarnet",
+      "Nhạy cả acyclovir và valacyclovir"
+    ],
+    "correct": 2,
+    "explanation": "Acyclovir (và tiền dược valacyclovir) bắt buộc phải qua bước monophosphoryl hóa nhờ thymidin kinase đặc hiệu của virus Herpes mới chuyển hóa tiếp thành dạng triphosphat hoạt tính; vì vậy HSV thiếu thymidin kinase sẽ kháng acyclovir. Ngược lại, foscarnet là dẫn xuất pyrophosphat ức chế trực tiếp ADN polymerase mà không cần bất kỳ kinase nào hoạt hóa nên vẫn giữ nguyên hiệu lực.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.1 và 2.2",
+    "distractorExplanations": [
+      "Ngược với thực tế: thiếu thymidin kinase làm acyclovir mất bước hoạt hóa đầu tiên nên virus kháng acyclovir, trong khi foscarnet không phụ thuộc enzym này.",
+      "Foscarnet ức chế trực tiếp tại vị trí gắn pyrophosphat của ADN polymerase virus không cần kinase nên chủng thiếu thymidin kinase vẫn nhạy foscarnet.",
+      "Acyclovir (và tiền dược valacyclovir) bắt buộc phải qua bước monophosphoryl hóa nhờ thymidin kinase đặc hiệu của virus Herpes mới chuyển hóa tiếp thành dạng triphosphat hoạt tính; vì vậy HSV thiếu thymidin kinase sẽ kháng acyclovir. Ngược lại, foscarnet là dẫn xuất pyrophosphat ức chế trực tiếp ADN polymerase mà không cần bất kỳ kinase nào hoạt hóa nên vẫn giữ nguyên hiệu lực.",
+      "Valacyclovir giải phóng acyclovir trong tuần hoàn nên có cùng cơ chế phụ thuộc thymidin kinase và cũng bị kháng chéo hoàn toàn."
+    ]
+  },
+  {
+    "id": 1847,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Zidovudin triphosphat kết thúc sớm chuỗi ADN của HIV vì cấu trúc phân tử thiếu nhóm nào ở vị trí 3':",
+    "options": [
+      "Nhóm phosphat",
+      "Nhóm -NH2",
+      "Nhóm methyl",
+      "Nhóm -OH"
+    ],
+    "correct": 3,
+    "explanation": "Zidovudin (AZT) là dẫn xuất thymidin được tế bào chủ phosphoryl hóa 3 lần thành dạng triphosphat gắn cạnh tranh với thymidin triphosphat vào enzym sao chép ngược (RT). Do vị trí 3' bị thay thế bằng nhóm azido nên thiếu nhóm -OH tự do, dây nối phosphodiester 3'–5' với nucleotid kế tiếp không thể hình thành, làm quá trình tổng hợp ADN virus bị kết thúc sớm.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.1",
+    "distractorExplanations": [
+      "Zidovudin hoạt hóa thành dạng zidovudin triphosphat nên vẫn mang 3 nhóm phosphat ở vị trí 5' để gắn vào chuỗi ADN đang kéo dài.",
+      "Nhóm -NH2 không phải nhóm chức thực hiện liên kết phosphodiester 3'–5' trên khung đường deoxyribose của ADN.",
+      "Nhóm methyl có trên vòng pyrimidin của thymidin nhưng không đóng vai trò nối chuỗi tại vị trí 3' của đường.",
+      "Zidovudin (AZT) là dẫn xuất thymidin được tế bào chủ phosphoryl hóa 3 lần thành dạng triphosphat gắn cạnh tranh với thymidin triphosphat vào enzym sao chép ngược (RT). Do vị trí 3' bị thay thế bằng nhóm azido nên thiếu nhóm -OH tự do, dây nối phosphodiester 3'–5' với nucleotid kế tiếp không thể hình thành, làm quá trình tổng hợp ADN virus bị kết thúc sớm."
+    ]
+  },
+  {
+    "id": 1848,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN HIV có bạch cầu trung tính 0,6 × 10^9/L và hemoglobin 70 g/L, thuốc ARV nào CHỐNG CHỈ ĐỊNH:",
+    "options": [
+      "Zidovudin",
+      "Lamivudin",
+      "Nevirapin",
+      "Dolutegravir"
+    ],
+    "correct": 0,
+    "explanation": "Zidovudin gây độc tính suy tủy rõ rệt (thiếu máu hồng cầu to và giảm bạch cầu trung tính). Theo giáo trình, thuốc chống chỉ định khi bạch cầu trung tính dưới 0,75 × 10^9/L hoặc hemoglobin dưới 75 g/L. Bệnh nhân này đều vượt ngưỡng chống chỉ định trên cả hai chỉ số nên phải thay thế bằng NRTI ít độc tủy hơn như lamivudin hoặc tenofovir.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.1",
+    "distractorExplanations": [
+      "Zidovudin gây độc tính suy tủy rõ rệt (thiếu máu hồng cầu to và giảm bạch cầu trung tính). Theo giáo trình, thuốc chống chỉ định khi bạch cầu trung tính dưới 0,75 × 10^9/L hoặc hemoglobin dưới 75 g/L. Bệnh nhân này đều vượt ngưỡng chống chỉ định trên cả hai chỉ số nên phải thay thế bằng NRTI ít độc tủy hơn như lamivudin hoặc tenofovir.",
+      "Lamivudin dung nạp tốt, ít gây ức chế tủy xương nên không chống chỉ định ở ngưỡng giảm bạch cầu và thiếu máu này.",
+      "Nevirapin thuộc nhóm NNRTI, độc tính chủ yếu là dị ứng da nặng và độc gan, không chống chỉ định do suy tủy.",
+      "Dolutegravir thuộc nhóm ức chế integrase, ít tác dụng phụ toàn thân và không gây suy tủy xương nặng như zidovudin."
+    ]
+  },
+  {
+    "id": 1849,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các thuốc sau làm tăng độc tính của zidovudin do giảm chuyển hóa ở gan, TRỪ:",
+    "options": [
+      "Acid valproic",
+      "Amphotericin B",
+      "Paracetamol",
+      "Probenecid"
+    ],
+    "correct": 1,
+    "explanation": "Zidovudin chuyển hóa ở gan chủ yếu qua liên hợp glucuronid và bài xuất qua thận. Các thuốc như acid valproic, paracetamol, probenecid và methadon làm giảm chuyển hóa ở gan dẫn đến tích lũy zidovudin. Ngược lại, amphotericin B (cùng dapson, pentamidin) làm tăng độc tính zidovudin theo cơ chế giảm bài xuất thuốc qua thận chứ không phải giảm chuyển hóa ở gan.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.1",
+    "distractorExplanations": [
+      "Acid valproic ức chế chuyển hóa liên hợp glucuronid của zidovudin ở gan, làm tăng nồng độ và độc tính của zidovudin.",
+      "Zidovudin chuyển hóa ở gan chủ yếu qua liên hợp glucuronid và bài xuất qua thận. Các thuốc như acid valproic, paracetamol, probenecid và methadon làm giảm chuyển hóa ở gan dẫn đến tích lũy zidovudin. Ngược lại, amphotericin B (cùng dapson, pentamidin) làm tăng độc tính zidovudin theo cơ chế giảm bài xuất thuốc qua thận chứ không phải giảm chuyển hóa ở gan.",
+      "Theo giáo trình, paracetamol nằm trong nhóm thuốc làm giảm chuyển hóa zidovudin ở gan, làm tăng nguy cơ độc tính.",
+      "Theo giáo trình, probenecid ức chế glucuronid hóa làm giảm chuyển hóa zidovudin (đồng thời giảm thải qua thận), làm tăng độc tính thuốc."
+    ]
+  },
+  {
+    "id": 1850,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN HIV dùng thuốc nhóm NRTI xuất hiện toan chuyển hóa tăng lactat và gan nhiễm mỡ; cơ chế là do ức chế:",
+    "options": [
+      "RNA polymerase II trong nhân",
+      "Thymidin kinase của virus",
+      "DNA polymerase-gamma ty thể",
+      "Enzym integrase tế bào chủ"
+    ],
+    "correct": 2,
+    "explanation": "Độc tính nhóm của các chất ức chế sao chép ngược nucleosid (NRTI) là tổn thương ty thể do dạng triphosphat của thuốc ức chế nhầm enzym DNA polymerase-gamma của ty thể người bệnh. Hậu quả làm suy giảm ADN ty thể và chuỗi hô hấp tế bào, khiến tế bào chuyển sang đường phân yếm khí sinh acid lactic (nhiễm toan lactic) và ứ đọng lipid gây thoái hóa mỡ gan.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị HIV",
+    "distractorExplanations": [
+      "RNA polymerase II trong nhân là enzym phiên mã ADN người thành ARNm, không phải đích gây độc tính ty thể của NRTI.",
+      "Thymidin kinase của virus (như HSV) hoạt hóa acyclovir, không phải enzym ty thể gây nhiễm toan lactic ở người dùng NRTI.",
+      "Độc tính nhóm của các chất ức chế sao chép ngược nucleosid (NRTI) là tổn thương ty thể do dạng triphosphat của thuốc ức chế nhầm enzym DNA polymerase-gamma của ty thể người bệnh. Hậu quả làm suy giảm ADN ty thể và chuỗi hô hấp tế bào, khiến tế bào chuyển sang đường phân yếm khí sinh acid lactic (nhiễm toan lactic) và ứ đọng lipid gây thoái hóa mỡ gan.",
+      "Enzym integrase là của virus HIV (tế bào chủ không có enzym này) và là đích tác dụng của dolutegravir, raltegravir."
+    ]
+  },
+  {
+    "id": 1851,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Phát biểu nào sau đây SAI về nhóm ức chế reverse transcriptase không nucleosid (NNRTI):",
+    "options": [
+      "Không cần phosphoryl hóa để tạo dạng hoạt tính",
+      "Phải phối hợp thuốc để tránh kháng thuốc nhanh",
+      "Gắn trực tiếp vào enzym RT làm mất hoạt tính",
+      "Hiệu lực mạnh tương đương trên cả HIV-1 và HIV-2"
+    ],
+    "correct": 3,
+    "explanation": "Nhóm NNRTI (nevirapin, efavirenz, delavirdin) gắn trực tiếp vào vị trí dị lập thể gần tâm hoạt động của enzym RT mà không cần phosphoryl hóa, làm biến đổi cấu hình bất hoạt enzym. Tuy nhiên, vị trí gắn này chỉ đặc hiệu cho enzym RT của HIV-1 nên NNRTI hầu như KHÔNG có tác dụng trên HIV-2, đồng thời rất dễ xuất hiện đột biến kháng thuốc nếu dùng đơn độc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.2",
+    "distractorExplanations": [
+      "Đúng với NNRTI: bản thân thuốc đã có hoạt tính, không cần qua 3 lần phosphoryl hóa nội bào như nhóm NRTI.",
+      "Đúng với NNRTI: dùng đơn độc rất nhanh kháng thuốc nên luôn phải phối hợp trong phác đồ kháng retrovirus.",
+      "Đúng với NNRTI: thuốc gắn trực tiếp vào túi kỵ nước dị lập thể trên enzym RT làm biến đổi cấu hình và bất hoạt enzym.",
+      "Nhóm NNRTI (nevirapin, efavirenz, delavirdin) gắn trực tiếp vào vị trí dị lập thể gần tâm hoạt động của enzym RT mà không cần phosphoryl hóa, làm biến đổi cấu hình bất hoạt enzym. Tuy nhiên, vị trí gắn này chỉ đặc hiệu cho enzym RT của HIV-1 nên NNRTI hầu như KHÔNG có tác dụng trên HIV-2, đồng thời rất dễ xuất hiện đột biến kháng thuốc nếu dùng đơn độc."
+    ]
+  },
+  {
+    "id": 1852,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Khi khởi trị nevirapin phải dùng 200 mg/ngày trong 14 ngày đầu trước khi tăng gấp đôi liều nhằm giảm nguy cơ:",
+    "options": [
+      "Phát ban nặng và hội chứng Stevens-Johnson",
+      "Nhiễm toan acid lactic và suy thận cấp",
+      "Ác mộng dữ dội và rối loạn tâm thần",
+      "Loạn dưỡng mỡ và tăng đường huyết"
+    ],
+    "correct": 0,
+    "explanation": "Nevirapin khởi đầu 200 mg × 1 lần/ngày trong 14 ngày đầu rồi mới tăng lên 200 mg × 2 lần/ngày (cũng để thích nghi với việc thuốc tự cảm ứng CYP450). Cách tăng liều bậc thang này giúp giảm đáng kể tỷ lệ phản ứng quá mẫn da nghiêm trọng như phát ban lan tỏa, hoại tử biểu bì nhiễm độc và hội chứng Stevens-Johnson cũng như tổn thương gan bạo phát.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.2",
+    "distractorExplanations": [
+      "Nevirapin khởi đầu 200 mg × 1 lần/ngày trong 14 ngày đầu rồi mới tăng lên 200 mg × 2 lần/ngày (cũng để thích nghi với việc thuốc tự cảm ứng CYP450). Cách tăng liều bậc thang này giúp giảm đáng kể tỷ lệ phản ứng quá mẫn da nghiêm trọng như phát ban lan tỏa, hoại tử biểu bì nhiễm độc và hội chứng Stevens-Johnson cũng như tổn thương gan bạo phát.",
+      "Nhiễm toan acid lactic do độc tính ty thể là tác dụng phụ điển hình của nhóm NRTI, không phải của nevirapin.",
+      "Ác mộng dữ dội, ảo giác, mất ngủ và trầm cảm nặng là tác dụng phụ đặc trưng trên TKTW của efavirenz.",
+      "Hội chứng loạn dưỡng mỡ và tăng đường huyết là tác dụng không mong muốn điển hình của nhóm ức chế protease (PI)."
+    ]
+  },
+  {
+    "id": 1853,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc kháng HIV ngăn virion trưởng thành, giảm hấp thu khi ăn nhiều chất béo và thải trừ chủ yếu qua phân:",
+    "options": [
+      "Zidovudin",
+      "Indinavir",
+      "Nevirapin",
+      "Efavirenz"
+    ],
+    "correct": 1,
+    "explanation": "Indinavir thuộc nhóm ức chế protease của HIV, gắn thuận nghịch vào protease ngăn cắt polyprotein nên hạt virus không trưởng thành và mất khả năng lây nhiễm. Thuốc có sinh khả dụng ~65%, giảm hấp thu khi thức ăn giàu chất béo nên phải uống cách xa bữa ăn, chuyển hóa ở gan và thải trừ chủ yếu qua phân (t1/2 ~2 giờ).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.2",
+    "distractorExplanations": [
+      "Zidovudin cũng giảm hấp thu khi ăn nhiều chất béo nhưng thuộc nhóm NRTI (ức chế sao chép ngược) và thải trừ phần lớn qua nước tiểu.",
+      "Indinavir thuộc nhóm ức chế protease của HIV, gắn thuận nghịch vào protease ngăn cắt polyprotein nên hạt virus không trưởng thành và mất khả năng lây nhiễm. Thuốc có sinh khả dụng ~65%, giảm hấp thu khi thức ăn giàu chất béo nên phải uống cách xa bữa ăn, chuyển hóa ở gan và thải trừ chủ yếu qua phân (t1/2 ~2 giờ).",
+      "Nevirapin thuộc nhóm NNRTI, hấp thu >90% không bị thức ăn ảnh hưởng và thải trừ chủ yếu qua nước tiểu.",
+      "Efavirenz thuộc nhóm NNRTI (không ức chế sự trưởng thành qua protease), dùng 1 lần/ngày trước khi đi ngủ lúc đói."
+    ]
+  },
+  {
+    "id": 1854,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN HIV đang dùng indinavir được kê thêm ketoconazol trị nấm miệng; tương tác giữa hai thuốc làm:",
+    "options": [
+      "Giảm mạnh nồng độ indinavir huyết tương",
+      "Giảm hấp thu ketoconazol ở đường tiêu hóa",
+      "Tăng nồng độ indinavir trong huyết tương",
+      "Tăng thải trừ indinavir qua đường mật"
+    ],
+    "correct": 2,
+    "explanation": "Indinavir được chuyển hóa chủ yếu qua hệ enzym gan (đặc biệt là CYP3A4). Các thuốc azol chống nấm như ketoconazol là chất ức chế mạnh CYP3A4 nên khi dùng đồng thời sẽ ngăn cản chuyển hóa indinavir, làm tăng nồng độ indinavir trong huyết tương và tăng nguy cơ độc tính (sỏi thận, rối loạn tiêu hóa, tăng đường huyết), cần hiệu chỉnh liều hoặc theo dõi sát.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.2",
+    "distractorExplanations": [
+      "Ketoconazol là chất ức chế enzym gan chứ không cảm ứng enzym, nên không làm giảm nồng độ indinavir như rifampicin.",
+      "Tương tác chính được giáo trình lưu ý giữa azol chống nấm và indinavir là thay đổi chuyển hóa làm tăng nồng độ indinavir, không phải giảm hấp thu ketoconazol.",
+      "Indinavir được chuyển hóa chủ yếu qua hệ enzym gan (đặc biệt là CYP3A4). Các thuốc azol chống nấm như ketoconazol là chất ức chế mạnh CYP3A4 nên khi dùng đồng thời sẽ ngăn cản chuyển hóa indinavir, làm tăng nồng độ indinavir trong huyết tương và tăng nguy cơ độc tính (sỏi thận, rối loạn tiêu hóa, tăng đường huyết), cần hiệu chỉnh liều hoặc theo dõi sát.",
+      "Ketoconazol ức chế chuyển hóa ở gan chứ không làm tăng thanh thải mật của indinavir."
+    ]
+  },
+  {
+    "id": 1855,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Virus thuộc họ Herpes gây bệnh tăng bạch cầu đơn nhân nhiễm khuẩn là:",
+    "options": [
+      "Herpes simplex virus 1 (HSV1)",
+      "Varicella-zoster virus (VZV)",
+      "Cytomegalovirus (CMV)",
+      "Epstein-Barr virus (EBV)"
+    ],
+    "correct": 3,
+    "explanation": "Họ Herpesviridae gồm các virus ADN gây bệnh đặc trưng ở da, niêm mạc và tạng. Trong đó Epstein-Barr virus (EBV) là tác nhân điển hình gây bệnh tăng bạch cầu đơn nhân nhiễm khuẩn (sốt, viêm họng, hạch to, tăng lympho bào không điển hình) và nhạy cảm với một số thuốc kháng Herpes như acyclovir hay sorivudin.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2",
+    "distractorExplanations": [
+      "Herpes simplex virus 1 (HSV1) gây bệnh mụn rộp bọng nước tại da, niêm mạc hoặc sinh dục – trực tràng, không gây tăng bạch cầu đơn nhân.",
+      "Varicella-zoster virus (VZV) là tác nhân gây bệnh thủy đậu khi nhiễm nguyên phát và bệnh zona thần kinh khi tái hoạt.",
+      "Cytomegalovirus (CMV) thường gây viêm võng mạc và nhiễm trùng cơ hội nội tạng ở người suy giảm miễn dịch (AIDS, ghép tạng).",
+      "Họ Herpesviridae gồm các virus ADN gây bệnh đặc trưng ở da, niêm mạc và tạng. Trong đó Epstein-Barr virus (EBV) là tác nhân điển hình gây bệnh tăng bạch cầu đơn nhân nhiễm khuẩn (sốt, viêm họng, hạch to, tăng lympho bào không điển hình) và nhạy cảm với một số thuốc kháng Herpes như acyclovir hay sorivudin."
+    ]
+  },
+  {
+    "id": 1856,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chế phẩm chứa kháng thể tác dụng trực tiếp lên vỏ envelop làm bất hoạt virus sởi, dại, viêm gan:",
+    "options": [
+      "Globulin miễn dịch",
+      "Interferon alpha",
+      "Kháng thể palivizumab",
+      "Ribavirin khí dung"
+    ],
+    "correct": 0,
+    "explanation": "Globulin miễn dịch (gamma-globulin) thuộc nhóm thuốc kháng virus điều hòa miễn dịch thụ động. Chế phẩm chứa sẵn các kháng thể đặc hiệu hoặc đa giá tác động trực tiếp lên lớp vỏ lipoprotein (envelop) bên ngoài virion, giúp trung hòa và bất hoạt các virus như sởi, rubella, viêm gan, dại hoặc bại liệt trước khi xâm nhập tế bào.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 1.3.1",
+    "distractorExplanations": [
+      "Globulin miễn dịch (gamma-globulin) thuộc nhóm thuốc kháng virus điều hòa miễn dịch thụ động. Chế phẩm chứa sẵn các kháng thể đặc hiệu hoặc đa giá tác động trực tiếp lên lớp vỏ lipoprotein (envelop) bên ngoài virion, giúp trung hòa và bất hoạt các virus như sởi, rubella, viêm gan, dại hoặc bại liệt trước khi xâm nhập tế bào.",
+      "Interferon alpha không tác dụng trực tiếp lên vỏ envelop của virion mà gắn receptor trên màng tế bào vật chủ để ức chế quá trình dịch mã ARNm.",
+      "Kháng thể đơn dòng palivizumab chỉ dùng đặc hiệu để dự phòng nhiễm virus hợp bào hô hấp (RSV) ở trẻ nguy cơ cao.",
+      "Ribavirin là dẫn xuất guanosin ức chế tạo GTP và ARN polymerase của virus, không phải chế phẩm kháng thể tác động lên vỏ envelop."
+    ]
+  },
+  {
+    "id": 1857,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Về dược động học và tác dụng của acyclovir, phát biểu nào sau đây SAI:",
+    "options": [
+      "Liên kết với protein huyết tương thấp khoảng 20%",
+      "Thức ăn làm giảm rõ rệt sinh khả dụng đường uống",
+      "Thải trừ chủ yếu qua thận với t1/2 khoảng 3–4 giờ",
+      "Dạng triphosphat ở tế bào nhiễm gấp 50–100 lần tế bào lành"
+    ],
+    "correct": 1,
+    "explanation": "Acyclovir đường uống có sinh khả dụng thấp (15–30%) nhưng thức ăn KHÔNG ảnh hưởng tới sự hấp thu thuốc. Thuốc gắn protein huyết tương thấp (~20%), thải trừ qua thận với t1/2 3–4 giờ và tập trung dạng triphosphat trong tế bào nhiễm gấp 50–100 lần tế bào lành nhờ thymidin kinase virus nên chỉ số an toàn rất cao.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.1",
+    "distractorExplanations": [
+      "Đúng với acyclovir: tỷ lệ gắn protein huyết tương của thuốc chỉ khoảng 20%, ít gây tương tác đẩy thuốc khỏi protein.",
+      "Acyclovir đường uống có sinh khả dụng thấp (15–30%) nhưng thức ăn KHÔNG ảnh hưởng tới sự hấp thu thuốc. Thuốc gắn protein huyết tương thấp (~20%), thải trừ qua thận với t1/2 3–4 giờ và tập trung dạng triphosphat trong tế bào nhiễm gấp 50–100 lần tế bào lành nhờ thymidin kinase virus nên chỉ số an toàn rất cao.",
+      "Đúng với acyclovir: thuốc thải trừ chủ yếu qua thận (lọc cầu thận và bài tiết ống thận), t1/2 bình thường 3–4 giờ.",
+      "Đúng theo giáo trình: nồng độ acyclovir triphosphat trong tế bào nhiễm virus cao gấp 50–100 lần so với tế bào lành."
+    ]
+  },
+  {
+    "id": 1858,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN sau ghép thận viêm võng mạc do CMV cần chuyển từ ganciclovir tiêm truyền sang thuốc uống thay thế; lựa chọn nào phù hợp:",
+    "options": [
+      "Valacyclovir",
+      "Famciclovir",
+      "Valganciclovir",
+      "Foscarnet"
+    ],
+    "correct": 2,
+    "explanation": "Valganciclovir là tiền dược ester L-valyl đường uống của ganciclovir, giúp khắc phục sinh khả dụng uống rất thấp của ganciclovir. Sau khi hấp thu qua ruột, valganciclovir được thủy phân thành ganciclovir đạt nồng độ tương đương đường tiêm tĩnh mạch, rất thuận tiện để điều trị duy trì và dự phòng CMV sau ghép tạng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị Herpesvirus",
+    "distractorExplanations": [
+      "Valacyclovir là tiền dược của acyclovir, chỉ định cho HSV và VZV, không đủ hiệu lực điều trị viêm võng mạc do CMV.",
+      "Famciclovir (tiền chất của penciclovir) dùng cho nhiễm HSV và VZV (zona), không dùng thay thế ganciclovir trong viêm võng mạc CMV.",
+      "Valganciclovir là tiền dược ester L-valyl đường uống của ganciclovir, giúp khắc phục sinh khả dụng uống rất thấp của ganciclovir. Sau khi hấp thu qua ruột, valganciclovir được thủy phân thành ganciclovir đạt nồng độ tương đương đường tiêm tĩnh mạch, rất thuận tiện để điều trị duy trì và dự phòng CMV sau ghép tạng.",
+      "Foscarnet hấp thu rất kém qua đường tiêu hóa nên chỉ dùng đường tiêm tĩnh mạch, không có dạng uống thay thế."
+    ]
+  },
+  {
+    "id": 1859,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Enzym đặc hiệu của Cytomegalovirus (CMV) thực hiện phosphoryl hóa bước đầu hoạt hóa ganciclovir:",
+    "options": [
+      "Phosphotransferase",
+      "Thymidin kinase",
+      "GMP kinase",
+      "UL97 kinase"
+    ],
+    "correct": 3,
+    "explanation": "Khác với HSV và VZV sử dụng thymidin kinase, Cytomegalovirus (CMV) không có gen mã hóa thymidin kinase mà sử dụng enzym protein kinase UL97 đặc hiệu của virus để phosphoryl hóa bước 1 ganciclovir thành ganciclovir monophosphat. Sau đó các kinase tế bào chủ tiếp tục gắn thêm phosphat tạo dạng triphosphat ức chế ADN polymerase của CMV.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị Herpesvirus",
+    "distractorExplanations": [
+      "Phosphotransferase là enzym của tế bào chủ xúc tác bước phosphoryl hóa cuối cùng thành dạng triphosphat.",
+      "Thymidin kinase là enzym của virus HSV và VZV dùng để hoạt hóa bước 1 acyclovir; virus CMV không có enzym này.",
+      "GMP kinase là enzym của tế bào vật chủ xúc tác bước phosphoryl hóa thứ 2 từ monophosphat sang diphosphat.",
+      "Khác với HSV và VZV sử dụng thymidin kinase, Cytomegalovirus (CMV) không có gen mã hóa thymidin kinase mà sử dụng enzym protein kinase UL97 đặc hiệu của virus để phosphoryl hóa bước 1 ganciclovir thành ganciclovir monophosphat. Sau đó các kinase tế bào chủ tiếp tục gắn thêm phosphat tạo dạng triphosphat ức chế ADN polymerase của CMV."
+    ]
+  },
+  {
+    "id": 1860,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các đặc điểm sau đúng với foscarnet, TRỪ:",
+    "options": [
+      "Hấp thu tốt qua đường uống nên thường dùng viên nén",
+      "Khuếch tán rộng rãi trong cơ thể, vào được tủy xương",
+      "Thường phối hợp zidovudin trị HIV hoặc CMV ở BN AIDS",
+      "Có thể gây viêm loét tiết niệu – sinh dục và thiếu máu"
+    ],
+    "correct": 0,
+    "explanation": "Foscarnet là dẫn xuất pyrophosphat vô cơ rất phân cực nên hấp thu rất kém qua đường tiêu hóa (không dùng đường uống mà bắt buộc tiêm truyền tĩnh mạch). Thuốc khuếch tán rộng vào các mô kể cả tủy xương, thải trừ qua nước tiểu (t1/2 4–8 giờ), hay phối hợp zidovudin ở BN AIDS và có thể gây loét tiết niệu – sinh dục, thiếu máu, độc thận.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.2",
+    "distractorExplanations": [
+      "Foscarnet là dẫn xuất pyrophosphat vô cơ rất phân cực nên hấp thu rất kém qua đường tiêu hóa (không dùng đường uống mà bắt buộc tiêm truyền tĩnh mạch). Thuốc khuếch tán rộng vào các mô kể cả tủy xương, thải trừ qua nước tiểu (t1/2 4–8 giờ), hay phối hợp zidovudin ở BN AIDS và có thể gây loét tiết niệu – sinh dục, thiếu máu, độc thận.",
+      "Đúng với foscarnet: sau khi tiêm truyền tĩnh mạch, thuốc khuếch tán rộng rãi trong cơ thể và vào được cả tủy xương.",
+      "Đúng theo giáo trình: foscarnet thường phối hợp với zidovudin để điều trị nhiễm HIV hoặc CMV ở bệnh nhân AIDS.",
+      "Đúng theo giáo trình: tác dụng không mong muốn của foscarnet gồm thiếu máu, giảm bạch cầu và viêm loét đường tiết niệu, sinh dục."
+    ]
+  },
+  {
+    "id": 1861,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trong tế bào nhiễm virus Herpes, hai enzym của tế bào chủ chuyển hóa acyclovir monophosphat thành triphosphat lần lượt là:",
+    "options": [
+      "Thymidin kinase và phosphotransferase",
+      "GMP kinase và phosphotransferase",
+      "ADN polymerase và GMP kinase",
+      "UL97 kinase và thymidin kinase"
+    ],
+    "correct": 1,
+    "explanation": "Quá trình hoạt hóa acyclovir gồm 3 lần phosphoryl hóa: bước 1 do thymidin kinase của virus Herpes xúc tác tạo acyclovir monophosphat; bước 2 do GMP kinase của tế bào chủ chuyển thành acyclovir diphosphat; bước 3 do phosphotransferase (nucleosid diphosphat kinase) của tế bào chủ tạo acyclovir triphosphat là dạng có hoạt tính ức chế ADN polymerase.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.1 (Sơ đồ 13.1)",
+    "distractorExplanations": [
+      "Thymidin kinase của virus chỉ xúc tác bước 1 tạo acyclovir monophosphat, không phải bước 2 của tế bào chủ.",
+      "Quá trình hoạt hóa acyclovir gồm 3 lần phosphoryl hóa: bước 1 do thymidin kinase của virus Herpes xúc tác tạo acyclovir monophosphat; bước 2 do GMP kinase của tế bào chủ chuyển thành acyclovir diphosphat; bước 3 do phosphotransferase (nucleosid diphosphat kinase) của tế bào chủ tạo acyclovir triphosphat là dạng có hoạt tính ức chế ADN polymerase.",
+      "ADN polymerase là enzym đích bị acyclovir triphosphat ức chế, không phải enzym xúc tác bước phosphoryl hóa.",
+      "UL97 kinase là enzym của CMV hoạt hóa ganciclovir, còn thymidin kinase của HSV/VZV chỉ thực hiện bước đầu tiên."
+    ]
+  },
+  {
+    "id": 1862,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc kháng Herpes dẫn xuất pyrimidin tác dụng trên HSV1, VZV, EBV mạnh hơn acyclovir nhưng KHÔNG diệt HSV2 và CMV:",
+    "options": [
+      "Vidarabin",
+      "Idoxuridin",
+      "Sorivudin",
+      "Trifluridin"
+    ],
+    "correct": 2,
+    "explanation": "Sorivudin là thuốc kháng virus Herpes nhóm dẫn xuất pyrimidin, dùng được cả đường uống, tiêm và tại chỗ. Thuốc có hiệu lực ức chế HSV1, EBV và VZV mạnh hơn acyclovir nhưng phổ hẹp hơn ở chỗ không có tác dụng trên HSV2 và CMV; đây là đặc điểm phân biệt quan trọng với trifluridin (có tác dụng trên cả HSV2 và CMV).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.3",
+    "distractorExplanations": [
+      "Vidarabin là dẫn xuất adenosin (thuộc nhóm purin), dùng trị viêm não, viêm giác mạc do Herpes nhưng không tác dụng trên Herpes sinh dục.",
+      "Idoxuridin là dẫn xuất thymidin, độc tính toàn thân cao nên chỉ dùng tại chỗ trị viêm giác mạc, miệng, sinh dục do HSV và zona.",
+      "Sorivudin là thuốc kháng virus Herpes nhóm dẫn xuất pyrimidin, dùng được cả đường uống, tiêm và tại chỗ. Thuốc có hiệu lực ức chế HSV1, EBV và VZV mạnh hơn acyclovir nhưng phổ hẹp hơn ở chỗ không có tác dụng trên HSV2 và CMV; đây là đặc điểm phân biệt quan trọng với trifluridin (có tác dụng trên cả HSV2 và CMV).",
+      "Trifluridin là dẫn xuất pyrimidin có tác dụng chống cả HSV1, HSV2, CMV, vaccinia và adenovirus, chủ yếu dùng nhỏ mắt."
+    ]
+  },
+  {
+    "id": 1863,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN bị mụn rộp sinh dục tái phát do Herpes, thuốc kháng virus nào sau đây KHÔNG có tác dụng điều trị:",
+    "options": [
+      "Idoxuridin",
+      "Acyclovir",
+      "Valacyclovir",
+      "Vidarabin"
+    ],
+    "correct": 3,
+    "explanation": "Vidarabin là dẫn xuất adenosin có tác dụng trên virus Herpes (kể cả chủng kháng acyclovir), được chỉ định trong viêm não, viêm loét da, giác mạc và kết mạc do Herpes; tuy nhiên theo giáo trình thuốc KHÔNG có tác dụng đối với Herpes sinh dục. Trong khi đó acyclovir, valacyclovir và idoxuridin (tại chỗ) đều dùng trị Herpes sinh dục.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.3",
+    "distractorExplanations": [
+      "Theo giáo trình, idoxuridin dùng tại chỗ trị viêm giác mạc, miệng và cả Herpes sinh dục do HSV.",
+      "Acyclovir là thuốc chuẩn để dự phòng và điều trị Herpes sinh dục (uống hoặc bôi).",
+      "Valacyclovir là tiền dược uống của acyclovir, có chỉ định ưu tiên trong điều trị Herpes sinh dục tái phát.",
+      "Vidarabin là dẫn xuất adenosin có tác dụng trên virus Herpes (kể cả chủng kháng acyclovir), được chỉ định trong viêm não, viêm loét da, giác mạc và kết mạc do Herpes; tuy nhiên theo giáo trình thuốc KHÔNG có tác dụng đối với Herpes sinh dục. Trong khi đó acyclovir, valacyclovir và idoxuridin (tại chỗ) đều dùng trị Herpes sinh dục."
+    ]
+  },
+  {
+    "id": 1864,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc kháng virus hô hấp dùng được cả đường uống, tiêm tĩnh mạch và phun mù, phân bố tốt vào các mô TRỪ não:",
+    "options": [
+      "Ribavirin",
+      "Amantadin",
+      "Oseltamivir",
+      "Zanamivir"
+    ],
+    "correct": 0,
+    "explanation": "Ribavirin là dẫn xuất guanosin tổng hợp linh hoạt về đường dùng (uống, tiêm tĩnh mạch hoặc phun mù trong điều trị RSV ở trẻ nhỏ). Thuốc phân bố tốt vào hầu hết các mô và dịch cơ thể TRỪ não (khác với amantadin xâm nhập thần kinh trung ương rất nhanh), chuyển hóa ở gan và thải trừ chủ yếu qua nước tiểu với t1/2 18–36 giờ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3.2",
+    "distractorExplanations": [
+      "Ribavirin là dẫn xuất guanosin tổng hợp linh hoạt về đường dùng (uống, tiêm tĩnh mạch hoặc phun mù trong điều trị RSV ở trẻ nhỏ). Thuốc phân bố tốt vào hầu hết các mô và dịch cơ thể TRỪ não (khác với amantadin xâm nhập thần kinh trung ương rất nhanh), chuyển hóa ở gan và thải trừ chủ yếu qua nước tiểu với t1/2 18–36 giờ.",
+      "Amantadin dùng đường uống và xâm nhập rất nhanh qua hàng rào máu não vào hệ thần kinh trung ương, không dùng đường phun mù.",
+      "Oseltamivir là thuốc dùng đường uống điều trị cúm A và B, không có dạng phun mù.",
+      "Zanamivir bào chế dưới dạng bột hít tác dụng tại chỗ ở đường hô hấp, hấp thu toàn thân rất thấp."
+    ]
+  },
+  {
+    "id": 1865,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "So sánh amantadin và rimantadin trong điều trị cúm, nhận định nào sau đây SAI:",
+    "options": [
+      "Rimantadin có hoạt tính mạnh hơn amantadin từ 4–10 lần",
+      "Hai thuốc đều hiệu quả tương đương đối với cúm A lẫn cúm B",
+      "Rimantadin có t1/2 dài hơn và chuyển hóa ở gan nhiều hơn",
+      "Hai thuốc đều gây độc bào thai nên tránh dùng khi mang thai"
+    ],
+    "correct": 1,
+    "explanation": "Amantadin và rimantadin chỉ ức chế đặc hiệu sự thoát vỏ qua protein M2 của virus cúm Influenza A (và Rubella đối với amantadin), hoàn toàn KHÔNG có tác dụng trên virus cúm B vì virus cúm B không có protein M2 tương đồng. Để điều trị cả cúm A và B phải dùng nhóm ức chế neuraminidase như oseltamivir hoặc zanamivir.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3.1",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: rimantadin là dẫn xuất alpha-methyl của amantadin có hoạt tính kháng cúm A mạnh hơn 4–10 lần.",
+      "Amantadin và rimantadin chỉ ức chế đặc hiệu sự thoát vỏ qua protein M2 của virus cúm Influenza A (và Rubella đối với amantadin), hoàn toàn KHÔNG có tác dụng trên virus cúm B vì virus cúm B không có protein M2 tương đồng. Để điều trị cả cúm A và B phải dùng nhóm ức chế neuraminidase như oseltamivir hoặc zanamivir.",
+      "Đúng theo giáo trình: rimantadin chuyển hóa ở gan (t1/2 24–36 giờ), còn amantadin ít chuyển hóa (t1/2 12–18 giờ).",
+      "Đúng theo giáo trình: cả amantadin và rimantadin đều gây độc với bào thai và có thể gây quái thai."
+    ]
+  },
+  {
+    "id": 1866,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Cụ ông 78 tuổi suy thận mạn được chỉ định rimantadin phòng cúm A; liều dùng khuyến cáo mỗi ngày là:",
+    "options": [
+      "200 mg/ngày",
+      "400 mg/ngày",
+      "100 mg/ngày",
+      "50 mg/ngày"
+    ],
+    "correct": 2,
+    "explanation": "Liều rimantadin thông thường ở người lớn là 200 mg/24 giờ. Mặc dù rimantadin được chuyển hóa ở gan trước khi thải trừ qua thận (t1/2 kéo dài 24–36 giờ), ở người cao tuổi và bệnh nhân suy thận khả năng thanh thải thuốc và chất chuyển hóa giảm đáng kể làm tăng nguy cơ tích lũy và tác dụng phụ; do đó giáo trình quy định giảm một nửa xuống 100 mg/ngày.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3.1",
+    "distractorExplanations": [
+      "200 mg/24 giờ là liều chuẩn cho người trưởng thành có chức năng gan thận bình thường, dễ gây tích lũy ở người già suy thận.",
+      "400 mg/ngày vượt gấp đôi liều chuẩn hàng ngày của rimantadin, làm tăng nguy cơ kích ứng tiêu hóa và rối loạn thần kinh.",
+      "Liều rimantadin thông thường ở người lớn là 200 mg/24 giờ. Mặc dù rimantadin được chuyển hóa ở gan trước khi thải trừ qua thận (t1/2 kéo dài 24–36 giờ), ở người cao tuổi và bệnh nhân suy thận khả năng thanh thải thuốc và chất chuyển hóa giảm đáng kể làm tăng nguy cơ tích lũy và tác dụng phụ; do đó giáo trình quy định giảm một nửa xuống 100 mg/ngày.",
+      "50 mg/ngày thấp hơn mức liều khuyến cáo trong giáo trình đối với người già và bệnh nhân suy thận."
+    ]
+  },
+  {
+    "id": 1867,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc kháng virus điều trị RSV và cúm gây thiếu máu kèm tăng bilirubin và tăng acid uric máu:",
+    "options": [
+      "Amantadin",
+      "Oseltamivir",
+      "Zanamivir",
+      "Ribavirin"
+    ],
+    "correct": 3,
+    "explanation": "Ribavirin tích lũy dạng triphosphat trong hồng cầu (vì hồng cầu không có nhân và thiếu enzym khử phosphat), gây biến dạng màng và tan máu phụ thuộc liều dẫn đến thiếu máu kèm tăng bilirubin gián tiếp và tăng acid uric máu. Ngoài ra thuốc gây kích ứng đường thở khi phun mù và chống chỉ định tuyệt đối ở phụ nữ có thai.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3.2",
+    "distractorExplanations": [
+      "Amantadin gây kích ứng tiêu hóa và rối loạn thần kinh trung ương (chóng mặt, ảo giác), không gây thiếu máu kèm tăng bilirubin.",
+      "Oseltamivir chủ yếu gây buồn nôn, nôn nhẹ ở đường tiêu hóa, không gây thiếu máu tan máu hay tăng acid uric máu.",
+      "Zanamivir dạng hít tác dụng tại chỗ, biến chứng đáng ngại nhất là co thắt phế quản ở BN hen/COPD, không gây thiếu máu.",
+      "Ribavirin tích lũy dạng triphosphat trong hồng cầu (vì hồng cầu không có nhân và thiếu enzym khử phosphat), gây biến dạng màng và tan máu phụ thuộc liều dẫn đến thiếu máu kèm tăng bilirubin gián tiếp và tăng acid uric máu. Ngoài ra thuốc gây kích ứng đường thở khi phun mù và chống chỉ định tuyệt đối ở phụ nữ có thai."
+    ]
+  },
+  {
+    "id": 1868,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Về tenofovir disoproxil (TDF) trong điều trị viêm gan B mạn tính, phát biểu nào sau đây SAI:",
+    "options": [
+      "Ưu tiên hàng đầu cho người già suy thận và loãng xương",
+      "Là lựa chọn hàng đầu cho BN đồng nhiễm HIV và HBV",
+      "Rào cản kháng thuốc rất cao, ít kháng sau nhiều năm",
+      "Có thể gây hội chứng Fanconi ống thận và loãng xương"
+    ],
+    "correct": 0,
+    "explanation": "Tenofovir disoproxil (TDF) có rào cản kháng thuốc rất cao (~0% sau 5–8 năm) và rất hiệu quả ở BN viêm gan B mạn hoặc đồng nhiễm HIV/HBV. Tuy nhiên, do tích lũy nồng độ tenofovir cao trong huyết tương, TDF gây độc tế bào ống lượn gần (hội chứng Fanconi, suy thận) và giảm mật độ khoáng xương nên tránh dùng ở người già suy thận hoặc loãng xương (phải thay bằng TAF).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan B",
+    "distractorExplanations": [
+      "Tenofovir disoproxil (TDF) có rào cản kháng thuốc rất cao (~0% sau 5–8 năm) và rất hiệu quả ở BN viêm gan B mạn hoặc đồng nhiễm HIV/HBV. Tuy nhiên, do tích lũy nồng độ tenofovir cao trong huyết tương, TDF gây độc tế bào ống lượn gần (hội chứng Fanconi, suy thận) và giảm mật độ khoáng xương nên tránh dùng ở người già suy thận hoặc loãng xương (phải thay bằng TAF).",
+      "Đúng với TDF: thuốc ức chế cả HIV reverse transcriptase và HBV polymerase nên là nền tảng điều trị BN đồng nhiễm HIV/HBV.",
+      "Đúng với TDF: rào cản kháng thuốc rất cao, tỷ lệ kháng xấp xỉ 0% sau 5–8 năm điều trị.",
+      "Đúng với TDF: độc tính đặc thù của thuốc là hội chứng Fanconi ở ống thận và làm giảm mật độ khoáng xương."
+    ]
+  },
+  {
+    "id": 1869,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trong phác đồ phối hợp sofosbuvir + velpatasvir trị viêm gan C mạn, velpatasvir tác động lên đích nào của HCV:",
+    "options": [
+      "RNA polymerase NS5B",
+      "Phức hợp nhân lên NS5A",
+      "Enzym protease NS3/4A",
+      "Thụ thể bề mặt CD81"
+    ],
+    "correct": 1,
+    "explanation": "Phác đồ DAA toàn kiểu gen (pangenotypic) sofosbuvir + velpatasvir phối hợp hai cơ chế tấn công trực tiếp lên hai protein phi cấu trúc khác nhau của HCV: sofosbuvir ức chế enzym RNA polymerase NS5B, còn velpatasvir ức chế phức hợp nhân lên và lắp ráp NS5A. Sự phối hợp kép này giúp tỷ lệ điều trị khỏi bền vững đạt >95–98% chỉ sau 12 tuần.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan C",
+    "distractorExplanations": [
+      "RNA polymerase NS5B là đích tác dụng của sofosbuvir (chất tương tự nucleotid), không phải của velpatasvir.",
+      "Phác đồ DAA toàn kiểu gen (pangenotypic) sofosbuvir + velpatasvir phối hợp hai cơ chế tấn công trực tiếp lên hai protein phi cấu trúc khác nhau của HCV: sofosbuvir ức chế enzym RNA polymerase NS5B, còn velpatasvir ức chế phức hợp nhân lên và lắp ráp NS5A. Sự phối hợp kép này giúp tỷ lệ điều trị khỏi bền vững đạt >95–98% chỉ sau 12 tuần.",
+      "Enzym protease NS3/4A là đích của nhóm đuôi -previr (như glecaprevir, grazoprevir), không phải của velpatasvir.",
+      "Thụ thể CD81 nằm trên màng tế bào gan vật chủ hỗ trợ HCV xâm nhập, không phải đích của velpatasvir."
+    ]
+  },
+  {
+    "id": 1870,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN nam 68 tuổi viêm gan B mạn tính, kèm suy thận nhẹ và loãng xương cột sống; thuốc nào sau đây được ưu tiên nhất:",
+    "options": [
+      "Tenofovir disoproxil (TDF)",
+      "Lamivudin",
+      "Tenofovir alafenamid (TAF)",
+      "Interferon"
+    ],
+    "correct": 2,
+    "explanation": "Tenofovir alafenamid (TAF) là tiền dược thế hệ mới phân phối tập trung vào tế bào gan và tế bào lympho nên chỉ cần liều 25 mg (bằng 1/12 liều TDF 300 mg). Nhờ nồng độ tenofovir tự do trong huyết tương rất thấp, TAF giữ nguyên hiệu lực kháng HBV cao trong khi giảm thiểu rõ rệt độc tính ống thận và nguy cơ loãng xương, là lựa chọn tối ưu ở người lớn tuổi có bệnh thận hoặc xương.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan B",
+    "distractorExplanations": [
+      "Tenofovir disoproxil (TDF) tích lũy nồng độ cao trong huyết tương gây độc ống thận và làm nặng thêm tình trạng loãng xương ở BN này.",
+      "Lamivudin có rào cản kháng thuốc rất thấp khi điều trị viêm gan B mạn tính kéo dài nên không còn là lựa chọn ưu tiên.",
+      "Tenofovir alafenamid (TAF) là tiền dược thế hệ mới phân phối tập trung vào tế bào gan và tế bào lympho nên chỉ cần liều 25 mg (bằng 1/12 liều TDF 300 mg). Nhờ nồng độ tenofovir tự do trong huyết tương rất thấp, TAF giữ nguyên hiệu lực kháng HBV cao trong khi giảm thiểu rõ rệt độc tính ống thận và nguy cơ loãng xương, là lựa chọn tối ưu ở người lớn tuổi có bệnh thận hoặc xương.",
+      "Interferon nhiều tác dụng không mong muốn toàn thân (sốt, mệt mỏi, ức chế tủy, trầm cảm), dung nạp kém ở người cao tuổi."
+    ]
+  },
+  {
+    "id": 1871,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Ngoài tế bào lympho T hỗ trợ (T-CD4), HIV còn xâm nhập trực tiếp vào loại tế bào miễn dịch nào sau đây của cơ thể:",
+    "options": [
+      "Tế bào cơ tim",
+      "Hồng cầu trưởng thành",
+      "Tiểu cầu ngoại vi",
+      "Đại thực bào"
+    ],
+    "correct": 3,
+    "explanation": "HIV xâm nhập vào tế bào vật chủ thông qua receptor chuyên biệt là phân tử CD4 trên bề mặt màng tế bào. Ngoài tế bào lympho T hỗ trợ (T-CD4) là đích chính, receptor này cũng hiện diện trên bạch cầu đơn nhân lớn, đại thực bào và một số dòng lympho B, tạo thành các ổ chứa virus tiềm tàng trong mô.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4",
+    "distractorExplanations": [
+      "Tế bào cơ tim không mang thụ thể CD4 chuyên biệt của hệ miễn dịch.",
+      "Hồng cầu trưởng thành không nhân và không mang receptor CD4 trên màng nên không phải tế bào đích cho HIV nhân lên.",
+      "Tiểu cầu ngoại vi không có nhân và không biểu hiện thụ thể CD4 để HIV xâm nhập sao chép.",
+      "HIV xâm nhập vào tế bào vật chủ thông qua receptor chuyên biệt là phân tử CD4 trên bề mặt màng tế bào. Ngoài tế bào lympho T hỗ trợ (T-CD4) là đích chính, receptor này cũng hiện diện trên bạch cầu đơn nhân lớn, đại thực bào và một số dòng lympho B, tạo thành các ổ chứa virus tiềm tàng trong mô."
+    ]
+  },
+  {
+    "id": 1872,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các đặc điểm sau đúng với zidovudin (AZT), TRỪ:",
+    "options": [
+      "Thải trừ chủ yếu qua thận dưới dạng nguyên vẹn",
+      "Sinh khả dụng uống 60–70%, giảm khi ăn nhiều chất béo",
+      "Có thể gây nhiễm sắc tố móng tay và hoại tử da",
+      "Dùng phòng lây truyền HIV từ mẹ sang con khi mang thai"
+    ],
+    "correct": 0,
+    "explanation": "Zidovudin không thải trừ chủ yếu ở dạng nguyên vẹn mà được chuyển hóa ở gan thành chất không có hoạt tính (liên hợp glucuronid) rồi mới thải trừ phần lớn qua nước tiểu với thời gian bán thải ngắn khoảng 1 giờ (kéo dài hơn ở BN suy gan, suy thận). Các đặc điểm về sinh khả dụng, ADR trên da/móng và dự phòng mẹ–con đều đúng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.1",
+    "distractorExplanations": [
+      "Zidovudin không thải trừ chủ yếu ở dạng nguyên vẹn mà được chuyển hóa ở gan thành chất không có hoạt tính (liên hợp glucuronid) rồi mới thải trừ phần lớn qua nước tiểu với thời gian bán thải ngắn khoảng 1 giờ (kéo dài hơn ở BN suy gan, suy thận). Các đặc điểm về sinh khả dụng, ADR trên da/móng và dự phòng mẹ–con đều đúng.",
+      "Đúng theo giáo trình: zidovudin có sinh khả dụng uống 60–70%, giảm hấp thu khi uống cùng thức ăn nhiều chất béo.",
+      "Đúng theo giáo trình: tác dụng không mong muốn ngoài da của zidovudin gồm nổi ban, nhiễm sắc tố móng tay, rụng lông tóc và hoại tử da.",
+      "Đúng theo giáo trình: zidovudin được chỉ định phòng lây truyền HIV từ mẹ sang con trong thai kỳ."
+    ]
+  },
+  {
+    "id": 1873,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN HIV dùng zidovudin được kê thêm pentamidin hoặc dapson điều trị nhiễm trùng cơ hội; tương tác làm tăng độc tính theo cơ chế:",
+    "options": [
+      "Cảm ứng CYP450 làm giảm nồng độ zidovudin",
+      "Giảm bài xuất zidovudin qua thận gây tích lũy",
+      "Giảm hấp thu zidovudin tại niêm mạc ruột",
+      "Cạnh tranh gắn protein huyết tương trên 95%"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình, nhóm thuốc gồm dapson, pentamidin và amphotericin B khi dùng đồng thời với zidovudin sẽ làm giảm sự bài xuất zidovudin qua thận (ức chế bài tiết ống thận/gây độc thận). Hậu quả làm tăng nồng độ zidovudin trong máu và tăng nguy cơ độc tính suy tủy nặng, khác với nhóm paracetamol/acid valproic làm giảm chuyển hóa gan.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.1",
+    "distractorExplanations": [
+      "Cảm ứng CYP450 làm giảm nồng độ thuốc chứ không làm tăng độc tính zidovudin; hơn nữa zidovudin chuyển hóa chủ yếu qua glucuronid hóa.",
+      "Theo giáo trình, nhóm thuốc gồm dapson, pentamidin và amphotericin B khi dùng đồng thời với zidovudin sẽ làm giảm sự bài xuất zidovudin qua thận (ức chế bài tiết ống thận/gây độc thận). Hậu quả làm tăng nồng độ zidovudin trong máu và tăng nguy cơ độc tính suy tủy nặng, khác với nhóm paracetamol/acid valproic làm giảm chuyển hóa gan.",
+      "Pentamidin và dapson không làm giảm hấp thu zidovudin ở ruột mà làm tăng tích lũy độc tính thuốc.",
+      "Zidovudin chỉ gắn protein huyết tương khoảng 35% nên tương tác đẩy khỏi protein huyết tương không có ý nghĩa lâm sàng."
+    ]
+  },
+  {
+    "id": 1874,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc nhóm NNRTI có sinh khả dụng uống >90%, dùng phòng lây truyền HIV mẹ–con lúc chuyển dạ và cho trẻ 3 ngày sau sinh:",
+    "options": [
+      "Efavirenz",
+      "Delavirdin",
+      "Nevirapin",
+      "Rilpivirin"
+    ],
+    "correct": 2,
+    "explanation": "Nevirapin hấp thu rất tốt qua đường tiêu hóa với sinh khả dụng >90% không phụ thuộc thức ăn, qua được dịch não tủy (~45%) và nhau thai nhanh. Nhờ đặc tính này, nevirapin được dùng phối hợp dự phòng lây truyền HIV từ mẹ sang con khi dùng cho sản phụ lúc chuyển dạ và dùng cho trẻ sơ sinh trong vòng 3 ngày sau sinh.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.2",
+    "distractorExplanations": [
+      "Efavirenz chống chỉ định/thận trọng tránh dùng cho phụ nữ mang thai vì nguy cơ gây quái thai, không dùng trong chuyển dạ để phòng mẹ–con.",
+      "Delavirdin phải uống 3 lần/ngày và không có chỉ định kinh điển dự phòng mẹ–con lúc chuyển dạ như nevirapin.",
+      "Nevirapin hấp thu rất tốt qua đường tiêu hóa với sinh khả dụng >90% không phụ thuộc thức ăn, qua được dịch não tủy (~45%) và nhau thai nhanh. Nhờ đặc tính này, nevirapin được dùng phối hợp dự phòng lây truyền HIV từ mẹ sang con khi dùng cho sản phụ lúc chuyển dạ và dùng cho trẻ sơ sinh trong vòng 3 ngày sau sinh.",
+      "Rilpivirin hấp thu phụ thuộc mạnh vào bữa ăn và pH dạ dày, không dùng đơn liều phòng mẹ–con lúc chuyển dạ như nevirapin."
+    ]
+  },
+  {
+    "id": 1875,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Để hạn chế chóng mặt, ác mộng và mất ngủ khi dùng efavirenz 600 mg/ngày, người bệnh nên uống thuốc vào thời điểm nào:",
+    "options": [
+      "Cách xa bữa trưa 2 giờ kèm nhiều nước",
+      "Vào buổi sáng ngay sau bữa ăn giàu chất béo",
+      "Chia làm 3 lần trong ngày cùng bữa ăn",
+      "Một lần trước khi đi ngủ lúc bụng đói"
+    ],
+    "correct": 3,
+    "explanation": "Efavirenz có t1/2 dài nên chỉ uống 1 lần 600 mg/24 giờ, nhưng gây tác dụng phụ TKTW rất rõ (ác mộng dữ dội, ảo giác, mất ngủ, chóng mặt) trong vài tuần đầu. Uống thuốc trước khi đi ngủ giúp đỉnh nồng độ rơi vào giấc ngủ giảm cảm giác choáng váng ban ngày, đồng thời uống lúc đói tránh thức ăn nhiều mỡ làm tăng vọt nồng độ đỉnh gây nặng thêm ADR thần kinh.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.2",
+    "distractorExplanations": [
+      "Uống thuốc vào ban ngày khiến tác dụng phụ trên thần kinh trung ương biểu hiện rõ rệt khi người bệnh đang tỉnh táo làm việc.",
+      "Bữa ăn giàu chất béo làm tăng hấp thu efavirenz quá mức và uống buổi sáng khiến chóng mặt, lú lẫn ảnh hưởng sinh hoạt ban ngày.",
+      "Efavirenz uống liều duy nhất 600 mg/lần/24 giờ, không chia 3 lần/ngày (delavirdin mới dùng 400 mg × 3 lần/ngày).",
+      "Efavirenz có t1/2 dài nên chỉ uống 1 lần 600 mg/24 giờ, nhưng gây tác dụng phụ TKTW rất rõ (ác mộng dữ dội, ảo giác, mất ngủ, chóng mặt) trong vài tuần đầu. Uống thuốc trước khi đi ngủ giúp đỉnh nồng độ rơi vào giấc ngủ giảm cảm giác choáng váng ban ngày, đồng thời uống lúc đói tránh thức ăn nhiều mỡ làm tăng vọt nồng độ đỉnh gây nặng thêm ADR thần kinh."
+    ]
+  },
+  {
+    "id": 1876,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các thuốc kháng HIV sau đây phải qua phosphoryl hóa nội bào thành dạng triphosphat mới có hoạt tính, TRỪ:",
+    "options": [
+      "Nevirapin",
+      "Zidovudin",
+      "Lamivudin",
+      "Abacavir"
+    ],
+    "correct": 0,
+    "explanation": "Zidovudin, lamivudin và abacavir đều thuộc nhóm ức chế sao chép ngược nucleosid (NRTI) nên ở dạng tiền chất chưa hoạt tính, cần enzym kinase nội bào gắn 3 nhóm phosphat thành dạng triphosphat để cạnh tranh gắn vào chuỗi ADN virus. Riêng nevirapin thuộc nhóm NNRTI gắn trực tiếp vào túi dị lập thể của enzym RT nên bản thân đã có hoạt tính, không cần phosphoryl hóa.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1",
+    "distractorExplanations": [
+      "Zidovudin, lamivudin và abacavir đều thuộc nhóm ức chế sao chép ngược nucleosid (NRTI) nên ở dạng tiền chất chưa hoạt tính, cần enzym kinase nội bào gắn 3 nhóm phosphat thành dạng triphosphat để cạnh tranh gắn vào chuỗi ADN virus. Riêng nevirapin thuộc nhóm NNRTI gắn trực tiếp vào túi dị lập thể của enzym RT nên bản thân đã có hoạt tính, không cần phosphoryl hóa.",
+      "Zidovudin là dẫn xuất thymidin (NRTI), phải phosphoryl hóa 3 lần thành zidovudin triphosphat mới có hoạt tính ức chế RT.",
+      "Lamivudin thuộc nhóm NRTI (dẫn xuất cytidin), cần phosphoryl hóa nội bào thành dạng triphosphat hoạt tính.",
+      "Abacavir thuộc nhóm NRTI (dẫn xuất guanosin), cần chuyển hóa nội bào thành carbovir triphosphat mới ức chế được RT."
+    ]
+  },
+  {
+    "id": 1877,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Nhóm thuốc kháng HIV ngăn cắt chuỗi polyprotein Gag-Pol, làm virion sinh ra chưa trưởng thành và mất khả năng lây nhiễm:",
+    "options": [
+      "Thuốc ức chế integrase",
+      "Thuốc ức chế protease",
+      "Thuốc ức chế hòa màng gp41",
+      "Thuốc đối kháng thụ thể CCR5"
+    ],
+    "correct": 1,
+    "explanation": "Enzym HIV protease chịu trách nhiệm cắt các chuỗi polyprotein tiền thân Gag và Gag-Pol thành các protein cấu trúc và enzym lõi hoàn chỉnh ở giai đoạn cuối chu kỳ nhân lên. Các thuốc ức chế protease (indinavir, ritonavir, darunavir, lopinavir) gắn thuận nghịch vào enzym này khiến hạt virus mới nảy chồi không trưởng thành được và hoàn toàn mất khả năng lây nhiễm tế bào lành.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.2",
+    "distractorExplanations": [
+      "Thuốc ức chế integrase (dolutegravir, raltegravir) ngăn cản tích hợp ADN virus vào bộ gen tế bào vật chủ, không tác động lên quá trình cắt polyprotein.",
+      "Enzym HIV protease chịu trách nhiệm cắt các chuỗi polyprotein tiền thân Gag và Gag-Pol thành các protein cấu trúc và enzym lõi hoàn chỉnh ở giai đoạn cuối chu kỳ nhân lên. Các thuốc ức chế protease (indinavir, ritonavir, darunavir, lopinavir) gắn thuận nghịch vào enzym này khiến hạt virus mới nảy chồi không trưởng thành được và hoàn toàn mất khả năng lây nhiễm tế bào lành.",
+      "Thuốc ức chế hòa màng gp41 (enfuvirtid) ngăn cản sự hợp nhất vỏ virus với màng tế bào T-CD4 ở giai đoạn xâm nhập ban đầu.",
+      "Thuốc đối kháng CCR5 (maraviroc) phong bế đồng thụ thể trên màng tế bào chủ nhằm ngăn gp120 của HIV bám dính xâm nhập."
+    ]
+  },
+  {
+    "id": 1878,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN HIV chuẩn bị bổ sung maraviroc vào phác đồ kháng virus; xét nghiệm nào BẮT BUỘC phải thực hiện trước khi kê đơn:",
+    "options": [
+      "Định type gen HLA-B*5701",
+      "Kháng nguyên bề mặt HBsAg",
+      "Xác định kiểu hướng thụ thể CCR5",
+      "Đột biến gen UL97 của virus"
+    ],
+    "correct": 2,
+    "explanation": "Maraviroc là chất đối kháng chọn lọc đồng thụ thể CCR5 trên tế bào T-CD4 của người bệnh, ngăn cản glycoprotein gp120 của HIV bám vào. Vì thuốc chỉ có hiệu lực trên các chủng HIV sử dụng đồng thụ thể CCR5 (R5-tropic) mà hoàn toàn vô hiệu với chủng dùng CXCR4 hoặc hướng kép (X4/dual-tropic), bắt buộc phải làm xét nghiệm tropism test trước khi chỉ định.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị HIV",
+    "distractorExplanations": [
+      "Định type alen HLA-B*5701 là xét nghiệm bắt buộc trước khi dùng abacavir để tránh phản ứng quá mẫn toàn thân gây tử vong.",
+      "Tầm soát HBsAg là xét nghiệm bắt buộc trước khi điều trị viêm gan C bằng DAA (sofosbuvir + velpatasvir) nhằm phòng bùng phát HBV.",
+      "Maraviroc là chất đối kháng chọn lọc đồng thụ thể CCR5 trên tế bào T-CD4 của người bệnh, ngăn cản glycoprotein gp120 của HIV bám vào. Vì thuốc chỉ có hiệu lực trên các chủng HIV sử dụng đồng thụ thể CCR5 (R5-tropic) mà hoàn toàn vô hiệu với chủng dùng CXCR4 hoặc hướng kép (X4/dual-tropic), bắt buộc phải làm xét nghiệm tropism test trước khi chỉ định.",
+      "Đột biến gen UL97 dùng để đánh giá tình trạng CMV kháng ganciclovir, không liên quan đến phác đồ maraviroc."
+    ]
+  },
+  {
+    "id": 1879,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN AIDS đang uống zidovudin xuất hiện viêm võng mạc CMV; nếu phối hợp ganciclovir thì độc tính cộng hợp nguy hiểm nhất là:",
+    "options": [
+      "Hội chứng Stevens-Johnson bạo phát",
+      "Loạn dưỡng mỡ và tăng đường huyết",
+      "Hạ calci máu gây co giật cấp",
+      "Suy tủy nặng, giảm bạch cầu hạt"
+    ],
+    "correct": 3,
+    "explanation": "Cả zidovudin (NRTI) và ganciclovir (thuốc hàng đầu trị CMV) đều có độc tính ức chế tủy xương rất mạnh, gây thiếu máu nặng, giảm bạch cầu hạt trung tính và giảm tiểu cầu. Theo giáo trình, ganciclovir nằm trong nhóm thuốc gây độc tế bào và suy tủy hiệp đồng khi phối hợp zidovudin, làm tăng vọt nguy cơ nhiễm khuẩn nặng và xuất huyết, đòi hỏi theo dõi công thức máu sát sao.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.1 và mục 2",
+    "distractorExplanations": [
+      "Hội chứng Stevens-Johnson bạo phát là phản ứng quá mẫn nặng điển hình của nevirapin (nhóm NNRTI).",
+      "Hội chứng loạn dưỡng mỡ và tăng đường huyết là tác dụng phụ đặc trưng của nhóm ức chế protease (PI), không phải của zidovudin hay ganciclovir.",
+      "Hạ calci máu và hạ magie máu gây co giật là độc tính đặc trưng của foscarnet khi truyền tĩnh mạch nhanh, không phải của ganciclovir.",
+      "Cả zidovudin (NRTI) và ganciclovir (thuốc hàng đầu trị CMV) đều có độc tính ức chế tủy xương rất mạnh, gây thiếu máu nặng, giảm bạch cầu hạt trung tính và giảm tiểu cầu. Theo giáo trình, ganciclovir nằm trong nhóm thuốc gây độc tế bào và suy tủy hiệp đồng khi phối hợp zidovudin, làm tăng vọt nguy cơ nhiễm khuẩn nặng và xuất huyết, đòi hỏi theo dõi công thức máu sát sao."
+    ]
+  },
+  {
+    "id": 1880,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN HIV đang uống indinavir nếu dùng chung với các thuốc sau sẽ làm tăng nguy cơ ngộ độc thuốc phối hợp, TRỪ:",
+    "options": [
+      "Acyclovir",
+      "Amiodaron",
+      "Flecainid",
+      "Benzodiazepin"
+    ],
+    "correct": 0,
+    "explanation": "Indinavir ức chế mạnh enzym chuyển hóa thuốc ở gan CYP3A4 nên làm tăng nồng độ trong huyết tương của các cơ chất như thuốc chống loạn nhịp (amiodaron, flecainid), benzodiazepin, thuốc kháng histamin và giảm đau gây ngủ, gây ngộ độc nghiêm trọng. Ngược lại, acyclovir thải trừ qua thận và không chuyển hóa qua CYP3A4 nên không bị indinavir làm tích lũy theo cơ chế này.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.2",
+    "distractorExplanations": [
+      "Indinavir ức chế mạnh enzym chuyển hóa thuốc ở gan CYP3A4 nên làm tăng nồng độ trong huyết tương của các cơ chất như thuốc chống loạn nhịp (amiodaron, flecainid), benzodiazepin, thuốc kháng histamin và giảm đau gây ngủ, gây ngộ độc nghiêm trọng. Ngược lại, acyclovir thải trừ qua thận và không chuyển hóa qua CYP3A4 nên không bị indinavir làm tích lũy theo cơ chế này.",
+      "Amiodaron là thuốc chống loạn nhịp chuyển hóa qua CYP450, bị indinavir làm tăng nồng độ huyết tương dẫn đến nguy cơ loạn nhịp nguy hiểm.",
+      "Flecainid nằm trong danh sách thuốc chống loạn nhịp bị indinavir làm tăng nồng độ trong huyết tương theo giáo trình.",
+      "Benzodiazepin (như midazolam, triazolam) chuyển hóa qua CYP3A4 nên tăng mạnh nồng độ và gây ức chế TKTW kéo dài khi dùng cùng indinavir."
+    ]
+  },
+  {
+    "id": 1881,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN COVID-19 nhẹ ngày thứ 2 đang uống amiodaron điều trị rung nhĩ; vì sao cần TRÁNH phối hợp Paxlovid (nirmatrelvir/ritonavir):",
+    "options": [
+      "Nirmatrelvir gây co thắt phế quản nặng như zanamivir",
+      "Ritonavir ức chế mạnh CYP3A4 làm tăng độc tính amiodaron",
+      "Nirmatrelvir tạo tinh thể gây tắc ống thận cấp",
+      "Ritonavir kích hoạt trực tiếp thụ thể CCR5 trên lympho T"
+    ],
+    "correct": 1,
+    "explanation": "Trong viên phối hợp Paxlovid, nirmatrelvir ức chế protease chính Mpro của SARS-CoV-2 nhưng bị chuyển hóa nhanh bởi CYP3A4; do đó ritonavir được phối hợp làm chất tăng cường dược động học (booster) nhờ ức chế cực mạnh CYP3A4. Chính tác dụng ức chế CYP3A4 mạnh này của ritonavir làm tích lũy amiodaron (thuốc có khoảng điều trị hẹp), gây loạn nhịp nặng đe dọa tính mạng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.2 và điều trị COVID-19",
+    "distractorExplanations": [
+      "Nirmatrelvir dùng đường uống và ức chế protease Mpro của SARS-CoV-2, không phải thuốc bột hít gây co thắt phế quản như zanamivir.",
+      "Trong viên phối hợp Paxlovid, nirmatrelvir ức chế protease chính Mpro của SARS-CoV-2 nhưng bị chuyển hóa nhanh bởi CYP3A4; do đó ritonavir được phối hợp làm chất tăng cường dược động học (booster) nhờ ức chế cực mạnh CYP3A4. Chính tác dụng ức chế CYP3A4 mạnh này của ritonavir làm tích lũy amiodaron (thuốc có khoảng điều trị hẹp), gây loạn nhịp nặng đe dọa tính mạng.",
+      "Kết tinh vi tinh thể gây tắc nghẽn ống thận cấp khi tiêm nhanh là tai biến đặc trưng của acyclovir tĩnh mạch, không phải nirmatrelvir.",
+      "Ritonavir là thuốc ức chế protease, không hoạt hóa thụ thể CCR5 trên màng tế bào lympho T."
+    ]
+  },
+  {
+    "id": 1882,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thành phần cấu tạo nên lớp vỏ protein bảo vệ nhân acid nucleic của một hạt virus hoàn chỉnh gọi là:",
+    "options": [
+      "Integrase",
+      "Envelop",
+      "Capsid",
+      "Neuraminidase"
+    ],
+    "correct": 2,
+    "explanation": "Virus chưa có cấu tạo tế bào, mỗi hạt virus hoàn chỉnh (virion) gồm phần nhân chứa một loại acid nucleic (ADN hoặc ARN) và lớp vỏ protein bao bọc gọi là capsid (một số virus có thêm lớp vỏ lipoprotein bên ngoài capsid gọi là envelop). Capsid bảo vệ nhân acid nucleic và mang các kháng nguyên gây khó khăn cho đáp ứng miễn dịch của vật chủ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 1.1",
+    "distractorExplanations": [
+      "Integrase là enzym của retrovirus giúp tích hợp ADN virus vào ADN vật chủ, không phải thành phần cấu tạo lớp vỏ bảo vệ.",
+      "Envelop là lớp vỏ màng lipoprotein nằm bên ngoài capsid chỉ có ở một số loại virus chứ không phải lớp vỏ protein cơ bản.",
+      "Virus chưa có cấu tạo tế bào, mỗi hạt virus hoàn chỉnh (virion) gồm phần nhân chứa một loại acid nucleic (ADN hoặc ARN) và lớp vỏ protein bao bọc gọi là capsid (một số virus có thêm lớp vỏ lipoprotein bên ngoài capsid gọi là envelop). Capsid bảo vệ nhân acid nucleic và mang các kháng nguyên gây khó khăn cho đáp ứng miễn dịch của vật chủ.",
+      "Neuraminidase là enzym bề mặt của virus cúm giúp hạt virus nảy chồi thoát ra khỏi tế bào chủ."
+    ]
+  },
+  {
+    "id": 1883,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Về đặc điểm sinh học và chu kỳ nhân lên của virus, phát biểu nào sau đây SAI:",
+    "options": [
+      "Quá trình tập hợp tạo virus hoàn chỉnh diễn ra tại bào tương",
+      "Virus xâm nhập tế bào nhờ gắn receptor chuyên biệt trên màng",
+      "Hạt virus mới giải phóng ra ngoài theo cơ chế nảy chồi",
+      "Thuốc kháng virus ít độc tế bào vì tác động chọn lọc ngoài màng"
+    ],
+    "correct": 3,
+    "explanation": "Virus là ký sinh vật bắt buộc trong tế bào vật chủ và sự nhân lên phụ thuộc chặt chẽ vào bộ máy sao chép của chính tế bào đó. Để diệt virus, hầu hết thuốc phải xâm nhập vào bên trong tế bào nhưng tác dụng thường không chọn lọc tuyệt đối giữa enzym/chuyển hóa của virus và tế bào chủ, nên thuốc kháng virus thường gây độc tế bào.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 1.2",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: các thành phần vừa tổng hợp được lắp ráp thành hạt virus hoàn chỉnh tại bào tương tế bào chủ.",
+      "Đúng theo giáo trình: virus xâm nhập vào tế bào vật chủ thông qua các receptor chuyên biệt trên màng tế bào.",
+      "Đúng theo giáo trình: các hạt virus gần màng sinh chất bị đẩy qua màng ra ngoài theo cơ chế nảy chồi để lây nhiễm tế bào khác.",
+      "Virus là ký sinh vật bắt buộc trong tế bào vật chủ và sự nhân lên phụ thuộc chặt chẽ vào bộ máy sao chép của chính tế bào đó. Để diệt virus, hầu hết thuốc phải xâm nhập vào bên trong tế bào nhưng tác dụng thường không chọn lọc tuyệt đối giữa enzym/chuyển hóa của virus và tế bào chủ, nên thuốc kháng virus thường gây độc tế bào."
+    ]
+  },
+  {
+    "id": 1884,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Nhóm virus có nhân cấu tạo từ ARN, gây bệnh sởi và quai bị theo phân loại của giáo trình:",
+    "options": [
+      "Paramyxovirus",
+      "Adenovirus",
+      "Poxvirus",
+      "Orthomyxovirus"
+    ],
+    "correct": 0,
+    "explanation": "Theo Bảng 13.1 trong giáo trình, các virus có cấu trúc nhân ARN gồm Paramyxovirus (gây bệnh sởi và quai bị), Orthomyxovirus (cúm), Rhabdovirus (dại), Rubellavirus, Enterovirus, Poliovirus, Retrovirus và virus viêm gan A. Việc nhận biết nhóm virus ARN giúp định hướng thuốc đích như ribavirin hoặc các chất ức chế đặc hiệu chu kỳ virus.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 1.1 (Bảng 13.1)",
+    "distractorExplanations": [
+      "Theo Bảng 13.1 trong giáo trình, các virus có cấu trúc nhân ARN gồm Paramyxovirus (gây bệnh sởi và quai bị), Orthomyxovirus (cúm), Rhabdovirus (dại), Rubellavirus, Enterovirus, Poliovirus, Retrovirus và virus viêm gan A. Việc nhận biết nhóm virus ARN giúp định hướng thuốc đích như ribavirin hoặc các chất ức chế đặc hiệu chu kỳ virus.",
+      "Adenovirus thuộc nhóm virus có cấu trúc nhân ADN, thường gây bệnh viêm đường hô hấp.",
+      "Poxvirus thuộc nhóm virus có nhân ADN và là tác nhân gây bệnh đậu mùa.",
+      "Orthomyxovirus (virus Influenza) là virus ARN nhưng gây bệnh cúm chứ không gây bệnh sởi và quai bị."
+    ]
+  },
+  {
+    "id": 1885,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN AIDS mới chẩn đoán viêm võng mạc do Cytomegalovirus; thuốc kháng Herpes nào sau đây KHÔNG hiệu quả để điều trị:",
+    "options": [
+      "Ganciclovir",
+      "Acyclovir",
+      "Foscarnet",
+      "Valganciclovir"
+    ],
+    "correct": 1,
+    "explanation": "Acyclovir cần enzym thymidin kinase đặc hiệu của virus để phosphoryl hóa bước 1; tuy nhiên Cytomegalovirus (CMV) không có gen mã hóa thymidin kinase (chỉ có UL97 kinase với ái lực rất kém với acyclovir). Do đó acyclovir hầu như không có hiệu quả điều trị viêm võng mạc CMV ở BN AIDS mà phải dùng ganciclovir, valganciclovir hoặc foscarnet.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.1 và 2.2",
+    "distractorExplanations": [
+      "Ganciclovir được hoạt hóa bước 1 bởi enzym UL97 kinase của CMV nên là thuốc lựa chọn hàng đầu trị viêm võng mạc CMV.",
+      "Acyclovir cần enzym thymidin kinase đặc hiệu của virus để phosphoryl hóa bước 1; tuy nhiên Cytomegalovirus (CMV) không có gen mã hóa thymidin kinase (chỉ có UL97 kinase với ái lực rất kém với acyclovir). Do đó acyclovir hầu như không có hiệu quả điều trị viêm võng mạc CMV ở BN AIDS mà phải dùng ganciclovir, valganciclovir hoặc foscarnet.",
+      "Foscarnet ức chế trực tiếp ADN polymerase của CMV không cần kinase hoạt hóa, dùng đặc trị viêm võng mạc CMV ở BN AIDS.",
+      "Valganciclovir là tiền dược uống của ganciclovir, đạt nồng độ điều trị tương đương tiêm truyền để trị và duy trì viêm võng mạc CMV."
+    ]
+  },
+  {
+    "id": 1886,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Tác dụng không mong muốn nào sau đây KHÔNG đặc trưng cho acyclovir:",
+    "options": [
+      "Đau và viêm tĩnh mạch nơi tiêm truyền",
+      "Ảo giác, ngủ lịm, động kinh khi tiêm TM",
+      "Hạ calci huyết và hạ magie huyết nặng",
+      "Kích ứng, nóng rát tại vùng da bôi thuốc"
+    ],
+    "correct": 2,
+    "explanation": "Khi dùng acyclovir có thể gặp rối loạn tiêu hóa (uống), kích ứng nóng rát (bôi ngoài), đau viêm tĩnh mạch nơi tiêm, rối loạn chức năng thận do kết tủa tinh thể và các rối loạn thần kinh ít gặp (ảo giác, ngủ lịm, động kinh). Riêng hạ calci huyết và hạ magie huyết nặng là độc tính điện giải đặc trưng của foscarnet do tạo chelat với ion hóa trị hai.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.1 và 2.2",
+    "distractorExplanations": [
+      "Đúng với acyclovir: dung dịch tiêm truyền tĩnh mạch có pH kiềm nên thường gây đau và viêm tĩnh mạch nơi tiêm.",
+      "Đúng theo giáo trình: đường tiêm acyclovir ít gặp nhưng có thể gây rối loạn thần kinh – tâm thần như ảo giác, ngủ lịm, động kinh.",
+      "Khi dùng acyclovir có thể gặp rối loạn tiêu hóa (uống), kích ứng nóng rát (bôi ngoài), đau viêm tĩnh mạch nơi tiêm, rối loạn chức năng thận do kết tủa tinh thể và các rối loạn thần kinh ít gặp (ảo giác, ngủ lịm, động kinh). Riêng hạ calci huyết và hạ magie huyết nặng là độc tính điện giải đặc trưng của foscarnet do tạo chelat với ion hóa trị hai.",
+      "Đúng theo giáo trình: kem hoặc thuốc mỡ acyclovir 3–5% dùng ngoài có thể gây kích ứng, nóng rát, đau nơi bôi thuốc."
+    ]
+  },
+  {
+    "id": 1887,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc kháng virus dẫn xuất pyrimidin chống được HSV1, HSV2, CMV và cả adenovirus, chủ yếu nhỏ mắt trị viêm giác mạc:",
+    "options": [
+      "Foscarnet",
+      "Sorivudin",
+      "Vidarabin",
+      "Trifluridin"
+    ],
+    "correct": 3,
+    "explanation": "Trifluridin là dẫn xuất pyrimidin (fluoropyrimidin nucleosid) có phổ tác dụng trên HSV1, HSV2, CMV, vaccinia và adenovirus. Do độc tính toàn thân đáng kể nếu dùng đường tiêm uống, trifluridin chủ yếu được bào chế dùng tại chỗ (nhỏ mắt) để điều trị viêm giác mạc và kết mạc do virus Herpes, kể cả trường hợp không đáp ứng với idoxuridin.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.3",
+    "distractorExplanations": [
+      "Foscarnet là dẫn xuất pyrophosphat vô cơ dùng đường tiêm tĩnh mạch, không phải thuốc nhỏ mắt dẫn xuất pyrimidin.",
+      "Sorivudin là dẫn xuất pyrimidin tác dụng trên HSV1, EBV, VZV nhưng không có tác dụng trên HSV2 và CMV.",
+      "Vidarabin là dẫn xuất adenosin (purin), không phải dẫn xuất pyrimidin.",
+      "Trifluridin là dẫn xuất pyrimidin (fluoropyrimidin nucleosid) có phổ tác dụng trên HSV1, HSV2, CMV, vaccinia và adenovirus. Do độc tính toàn thân đáng kể nếu dùng đường tiêm uống, trifluridin chủ yếu được bào chế dùng tại chỗ (nhỏ mắt) để điều trị viêm giác mạc và kết mạc do virus Herpes, kể cả trường hợp không đáp ứng với idoxuridin."
+    ]
+  },
+  {
+    "id": 1888,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN ghép tủy nhiễm CMV xuất hiện đột biến gen UL97 kháng ganciclovir; thuốc thay thế không cần enzym kinase hoạt hóa là:",
+    "options": [
+      "Foscarnet",
+      "Valacyclovir",
+      "Valganciclovir",
+      "Famciclovir"
+    ],
+    "correct": 0,
+    "explanation": "Virus CMV kháng ganciclovir phổ biến nhất do đột biến gen UL97 làm mất khả năng phosphoryl hóa bước 1 thuốc thành monophosphat; do valganciclovir là tiền chất của ganciclovir nên cũng bị kháng chéo hoàn toàn. Foscarnet gắn trực tiếp vào vị trí liên kết pyrophosphat của ADN polymerase CMV mà không cần bất kỳ kinase nào hoạt hóa, nên vượt qua được cơ chế kháng UL97.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị Herpesvirus",
+    "distractorExplanations": [
+      "Virus CMV kháng ganciclovir phổ biến nhất do đột biến gen UL97 làm mất khả năng phosphoryl hóa bước 1 thuốc thành monophosphat; do valganciclovir là tiền chất của ganciclovir nên cũng bị kháng chéo hoàn toàn. Foscarnet gắn trực tiếp vào vị trí liên kết pyrophosphat của ADN polymerase CMV mà không cần bất kỳ kinase nào hoạt hóa, nên vượt qua được cơ chế kháng UL97.",
+      "Valacyclovir là tiền dược của acyclovir, vừa cần kinase hoạt hóa vừa không đủ hoạt lực điều trị CMV xâm lấn.",
+      "Valganciclovir sau hấp thu chuyển thành ganciclovir nên vẫn phụ thuộc enzym UL97 kinase và bị kháng chéo hoàn toàn ở chủng CMV đột biến UL97.",
+      "Famciclovir là tiền chất của penciclovir dùng cho HSV/VZV, cần kinase hoạt hóa và không có tác dụng trị CMV kháng ganciclovir."
+    ]
+  },
+  {
+    "id": 1889,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "So với acyclovir đường uống, tiền dược valacyclovir đạt sinh khả dụng và số lần dùng trong ngày là:",
+    "options": [
+      "Sinh khả dụng 15–30%, uống 5 lần/ngày",
+      "Sinh khả dụng 55–70%, uống 2–3 lần/ngày",
+      "Sinh khả dụng >90%, uống 1 lần/ngày",
+      "Sinh khả dụng 35–45%, uống 4 lần/ngày"
+    ],
+    "correct": 1,
+    "explanation": "Acyclovir nguyên dạng có sinh khả dụng uống thấp (15–30%) và t1/2 ngắn (3–4 giờ) nên phải uống tới 5 lần/ngày. Valacyclovir (este L-valyl của acyclovir) được hấp thu chủ động qua chất vận chuyển peptid ở ruột rồi thủy phân nhanh tại gan thành acyclovir, giúp sinh khả dụng tăng vọt lên 55–70% (gấp 3–5 lần) và giảm số lần uống xuống chỉ còn 2–3 lần/ngày.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị Herpesvirus",
+    "distractorExplanations": [
+      "15–30% và chế độ uống 5 lần/ngày là thông số của acyclovir nguyên dạng trước khi cải thiện thành tiền dược.",
+      "Acyclovir nguyên dạng có sinh khả dụng uống thấp (15–30%) và t1/2 ngắn (3–4 giờ) nên phải uống tới 5 lần/ngày. Valacyclovir (este L-valyl của acyclovir) được hấp thu chủ động qua chất vận chuyển peptid ở ruột rồi thủy phân nhanh tại gan thành acyclovir, giúp sinh khả dụng tăng vọt lên 55–70% (gấp 3–5 lần) và giảm số lần uống xuống chỉ còn 2–3 lần/ngày.",
+      "Sinh khả dụng >90% và uống 1 lần/ngày là đặc điểm gần với nevirapin hoặc efavirenz, không phải của valacyclovir.",
+      "Chế độ 4 lần/ngày là liều acyclovir cho trẻ em (20 mg/kg × 4 lần/ngày), không phải thông số của valacyclovir."
+    ]
+  },
+  {
+    "id": 1890,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Ngoài virus cúm Influenza A, thuốc ức chế protein M2 amantadin còn có tác dụng ức chế đặc hiệu sự sao chép của virus nào:",
+    "options": [
+      "Virus hợp bào hô hấp",
+      "Virus cúm B",
+      "Virus Rubella",
+      "Adenovirus"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình, amantadin ức chế đặc hiệu sự sao chép của hai loại virus là Influenza A và Rubella (nồng độ ức chế 0,03–1 mcg/mL) thông qua ngăn cản quá trình thoát vỏ để giải phóng vật liệu di truyền vào tế bào chủ. Trên lâm sàng thuốc chủ yếu chỉ định phòng và trị cúm A vì không tác dụng trên cúm B.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3.1",
+    "distractorExplanations": [
+      "Virus hợp bào hô hấp (RSV) không nhạy cảm với amantadin mà được điều trị bằng ribavirin phun mù hoặc dự phòng bằng palivizumab.",
+      "Virus cúm Influenza B không có kênh protein M2 nhạy cảm nên hoàn toàn kháng với amantadin và rimantadin.",
+      "Theo giáo trình, amantadin ức chế đặc hiệu sự sao chép của hai loại virus là Influenza A và Rubella (nồng độ ức chế 0,03–1 mcg/mL) thông qua ngăn cản quá trình thoát vỏ để giải phóng vật liệu di truyền vào tế bào chủ. Trên lâm sàng thuốc chủ yếu chỉ định phòng và trị cúm A vì không tác dụng trên cúm B.",
+      "Adenovirus là virus ADN không có lớp vỏ ngoài nhạy cảm M2 nên không nằm trong phổ tác dụng của amantadin."
+    ]
+  },
+  {
+    "id": 1891,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Về các thuốc điều trị bệnh cúm, nhận định nào sau đây SAI:",
+    "options": [
+      "Oseltamivir có phổ tác dụng đối với cúm A lẫn cúm B",
+      "Zanamivir ức chế giải phóng virion qua men neuraminidase",
+      "Rimantadin chuyển hóa ở gan nhiều hơn so với amantadin",
+      "Amantadin ít gây ADR thần kinh vì không qua hàng rào máu não"
+    ],
+    "correct": 3,
+    "explanation": "Amantadin xâm nhập rất nhanh qua hàng rào máu não vào hệ thần kinh trung ương nên thường gây tác dụng phụ như chóng mặt, mất ngủ, ảo giác, động kinh và phải thận trọng ở người rối loạn tâm thần. Ngược lại, dẫn xuất rimantadin mới là thuốc KHÔNG qua hàng rào máu não nên ít gây rối loạn thần kinh hơn hẳn.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3.1 và 3",
+    "distractorExplanations": [
+      "Đúng với oseltamivir: thuốc ức chế chọn lọc neuraminidase có hiệu lực trên cả virus Influenza A (H1N1, H5N1, H3N2) và Influenza B.",
+      "Đúng với zanamivir: thuốc ức chế enzym neuraminidase bề mặt, ngăn hạt virus cúm mới nảy chồi tách khỏi màng tế bào chủ.",
+      "Đúng theo giáo trình: amantadin ít chuyển hóa, còn rimantadin được chuyển hóa nhiều ở gan trước khi thải qua thận.",
+      "Amantadin xâm nhập rất nhanh qua hàng rào máu não vào hệ thần kinh trung ương nên thường gây tác dụng phụ như chóng mặt, mất ngủ, ảo giác, động kinh và phải thận trọng ở người rối loạn tâm thần. Ngược lại, dẫn xuất rimantadin mới là thuốc KHÔNG qua hàng rào máu não nên ít gây rối loạn thần kinh hơn hẳn."
+    ]
+  },
+  {
+    "id": 1892,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Phụ nữ mang thai 14 tuần tiếp xúc với trẻ nhiễm RSV và xuất hiện sốt; thuốc nào CHỐNG CHỈ ĐỊNH vì nguy cơ quái thai:",
+    "options": [
+      "Ribavirin",
+      "Oseltamivir",
+      "Palivizumab",
+      "Globulin miễn dịch"
+    ],
+    "correct": 0,
+    "explanation": "Ribavirin (thuốc điều trị RSV, cúm A/B, sốt xuất huyết virus) gây độc phôi và dị tật quái thai rất mạnh trên nhiều loài động vật thử nghiệm, đồng thời tích lũy kéo dài trong cơ thể. Vì vậy giáo trình chống chỉ định tuyệt đối ribavirin cho phụ nữ có thai (thậm chí nhân viên y tế mang thai cũng cần tránh tiếp xúc khí dung ribavirin).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3.2",
+    "distractorExplanations": [
+      "Ribavirin (thuốc điều trị RSV, cúm A/B, sốt xuất huyết virus) gây độc phôi và dị tật quái thai rất mạnh trên nhiều loài động vật thử nghiệm, đồng thời tích lũy kéo dài trong cơ thể. Vì vậy giáo trình chống chỉ định tuyệt đối ribavirin cho phụ nữ có thai (thậm chí nhân viên y tế mang thai cũng cần tránh tiếp xúc khí dung ribavirin).",
+      "Oseltamivir không nằm trong danh mục chống chỉ định tuyệt đối cho phụ nữ có thai bị cúm cần điều trị sớm.",
+      "Palivizumab là kháng thể đơn dòng đặc hiệu chống RSV dùng dự phòng cho trẻ sơ sinh nguy cơ cao, không phải thuốc chống chỉ định gây quái thai ở thai phụ.",
+      "Globulin miễn dịch chứa kháng thể thụ động tương đối an toàn khi cần dự phòng sau phơi nhiễm ở thai phụ."
+    ]
+  },
+  {
+    "id": 1893,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc đồng phân guanosin trị viêm gan B mạn ở người chưa dùng lamivudin, BẮT BUỘC chỉnh liều theo chức năng thận:",
+    "options": [
+      "Tenofovir alafenamid",
+      "Entecavir",
+      "Sofosbuvir",
+      "Velpatasvir"
+    ],
+    "correct": 1,
+    "explanation": "Entecavir là đồng phân guanosin ức chế cả 3 giai đoạn của HBV polymerase, là lựa chọn đầu tay cho bệnh nhân viêm gan B mạn chưa từng điều trị với lamivudin (vì có kháng chéo nếu đã kháng lamivudin). Thuốc thải trừ chủ yếu qua thận dưới dạng không đổi (lọc cầu thận và bài tiết ống thận) nên bắt buộc phải hiệu chỉnh liều khi suy giảm chức năng thận.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan B",
+    "distractorExplanations": [
+      "Tenofovir alafenamid (TAF) là đồng phân adenosin (không phải guanosin) và thường không phải chỉnh liều ở mức suy thận nhẹ đến vừa (CrCl ≥ 15 mL/phút).",
+      "Entecavir là đồng phân guanosin ức chế cả 3 giai đoạn của HBV polymerase, là lựa chọn đầu tay cho bệnh nhân viêm gan B mạn chưa từng điều trị với lamivudin (vì có kháng chéo nếu đã kháng lamivudin). Thuốc thải trừ chủ yếu qua thận dưới dạng không đổi (lọc cầu thận và bài tiết ống thận) nên bắt buộc phải hiệu chỉnh liều khi suy giảm chức năng thận.",
+      "Sofosbuvir là đồng phân uridin điều trị viêm gan C (ức chế NS5B), không phải đồng phân guanosin trị viêm gan B.",
+      "Velpatasvir là thuốc ức chế NS5A điều trị viêm gan C, không phải thuốc điều trị viêm gan B."
+    ]
+  },
+  {
+    "id": 1894,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các nhận định sau đúng về phác đồ sofosbuvir + velpatasvir điều trị viêm gan C mạn, TRỪ:",
+    "options": [
+      "Điều trị khỏi trên 95–98% chỉ trong 12 tuần uống",
+      "Hiệu quả trên mọi kiểu gen HCV từ genotype 1 đến 6",
+      "Chống chỉ định dùng chung với entecavir ở người đồng nhiễm",
+      "Có thể gây tái hoạt bùng phát HBV ở người đồng nhiễm"
+    ],
+    "correct": 2,
+    "explanation": "Phác đồ sofosbuvir + velpatasvir điều trị khỏi >95–98% viêm gan C mạn mọi genotype 1–6 chỉ sau 12 tuần uống. Vì có nguy cơ bùng phát tái hoạt HBV ở người đồng nhiễm (phải tầm soát HBsAg trước khi trị), bệnh nhân đồng nhiễm đủ tiêu chuẩn thậm chí cần phối hợp thuốc kháng HBV như entecavir hoặc tenofovir; thuốc chống chỉ định dùng chung với DAA là amiodaron chứ không phải entecavir.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan C",
+    "distractorExplanations": [
+      "Đúng theo tài liệu trọng tâm: phác đồ sofosbuvir + velpatasvir đạt tỷ lệ khỏi >95–98% trong 12 tuần dùng đường uống.",
+      "Đúng theo tài liệu trọng tâm: đây là phác đồ toàn kiểu gen, hiệu quả cho mọi genotype HCV từ 1 đến 6.",
+      "Phác đồ sofosbuvir + velpatasvir điều trị khỏi >95–98% viêm gan C mạn mọi genotype 1–6 chỉ sau 12 tuần uống. Vì có nguy cơ bùng phát tái hoạt HBV ở người đồng nhiễm (phải tầm soát HBsAg trước khi trị), bệnh nhân đồng nhiễm đủ tiêu chuẩn thậm chí cần phối hợp thuốc kháng HBV như entecavir hoặc tenofovir; thuốc chống chỉ định dùng chung với DAA là amiodaron chứ không phải entecavir.",
+      "Đúng theo tài liệu trọng tâm: phải tầm soát HBsAg trước khi trị DAA vì nguy cơ bùng phát viêm gan B tái hoạt nếu đồng nhiễm."
+    ]
+  },
+  {
+    "id": 1895,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "HIV thuộc họ virus nào sau đây trong phân loại của giáo trình:",
+    "options": [
+      "Poxvirus",
+      "Orthomyxovirus",
+      "Paramyxovirus",
+      "Retrovirus"
+    ],
+    "correct": 3,
+    "explanation": "HIV (Human Immunodeficiency Virus) là virus có cấu trúc nhân ARN thuộc họ Retrovirus, đặc trưng bởi khả năng phiên mã ngược từ ARN thành ADN nhờ enzym reverse transcriptase trước khi tích hợp vào bộ gen tế bào T-CD4 của vật chủ. Dựa theo typ huyết thanh chia thành HIV-1 và HIV-2 với triệu chứng và đường lây nhiễm giống nhau.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4",
+    "distractorExplanations": [
+      "Poxvirus là họ virus mang nhân ADN gây bệnh đậu mùa.",
+      "Orthomyxovirus là họ virus ARN gây bệnh cúm (Influenza), không phiên mã ngược như HIV.",
+      "Paramyxovirus là họ virus ARN gây bệnh sởi và quai bị.",
+      "HIV (Human Immunodeficiency Virus) là virus có cấu trúc nhân ARN thuộc họ Retrovirus, đặc trưng bởi khả năng phiên mã ngược từ ARN thành ADN nhờ enzym reverse transcriptase trước khi tích hợp vào bộ gen tế bào T-CD4 của vật chủ. Dựa theo typ huyết thanh chia thành HIV-1 và HIV-2 với triệu chứng và đường lây nhiễm giống nhau."
+    ]
+  },
+  {
+    "id": 1896,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN HIV đang điều trị duy trì bằng methadon, khi dùng phác đồ chứa zidovudin có nguy cơ tăng độc tính zidovudin do methadon:",
+    "options": [
+      "Làm giảm chuyển hóa zidovudin ở gan",
+      "Ức chế bài tiết zidovudin ở ống thận",
+      "Cạnh tranh gắn protein huyết tương trên 90%",
+      "Cảm ứng enzym phosphoryl hóa ở tủy xương"
+    ],
+    "correct": 0,
+    "explanation": "Zidovudin được chuyển hóa bất hoạt ở gan chủ yếu qua liên hợp glucuronid. Theo giáo trình, methadon (cùng acid valproic, paracetamol, probenecid) ức chế chuyển hóa zidovudin tại gan làm tăng nồng độ thuốc tự do trong huyết tương, dẫn đến tăng nguy cơ độc tính suy tủy (thiếu máu, giảm bạch cầu trung tính) và độc gan khi dùng đồng thời.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.1",
+    "distractorExplanations": [
+      "Zidovudin được chuyển hóa bất hoạt ở gan chủ yếu qua liên hợp glucuronid. Theo giáo trình, methadon (cùng acid valproic, paracetamol, probenecid) ức chế chuyển hóa zidovudin tại gan làm tăng nồng độ thuốc tự do trong huyết tương, dẫn đến tăng nguy cơ độc tính suy tủy (thiếu máu, giảm bạch cầu trung tính) và độc gan khi dùng đồng thời.",
+      "Nhóm làm giảm bài xuất zidovudin qua thận là dapson, pentamidin và amphotericin B, không phải methadon.",
+      "Zidovudin gắn protein huyết tương thấp (~35%) nên không xảy ra tương tác đẩy protein có ý nghĩa lâm sàng.",
+      "Methadon không cảm ứng enzym phosphoryl hóa nucleosid ở tủy xương."
+    ]
+  },
+  {
+    "id": 1897,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thông số dược động học đúng của nevirapin theo giáo trình là:",
+    "options": [
+      "Không qua dịch não tủy, thải nguyên vẹn qua nước tiểu",
+      "Vào dịch não tủy ~45% huyết tương, chuyển hóa qua CYP450",
+      "Sinh khả dụng uống 15–30%, giảm khi ăn nhiều chất béo",
+      "Chuyển hóa liên hợp, thải trừ chủ yếu qua đường phân"
+    ],
+    "correct": 1,
+    "explanation": "Nevirapin có sinh khả dụng uống >90% không bị thức ăn ảnh hưởng, gắn protein huyết tương ~60% và thấm tốt qua hàng rào máu não đạt nồng độ trong dịch não tủy khoảng 45% so với huyết tương. Thuốc được chuyển hóa ở gan nhờ hệ enzym cytochrom P450 (CYP450) và thải trừ chủ yếu qua nước tiểu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.2",
+    "distractorExplanations": [
+      "Nevirapin thấm tốt vào dịch não tủy (~45% huyết tương) và chuyển hóa bởi CYP450 ở gan chứ không thải nguyên vẹn.",
+      "Nevirapin có sinh khả dụng uống >90% không bị thức ăn ảnh hưởng, gắn protein huyết tương ~60% và thấm tốt qua hàng rào máu não đạt nồng độ trong dịch não tủy khoảng 45% so với huyết tương. Thuốc được chuyển hóa ở gan nhờ hệ enzym cytochrom P450 (CYP450) và thải trừ chủ yếu qua nước tiểu.",
+      "Sinh khả dụng uống 15–30% là của acyclovir; còn giảm hấp thu khi ăn nhiều chất béo là của zidovudin hoặc indinavir.",
+      "Thải trừ chủ yếu qua phân là đặc điểm của indinavir; nevirapin thải trừ chủ yếu qua nước tiểu."
+    ]
+  },
+  {
+    "id": 1898,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc ức chế protease điều trị HIV có thể gây rối loạn thị giác, sỏi thận và rối loạn phân bố mỡ:",
+    "options": [
+      "Zidovudin",
+      "Nevirapin",
+      "Indinavir",
+      "Raltegravir"
+    ],
+    "correct": 2,
+    "explanation": "Indinavir thuộc nhóm ức chế protease (PI) nên gây rối loạn chuyển hóa điển hình gồm hội chứng loạn dưỡng mỡ và tăng đường huyết. Bên cạnh đó, do thuốc kém tan trong nước tiểu và thải một phần qua thận, indinavir đặc trưng bởi nguy cơ kết tinh gây sỏi thận, suy thận kèm rối loạn thị giác và mệt mỏi.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.2",
+    "distractorExplanations": [
+      "Zidovudin thuộc nhóm NRTI, tác dụng phụ nổi bật là suy tủy, nhiễm sắc tố móng và toan lactic.",
+      "Nevirapin thuộc nhóm NNRTI, tác dụng phụ đặc trưng là ban da nặng, hội chứng Stevens-Johnson và độc gan.",
+      "Indinavir thuộc nhóm ức chế protease (PI) nên gây rối loạn chuyển hóa điển hình gồm hội chứng loạn dưỡng mỡ và tăng đường huyết. Bên cạnh đó, do thuốc kém tan trong nước tiểu và thải một phần qua thận, indinavir đặc trưng bởi nguy cơ kết tinh gây sỏi thận, suy thận kèm rối loạn thị giác và mệt mỏi.",
+      "Raltegravir thuộc nhóm ức chế integrase, không phải thuốc ức chế protease và không gây sỏi thận hay loạn dưỡng mỡ điển hình như indinavir."
+    ]
+  },
+  {
+    "id": 1899,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Khi tư vấn sử dụng indinavir cho bệnh nhân HIV, các hướng dẫn sau đều đúng, TRỪ:",
+    "options": [
+      "Uống thuốc cách xa bữa ăn để tránh giảm hấp thu",
+      "Uống đủ nhiều nước trong ngày để hạn chế sỏi thận",
+      "Theo dõi đường huyết vì thuốc có thể gây tăng đường huyết",
+      "Uống chung với bữa ăn giàu mỡ để tăng sinh khả dụng"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình, sự hấp thu indinavir bị giảm rõ rệt khi dùng cùng thức ăn chứa nhiều chất béo, do đó người bệnh phải uống thuốc cách xa bữa ăn (lúc đói hoặc bữa ăn nhẹ ít béo). Ngoài ra cần uống nhiều nước phòng kết tinh sỏi thận và theo dõi đường huyết, mỡ máu do nguy cơ kháng insulin và loạn dưỡng mỡ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.2",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: liều indinavir 800 mg × 3 lần/24 giờ phải uống cách xa bữa ăn.",
+      "Đúng trong thực hành dùng indinavir: uống đủ nước giúp pha loãng thuốc trong nước tiểu, hạn chế kết tinh gây sỏi thận và suy thận.",
+      "Đúng theo giáo trình: tác dụng không mong muốn của indinavir bao gồm tăng đường huyết và rối loạn phân bố mỡ.",
+      "Theo giáo trình, sự hấp thu indinavir bị giảm rõ rệt khi dùng cùng thức ăn chứa nhiều chất béo, do đó người bệnh phải uống thuốc cách xa bữa ăn (lúc đói hoặc bữa ăn nhẹ ít béo). Ngoài ra cần uống nhiều nước phòng kết tinh sỏi thận và theo dõi đường huyết, mỡ máu do nguy cơ kháng insulin và loạn dưỡng mỡ."
+    ]
+  },
+  {
+    "id": 1900,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Phụ nữ nhiễm HIV đang mang thai tuần thứ 6 cần khởi trị ARV; hoạt chất nào sau đây cần TRÁNH vì nguy cơ gây quái thai:",
+    "options": [
+      "Efavirenz",
+      "Lamivudin",
+      "Nevirapin",
+      "Zidovudin"
+    ],
+    "correct": 0,
+    "explanation": "Efavirenz (thuốc nhóm NNRTI) có độc tính thần kinh trung ương rất mạnh và theo tài liệu trọng tâm mang nguy cơ gây dị tật bẩm sinh/quái thai (khuyết tật ống thần kinh) khi phơi nhiễm trong 3 tháng đầu thai kỳ, nên cần tránh ở phụ nữ mang thai giai đoạn sớm hoặc có kế hoạch mang thai. Ngược lại, zidovudin, lamivudin và nevirapin được dùng trong phác đồ thai kỳ và phòng lây truyền mẹ–con.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1",
+    "distractorExplanations": [
+      "Efavirenz (thuốc nhóm NNRTI) có độc tính thần kinh trung ương rất mạnh và theo tài liệu trọng tâm mang nguy cơ gây dị tật bẩm sinh/quái thai (khuyết tật ống thần kinh) khi phơi nhiễm trong 3 tháng đầu thai kỳ, nên cần tránh ở phụ nữ mang thai giai đoạn sớm hoặc có kế hoạch mang thai. Ngược lại, zidovudin, lamivudin và nevirapin được dùng trong phác đồ thai kỳ và phòng lây truyền mẹ–con.",
+      "Lamivudin là NRTI nền tảng an toàn và thường xuyên phối hợp cùng zidovudin hoặc tenofovir cho phụ nữ mang thai.",
+      "Nevirapin được dùng trong phác đồ dự phòng lây truyền HIV từ mẹ sang con ở giai đoạn chuyển dạ và sau sinh.",
+      "Zidovudin được chỉ định trong thai kỳ để điều trị HIV và dự phòng lây truyền từ mẹ sang con."
+    ]
+  },
+  {
+    "id": 1901,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Enzym của HIV xúc tác gắn kết chuỗi ADN vừa phiên mã ngược vào bộ gen tế bào T-CD4 vật chủ là:",
+    "options": [
+      "Protease",
+      "Integrase",
+      "Reverse transcriptase",
+      "Neuraminidase"
+    ],
+    "correct": 1,
+    "explanation": "Sau khi enzym reverse transcriptase phiên mã ngược ARN thành ADN của HIV, phân tử ADN này đi vào nhân tế bào vật chủ và được enzym integrase xúc tác tích hợp vào nhiễm sắc thể của tế bào lympho T-CD4. Từ đó tế bào chủ bị điều khiển tổng hợp các ARNm và protein của virus. Đây là đích tác dụng của nhóm INSTI (dolutegravir, bictegravir, raltegravir).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4",
+    "distractorExplanations": [
+      "Protease chịu trách nhiệm phân cắt chuỗi polyprotein Gag-Pol ở giai đoạn lắp ráp trưởng thành hạt virus mới.",
+      "Sau khi enzym reverse transcriptase phiên mã ngược ARN thành ADN của HIV, phân tử ADN này đi vào nhân tế bào vật chủ và được enzym integrase xúc tác tích hợp vào nhiễm sắc thể của tế bào lympho T-CD4. Từ đó tế bào chủ bị điều khiển tổng hợp các ARNm và protein của virus. Đây là đích tác dụng của nhóm INSTI (dolutegravir, bictegravir, raltegravir).",
+      "Reverse transcriptase xúc tác bước sao chép ngược từ ARN thành ADN trước khi ADN đi vào nhân tích hợp.",
+      "Neuraminidase là enzym của virus cúm giúp tách hạt virus khỏi màng tế bào, không có ở HIV."
+    ]
+  },
+  {
+    "id": 1902,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "So sánh maraviroc và enfuvirtid trong điều trị HIV, phát biểu nào sau đây SAI:",
+    "options": [
+      "Enfuvirtid dùng tiêm dưới da, gắn chọn lọc vào gp41",
+      "Maraviroc phong bế đồng thụ thể CCR5 trên tế bào T-CD4",
+      "Maraviroc diệt hiệu quả đồng thời chủng CCR5 và CXCR4",
+      "Hai thuốc đều tác động ở giai đoạn HIV xâm nhập tế bào"
+    ],
+    "correct": 2,
+    "explanation": "Maraviroc gắn chọn lọc vào đồng thụ thể CCR5 trên tế bào T-CD4 để ngăn glycoprotein gp120 của HIV bám dính, nên CHỈ có tác dụng đối với chủng HIV hướng thụ thể CCR5 (R5-tropic) và hoàn toàn mất tác dụng nếu virus chuyển sang hướng CXCR4 (X4-tropic) hoặc hướng kép. Vì vậy bắt buộc làm xét nghiệm tropism test trước khi kê maraviroc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị HIV",
+    "distractorExplanations": [
+      "Đúng: enfuvirtid là peptid đường tiêm dưới da gắn vào gp41 ngăn cản hòa màng lipid giữa vỏ HIV và tế bào T-CD4.",
+      "Đúng: maraviroc tác động lên tế bào chủ bằng cách đối kháng chọn lọc đồng thụ thể CCR5.",
+      "Maraviroc gắn chọn lọc vào đồng thụ thể CCR5 trên tế bào T-CD4 để ngăn glycoprotein gp120 của HIV bám dính, nên CHỈ có tác dụng đối với chủng HIV hướng thụ thể CCR5 (R5-tropic) và hoàn toàn mất tác dụng nếu virus chuyển sang hướng CXCR4 (X4-tropic) hoặc hướng kép. Vì vậy bắt buộc làm xét nghiệm tropism test trước khi kê maraviroc.",
+      "Đúng: enfuvirtid (chặn hòa màng gp41) và maraviroc (chặn gắn CCR5) đều thuộc nhóm ức chế quá trình xâm nhập của HIV."
+    ]
+  },
+  {
+    "id": 1903,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Dù giảm độc tính thận và xương so với tenofovir disoproxil, tiền chất tenofovir alafenamid (TAF) vẫn có thể gây:",
+    "options": [
+      "Thiếu máu hồng cầu to và giảm bạch cầu",
+      "Hạ calci huyết và hoại tử ống thận cấp",
+      "Hội chứng Stevens-Johnson bạo phát",
+      "Tăng nhẹ cholesterol và LDL-C máu"
+    ],
+    "correct": 3,
+    "explanation": "Nhờ dùng liều thấp 25 mg và phân phối tập trung vào tế bào đích (gan, lympho), TAF làm giảm nồng độ tenofovir huyết tương khoảng 90% nên ít gây độc ống thận và loãng xương hơn TDF. Tuy nhiên, việc mất đi hiệu ứng hạ lipid nhẹ của TDF khiến bệnh nhân dùng TAF có thể gặp tình trạng tăng nhẹ cholesterol toàn phần và LDL-C máu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan B",
+    "distractorExplanations": [
+      "Thiếu máu hồng cầu to và giảm bạch cầu hạt nặng là độc tính suy tủy đặc trưng của zidovudin và ganciclovir.",
+      "Hạ calci huyết và hoại tử ống thận cấp khi truyền nhanh là độc tính đặc trưng của foscarnet.",
+      "Hội chứng Stevens-Johnson bạo phát là phản ứng dị ứng da nặng đặc trưng của nevirapin.",
+      "Nhờ dùng liều thấp 25 mg và phân phối tập trung vào tế bào đích (gan, lympho), TAF làm giảm nồng độ tenofovir huyết tương khoảng 90% nên ít gây độc ống thận và loãng xương hơn TDF. Tuy nhiên, việc mất đi hiệu ứng hạ lipid nhẹ của TDF khiến bệnh nhân dùng TAF có thể gặp tình trạng tăng nhẹ cholesterol toàn phần và LDL-C máu."
+    ]
+  },
+  {
+    "id": 1904,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN COVID-19 mức độ nặng đang nhập viện thở oxy cần thuốc kháng SARS-CoV-2 tiêm tĩnh mạch ức chế RdRp; thuốc phù hợp là:",
+    "options": [
+      "Remdesivir",
+      "Nirmatrelvir/ritonavir",
+      "Oseltamivir",
+      "Zanamivir"
+    ],
+    "correct": 0,
+    "explanation": "Remdesivir là tiền chất tương tự adenosin dùng đường truyền tĩnh mạch, được chuyển hóa nội bào thành dạng triphosphat ức chế cạnh tranh enzym RNA polymerase phụ thuộc RNA (RdRp) của SARS-CoV-2 và được phê duyệt điều trị bệnh nhân COVID-19 nặng cần nhập viện. Trong khi đó nirmatrelvir/ritonavir dùng đường uống cho ca nhẹ–trung bình khởi phát sớm.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, điều trị COVID-19",
+    "distractorExplanations": [
+      "Remdesivir là tiền chất tương tự adenosin dùng đường truyền tĩnh mạch, được chuyển hóa nội bào thành dạng triphosphat ức chế cạnh tranh enzym RNA polymerase phụ thuộc RNA (RdRp) của SARS-CoV-2 và được phê duyệt điều trị bệnh nhân COVID-19 nặng cần nhập viện. Trong khi đó nirmatrelvir/ritonavir dùng đường uống cho ca nhẹ–trung bình khởi phát sớm.",
+      "Nirmatrelvir/ritonavir (Paxlovid) là thuốc uống ức chế protease Mpro chỉ định điều trị sớm COVID-19 mức độ nhẹ đến trung bình ngoại trú, không phải thuốc tiêm tĩnh mạch cho ca nặng.",
+      "Oseltamivir chỉ ức chế neuraminidase của virus cúm Influenza A và B, không có tác dụng trên SARS-CoV-2.",
+      "Zanamivir dạng hít đặc hiệu cho virus cúm A/B, không có hoạt tính ức chế RdRp của SARS-CoV-2."
+    ]
+  },
+  {
+    "id": 1905,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các thuốc sau đây đều thuộc nhóm ức chế reverse transcriptase nucleosid (NRTI), TRỪ:",
+    "options": [
+      "Didanosin",
+      "Delavirdin",
+      "Zalcitabin",
+      "Stavudin"
+    ],
+    "correct": 1,
+    "explanation": "Trong giáo trình, nhóm NRTI gồm zidovudin, didanosin, lamivudin, stavudin, zalcitabin và abacavir (cùng emtricitabin, tenofovir). Delavirdin cùng với nevirapin và efavirenz thuộc nhóm ức chế reverse transcriptase KHÔNG nucleosid (NNRTI) — gắn trực tiếp vào vị trí dị lập thể trên enzym RT của HIV-1 mà không cần phosphoryl hóa.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 1.3.2 và 4.1",
+    "distractorExplanations": [
+      "Didanosin (ddI) là dẫn xuất purin thuộc nhóm NRTI, cần phosphoryl hóa nội bào thành dạng triphosphat hoạt tính.",
+      "Trong giáo trình, nhóm NRTI gồm zidovudin, didanosin, lamivudin, stavudin, zalcitabin và abacavir (cùng emtricitabin, tenofovir). Delavirdin cùng với nevirapin và efavirenz thuộc nhóm ức chế reverse transcriptase KHÔNG nucleosid (NNRTI) — gắn trực tiếp vào vị trí dị lập thể trên enzym RT của HIV-1 mà không cần phosphoryl hóa.",
+      "Zalcitabin (ddC) là dẫn xuất cytidin thuộc nhóm NRTI trong phân loại của giáo trình.",
+      "Stavudin (d4T) là dẫn xuất thymidin thuộc nhóm NRTI, gây độc tính ty thể rõ rệt (bệnh lý thần kinh ngoại biên, nhiễm toan lactic)."
+    ]
+  },
+  {
+    "id": 1906,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trong điều trị Herpes hoặc zona ở người lớn, acyclovir đường uống thường phải dùng tới 5 lần/ngày chủ yếu do:",
+    "options": [
+      "Thức ăn làm phân hủy hoàn toàn thuốc trong dịch vị dạ dày",
+      "Thuốc gắn protein huyết tương >95% nên thải trừ rất nhanh",
+      "Thời gian bán thải ngắn 3–4 giờ và sinh khả dụng uống thấp",
+      "Thuốc chuyển hóa bước một ở gan tạo dạng không hoạt tính"
+    ],
+    "correct": 2,
+    "explanation": "Acyclovir có sinh khả dụng đường uống chỉ 15–30% (hấp thu kém nhưng không phụ thuộc thức ăn) và thời gian bán thải trong huyết tương ngắn khoảng 3–4 giờ do thải trừ nhanh qua thận. Để duy trì nồng độ ức chế virus liên tục trong mô nhiễm, người lớn phải uống 200–800 mg mỗi lần × 5 lần/ngày (cũng là lý do phát triển tiền dược valacyclovir).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.1",
+    "distractorExplanations": [
+      "Theo giáo trình, thức ăn không làm ảnh hưởng tới sự hấp thu của acyclovir đường uống.",
+      "Acyclovir liên kết với protein huyết tương rất thấp (~20%), không phải >95%.",
+      "Acyclovir có sinh khả dụng đường uống chỉ 15–30% (hấp thu kém nhưng không phụ thuộc thức ăn) và thời gian bán thải trong huyết tương ngắn khoảng 3–4 giờ do thải trừ nhanh qua thận. Để duy trì nồng độ ức chế virus liên tục trong mô nhiễm, người lớn phải uống 200–800 mg mỗi lần × 5 lần/ngày (cũng là lý do phát triển tiền dược valacyclovir).",
+      "Acyclovir thải trừ chủ yếu qua thận chứ không bị chuyển hóa bước một mạnh ở gan như dạng tiền chất bị bất hoạt."
+    ]
+  },
+  {
+    "id": 1907,
+    "subject": "duocly2",
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN HIV mang alen HLA-B*5701 sau 10 ngày uống abacavir xuất hiện sốt cao, phát ban và khó thở; xử trí BẮT BUỘC là:",
+    "options": [
+      "Giảm nửa liều abacavir trong 14 ngày rồi tăng lại",
+      "Tiếp tục uống kèm kháng histamin theo dõi ngoại trú",
+      "Phối hợp thêm ritonavir liều thấp ổn định nồng độ",
+      "Ngừng vĩnh viễn abacavir, tuyệt đối không tái dùng"
+    ],
+    "correct": 3,
+    "explanation": "Bệnh nhân mang alen HLA-B*5701 khi uống abacavir xảy ra phản ứng quá mẫn toàn thân qua trung gian miễn dịch (sốt, phát ban, khó thở, triệu chứng tiêu hóa, tụt huyết áp). Nếu tiếp tục dùng hoặc tái sử dụng abacavir lần 2 sau khi đã có triệu chứng quá mẫn, nguy cơ sốc phản vệ và tử vong gần như 100%, nên bắt buộc ngừng thuốc vĩnh viễn và tuyệt đối không tái thử thách.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị HIV",
+    "distractorExplanations": [
+      "Phác đồ tăng liều bậc thang 14 ngày áp dụng để phòng phát ban cho nevirapin, còn với quá mẫn abacavir phải ngừng ngay vĩnh viễn.",
+      "Kháng histamin không thể kiểm soát được phản ứng quá mẫn toàn thân đe dọa tính mạng liên quan HLA-B*5701 của abacavir.",
+      "Ritonavir chỉ dùng để tăng cường nồng độ thuốc ức chế protease qua ức chế CYP3A4, không có tác dụng ngăn sốc phản vệ do abacavir.",
+      "Bệnh nhân mang alen HLA-B*5701 khi uống abacavir xảy ra phản ứng quá mẫn toàn thân qua trung gian miễn dịch (sốt, phát ban, khó thở, triệu chứng tiêu hóa, tụt huyết áp). Nếu tiếp tục dùng hoặc tái sử dụng abacavir lần 2 sau khi đã có triệu chứng quá mẫn, nguy cơ sốc phản vệ và tử vong gần như 100%, nên bắt buộc ngừng thuốc vĩnh viễn và tuyệt đối không tái thử thách."
+    ]
+  },
+  {
+    "id": 1908,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc điều trị ung thư tác động đặc hiệu trên pha G1 của chu kỳ tế bào:",
+    "options": [
+      "Asparaginase",
+      "Bleomycin",
+      "Vinblastin",
+      "Hydroxyure"
+    ],
+    "correct": 0,
+    "explanation": "Asparaginase xúc tác thủy phân acid amin asparagin, làm cạn kiệt nguồn asparagin ngoại bào khiến các tế bào lympho ác tính không tổng hợp được protein ở pha G1 (tiền tổng hợp ADN) và chết theo chương trình. Tế bào bình thường tự tổng hợp được asparagin nên ít bị ảnh hưởng. Thuốc dùng đường tiêm trong bệnh bạch cầu cấp dòng lympho, dòng tủy và u lympho.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Phân loại theo chu kỳ tế bào",
+    "distractorExplanations": [
+      "Asparaginase xúc tác thủy phân acid amin asparagin, làm cạn kiệt nguồn asparagin ngoại bào khiến các tế bào lympho ác tính không tổng hợp được protein ở pha G1 (tiền tổng hợp ADN) và chết theo chương trình. Tế bào bình thường tự tổng hợp được asparagin nên ít bị ảnh hưởng. Thuốc dùng đường tiêm trong bệnh bạch cầu cấp dòng lympho, dòng tủy và u lympho.",
+      "Bleomycin tác động đặc hiệu lên pha G2 của chu kỳ tế bào thông qua tạo phức với Fe2+ và sinh gốc tự do làm đứt gãy chuỗi ADN.",
+      "Vinblastin là alcaloid dừa cạn gắn vào tubulin, ức chế trùng hợp vi ống nên tác động đặc hiệu trên pha M (gián phân).",
+      "Hydroxyure ức chế enzym ribonucleic reductase nên tác động đặc hiệu trên pha S (tổng hợp ADN) của chu kỳ tế bào."
+    ]
+  },
+  {
+    "id": 1909,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vì sao khối u ở pha bình nguyên đáp ứng kém với hóa trị liệu hơn pha log?",
+    "options": [
+      "Thuốc không khuếch tán vào nhân u",
+      "Tỉ lệ tế bào phân chia giảm mạnh",
+      "Tế bào u mất hoàn toàn thụ thể",
+      "Khối u chưa hình thành mạch máu"
+    ],
+    "correct": 1,
+    "explanation": "Phần lớn thuốc chống ung thư tác động chủ yếu lên các tế bào đang phân chia (tổng hợp ADN, tổng hợp protein, hình thành thoi phân bào). Ở pha log, khối u phát triển rất nhanh với tỉ lệ tăng trưởng cao nên nhạy cảm nhất với hóa trị. Khi chuyển sang pha bình nguyên, tốc độ phân chia chậm lại, tỉ lệ tế bào nghỉ tăng khiến khối u tuy to dễ phát hiện nhưng đáp ứng kém.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Động học của sự phát triển tế bào ung thư",
+    "distractorExplanations": [
+      "Hầu hết thuốc gây độc tế bào vẫn khuếch tán vào khối u, vấn đề cốt lõi ở pha bình nguyên là động học tăng trưởng chậm chứ không phải mất khả năng thấm vào nhân.",
+      "Phần lớn thuốc chống ung thư tác động chủ yếu lên các tế bào đang phân chia (tổng hợp ADN, tổng hợp protein, hình thành thoi phân bào). Ở pha log, khối u phát triển rất nhanh với tỉ lệ tăng trưởng cao nên nhạy cảm nhất với hóa trị. Khi chuyển sang pha bình nguyên, tốc độ phân chia chậm lại, tỉ lệ tế bào nghỉ tăng khiến khối u tuy to dễ phát hiện nhưng đáp ứng kém.",
+      "Thuốc gây độc tế bào kinh điển (alkyl hóa, kháng chuyển hóa, chống phân bào) tác động lên chu kỳ phân chia chứ không phụ thuộc vào một thụ thể bề mặt duy nhất.",
+      "Pha bình nguyên là giai đoạn khối u đã phát triển lớn, biểu hiện lâm sàng rõ và đã hình thành hệ mạch nuôi u, trái với mô tả chưa có mạch máu."
+    ]
+  },
+  {
+    "id": 1910,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Tế bào ung thư ở pha nào khó chịu tác động của thuốc nhất, dễ gây tái phát?",
+    "options": [
+      "Pha G2",
+      "Pha G1",
+      "Pha G0",
+      "Pha M"
+    ],
+    "correct": 2,
+    "explanation": "Pha G0 là pha nghỉ, trong đó tế bào ung thư tạm thời ngừng phân chia nhưng vẫn tồn tại và chờ điều kiện thuận lợi để quay trở lại chu kỳ tế bào. Vì đa số thuốc hóa trị chỉ tiêu diệt tế bào đang nhân lên (theo cơ chế ức chế tổng hợp ADN hoặc thoi phân bào), tế bào ở pha G0 hầu như không bị thuốc tác động, trở thành nguyên nhân chính gây tái phát và thất bại điều trị.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Chu kỳ tế bào",
+    "distractorExplanations": [
+      "Pha G2 là pha tiền gián phân, tế bào sắp xếp lại nhân và rất nhạy cảm với các thuốc tác động trên pha G2 như bleomycin hay dẫn xuất podophyllotoxin.",
+      "Pha G1 là pha tiền tổng hợp ADN, tế bào vẫn đang hoạt động chuyển hóa chuẩn bị nhân đôi và chịu tác dụng của thuốc đặc hiệu pha G1 như asparaginase.",
+      "Pha G0 là pha nghỉ, trong đó tế bào ung thư tạm thời ngừng phân chia nhưng vẫn tồn tại và chờ điều kiện thuận lợi để quay trở lại chu kỳ tế bào. Vì đa số thuốc hóa trị chỉ tiêu diệt tế bào đang nhân lên (theo cơ chế ức chế tổng hợp ADN hoặc thoi phân bào), tế bào ở pha G0 hầu như không bị thuốc tác động, trở thành nguyên nhân chính gây tái phát và thất bại điều trị.",
+      "Pha M là pha gián phân, giai đoạn tế bào chia đôi nên rất dễ bị tiêu diệt bởi các thuốc chống phân bào như alcaloid dừa cạn và taxan."
+    ]
+  },
+  {
+    "id": 1911,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Nguyên tắc sử dụng thuốc điều trị ung thư sau đây đúng, TRỪ:",
+    "options": [
+      "Kết hợp phẫu thuật hoặc chiếu xạ",
+      "Chẩn đoán mô bệnh học rõ ràng",
+      "Giảm liều khi phối hợp nhiều thuốc",
+      "Phối hợp thuốc độc cùng cơ quan"
+    ],
+    "correct": 3,
+    "explanation": "Phối hợp đa hóa trị nhằm tăng hiệu lực diệt tế bào u, giảm kháng thuốc và hạn chế độc tính nhờ chọn các thuốc có cơ chế và phổ độc tính khác nhau. Nếu phối hợp các thuốc gây độc trên cùng một cơ quan (ví dụ cùng suy tủy nặng hoặc cùng độc tim, độc thận), độc tính cộng gộp sẽ đe dọa tính mạng bệnh nhân nên tuyệt đối tránh, đồng thời phải giảm liều so với dùng đơn độc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Nguyên tắc sử dụng thuốc trị ung thư",
+    "distractorExplanations": [
+      "Đúng nguyên tắc: hóa trị liệu thường cần phối hợp đa mô thức với phẫu thuật và xạ trị để loại bỏ khối u triệt để hơn.",
+      "Đúng nguyên tắc: thuốc trị ung thư có độc tính rất cao, chỉ được phép chỉ định khi đã xác định chắc chắn loại ung thư bằng mô bệnh học.",
+      "Đúng nguyên tắc: khi phối hợp nhiều hóa chất để tránh cộng hưởng độc tính nặng lên cơ thể, liều của từng thuốc phải giảm so với phác đồ đơn trị.",
+      "Phối hợp đa hóa trị nhằm tăng hiệu lực diệt tế bào u, giảm kháng thuốc và hạn chế độc tính nhờ chọn các thuốc có cơ chế và phổ độc tính khác nhau. Nếu phối hợp các thuốc gây độc trên cùng một cơ quan (ví dụ cùng suy tủy nặng hoặc cùng độc tim, độc thận), độc tính cộng gộp sẽ đe dọa tính mạng bệnh nhân nên tuyệt đối tránh, đồng thời phải giảm liều so với dùng đơn độc."
+    ]
+  },
+  {
+    "id": 1912,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Phối hợp leucovorin với 5-fluorouracil ở BN ung thư đại tràng dẫn đến hậu quả nào?",
+    "options": [
+      "Tăng độc tính 5-FU lên khối u",
+      "Giải cứu độc tính 5-FU trên tủy",
+      "Bất hoạt 5-FdUMP tại tế bào gan",
+      "Giảm hấp thu 5-FU qua thành ruột"
+    ],
+    "correct": 0,
+    "explanation": "Khác với methotrexat (leucovorin dùng để giải cứu tế bào lành), khi phối hợp với 5-fluorouracil, leucovorin cung cấp dẫn xuất folat khử giúp ổn định liên kết cộng hóa trị giữa chất chuyển hóa 5-FdUMP và enzym thymidylat synthase. Kết quả là ức chế tổng hợp dTMP kéo dài hơn, làm tăng mạnh độc tính diệt tế bào u của 5-FU (đồng thời có thể làm tăng tác dụng phụ trên tiêu hóa).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc chống ung thư, Thuốc kháng pyrimidin (5-Fluorouracil)",
+    "distractorExplanations": [
+      "Khác với methotrexat (leucovorin dùng để giải cứu tế bào lành), khi phối hợp với 5-fluorouracil, leucovorin cung cấp dẫn xuất folat khử giúp ổn định liên kết cộng hóa trị giữa chất chuyển hóa 5-FdUMP và enzym thymidylat synthase. Kết quả là ức chế tổng hợp dTMP kéo dài hơn, làm tăng mạnh độc tính diệt tế bào u của 5-FU (đồng thời có thể làm tăng tác dụng phụ trên tiêu hóa).",
+      "Leucovorin chỉ có vai trò giải cứu tế bào tủy xương và niêm mạc khi dùng methotrexat liều cao (vì bù folat hoạt tính bỏ qua DHFR), không giải cứu độc tính của 5-FU.",
+      "Leucovorin không bất hoạt 5-FdUMP ở gan mà trái lại hiệp đồng tăng cường gắn 5-FdUMP vào enzym đích thymidylat synthase.",
+      "5-fluorouracil dùng đường tiêm tĩnh mạch hoặc bôi ngoài da, không bị leucovorin cản trở hấp thu qua đường tiêu hóa."
+    ]
+  },
+  {
+    "id": 1913,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN bạch cầu cấp đang dùng 6-mercaptopurin được kê thêm allopurinol, xử trí bắt buộc là:",
+    "options": [
+      "Tăng liều 6-MP lên 150–200%",
+      "Giảm liều 6-MP xuống còn 25–33%",
+      "Giữ nguyên liều, thêm leucovorin",
+      "Dùng xen kẽ cách ngày allopurinol"
+    ],
+    "correct": 1,
+    "explanation": "6-mercaptopurin (6-MP) được chuyển hóa bất hoạt tại gan nhờ enzym xanthin oxidase. Allopurinol ức chế mạnh xanthin oxidase để hạ acid uric máu, khiến quá trình giáng hóa 6-MP bị chặn lại và nồng độ 6-MP tăng vọt gây suy tủy toàn bộ đe dọa tử vong. Vì vậy bắt buộc phải giảm liều 6-MP xuống còn 25–33% (giảm 70–75%) liều chuẩn khi dùng phối hợp.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Thuốc kháng purin",
+    "distractorExplanations": [
+      "Tăng liều 6-MP khi có mặt chất ức chế chuyển hóa allopurinol sẽ làm tích lũy thuốc cực độ và gây suy tủy tử vong nhanh chóng.",
+      "6-mercaptopurin (6-MP) được chuyển hóa bất hoạt tại gan nhờ enzym xanthin oxidase. Allopurinol ức chế mạnh xanthin oxidase để hạ acid uric máu, khiến quá trình giáng hóa 6-MP bị chặn lại và nồng độ 6-MP tăng vọt gây suy tủy toàn bộ đe dọa tử vong. Vì vậy bắt buộc phải giảm liều 6-MP xuống còn 25–33% (giảm 70–75%) liều chuẩn khi dùng phối hợp.",
+      "Leucovorin chỉ giải cứu độc tính do thuốc kháng acid folic (methotrexat), hoàn toàn không chống được suy tủy do tích lũy thuốc kháng purin như 6-MP.",
+      "Allopurinol và chất chuyển hóa oxypurinol ức chế kéo dài xanthin oxidase nên uống cách ngày vẫn gây tương tác tăng độc tính 6-MP nếu không giảm liều."
+    ]
+  },
+  {
+    "id": 1914,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Dẫn xuất tương tự 5-fluorouracil, chủ yếu tiêm động mạch trị ung thư đại tràng:",
+    "options": [
+      "Thioguanin",
+      "Cytarabin",
+      "Floxuridin",
+      "Azathioprin"
+    ],
+    "correct": 2,
+    "explanation": "Floxuridin là chất kháng chuyển hóa pyrimidin có cấu trúc và cơ chế tương tự 5-fluorouracil (chuyển hóa thành chất ức chế thymidylat synthase, ngăn tổng hợp ADN). Tuy nhiên trên lâm sàng, floxuridin được ưu tiên dùng đường tiêm truyền động mạch để đạt nồng độ cao tại khối u, chủ yếu trong điều trị ung thư đại tràng (và di căn gan).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Thuốc kháng pyrimidin",
+    "distractorExplanations": [
+      "Thioguanin là thuốc kháng purin (dẫn xuất của mercaptopurin), chỉ định trong bệnh bạch cầu cấp chứ không phải thuốc tiêm động mạch đại tràng tương tự 5-FU.",
+      "Cytarabin là chất kháng pyrimidin khác, hoạt hóa thành ara-CTP ức chế ADN polymerase, chủ yếu điều trị bệnh bạch cầu cấp đường tiêm tĩnh mạch hoặc dưới da.",
+      "Floxuridin là chất kháng chuyển hóa pyrimidin có cấu trúc và cơ chế tương tự 5-fluorouracil (chuyển hóa thành chất ức chế thymidylat synthase, ngăn tổng hợp ADN). Tuy nhiên trên lâm sàng, floxuridin được ưu tiên dùng đường tiêm truyền động mạch để đạt nồng độ cao tại khối u, chủ yếu trong điều trị ung thư đại tràng (và di căn gan).",
+      "Azathioprin là dẫn xuất của mercaptopurin có tác dụng ức chế miễn dịch mạnh, chủ yếu dùng trong ghép tạng và bệnh tự miễn."
+    ]
+  },
+  {
+    "id": 1915,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các đặc điểm sau đúng với cytarabin, TRỪ:",
+    "options": [
+      "Liều cao có thể gây co giật",
+      "Hấp thu kém qua đường tiêu hóa",
+      "Khuếch tán tốt vào dịch não tủy",
+      "Sinh khả dụng đường uống trên 70%"
+    ],
+    "correct": 3,
+    "explanation": "Cytarabin hấp thu rất kém qua đường tiêu hóa (dưới 20% do bị khử amin mạnh ở niêm mạc ruột và gan) nên chủ yếu dùng đường tiêm tĩnh mạch, truyền tĩnh mạch hoặc tiêm dưới da, không có sinh khả dụng uống trên 70% như cyclophosphamid. Thuốc khuếch tán tốt vào dịch não tủy và có thể gây co giật, rối loạn tâm thần khi dùng liều cao hoặc tiêm tủy sống.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Cytarabin",
+    "distractorExplanations": [
+      "Đúng với cytarabin: khi dùng liều cao hoặc tiêm trực tiếp vào tủy sống, thuốc có thể gây độc thần kinh trung ương như co giật và rối loạn tâm thần.",
+      "Đúng với cytarabin: thuốc chỉ hấp thu dưới 20% qua đường tiêu hóa nên không dùng đường uống mà phải dùng đường tiêm.",
+      "Đúng với cytarabin: sau khi tiêm, thuốc khuếch tán tốt vào các mô và qua được hàng rào máu – não vào dịch não tủy.",
+      "Cytarabin hấp thu rất kém qua đường tiêu hóa (dưới 20% do bị khử amin mạnh ở niêm mạc ruột và gan) nên chủ yếu dùng đường tiêm tĩnh mạch, truyền tĩnh mạch hoặc tiêm dưới da, không có sinh khả dụng uống trên 70% như cyclophosphamid. Thuốc khuếch tán tốt vào dịch não tủy và có thể gây co giật, rối loạn tâm thần khi dùng liều cao hoặc tiêm tủy sống."
+    ]
+  },
+  {
+    "id": 1916,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Dẫn xuất nitroure thiên nhiên trị ung thư đảo tụy và gây đái đường thực nghiệm:",
+    "options": [
+      "Streptozocin",
+      "Carmustin",
+      "Lomustin",
+      "Dacarbazin"
+    ],
+    "correct": 0,
+    "explanation": "Streptozocin là dẫn xuất nitroure có nguồn gốc thiên nhiên, mang gốc đường nên có ái lực đặc biệt cao với tế bào beta đảo Langerhans của tuyến tụy. Nhờ tác dụng độc chọn lọc lên tế bào beta và tác động nhiều pha chu kỳ tế bào, thuốc được dùng điều trị ung thư đảo tụy trên lâm sàng và dùng trong nghiên cứu để gây mô hình đái tháo đường thực nghiệm.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất nitroure",
+    "distractorExplanations": [
+      "Streptozocin là dẫn xuất nitroure có nguồn gốc thiên nhiên, mang gốc đường nên có ái lực đặc biệt cao với tế bào beta đảo Langerhans của tuyến tụy. Nhờ tác dụng độc chọn lọc lên tế bào beta và tác động nhiều pha chu kỳ tế bào, thuốc được dùng điều trị ung thư đảo tụy trên lâm sàng và dùng trong nghiên cứu để gây mô hình đái tháo đường thực nghiệm.",
+      "Carmustin là nitroure tổng hợp tan mạnh trong lipid, dễ qua hàng rào máu não nên chủ yếu trị u não và u tủy, không chuyên cho đảo tụy.",
+      "Lomustin là nitroure tổng hợp dùng đường uống, qua hàng rào máu não tốt để điều trị u thần kinh trung ương và u lympho.",
+      "Dacarbazin thuộc nhóm dẫn xuất triazen (không phải nitroure), thường dùng điều trị u hắc tố ác tính và u lympho Hodgkin."
+    ]
+  },
+  {
+    "id": 1917,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc alkylsulfonat ức chế chọn lọc tủy xương, dùng trị bệnh bạch cầu mạn dòng tủy:",
+    "options": [
+      "Melphalan",
+      "Busulfan",
+      "Clorambucil",
+      "Mechlorethamin"
+    ],
+    "correct": 1,
+    "explanation": "Busulfan là thuốc duy nhất của nhóm dẫn xuất alkylsulfonat còn được dùng trong điều trị. Thuốc hấp thu qua đường uống và có tác dụng ức chế chọn lọc tủy xương, đặc biệt là sự tăng sinh của dòng bạch cầu hạt, nên được chỉ định chủ yếu cho hội chứng tăng sinh tủy như bệnh bạch cầu mạn dòng tủy, tăng hồng cầu nguyên phát và tăng tiểu cầu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất alkyl sulfonat",
+    "distractorExplanations": [
+      "Melphalan là dẫn xuất nitrogen mustard (không phải alkylsulfonat), thường kết hợp với prednisolon để điều trị đa u tủy xương, ung thư vú và buồng trứng.",
+      "Busulfan là thuốc duy nhất của nhóm dẫn xuất alkylsulfonat còn được dùng trong điều trị. Thuốc hấp thu qua đường uống và có tác dụng ức chế chọn lọc tủy xương, đặc biệt là sự tăng sinh của dòng bạch cầu hạt, nên được chỉ định chủ yếu cho hội chứng tăng sinh tủy như bệnh bạch cầu mạn dòng tủy, tăng hồng cầu nguyên phát và tăng tiểu cầu.",
+      "Clorambucil thuộc nhóm dẫn xuất nitrogen mustard, chỉ định chính trong u lympho Hodgkin và u lympho không Hodgkin.",
+      "Mechlorethamin thuộc nhóm nitrogen mustard, kích ứng mạnh nên chỉ tiêm tĩnh mạch và có thời gian khởi phát tác dụng nhanh nhất nhóm."
+    ]
+  },
+  {
+    "id": 1918,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "So với cisplatin, carboplatin có tất cả các đặc điểm sau, TRỪ:",
+    "options": [
+      "Gây buồn nôn, nôn ít hơn",
+      "Độc với thận ít hơn",
+      "Độc với tủy xương ít hơn",
+      "Độc với thần kinh ít hơn"
+    ],
+    "correct": 2,
+    "explanation": "Carboplatin là dẫn xuất thế hệ 2 của platin với phổ tác dụng tương tự cisplatin nhưng hồ sơ độc tính khác biệt rõ rệt: carboplatin ít độc với thận, ít độc thần kinh thính giác/ngoại vi và ít gây buồn nôn, nôn hơn hẳn cisplatin; tuy nhiên độc tính giới hạn liều của carboplatin lại là ức chế tủy xương mạnh hơn nhiều (gây giảm tiểu cầu, bạch cầu nặng hơn cisplatin).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất platin",
+    "distractorExplanations": [
+      "Đúng với carboplatin: mức độ kích thích trung tâm nôn của carboplatin nhẹ hơn nhiều so với cisplatin (thuốc gây nôn rất mạnh).",
+      "Đúng với carboplatin: thuốc ít gây hoại tử ống thận cấp so với cisplatin nên không đòi hỏi truyền dịch thể tích lớn nghiêm ngặt như cisplatin.",
+      "Carboplatin là dẫn xuất thế hệ 2 của platin với phổ tác dụng tương tự cisplatin nhưng hồ sơ độc tính khác biệt rõ rệt: carboplatin ít độc với thận, ít độc thần kinh thính giác/ngoại vi và ít gây buồn nôn, nôn hơn hẳn cisplatin; tuy nhiên độc tính giới hạn liều của carboplatin lại là ức chế tủy xương mạnh hơn nhiều (gây giảm tiểu cầu, bạch cầu nặng hơn cisplatin).",
+      "Đúng với carboplatin: tỷ lệ gây điếc thần kinh giác quan và bệnh lý thần kinh ngoại biên thấp hơn hẳn so với cisplatin."
+    ]
+  },
+  {
+    "id": 1919,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN ung thư đại tràng hóa trị bị dị cảm đầu chi và co thắt thanh quản khi gặp lạnh do:",
+    "options": [
+      "Cyclophosphamid",
+      "Cisplatin",
+      "Carboplatin",
+      "Oxaliplatin"
+    ],
+    "correct": 3,
+    "explanation": "Oxaliplatin (hợp chất phối trí platin thế hệ mới dùng phổ biến trong ung thư đại trực tràng) có độc tính thần kinh cảm giác ngoại biên rất đặc trưng là tăng nhạy cảm với lạnh. Khi tiếp xúc đồ ăn thức uống lạnh hoặc không khí lạnh, bệnh nhân xuất hiện dị cảm đầu chi và có thể co thắt thanh quản – hầu họng cấp tính (dù không gây độc thận nặng như cisplatin).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Hợp chất platin",
+    "distractorExplanations": [
+      "Cyclophosphamid là thuốc alkyl hóa nitrogen mustard, độc tính đặc hiệu nổi bật là viêm bàng quang xuất huyết do chất chuyển hóa acrolein.",
+      "Cisplatin gây độc thần kinh thính giác (điếc) và hoại tử ống thận cấp nặng, không gây dị cảm nhạy cảm lạnh và co thắt thanh quản điển hình như oxaliplatin.",
+      "Carboplatin ít gây độc thận và ít độc thần kinh hơn cisplatin, độc tính nổi trội nhất của thuốc là ức chế tủy xương (giảm tiểu cầu).",
+      "Oxaliplatin (hợp chất phối trí platin thế hệ mới dùng phổ biến trong ung thư đại trực tràng) có độc tính thần kinh cảm giác ngoại biên rất đặc trưng là tăng nhạy cảm với lạnh. Khi tiếp xúc đồ ăn thức uống lạnh hoặc không khí lạnh, bệnh nhân xuất hiện dị cảm đầu chi và có thể co thắt thanh quản – hầu họng cấp tính (dù không gây độc thận nặng như cisplatin)."
+    ]
+  },
+  {
+    "id": 1920,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các phát biểu sau về alcaloid dừa cạn đều đúng, TRỪ:",
+    "options": [
+      "Thấm tốt vào dịch não tủy",
+      "Thải trừ chủ yếu qua mật",
+      "Vinorelbin dùng được đường uống",
+      "Ức chế đặc hiệu pha M chu kỳ"
+    ],
+    "correct": 0,
+    "explanation": "Sau khi tiêm tĩnh mạch, các alcaloid dừa cạn (vincristin, vinblastin, vinorelbin, vindesin) phân bố rộng rãi vào mô, tập trung nhiều ở gan, lách, mật nhưng không thấm vào dịch não tủy. Thuốc chuyển hóa ở gan và thải trừ chủ yếu qua mật (40–70%), nên chống chỉ định chiếu xạ vùng gan – tĩnh mạch cửa và dễ tích lũy độc tính khi tắc mật.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các alcaloid dừa cạn",
+    "distractorExplanations": [
+      "Sau khi tiêm tĩnh mạch, các alcaloid dừa cạn (vincristin, vinblastin, vinorelbin, vindesin) phân bố rộng rãi vào mô, tập trung nhiều ở gan, lách, mật nhưng không thấm vào dịch não tủy. Thuốc chuyển hóa ở gan và thải trừ chủ yếu qua mật (40–70%), nên chống chỉ định chiếu xạ vùng gan – tĩnh mạch cửa và dễ tích lũy độc tính khi tắc mật.",
+      "Đúng với alcaloid dừa cạn: thuốc tập trung cao ở gan, mật và thải trừ chủ yếu qua mật (40–70%), chỉ một phần nhỏ thải qua nước tiểu.",
+      "Đúng với alcaloid dừa cạn: đa số các thuốc trong nhóm chỉ dùng tiêm tĩnh mạch, riêng vinorelbin có dạng bào chế dùng được đường uống.",
+      "Đúng với alcaloid dừa cạn: thuốc gắn vào tubulin ngăn tạo vi ống của thoi gián phân, ức chế đặc hiệu pha M của chu kỳ tế bào."
+    ]
+  },
+  {
+    "id": 1921,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Phối hợp vincristin với thuốc nào làm tăng nguy cơ suy hô hấp nặng, nên tránh dùng chung?",
+    "options": [
+      "Prednisolon",
+      "Mitomycin",
+      "Cyclophosphamid",
+      "Doxorubicin"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình Bộ Y tế, không nên dùng cùng lúc các alcaloid dừa cạn (như vincristin, vinblastin) với kháng sinh mitomycin vì tương tác gây co thắt phế quản cấp và suy hô hấp nặng đe dọa tính mạng. Ngoài ra, dùng chung vincristin với phenytoin có thể làm giảm nồng độ phenytoin dẫn đến xuất hiện cơn động kinh.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các alcaloid dừa cạn",
+    "distractorExplanations": [
+      "Prednisolon thường được phối hợp hợp lý với vincristin (cùng cyclophosphamid, doxorubicin trong phác đồ R-CHOP/CHOP hoặc bạch cầu cấp) để tiêu diệt tế bào lympho.",
+      "Theo giáo trình Bộ Y tế, không nên dùng cùng lúc các alcaloid dừa cạn (như vincristin, vinblastin) với kháng sinh mitomycin vì tương tác gây co thắt phế quản cấp và suy hô hấp nặng đe dọa tính mạng. Ngoài ra, dùng chung vincristin với phenytoin có thể làm giảm nồng độ phenytoin dẫn đến xuất hiện cơn động kinh.",
+      "Cyclophosphamid có thể phối hợp với vincristin trong điều trị u lympho, bạch cầu cấp hoặc u đặc do khác pha tác động và không gây suy hô hấp tương tác đặc hiệu.",
+      "Doxorubicin phối hợp được với vincristin trong nhiều phác đồ chuẩn điều trị u lympho và sarcom vì ít chồng lấp độc tính cấp."
+    ]
+  },
+  {
+    "id": 1922,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trước khi truyền tĩnh mạch paclitaxel, bắt buộc tiền mê phác đồ nào để phòng sốc phản vệ?",
+    "options": [
+      "Leucovorin và natri bicarbonat",
+      "Mesna và truyền muối đẳng trương",
+      "Dexamethason và kháng H1",
+      "Dexrazoxan và kháng H2"
+    ],
+    "correct": 2,
+    "explanation": "Các dẫn xuất taxan (đặc biệt là paclitaxel pha trong dung môi Cremophor EL) rất dễ gây phản ứng quá mẫn nặng và sốc phản vệ cấp khi truyền tĩnh mạch. Do đó, bệnh nhân bắt buộc phải được dự phòng trước bằng corticoid (dexamethason) phối hợp thuốc kháng histamin H1 (có thể kèm kháng H2) trước khi bắt đầu truyền thuốc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất taxan",
+    "distractorExplanations": [
+      "Leucovorin và kiềm hóa nước tiểu bằng natri bicarbonat là phác đồ giải cứu và ngừa kết tinh thận khi dùng methotrexat liều cao.",
+      "Mesna và truyền muối đẳng trương dùng để dự phòng viêm bàng quang xuất huyết (do ifosfamid/cyclophosphamid) và hoại tử ống thận cấp (do cisplatin), không ngừa sốc phản vệ.",
+      "Các dẫn xuất taxan (đặc biệt là paclitaxel pha trong dung môi Cremophor EL) rất dễ gây phản ứng quá mẫn nặng và sốc phản vệ cấp khi truyền tĩnh mạch. Do đó, bệnh nhân bắt buộc phải được dự phòng trước bằng corticoid (dexamethason) phối hợp thuốc kháng histamin H1 (có thể kèm kháng H2) trước khi bắt đầu truyền thuốc.",
+      "Dexrazoxan là chất chelat hóa sắt bảo vệ cơ tim khỏi độc tính của anthracyclin (doxorubicin), không phải thuốc tiền mê dự phòng quá mẫn cho paclitaxel."
+    ]
+  },
+  {
+    "id": 1923,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Khác với đa số thuốc gây độc tế bào, ưu điểm huyết học nổi bật của bleomycin là:",
+    "options": [
+      "Thải trừ hoàn toàn qua đường mật",
+      "Không gây rụng tóc và buồn nôn",
+      "Ít gây tổn thương mô phổi nhất",
+      "Gần như không ức chế tủy xương"
+    ],
+    "correct": 3,
+    "explanation": "Bleomycin là kháng sinh glycopeptid tạo phức với Fe2+ gây đứt gãy ADN ở pha G2. Ưu điểm huyết học độc đáo của bleomycin là gần như hoàn toàn không gây ức chế tủy xương (nên rất hay được phối hợp trong các phác đồ đa hóa trị mà không làm nặng thêm giảm bạch cầu). Tuy nhiên thuốc lại có độc tính tích lũy đặc thù rất nặng lên phổi (xơ phổi tiến triển).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Kháng sinh trị ung thư",
+    "distractorExplanations": [
+      "Bleomycin thải trừ chủ yếu qua thận chứ không qua đường mật, và đây cũng không phải ưu điểm huyết học của thuốc.",
+      "Bleomycin vẫn có thể gây rụng tóc, buồn nôn, nôn và viêm miệng như các thuốc chống ung thư khác; đây không phải ưu điểm của thuốc.",
+      "Trái ngược hoàn toàn, mô phổi thiếu enzym thủy phân bất hoạt bleomycin nên phổi chính là cơ quan chịu độc tính nặng nề nhất (xơ phổi, tổng liều tối đa 400 IU).",
+      "Bleomycin là kháng sinh glycopeptid tạo phức với Fe2+ gây đứt gãy ADN ở pha G2. Ưu điểm huyết học độc đáo của bleomycin là gần như hoàn toàn không gây ức chế tủy xương (nên rất hay được phối hợp trong các phác đồ đa hóa trị mà không làm nặng thêm giảm bạch cầu). Tuy nhiên thuốc lại có độc tính tích lũy đặc thù rất nặng lên phổi (xơ phổi tiến triển)."
+    ]
+  },
+  {
+    "id": 1924,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Kháng sinh trị ung thư xen vào giữa cặp base guanin – cytosin và ức chế ARN-polymerase:",
+    "options": [
+      "Doxorubicin",
+      "Bleomycin",
+      "Etoposid",
+      "Vinblastin"
+    ],
+    "correct": 0,
+    "explanation": "Doxorubicin (nhóm anthracyclin) cùng với dactinomycin có cấu trúc vòng phẳng xen vào giữa chuỗi xoắn kép ADN tại vị trí cặp base guanin – cytosin, tạo phức hợp bền vững làm ức chế enzym ARN-polymerase phụ thuộc ADN, qua đó rối loạn tổng hợp và chức năng ADN. Ngoài ra, doxorubicin còn ức chế topoisomerase II và sinh gốc tự do gây độc tim.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Kháng sinh trị ung thư",
+    "distractorExplanations": [
+      "Doxorubicin (nhóm anthracyclin) cùng với dactinomycin có cấu trúc vòng phẳng xen vào giữa chuỗi xoắn kép ADN tại vị trí cặp base guanin – cytosin, tạo phức hợp bền vững làm ức chế enzym ARN-polymerase phụ thuộc ADN, qua đó rối loạn tổng hợp và chức năng ADN. Ngoài ra, doxorubicin còn ức chế topoisomerase II và sinh gốc tự do gây độc tim.",
+      "Bleomycin tạo phức với ADN và Fe2+ rồi oxy hóa thành Fe3+, sinh gốc tự do cắt đứt chuỗi ADN ở pha G2, không xen đặc hiệu cặp G-C để ức chế ARN-polymerase.",
+      "Etoposid là dẫn xuất bán tổng hợp của podophyllotoxin, ức chế enzym topoisomerase II ở cuối pha S – đầu pha G2 chứ không phải kháng sinh xen cặp base G-C.",
+      "Vinblastin là alcaloid dừa cạn gắn vào tubulin ức chế tạo vi ống thoi gián phân ở pha M, không tương tác trực tiếp với ADN."
+    ]
+  },
+  {
+    "id": 1925,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc kháng androgen không steroid có cơ chế ức chế chuyển hóa testosteron thành dihydrotestosteron:",
+    "options": [
+      "Flutamid",
+      "Finasterid",
+      "Tamoxifen",
+      "Goserelin"
+    ],
+    "correct": 1,
+    "explanation": "Finasterid ức chế enzym 5-alpha reductase, ngăn cản quá trình chuyển hóa testosteron thành dihydrotestosteron (DHT – dạng androgen có hoạt tính sinh học mạnh hơn hẳn tại tuyến tiền liệt). Nhờ làm giảm nồng độ DHT mô đích, finasterid và flutamid được chỉ định trong điều trị ung thư tuyến tiền liệt (đặc biệt sau cắt tinh hoàn).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các kháng androgen không phải steroid",
+    "distractorExplanations": [
+      "Flutamid cũng là kháng androgen không steroid trị ung thư tuyến tiền liệt nhưng tác động qua cơ chế đối kháng cạnh tranh trực tiếp tại receptor androgen, không ức chế 5-alpha reductase.",
+      "Finasterid ức chế enzym 5-alpha reductase, ngăn cản quá trình chuyển hóa testosteron thành dihydrotestosteron (DHT – dạng androgen có hoạt tính sinh học mạnh hơn hẳn tại tuyến tiền liệt). Nhờ làm giảm nồng độ DHT mô đích, finasterid và flutamid được chỉ định trong điều trị ung thư tuyến tiền liệt (đặc biệt sau cắt tinh hoàn).",
+      "Tamoxifen là thuốc kháng estrogen cạnh tranh trên receptor estrogen, được chỉ định trong điều trị ung thư vú phụ thuộc hormon.",
+      "Goserelin là dẫn xuất GnRH tác động 2 pha lên tuyến yên (dùng kéo dài gây ức chế giải phóng LH làm giảm sản xuất testosteron tại tinh hoàn)."
+    ]
+  },
+  {
+    "id": 1926,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Cơ chế làm giảm tổng hợp androgen của dẫn xuất GnRH (goserelin, leuprolid) khi dùng kéo dài:",
+    "options": [
+      "Ức chế enzym 5-alpha reductase",
+      "Đối kháng cạnh tranh receptor androgen",
+      "Ức chế tuyến yên giải phóng LH",
+      "Ức chế trực tiếp vỏ thượng thận"
+    ],
+    "correct": 2,
+    "explanation": "Các dẫn xuất GnRH (goserelin, leuprolid, nafarelin) có tác dụng 2 pha trên tuyến yên: giai đoạn đầu kích thích bài tiết LH và FSH gây tăng thoáng qua testosteron, nhưng khi dùng liên tục kéo dài sẽ gây điều hòa giảm thụ thể GnRH, ức chế tuyến yên giải phóng LH và làm giảm mạnh tổng hợp androgen tại tinh hoàn để điều trị ung thư tuyến tiền liệt.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất của hormon giải phóng gonadotropin",
+    "distractorExplanations": [
+      "Ức chế enzym 5-alpha reductase ngăn chuyển testosteron thành dihydrotestosteron là cơ chế của finasterid.",
+      "Đối kháng cạnh tranh tại receptor của androgen là cơ chế của nhóm kháng androgen không steroid như flutamid.",
+      "Các dẫn xuất GnRH (goserelin, leuprolid, nafarelin) có tác dụng 2 pha trên tuyến yên: giai đoạn đầu kích thích bài tiết LH và FSH gây tăng thoáng qua testosteron, nhưng khi dùng liên tục kéo dài sẽ gây điều hòa giảm thụ thể GnRH, ức chế tuyến yên giải phóng LH và làm giảm mạnh tổng hợp androgen tại tinh hoàn để điều trị ung thư tuyến tiền liệt.",
+      "Ức chế trực tiếp tuyến thượng thận làm giảm hormon vỏ thượng thận là cơ chế của mitotan dùng trong ung thư tuyến thượng thận."
+    ]
+  },
+  {
+    "id": 1927,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc được dùng làm lựa chọn hàng thứ hai trị ung thư nội mạc tử cung phụ thuộc hormon:",
+    "options": [
+      "Flutamid",
+      "Diethylstilbestrol",
+      "Fluoxymesteron",
+      "Medroxyprogesteron"
+    ],
+    "correct": 3,
+    "explanation": "Nhóm progesteron (medroxyprogesteron, hydroxyprogesteron, megestrol acetat) đối kháng lại tác dụng kích thích tăng sinh niêm mạc tử cung của estrogen, do đó được chọn làm liệu pháp hàng thứ hai cho ung thư vú và ung thư nội mạc tử cung phụ thuộc hormon (đặc biệt khi bệnh tái phát hoặc không phẫu thuật được).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các progesteron",
+    "distractorExplanations": [
+      "Flutamid là chất đối kháng receptor androgen dùng điều trị ung thư tuyến tiền liệt ở nam giới.",
+      "Diethylstilbestrol là estrogen tổng hợp ức chế tiết LH làm giảm androgen tinh hoàn, chỉ định cho ung thư tuyến tiền liệt phụ thuộc hormon (chống chỉ định ung thư nội mạc tử cung).",
+      "Fluoxymesteron là dẫn xuất androgen có tác dụng kháng estrogen, được dùng trong ung thư vú phụ thuộc hormon chứ không phải lựa chọn hàng hai cho ung thư nội mạc tử cung.",
+      "Nhóm progesteron (medroxyprogesteron, hydroxyprogesteron, megestrol acetat) đối kháng lại tác dụng kích thích tăng sinh niêm mạc tử cung của estrogen, do đó được chọn làm liệu pháp hàng thứ hai cho ung thư vú và ung thư nội mạc tử cung phụ thuộc hormon (đặc biệt khi bệnh tái phát hoặc không phẫu thuật được)."
+    ]
+  },
+  {
+    "id": 1928,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN bạch cầu có lông sau tiêm thuốc miễn dịch xuất hiện sốt, đau cơ kiểu giả cúm do:",
+    "options": [
+      "Interferon alpha",
+      "Interleukin II",
+      "Asparaginase",
+      "Azathioprin"
+    ],
+    "correct": 0,
+    "explanation": "Interferon alpha (sản xuất bằng công nghệ tái tổ hợp gen) kích thích tế bào diệt tự nhiên NK và hoạt tính diệt khối u của bạch cầu đơn nhân, được chỉ định kinh điển trong bệnh bạch cầu có lông, bạch cầu mạn dòng tủy và u hắc tố. Tác dụng không mong muốn đặc trưng và rất hay gặp của interferon là hội chứng \"giả cúm\" (sốt, ớn lạnh, đau mỏi cơ khớp).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Thuốc ảnh hưởng tới hệ miễn dịch (Interferon)",
+    "distractorExplanations": [
+      "Interferon alpha (sản xuất bằng công nghệ tái tổ hợp gen) kích thích tế bào diệt tự nhiên NK và hoạt tính diệt khối u của bạch cầu đơn nhân, được chỉ định kinh điển trong bệnh bạch cầu có lông, bạch cầu mạn dòng tủy và u hắc tố. Tác dụng không mong muốn đặc trưng và rất hay gặp của interferon là hội chứng \"giả cúm\" (sốt, ớn lạnh, đau mỏi cơ khớp).",
+      "Interleukin II được chỉ định chủ yếu cho bệnh bạch cầu cấp dòng tủy và ung thư tuyến ở thận di căn; độc tính nổi bật là hạ huyết áp, loạn nhịp và phù phổi.",
+      "Asparaginase là enzym thủy phân asparagin dùng trị bạch cầu cấp dòng lympho/tủy, gây rối loạn đông máu và viêm tụy cấp, không dùng trị bạch cầu có lông.",
+      "Azathioprin là thuốc ức chế miễn dịch dẫn xuất 6-mercaptopurin, không có tác dụng kích thích miễn dịch trị bạch cầu có lông hay gây hội chứng giả cúm."
+    ]
+  },
+  {
+    "id": 1929,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các độc tính sau cần theo dõi khi điều trị bằng asparaginase, TRỪ:",
+    "options": [
+      "Rối loạn đông máu, giảm fibrin máu",
+      "Viêm phổi kẽ gây suy hô hấp",
+      "Viêm tụy cấp và đái tháo đường",
+      "Vàng da, tăng men gan, bilirubin"
+    ],
+    "correct": 1,
+    "explanation": "Asparaginase làm cạn kiệt nguồn asparagin để tổng hợp protein ở các tế bào nhạy cảm, dẫn đến giảm tổng hợp protein huyết tương và các yếu tố đông máu tại gan, biểu hiện là giảm fibrinogen máu gây rối loạn đông máu, vàng da tăng men gan, tăng bilirubin, cùng với độc tính đặc thù trên tụy (viêm tụy cấp, đái tháo đường). Viêm phổi kẽ – xơ phổi gây suy hô hấp là độc tính đặc trưng của bleomycin, không phải của asparaginase.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Asparaginase",
+    "distractorExplanations": [
+      "Đúng độc tính của asparaginase: do ức chế tổng hợp protein ở gan, thuốc làm giảm fibrinogen và các yếu tố đông máu gây rối loạn đông máu.",
+      "Asparaginase làm cạn kiệt nguồn asparagin để tổng hợp protein ở các tế bào nhạy cảm, dẫn đến giảm tổng hợp protein huyết tương và các yếu tố đông máu tại gan, biểu hiện là giảm fibrinogen máu gây rối loạn đông máu, vàng da tăng men gan, tăng bilirubin, cùng với độc tính đặc thù trên tụy (viêm tụy cấp, đái tháo đường). Viêm phổi kẽ – xơ phổi gây suy hô hấp là độc tính đặc trưng của bleomycin, không phải của asparaginase.",
+      "Đúng độc tính của asparaginase: thuốc gây tổn thương tụy ngoại tiết lẫn nội tiết dẫn đến viêm tụy cấp và tăng đường huyết (tiểu đường).",
+      "Đúng độc tính của asparaginase: rối loạn chức năng gan biểu hiện bằng vàng da, tăng men gan và tăng bilirubin máu."
+    ]
+  },
+  {
+    "id": 1930,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Đặc điểm phân biệt độc tính trên tim của trastuzumab so với doxorubicin:",
+    "options": [
+      "Do chelat hóa sắt tạo gốc tự do ROS",
+      "Phụ thuộc liều tích lũy, không hồi phục",
+      "Không phụ thuộc liều, có thể hồi phục",
+      "Phòng ngừa hiệu quả bằng dexrazoxan"
+    ],
+    "correct": 2,
+    "explanation": "Cả trastuzumab và doxorubicin đều gây giảm phân suất tống máu thất trái và suy tim. Tuy nhiên, độc tính tim của doxorubicin phụ thuộc chặt chẽ vào tổng liều tích lũy (> 450–550 mg/m2) và gây tổn thương cơ tim hoại tử không hồi phục (do gốc tự do ROS phụ thuộc sắt), còn độc tính tim của trastuzumab không phụ thuộc liều tích lũy và thường hồi phục được sau khi ngừng thuốc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Liệu pháp nhắm trúng đích (Trastuzumab)",
+    "distractorExplanations": [
+      "Tạo phức với sắt sinh gốc tự do oxy hóa (ROS) hủy hoại ty thể tế bào cơ tim là cơ chế gây độc tim của doxorubicin, còn trastuzumab là do phong bế tín hiệu HER2 trên cơ tim.",
+      "Phụ thuộc liều tích lũy và gây bệnh cơ tim giãn không hồi phục là đặc điểm điển hình của doxorubicin (nhóm anthracyclin), không phải của trastuzumab.",
+      "Cả trastuzumab và doxorubicin đều gây giảm phân suất tống máu thất trái và suy tim. Tuy nhiên, độc tính tim của doxorubicin phụ thuộc chặt chẽ vào tổng liều tích lũy (> 450–550 mg/m2) và gây tổn thương cơ tim hoại tử không hồi phục (do gốc tự do ROS phụ thuộc sắt), còn độc tính tim của trastuzumab không phụ thuộc liều tích lũy và thường hồi phục được sau khi ngừng thuốc.",
+      "Dexrazoxan chelat hóa ion sắt nên chỉ dự phòng đặc hiệu độc tính tim của nhóm anthracyclin (doxorubicin), không dự phòng được suy tim do trastuzumab."
+    ]
+  },
+  {
+    "id": 1931,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN u lympho bị hội chứng ly giải khối u kèm thiếu men G6PD, CHỐNG CHỈ ĐỊNH dùng:",
+    "options": [
+      "Prednisolon",
+      "Allopurinol",
+      "Furosemid",
+      "Rasburicase"
+    ],
+    "correct": 3,
+    "explanation": "Rasburicase là enzym urate oxidase tái tổ hợp xúc tác oxy hóa trực tiếp acid uric thành allantoin dễ tan trong nước nhưng đồng thời giải phóng hydro peroxyd (H2O2). Ở bệnh nhân thiếu hụt enzym G6PD, hồng cầu không đủ NADPH và glutathion khử để trung hòa H2O2, dẫn đến tan máu cấp nặng và methemoglobin máu đe dọa tính mạng nên chống chỉ định tuyệt đối.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Xử trí hội chứng ly giải khối u (Rasburicase)",
+    "distractorExplanations": [
+      "Prednisolon là glucocorticoid nằm trong phác đồ điều trị u lympho, không gây tan máu oxy hóa liên quan đến enzym G6PD như rasburicase.",
+      "Allopurinol ức chế xanthin oxidase ngăn tạo mới acid uric mà không sinh H2O2, do đó chính là lựa chọn thay thế an toàn khi rasburicase bị chống chỉ định ở người thiếu G6PD.",
+      "Furosemid có thể dùng thận trọng để duy trì lưu lượng nước tiểu khi xử trí quá tải dịch trong hội chứng ly giải khối u và không chống chỉ định bởi thiếu G6PD.",
+      "Rasburicase là enzym urate oxidase tái tổ hợp xúc tác oxy hóa trực tiếp acid uric thành allantoin dễ tan trong nước nhưng đồng thời giải phóng hydro peroxyd (H2O2). Ở bệnh nhân thiếu hụt enzym G6PD, hồng cầu không đủ NADPH và glutathion khử để trung hòa H2O2, dẫn đến tan máu cấp nặng và methemoglobin máu đe dọa tính mạng nên chống chỉ định tuyệt đối."
+    ]
+  },
+  {
+    "id": 1932,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Loại ung thư xuất phát từ tế bào mô liên kết và thường di căn theo đường máu:",
+    "options": [
+      "Sarcom",
+      "Carcinom",
+      "U lympho",
+      "U nguyên bào"
+    ],
+    "correct": 0,
+    "explanation": "Hai nhóm ung thư thường gặp khác nhau về nguồn gốc mô học và đường di căn chính: sarcom xuất phát từ các tế bào của tổ chức liên kết (xương, sụn, cơ, mỡ, mạch máu) và thường di căn sớm theo đường máu; trong khi carcinom xuất phát từ tế bào biểu mô của các tạng, cơ quan và thường di căn chủ yếu theo đường bạch huyết.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Đại cương về bệnh ung thư",
+    "distractorExplanations": [
+      "Hai nhóm ung thư thường gặp khác nhau về nguồn gốc mô học và đường di căn chính: sarcom xuất phát từ các tế bào của tổ chức liên kết (xương, sụn, cơ, mỡ, mạch máu) và thường di căn sớm theo đường máu; trong khi carcinom xuất phát từ tế bào biểu mô của các tạng, cơ quan và thường di căn chủ yếu theo đường bạch huyết.",
+      "Carcinom (ung thư biểu mô) xuất phát từ các tế bào biểu mô của tạng và cơ quan, thường di căn ưu thế theo hệ bạch huyết chứ không phải từ mô liên kết.",
+      "U lympho là bệnh lý ác tính của tế bào hệ bạch huyết (hạch và mô lympho), không phải tên gọi chung cho ung thư tổ chức liên kết di căn đường máu.",
+      "U nguyên bào (blastom) là khối u xuất phát từ tế bào tiền thân phôi thai chưa trưởng thành, không đại diện cho phân nhóm ung thư mô liên kết nói chung."
+    ]
+  },
+  {
+    "id": 1933,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Theo giả thuyết diệt tế bào theo tỉ lệ (log kill), hóa chất chống ung thư tác động theo:",
+    "options": [
+      "Động học bậc 0",
+      "Động học bậc 1",
+      "Bão hòa thụ thể",
+      "Ngưỡng cố định"
+    ],
+    "correct": 1,
+    "explanation": "Các thuốc trị ung thư tác dụng theo động học bậc 1 (hàm số logarit), nghĩa là cùng một liều thuốc chỉ tiêu diệt được một tỉ lệ phần trăm hằng định số tế bào u (chẳng hạn 3 log = 99,9%) chứ không diệt một số lượng tế bào tuyệt đối. Do đó luôn còn một tỉ lệ tế bào sống sót dù hết triệu chứng lâm sàng, đòi hỏi phải hóa trị lặp lại nhiều đợt để tránh tái phát.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Giả thuyết diệt tế bào theo tỉ lệ",
+    "distractorExplanations": [
+      "Động học bậc 0 nghĩa là diệt một số lượng tế bào hằng định theo thời gian bất kể kích thước khối u, trái với nguyên lý diệt theo tỉ lệ của giả thuyết log kill.",
+      "Các thuốc trị ung thư tác dụng theo động học bậc 1 (hàm số logarit), nghĩa là cùng một liều thuốc chỉ tiêu diệt được một tỉ lệ phần trăm hằng định số tế bào u (chẳng hạn 3 log = 99,9%) chứ không diệt một số lượng tế bào tuyệt đối. Do đó luôn còn một tỉ lệ tế bào sống sót dù hết triệu chứng lâm sàng, đòi hỏi phải hóa trị lặp lại nhiều đợt để tránh tái phát.",
+      "Bão hòa thụ thể là hiện tượng dược lực học ở mức gắn kết receptor, không mô tả quy luật động học tiêu diệt tế bào khối u theo hàm logarit.",
+      "Ngưỡng cố định mô tả tác dụng theo lượng tuyệt đối, không giải thích được vì sao cùng liều thuốc lại diệt nhiều tế bào hơn ở khối u kích thước lớn."
+    ]
+  },
+  {
+    "id": 1934,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các cơ chế sau gây kháng thuốc ở tế bào ung thư, TRỪ:",
+    "options": [
+      "Giảm tích lũy thuốc trong tế bào",
+      "Tăng cường sửa chữa ADN tổn thương",
+      "Tăng tốc độ phân bào ở pha log",
+      "Thay đổi đích hoặc enzym chuyển hóa"
+    ],
+    "correct": 2,
+    "explanation": "Tế bào ung thư kháng hóa trị qua 4 cơ chế chính: tăng cường sửa chữa ADN bị tổn thương, tạo các bẫy gắn thuốc làm mất hoạt tính, giảm tích lũy thuốc nội bào (do giảm nhập hoặc tăng bơm đẩy thuốc) và thay đổi đích enzym hay hoạt tính enzym hoạt hóa thuốc. Ngược lại, tăng tốc độ phân bào ở pha log làm tế bào nhạy cảm hơn với thuốc chứ không gây kháng thuốc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Sự kháng thuốc của tế bào ung thư",
+    "distractorExplanations": [
+      "Đúng cơ chế kháng thuốc: tế bào giảm vận chuyển thuốc vào trong hoặc tăng tống thuốc ra ngoài khiến nồng độ nội bào không đủ ngưỡng gây độc.",
+      "Đúng cơ chế kháng thuốc: tế bào u tăng biểu hiện các enzym sửa chữa chuỗi ADN để khắc phục tổn thương do nhóm alkyl hóa hoặc platin gây ra.",
+      "Tế bào ung thư kháng hóa trị qua 4 cơ chế chính: tăng cường sửa chữa ADN bị tổn thương, tạo các bẫy gắn thuốc làm mất hoạt tính, giảm tích lũy thuốc nội bào (do giảm nhập hoặc tăng bơm đẩy thuốc) và thay đổi đích enzym hay hoạt tính enzym hoạt hóa thuốc. Ngược lại, tăng tốc độ phân bào ở pha log làm tế bào nhạy cảm hơn với thuốc chứ không gây kháng thuốc.",
+      "Đúng cơ chế kháng thuốc: đột biến enzym đích (như DHFR, thymidylat synthase) hoặc giảm enzym hoạt hóa tiền thuốc làm mất tác dụng điều trị."
+    ]
+  },
+  {
+    "id": 1935,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN ung thư dạ dày truyền tĩnh mạch 5-fluorouracil xuất hiện đau thắt ngực và biến đổi điện tim, xử trí ưu tiên:",
+    "options": [
+      "Giảm tốc độ truyền rồi tiếp tục",
+      "Tiêm giải cứu ngay bằng leucovorin",
+      "Truyền thêm mesna bảo vệ cơ tim",
+      "Ngừng ngay 5-FU và theo dõi tim mạch"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình, 5-fluorouracil có thể gây tác dụng không mong muốn trên tim mạch là đau ngực và thay đổi điện tim (do co thắt mạch vành hoặc thiếu máu cơ tim cấp). Khi xuất hiện triệu chứng này, phải ngừng ngay 5-FU và theo dõi, xử trí tim mạch kịp thời. Lưu ý leucovorin không giải cứu độc tính của 5-FU mà ngược lại còn làm tăng độc tính của thuốc.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Fluorouracil",
+    "distractorExplanations": [
+      "Tiếp tục truyền 5-FU dù chỉ giảm tốc độ khi đã có đau thắt ngực và biến đổi điện tim có thể dẫn đến nhồi máu cơ tim hoặc loạn nhịp nguy hiểm.",
+      "Leucovorin chỉ giải cứu độc tính do methotrexat; khi dùng với 5-FU sẽ ổn định phức hợp 5-FdUMP với thymidylat synthase làm tăng thêm độc tính của 5-FU.",
+      "Mesna chỉ có tác dụng trung hòa chất chuyển hóa acrolein tại bàng quang khi dùng cyclophosphamid hoặc ifosfamid, không bảo vệ cơ tim.",
+      "Theo giáo trình, 5-fluorouracil có thể gây tác dụng không mong muốn trên tim mạch là đau ngực và thay đổi điện tim (do co thắt mạch vành hoặc thiếu máu cơ tim cấp). Khi xuất hiện triệu chứng này, phải ngừng ngay 5-FU và theo dõi, xử trí tim mạch kịp thời. Lưu ý leucovorin không giải cứu độc tính của 5-FU mà ngược lại còn làm tăng độc tính của thuốc."
+    ]
+  },
+  {
+    "id": 1936,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Đường thải trừ chủ yếu (khoảng 60%) của 5-fluorouracil sau khi chuyển hóa ở gan là:",
+    "options": [
+      "Đường hô hấp",
+      "Nước tiểu",
+      "Đường mật",
+      "Tuyến mồ hôi"
+    ],
+    "correct": 0,
+    "explanation": "Khác với đa số thuốc chống ung thư thải trừ qua thận hoặc mật, 5-fluorouracil sau khi khuếch tán nhanh vào mô u và chuyển hóa ở gan (qua con đường dị hóa pyrimidin tạo CO2) lại được thải trừ chủ yếu qua đường hô hấp tới khoảng 60% dưới dạng khí carbonic, và chỉ một phần nhỏ được bài xuất qua thận theo nước tiểu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Fluorouracil (Dược động học)",
+    "distractorExplanations": [
+      "Khác với đa số thuốc chống ung thư thải trừ qua thận hoặc mật, 5-fluorouracil sau khi khuếch tán nhanh vào mô u và chuyển hóa ở gan (qua con đường dị hóa pyrimidin tạo CO2) lại được thải trừ chủ yếu qua đường hô hấp tới khoảng 60% dưới dạng khí carbonic, và chỉ một phần nhỏ được bài xuất qua thận theo nước tiểu.",
+      "Thận chỉ là đường thải trừ phụ của một phần nhỏ 5-fluorouracil và chất chuyển hóa tan trong nước, không chiếm tỉ lệ chủ yếu 60%.",
+      "Thải trừ chủ yếu qua mật là đặc điểm của nhóm alcaloid dừa cạn và taxan, không phải con đường thải trừ chính của 5-fluorouracil.",
+      "Tuyến mồ hôi chỉ là đường bài tiết không đáng kể, hoàn toàn không phải con đường thải trừ chính của 5-fluorouracil."
+    ]
+  },
+  {
+    "id": 1937,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Dẫn xuất của mercaptopurin có tác dụng ức chế miễn dịch mạnh nên chủ yếu dùng chống thải ghép:",
+    "options": [
+      "Thioguanin",
+      "Azathioprin",
+      "Cytarabin",
+      "Floxuridin"
+    ],
+    "correct": 1,
+    "explanation": "Azathioprin là tiền chất dẫn xuất của 6-mercaptopurin thuộc nhóm kháng chuyển hóa purin. Dù có cấu trúc gần gũi, azathioprin thể hiện tác dụng ức chế miễn dịch (cả dịch thể và tế bào) rất nổi trội so với tác dụng diệt tế bào u, nên trên lâm sàng chủ yếu được dùng làm thuốc ức chế miễn dịch trong cấy ghép cơ quan và bệnh tự miễn.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các thuốc tương tự mercaptopurin",
+    "distractorExplanations": [
+      "Thioguanin là dẫn xuất của mercaptopurin có tác dụng và chỉ định tương tự mercaptopurin để điều trị bệnh bạch cầu cấp, không dùng chủ yếu làm thuốc chống thải ghép.",
+      "Azathioprin là tiền chất dẫn xuất của 6-mercaptopurin thuộc nhóm kháng chuyển hóa purin. Dù có cấu trúc gần gũi, azathioprin thể hiện tác dụng ức chế miễn dịch (cả dịch thể và tế bào) rất nổi trội so với tác dụng diệt tế bào u, nên trên lâm sàng chủ yếu được dùng làm thuốc ức chế miễn dịch trong cấy ghép cơ quan và bệnh tự miễn.",
+      "Cytarabin là thuốc kháng pyrimidin tác dụng chủ yếu trên bệnh bạch cầu cấp và u lympho không Hodgkin, không phải dẫn xuất mercaptopurin.",
+      "Floxuridin là chất kháng pyrimidin tương tự 5-fluorouracil, chủ yếu tiêm động mạch trị ung thư đại tràng."
+    ]
+  },
+  {
+    "id": 1938,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN lupus ban đỏ nặng có chỉ định cyclophosphamid, cần CHỐNG CHỈ ĐỊNH nếu bệnh nhân đang bị:",
+    "options": [
+      "Loét dạ dày tá tràng",
+      "Tăng acid uric máu nhẹ",
+      "Viêm bàng quang cấp",
+      "Tăng huyết áp độ 1"
+    ],
+    "correct": 2,
+    "explanation": "Ngoài chỉ định ung thư, cyclophosphamid còn được dùng trong bệnh tự miễn (lupus ban đỏ, viêm đa khớp dạng thấp) và ghép tạng nhờ tác dụng ức chế miễn dịch. Tuy nhiên thuốc chuyển hóa tạo acrolein gây kích ứng niêm mạc bàng quang rất mạnh, nên chống chỉ định tuyệt đối ở người đang viêm bàng quang hoặc viêm đường niệu cấp (cùng suy tủy, suy thận nặng, có thai).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Cyclophosphamid và ifosfamid",
+    "distractorExplanations": [
+      "Loét dạ dày tá tràng cần lưu ý khi dùng corticosteroid kèm theo, nhưng không phải chống chỉ định đặc thù của cyclophosphamid như viêm đường niệu cấp.",
+      "Tăng acid uric máu nhẹ không phải chống chỉ định của cyclophosphamid; cần bù đủ dịch và theo dõi chức năng thận khi điều trị.",
+      "Ngoài chỉ định ung thư, cyclophosphamid còn được dùng trong bệnh tự miễn (lupus ban đỏ, viêm đa khớp dạng thấp) và ghép tạng nhờ tác dụng ức chế miễn dịch. Tuy nhiên thuốc chuyển hóa tạo acrolein gây kích ứng niêm mạc bàng quang rất mạnh, nên chống chỉ định tuyệt đối ở người đang viêm bàng quang hoặc viêm đường niệu cấp (cùng suy tủy, suy thận nặng, có thai).",
+      "Tăng huyết áp độ 1 không nằm trong danh mục chống chỉ định của cyclophosphamid (thuốc không gây cơn tăng huyết áp cấp ở liều thường quy)."
+    ]
+  },
+  {
+    "id": 1939,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc nhóm nitrogen mustard kích ứng mạnh chỉ tiêm tĩnh mạch, khởi phát tác dụng nhanh nhất nhóm:",
+    "options": [
+      "Ifosfamid",
+      "Clorambucil",
+      "Melphalan",
+      "Mechlorethamin"
+    ],
+    "correct": 3,
+    "explanation": "Mechlorethamin là dẫn xuất nitrogen mustard có hoạt tính hóa học rất mạnh và gây kích ứng mô dữ dội nên đường dùng toàn thân duy nhất là tiêm tĩnh mạch (tránh thoát mạch gây hoại tử), đồng thời có thời gian xuất hiện tác dụng nhanh nhất nhóm. Thuốc dùng điều trị u lympho, bạch cầu và còn bôi ngoài trị vẩy nến, một số bệnh nấm.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các nitrogen mustard khác",
+    "distractorExplanations": [
+      "Ifosfamid là tiền thuốc cần chuyển hóa ở gan thành dạng có hoạt tính nên không có tác dụng trực tiếp nhanh nhất như mechlorethamin.",
+      "Clorambucil dùng đường uống, hấp thu ổn định và khởi phát tác dụng chậm, êm dịu hơn nhiều để điều trị u lympho Hodgkin và không Hodgkin.",
+      "Melphalan hấp thu qua đường uống (hoặc tiêm), chủ yếu dùng trị đa u tủy xương và ung thư vú/buồng trứng, không phải thuốc tác dụng nhanh nhất và kích ứng nhất.",
+      "Mechlorethamin là dẫn xuất nitrogen mustard có hoạt tính hóa học rất mạnh và gây kích ứng mô dữ dội nên đường dùng toàn thân duy nhất là tiêm tĩnh mạch (tránh thoát mạch gây hoại tử), đồng thời có thời gian xuất hiện tác dụng nhanh nhất nhóm. Thuốc dùng điều trị u lympho, bạch cầu và còn bôi ngoài trị vẩy nến, một số bệnh nấm."
+    ]
+  },
+  {
+    "id": 1940,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN được chẩn đoán đa u tủy xương, phác đồ alkyl hóa đường uống kinh điển thường kết hợp với prednisolon là:",
+    "options": [
+      "Melphalan",
+      "Busulfan",
+      "Carmustin",
+      "Dacarbazin"
+    ],
+    "correct": 0,
+    "explanation": "Melphalan là dẫn xuất nitrogen mustard (L-phenylalanin mustard) được chỉ định kinh điển trong điều trị bệnh đa u tủy xương (cùng ung thư vú và buồng trứng). Trên lâm sàng, phác đồ kinh điển thường dùng melphalan đường uống (6 mg/m2/ngày) kết hợp với prednisolon 40 mg theo đợt 4 ngày để tăng hiệu quả tiêu diệt tương bào ác tính.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Melphalan",
+    "distractorExplanations": [
+      "Melphalan là dẫn xuất nitrogen mustard (L-phenylalanin mustard) được chỉ định kinh điển trong điều trị bệnh đa u tủy xương (cùng ung thư vú và buồng trứng). Trên lâm sàng, phác đồ kinh điển thường dùng melphalan đường uống (6 mg/m2/ngày) kết hợp với prednisolon 40 mg theo đợt 4 ngày để tăng hiệu quả tiêu diệt tương bào ác tính.",
+      "Busulfan thuộc nhóm alkylsulfonat, ức chế chọn lọc dòng bạch cầu hạt để trị hội chứng tăng sinh tủy (bạch cầu mạn dòng tủy), không phải phác đồ chuẩn đa u tủy với prednisolon.",
+      "Carmustin là dẫn xuất nitroure không bền trong nước, dùng đường tiêm tĩnh mạch và ưu tiên cho các khối u ở thần kinh trung ương.",
+      "Dacarbazin thuộc nhóm triazen, dùng đường tiêm tĩnh mạch để điều trị u hắc tố ác tính và u lympho, không dùng đường uống trị đa u tủy."
+    ]
+  },
+  {
+    "id": 1941,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Dẫn xuất alkyl hóa qua hàng rào máu não tốt để điều trị u não nhưng không bền trong nước:",
+    "options": [
+      "Lomustin",
+      "Carmustin",
+      "Streptozocin",
+      "Busulfan"
+    ],
+    "correct": 1,
+    "explanation": "Các dẫn xuất nitroure tan mạnh trong lipid nên dễ dàng vượt qua hàng rào máu – não để điều trị u não và các khối u thần kinh trung ương. Trong đó, carmustin (BCNU) có đặc điểm không bền trong nước và dịch cơ thể, chuyển hóa rất nhanh tạo chất có hoạt tính với t1/2 chỉ khoảng 15–90 phút (khác với lomustin uống bền hơn, t1/2 ~6 giờ).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất nitroure",
+    "distractorExplanations": [
+      "Lomustin cũng là nitroure qua hàng rào máu não trị u não nhưng hấp thu tốt qua đường tiêu hóa (uống) và có t1/2 dài hơn (~6 giờ).",
+      "Các dẫn xuất nitroure tan mạnh trong lipid nên dễ dàng vượt qua hàng rào máu – não để điều trị u não và các khối u thần kinh trung ương. Trong đó, carmustin (BCNU) có đặc điểm không bền trong nước và dịch cơ thể, chuyển hóa rất nhanh tạo chất có hoạt tính với t1/2 chỉ khoảng 15–90 phút (khác với lomustin uống bền hơn, t1/2 ~6 giờ).",
+      "Streptozocin là nitroure thiên nhiên có ái lực cao với tế bào beta tụy để điều trị ung thư đảo tụy, không chuyên biệt cho u não.",
+      "Busulfan là alkylsulfonat dùng đường uống trị bạch cầu mạn dòng tủy, không phải nitroure qua hàng rào máu não đặc hiệu trị u não."
+    ]
+  },
+  {
+    "id": 1942,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc triazen vừa ức chế tổng hợp ADN vừa alkyl hóa ADN, trị u hắc tố ác tính:",
+    "options": [
+      "Mitoxantron",
+      "Procarbazin",
+      "Dacarbazin",
+      "Clorambucil"
+    ],
+    "correct": 2,
+    "explanation": "Dacarbazin là đại diện của nhóm dẫn xuất triazen tác động trên nhiều pha của chu kỳ tế bào với cơ chế kép: vừa ức chế tổng hợp ADN tương tự nhóm kháng chuyển hóa, vừa tạo liên kết cộng hóa trị với ADN giống thuốc alkyl hóa. Thuốc được chỉ định chính trong điều trị u hắc tố ác tính và u lympho Hodgkin, không Hodgkin.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất triazen",
+    "distractorExplanations": [
+      "Mitoxantron là dẫn xuất anthraquinon tổng hợp có cơ chế giống anthracyclin (xen ADN, ức chế topoisomerase II), trị bạch cầu cấp dòng tủy và ung thư vú.",
+      "Procarbazin tự oxy hóa thành azoprocarbazin sinh gốc tự do làm đứt gãy ADN, chủ yếu trị bệnh Hodgkin tiến triển hoặc u não, không thuộc dẫn xuất triazen.",
+      "Dacarbazin là đại diện của nhóm dẫn xuất triazen tác động trên nhiều pha của chu kỳ tế bào với cơ chế kép: vừa ức chế tổng hợp ADN tương tự nhóm kháng chuyển hóa, vừa tạo liên kết cộng hóa trị với ADN giống thuốc alkyl hóa. Thuốc được chỉ định chính trong điều trị u hắc tố ác tính và u lympho Hodgkin, không Hodgkin.",
+      "Clorambucil là dẫn xuất nitrogen mustard đơn thuần alkyl hóa ADN, chỉ định cho u lympho chứ không phải dẫn xuất triazen."
+    ]
+  },
+  {
+    "id": 1943,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Sử dụng busulfan kéo dài có thể gây các tác dụng không mong muốn sau, TRỪ:",
+    "options": [
+      "Đục thể thủy tinh và suy thận",
+      "Xơ hóa tủy xương thứ phát",
+      "Nhiễm sắc tố da và ban đỏ",
+      "Viêm bàng quang xuất huyết"
+    ],
+    "correct": 3,
+    "explanation": "Busulfan ức chế chọn lọc tủy xương (gây giảm bạch cầu đa nhân trung tính, giảm tiểu cầu) và khi dùng kéo dài có thể dẫn đến xơ hóa tủy thứ phát, tăng nhiễm sắc tố da, ban đỏ, rối loạn nội tiết, đục thể thủy tinh và suy thận. Ngược lại, viêm bàng quang xuất huyết là độc tính đặc thù do chất chuyển hóa acrolein của cyclophosphamid và ifosfamid.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Busulfan",
+    "distractorExplanations": [
+      "Đúng ADR của busulfan: dùng kéo dài có thể gây đục thể thủy tinh ở mắt, rối loạn nội tiết và suy thận.",
+      "Đúng ADR của busulfan: ức chế kéo dài tế bào gốc tạo máu làm giảm bạch cầu hạt, giảm tiểu cầu và có thể dẫn tới xơ hóa tủy thứ phát.",
+      "Đúng ADR của busulfan: dùng lâu ngày thường gây sạm da (nhiễm sắc tố da) và ban đỏ đặc trưng.",
+      "Busulfan ức chế chọn lọc tủy xương (gây giảm bạch cầu đa nhân trung tính, giảm tiểu cầu) và khi dùng kéo dài có thể dẫn đến xơ hóa tủy thứ phát, tăng nhiễm sắc tố da, ban đỏ, rối loạn nội tiết, đục thể thủy tinh và suy thận. Ngược lại, viêm bàng quang xuất huyết là độc tính đặc thù do chất chuyển hóa acrolein của cyclophosphamid và ifosfamid."
+    ]
+  },
+  {
+    "id": 1944,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN ung thư tinh hoàn đang điều trị lao bằng streptomycin (gây độc tai), KHÔNG phối hợp với:",
+    "options": [
+      "Cisplatin",
+      "Bleomycin",
+      "Etoposid",
+      "Vincristin"
+    ],
+    "correct": 0,
+    "explanation": "Cisplatin là thuốc nền tảng điều trị ung thư tinh hoàn nhưng gây độc tính nặng lên cơ quan thính giác (tổn thương tế bào lông ốc tai gây điếc thần kinh giác quan không hồi phục). Theo giáo trình, chống chỉ định phối hợp cisplatin với các thuốc gây độc thính giác khác như aminoglycosid (streptomycin) hay thuốc lợi tiểu quai vì sẽ cộng hưởng độc tính gây điếc vĩnh viễn.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Cisplatin và carboplatin",
+    "distractorExplanations": [
+      "Cisplatin là thuốc nền tảng điều trị ung thư tinh hoàn nhưng gây độc tính nặng lên cơ quan thính giác (tổn thương tế bào lông ốc tai gây điếc thần kinh giác quan không hồi phục). Theo giáo trình, chống chỉ định phối hợp cisplatin với các thuốc gây độc thính giác khác như aminoglycosid (streptomycin) hay thuốc lợi tiểu quai vì sẽ cộng hưởng độc tính gây điếc vĩnh viễn.",
+      "Bleomycin gây độc tính nổi bật là xơ phổi tiến triển, không gây độc thính giác nên không cộng hưởng gây điếc với streptomycin.",
+      "Etoposid gây ức chế tủy xương và nguy cơ bạch cầu cấp thứ phát nhưng không phải thuốc gây độc ốc tai chống chỉ định cùng aminoglycosid.",
+      "Vincristin gây độc thần kinh ngoại biên (dị cảm, táo bón, liệt ruột) chứ không chống chỉ định tuyệt đối do cộng hưởng độc thính giác như cisplatin."
+    ]
+  },
+  {
+    "id": 1945,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Alcaloid dừa cạn có thể sử dụng qua đường uống thay vì chỉ tiêm tĩnh mạch:",
+    "options": [
+      "Vincristin",
+      "Vinorelbin",
+      "Vinblastin",
+      "Vindesin"
+    ],
+    "correct": 1,
+    "explanation": "Trong nhóm các alcaloid dừa cạn (vincristin, vinblastin, vinorelbin, vindesin), hầu hết đều gây kích ứng mô rất mạnh nên bắt buộc chỉ dùng đường tiêm tĩnh mạch (tuyệt đối tránh thoát mạch và cấm tiêm tủy sống). Riêng vinorelbin có dẫn xuất bán tổng hợp ổn định sinh khả dụng hơn nên có thể dùng được cả đường uống.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các alcaloid dừa cạn",
+    "distractorExplanations": [
+      "Vincristin hấp thu đường tiêu hóa kém và không ổn định, trên lâm sàng chỉ được phép dùng đường tiêm tĩnh mạch (cấm tiêm tủy sống).",
+      "Trong nhóm các alcaloid dừa cạn (vincristin, vinblastin, vinorelbin, vindesin), hầu hết đều gây kích ứng mô rất mạnh nên bắt buộc chỉ dùng đường tiêm tĩnh mạch (tuyệt đối tránh thoát mạch và cấm tiêm tủy sống). Riêng vinorelbin có dẫn xuất bán tổng hợp ổn định sinh khả dụng hơn nên có thể dùng được cả đường uống.",
+      "Vinblastin cũng chỉ dùng đường tiêm tĩnh mạch do sinh khả dụng đường uống kém và kích ứng mô mạnh.",
+      "Vindesin là dẫn xuất alcaloid dừa cạn chỉ dùng đường tiêm tĩnh mạch như vincristin và vinblastin."
+    ]
+  },
+  {
+    "id": 1946,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN động kinh đang kiểm soát bằng phenytoin, khi truyền vincristin có nguy cơ xảy ra biến cố nào?",
+    "options": [
+      "Xuất huyết bàng quang nặng",
+      "Suy hô hấp cấp do co thắt",
+      "Khởi phát cơn động kinh",
+      "Xơ phổi mô kẽ tiến triển"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình Bộ Y tế, không nên dùng đồng thời các alcaloid dừa cạn (như vincristin) với thuốc chống động kinh phenytoin vì tương tác dược động học làm giảm hấp thu hoặc tăng chuyển hóa, khiến nồng độ phenytoin huyết tương tụt xuống dưới ngưỡng điều trị và gây khởi phát cơn động kinh trở lại trên bệnh nhân.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các alcaloid dừa cạn",
+    "distractorExplanations": [
+      "Xuất huyết bàng quang nặng là biến chứng do chất chuyển hóa acrolein của cyclophosphamid và ifosfamid, không liên quan tương tác vincristin – phenytoin.",
+      "Suy hô hấp nặng do co thắt phế quản cấp xảy ra khi phối hợp alcaloid dừa cạn với kháng sinh mitomycin, không phải với phenytoin.",
+      "Theo giáo trình Bộ Y tế, không nên dùng đồng thời các alcaloid dừa cạn (như vincristin) với thuốc chống động kinh phenytoin vì tương tác dược động học làm giảm hấp thu hoặc tăng chuyển hóa, khiến nồng độ phenytoin huyết tương tụt xuống dưới ngưỡng điều trị và gây khởi phát cơn động kinh trở lại trên bệnh nhân.",
+      "Xơ phổi mô kẽ tiến triển là độc tính tích lũy đặc hiệu của bleomycin, không phải hậu quả tương tác giữa vincristin và phenytoin."
+    ]
+  },
+  {
+    "id": 1947,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các phát biểu sau đúng với nhóm dẫn xuất taxan (paclitaxel, docetaxel), TRỪ:",
+    "options": [
+      "Gây huyết khối tĩnh mạch đầu chi",
+      "Gắn vào tiểu đơn vị beta tubulin",
+      "Ức chế tháo rời vi ống thành monomer",
+      "Thải trừ chủ yếu qua nước tiểu"
+    ],
+    "correct": 3,
+    "explanation": "Các dẫn xuất taxan (paclitaxel, docetaxel) đều dùng đường tiêm truyền tĩnh mạch, phân bố tốt vào mô, chuyển hóa ở gan và thải trừ chủ yếu qua mật (phân), chứ không thải trừ chủ yếu qua nước tiểu. Thuốc gắn vào tiểu đơn vị beta của tubulin, ức chế tháo rời vi ống làm đông cứng thoi phân bào, và có thể gây huyết khối tĩnh mạch đầu chi.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất taxan",
+    "distractorExplanations": [
+      "Đúng ADR của taxan: ngoài viêm dây thần kinh ngoại vi, suy tủy và quá mẫn, thuốc gây rối loạn tuần hoàn và huyết khối tĩnh mạch đầu chi.",
+      "Đúng với nhóm taxan: thuốc gắn đặc hiệu vào tiểu đơn vị beta của tubulin trên cấu trúc vi ống đã hình thành.",
+      "Đúng cơ chế của taxan: ngược với alcaloid dừa cạn, taxan ức chế quá trình tháo rời vi ống thành dạng monomer khiến thoi phân bào không hoạt động được.",
+      "Các dẫn xuất taxan (paclitaxel, docetaxel) đều dùng đường tiêm truyền tĩnh mạch, phân bố tốt vào mô, chuyển hóa ở gan và thải trừ chủ yếu qua mật (phân), chứ không thải trừ chủ yếu qua nước tiểu. Thuốc gắn vào tiểu đơn vị beta của tubulin, ức chế tháo rời vi ống làm đông cứng thoi phân bào, và có thể gây huyết khối tĩnh mạch đầu chi."
+    ]
+  },
+  {
+    "id": 1948,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Để phòng ngừa biến chứng xơ phổi không hồi phục, tổng liều tích lũy tối đa của bleomycin không vượt quá:",
+    "options": [
+      "400 IU",
+      "150 IU",
+      "600 IU",
+      "900 IU"
+    ],
+    "correct": 0,
+    "explanation": "Bleomycin gây độc tính nghiêm trọng và tích lũy đặc thù trên mô phổi (viêm phổi kẽ, xơ phổi tiến triển dẫn tới suy hô hấp tử vong) do phổi thiếu enzym thủy phân bất hoạt thuốc. Để hạn chế biến chứng này, tổng liều tích lũy tối đa suốt đời của bleomycin theo giáo trình Bộ Y tế được giới hạn không quá 400 IU.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Kháng sinh trị ung thư (Liều dùng bleomycin)",
+    "distractorExplanations": [
+      "Bleomycin gây độc tính nghiêm trọng và tích lũy đặc thù trên mô phổi (viêm phổi kẽ, xơ phổi tiến triển dẫn tới suy hô hấp tử vong) do phổi thiếu enzym thủy phân bất hoạt thuốc. Để hạn chế biến chứng này, tổng liều tích lũy tối đa suốt đời của bleomycin theo giáo trình Bộ Y tế được giới hạn không quá 400 IU.",
+      "150 IU là mức liều tích lũy quá thấp so với ngưỡng giới hạn tối đa 400 IU được quy định trong giáo trình (một đợt truyền có thể đã dùng 60–100 IU/m2).",
+      "600 IU đã vượt xa tổng liều giới hạn tối đa 400 IU, làm tăng vọt tỷ lệ xơ phổi nặng đe dọa tính mạng.",
+      "900 IU vượt hơn gấp đôi ngưỡng an toàn tích lũy tối đa 400 IU của bleomycin."
+    ]
+  },
+  {
+    "id": 1949,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chống chỉ định của các kháng sinh trị ung thư (doxorubicin, bleomycin, dactinomycin) gồm các tình trạng sau, TRỪ:",
+    "options": [
+      "Nhiễm virus Herpes tiến triển",
+      "Nhiễm tụ cầu vàng ngoài da",
+      "Giảm bạch cầu và tiểu cầu nặng",
+      "Bệnh lý gan hoặc thận nặng"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình Bộ Y tế, nhóm kháng sinh trị ung thư chống chỉ định trong các trường hợp: nhiễm virus Herpes, giảm bạch cầu và giảm tiểu cầu nặng, bệnh gan và bệnh thận nặng, phụ nữ mang thai và mẫn cảm với thuốc. Nhiễm tụ cầu vàng ngoài da khu trú cần điều trị kháng sinh phù hợp chứ không phải chống chỉ định đặc hiệu được nêu của nhóm thuốc này.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Kháng sinh trị ung thư (Chống chỉ định)",
+    "distractorExplanations": [
+      "Đúng chống chỉ định theo giáo trình: nhiễm virus Herpes dễ bùng phát lan tỏa nặng khi dùng kháng sinh trị ung thư có tính ức chế miễn dịch.",
+      "Theo giáo trình Bộ Y tế, nhóm kháng sinh trị ung thư chống chỉ định trong các trường hợp: nhiễm virus Herpes, giảm bạch cầu và giảm tiểu cầu nặng, bệnh gan và bệnh thận nặng, phụ nữ mang thai và mẫn cảm với thuốc. Nhiễm tụ cầu vàng ngoài da khu trú cần điều trị kháng sinh phù hợp chứ không phải chống chỉ định đặc hiệu được nêu của nhóm thuốc này.",
+      "Đúng chống chỉ định: các anthracyclin và dactinomycin gây ức chế tủy xương mạnh nên chống chỉ định khi đã giảm bạch cầu, tiểu cầu nặng.",
+      "Đúng chống chỉ định: bệnh gan, thận nặng làm giảm chuyển hóa và thải trừ thuốc, gây tích lũy độc tính nghiêm trọng."
+    ]
+  },
+  {
+    "id": 1950,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc hormon nào dùng trị ung thư tuyến tiền liệt nhờ ức chế tiết LH làm giảm androgen tinh hoàn?",
+    "options": [
+      "Medroxyprogesteron",
+      "Tamoxifen",
+      "Diethylstilbestrol",
+      "Fluoxymesteron"
+    ],
+    "correct": 2,
+    "explanation": "Các estrogen tổng hợp (ethinylestradiol, diethylstilbestrol) tạo cơ chế điều hòa ngược âm tính lên vùng dưới đồi – tuyến yên, ức chế sản xuất hormon LH nên làm giảm mạnh tổng hợp testosteron/androgen ở tế bào Leydig tinh hoàn. Nhờ đó thuốc ức chế sự phát triển phụ thuộc hormon của tuyến tiền liệt và được chỉ định trị ung thư tuyến tiền liệt.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các estrogen",
+    "distractorExplanations": [
+      "Medroxyprogesteron là progesteron dùng làm lựa chọn hàng thứ hai trong điều trị ung thư vú và ung thư nội mạc tử cung phụ thuộc hormon.",
+      "Tamoxifen là thuốc kháng estrogen cạnh tranh trên receptor estrogen, được chỉ định trong điều trị ung thư vú phụ thuộc hormon chứ không trị ung thư tiền liệt tuyến.",
+      "Các estrogen tổng hợp (ethinylestradiol, diethylstilbestrol) tạo cơ chế điều hòa ngược âm tính lên vùng dưới đồi – tuyến yên, ức chế sản xuất hormon LH nên làm giảm mạnh tổng hợp testosteron/androgen ở tế bào Leydig tinh hoàn. Nhờ đó thuốc ức chế sự phát triển phụ thuộc hormon của tuyến tiền liệt và được chỉ định trị ung thư tuyến tiền liệt.",
+      "Fluoxymesteron là dẫn xuất androgen có tác dụng kháng estrogen, dùng trị ung thư vú phụ thuộc hormon, không dùng trị ung thư tuyến tiền liệt (sẽ làm khối u phát triển thêm)."
+    ]
+  },
+  {
+    "id": 1951,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Bệnh nhân ung thư vú dùng tamoxifen có thể gặp các tác dụng không mong muốn sau, TRỪ:",
+    "options": [
+      "Rối loạn kinh nguyệt và phù",
+      "Rối loạn thị giác và nhức đầu",
+      "Xuất huyết âm đạo bất thường",
+      "Suy tủy giảm ba dòng nặng"
+    ],
+    "correct": 3,
+    "explanation": "Tamoxifen là chất điều biến/kháng chọn lọc thụ thể estrogen, không phải thuốc gây độc tế bào nên không gây suy tủy giảm ba dòng tế bào máu nặng. Các tác dụng không mong muốn hay gặp của tamoxifen gồm nhức đầu, chóng mặt, rối loạn thị giác (bệnh võng mạc, đục thủy tinh thể), buồn nôn, rối loạn kinh nguyệt, xuất huyết âm đạo và giữ nước gây phù.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Tamoxifen",
+    "distractorExplanations": [
+      "Đúng ADR của tamoxifen: thuốc làm thay đổi trục nội tiết sinh dục nữ gây rối loạn kinh nguyệt, bốc hỏa và phù.",
+      "Đúng ADR của tamoxifen: thuốc thường gây nhức đầu, chóng mặt và có thể gây rối loạn thị giác khi dùng kéo dài.",
+      "Đúng ADR của tamoxifen: do tác động chủ vận một phần lên nội mạc tử cung, thuốc có thể gây xuất huyết âm đạo bất thường.",
+      "Tamoxifen là chất điều biến/kháng chọn lọc thụ thể estrogen, không phải thuốc gây độc tế bào nên không gây suy tủy giảm ba dòng tế bào máu nặng. Các tác dụng không mong muốn hay gặp của tamoxifen gồm nhức đầu, chóng mặt, rối loạn thị giác (bệnh võng mạc, đục thủy tinh thể), buồn nôn, rối loạn kinh nguyệt, xuất huyết âm đạo và giữ nước gây phù."
+    ]
+  },
+  {
+    "id": 1952,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các đặc điểm sau đúng với interleukin II trong điều trị ung thư, TRỪ:",
+    "options": [
+      "Chống chỉ định bệnh bạch cầu tủy",
+      "Trị ung thư tuyến ở thận di căn",
+      "Có thể gây phù phổi và khó thở",
+      "Gây hạ huyết áp và loạn nhịp tim"
+    ],
+    "correct": 0,
+    "explanation": "Interleukin II (sản xuất bằng công nghệ tái tổ hợp gen) kích thích đáp ứng miễn dịch chống khối u và được chỉ định chính trong điều trị bệnh bạch cầu cấp dòng tủy cũng như ung thư tuyến ở thận có di căn (không phải chống chỉ định). Các ADR nghiêm trọng hay gặp gồm hạ huyết áp, loạn nhịp, đau thắt ngực trên tim mạch và khó thở, ho, phù phổi trên hô hấp.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Interleukin II",
+    "distractorExplanations": [
+      "Interleukin II (sản xuất bằng công nghệ tái tổ hợp gen) kích thích đáp ứng miễn dịch chống khối u và được chỉ định chính trong điều trị bệnh bạch cầu cấp dòng tủy cũng như ung thư tuyến ở thận có di căn (không phải chống chỉ định). Các ADR nghiêm trọng hay gặp gồm hạ huyết áp, loạn nhịp, đau thắt ngực trên tim mạch và khó thở, ho, phù phổi trên hô hấp.",
+      "Đúng chỉ định của interleukin II: thuốc giúp kích thích miễn dịch làm giảm tăng trưởng và lan truyền khối u ở bệnh nhân ung thư tuyến thận di căn.",
+      "Đúng ADR hô hấp của interleukin II: hội chứng rò rỉ mao mạch làm tăng tính thấm thành mạch dẫn tới phù phổi, ho và khó thở.",
+      "Đúng ADR tim mạch của interleukin II: giãn mạch và tăng tính thấm gây hạ huyết áp, nhịp tim nhanh, loạn nhịp và đau thắt ngực."
+    ]
+  },
+  {
+    "id": 1953,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN bạch cầu mạn dòng tủy kèm lách to do tăng sinh tiểu cầu, thuốc uống đặc hiệu pha S ức chế ribonucleic reductase:",
+    "options": [
+      "Procarbazin",
+      "Hydroxyure",
+      "Mitoxantron",
+      "Mitotan"
+    ],
+    "correct": 1,
+    "explanation": "Hydroxyure (hydroxycarbamid) tác động đặc hiệu lên pha S của chu kỳ tế bào nhờ ức chế enzym ribonucleic reductase, ngăn chuyển ribonucleotid thành deoxyribonucleotid để tổng hợp ADN. Thuốc dùng đường uống để điều trị các hội chứng tăng sinh tủy xương như bạch cầu mạn dòng tủy, lách to do tăng sinh tiểu cầu và tăng hồng cầu nguyên phát.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Hydroxyure",
+    "distractorExplanations": [
+      "Procarbazin tự oxy hóa thành azoprocarbazin sinh gốc tự do làm gãy ADN, dùng trong bệnh Hodgkin tiến triển hoặc u não, không ức chế ribonucleic reductase.",
+      "Hydroxyure (hydroxycarbamid) tác động đặc hiệu lên pha S của chu kỳ tế bào nhờ ức chế enzym ribonucleic reductase, ngăn chuyển ribonucleotid thành deoxyribonucleotid để tổng hợp ADN. Thuốc dùng đường uống để điều trị các hội chứng tăng sinh tủy xương như bạch cầu mạn dòng tủy, lách to do tăng sinh tiểu cầu và tăng hồng cầu nguyên phát.",
+      "Mitoxantron là dẫn xuất anthraquinon tổng hợp tiêm tĩnh mạch có cơ chế tương tự anthracyclin, trị bạch cầu cấp dòng tủy và ung thư vú.",
+      "Mitotan ức chế vỏ thượng thận làm giảm hormon adrenocorticosteroid, chỉ định chuyên biệt cho ung thư tuyến thượng thận."
+    ]
+  },
+  {
+    "id": 1954,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN u lympho không Hodgkin CD20+ chuẩn bị dùng rituximab, bắt buộc tầm soát nhiễm trùng tiềm ẩn nào trước điều trị?",
+    "options": [
+      "Vi khuẩn Helicobacter pylori",
+      "Virus hợp bào hô hấp RSV",
+      "Viêm gan virus B (HBV)",
+      "Nấm men Malassezia furfur"
+    ],
+    "correct": 2,
+    "explanation": "Rituximab là kháng thể đơn dòng gắn đặc hiệu kháng nguyên CD20 gây tiêu diệt tế bào lympho B trong vài tháng, làm suy giảm mạnh miễn dịch dịch thể. Biến chứng nhiễm trùng nguy hiểm nhất cần cảnh giác là bùng phát viêm gan virus B (HBV) tái hoạt gây suy gan tối cấp (nên bắt buộc sàng lọc HBsAg/anti-HBc trước truyền) và tái hoạt virus JC gây bệnh não chất trắng đa ổ tiến triển (PML).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Liệu pháp nhắm trúng đích (Rituximab)",
+    "distractorExplanations": [
+      "Helicobacter pylori liên quan tới loét dạ dày hoặc u lympho MALT dạ dày, không phải tác nhân virus tái hoạt toàn thân đặc thù do tiêu hủy lympho B của rituximab.",
+      "Virus hợp bào hô hấp RSV không có cảnh báo tầm soát tiềm ẩn bắt buộc trước truyền rituximab như tái hoạt HBV và virus JC.",
+      "Rituximab là kháng thể đơn dòng gắn đặc hiệu kháng nguyên CD20 gây tiêu diệt tế bào lympho B trong vài tháng, làm suy giảm mạnh miễn dịch dịch thể. Biến chứng nhiễm trùng nguy hiểm nhất cần cảnh giác là bùng phát viêm gan virus B (HBV) tái hoạt gây suy gan tối cấp (nên bắt buộc sàng lọc HBsAg/anti-HBc trước truyền) và tái hoạt virus JC gây bệnh não chất trắng đa ổ tiến triển (PML).",
+      "Malassezia furfur là nấm men gây lang ben ngoài da, không thuộc diện sàng lọc nhiễm trùng tiềm ẩn đe dọa tính mạng trước điều trị rituximab."
+    ]
+  },
+  {
+    "id": 1955,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thứ tự đúng của các pha trong chu kỳ phân chia tế bào ung thư:",
+    "options": [
+      "M → G1 → G2 → S",
+      "S → G1 → G2 → M",
+      "G1 → G2 → S → M",
+      "G1 → S → G2 → M"
+    ],
+    "correct": 3,
+    "explanation": "Chu kỳ phân chia của tế bào ung thư tương tự tế bào bình thường, diễn ra tuần tự qua 4 pha: G1 (tiền tổng hợp ADN, tổng hợp thành phần chuẩn bị), S (tổng hợp ADN nhân đôi vật chất di truyền), G2 (tiền gián phân, sắp xếp lại nhân) và M (gián phân, chia tách thành 2 tế bào con). Hiểu đúng trình tự giúp phối hợp thuốc đặc hiệu pha hợp lý.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Chu kỳ tế bào",
+    "distractorExplanations": [
+      "Pha M (gián phân) là bước kết thúc một vòng phân chia tế bào để tạo 2 tế bào con bước vào G1 hoặc G0, không đặt trước G1 theo trình tự chu kỳ chuẩn.",
+      "Pha S (tổng hợp ADN) chỉ xảy ra sau khi tế bào đã hoàn tất chuẩn bị tiền chất và enzym ở pha G1, không đứng trước G1.",
+      "Pha G2 là pha tiền gián phân diễn ra sau khi ADN đã được nhân đôi xong ở pha S, không đứng trước pha S.",
+      "Chu kỳ phân chia của tế bào ung thư tương tự tế bào bình thường, diễn ra tuần tự qua 4 pha: G1 (tiền tổng hợp ADN, tổng hợp thành phần chuẩn bị), S (tổng hợp ADN nhân đôi vật chất di truyền), G2 (tiền gián phân, sắp xếp lại nhân) và M (gián phân, chia tách thành 2 tế bào con). Hiểu đúng trình tự giúp phối hợp thuốc đặc hiệu pha hợp lý."
+    ]
+  },
+  {
+    "id": 1956,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các nhóm thuốc sau tác động trên nhiều pha của chu kỳ tế bào, TRỪ:",
+    "options": [
+      "Alcaloid dừa cạn",
+      "Nhóm alkyl hóa",
+      "Kháng sinh anthracyclin",
+      "Dẫn xuất nitroure"
+    ],
+    "correct": 0,
+    "explanation": "Theo phân loại dựa vào chu kỳ tế bào, nhóm thuốc tác động trên nhiều pha gồm các chất alkyl hóa, các kháng sinh trị ung thư (anthracyclin, dactinomycin) và dẫn xuất nitroure (tác dụng trên tất cả các pha). Ngược lại, alcaloid dừa cạn (vincristin, vinblastin) gắn vào tubulin ngăn tạo thoi gián phân nên chỉ tác động đặc hiệu trên pha M.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Phân loại dựa vào vị trí tác động trên chu kỳ tế bào",
+    "distractorExplanations": [
+      "Theo phân loại dựa vào chu kỳ tế bào, nhóm thuốc tác động trên nhiều pha gồm các chất alkyl hóa, các kháng sinh trị ung thư (anthracyclin, dactinomycin) và dẫn xuất nitroure (tác dụng trên tất cả các pha). Ngược lại, alcaloid dừa cạn (vincristin, vinblastin) gắn vào tubulin ngăn tạo thoi gián phân nên chỉ tác động đặc hiệu trên pha M.",
+      "Đúng là nhóm tác động trên nhiều pha: các chất alkyl hóa gắn cộng hóa trị vào N7 guanin ở nhiều giai đoạn chu kỳ (nhất là pha S và G2).",
+      "Đúng là nhóm tác động trên nhiều pha: các kháng sinh trị ung thư như anthracyclin xen vào chuỗi xoắn kép ADN nên tác động trên nhiều pha của chu kỳ.",
+      "Đúng là nhóm tác động trên nhiều pha: các dẫn xuất nitroure (carmustin, lomustin, semustin) tác dụng trên tất cả các pha của chu kỳ tế bào."
+    ]
+  },
+  {
+    "id": 1957,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Tỉ lệ thấm vào dịch não tủy của methotrexat sau khi dùng đường toàn thân thông thường là:",
+    "options": [
+      "Khoảng 30–40%",
+      "Dưới 10%",
+      "Khoảng 50–60%",
+      "Trên 80%"
+    ],
+    "correct": 1,
+    "explanation": "Ở liều thông thường (uống, tiêm bắp hoặc tĩnh mạch), methotrexat phân bố tốt vào các mô nhưng thấm rất kém vào dịch não tủy (dưới 10%) do tính phân cực và vận chuyển hạn chế qua hàng rào máu – não. Vì vậy khi cần điều trị hoặc dự phòng xâm lấn thần kinh trung ương (như bạch cầu lympho cấp), phải dùng liều rất cao hoặc tiêm trực tiếp vào tủy sống.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Methotrexat (Dược động học)",
+    "distractorExplanations": [
+      "Tỉ lệ 30–40% cao hơn nhiều so với khả năng khuếch tán thực tế của methotrexat qua hàng rào máu – não ở liều thông thường.",
+      "Ở liều thông thường (uống, tiêm bắp hoặc tĩnh mạch), methotrexat phân bố tốt vào các mô nhưng thấm rất kém vào dịch não tủy (dưới 10%) do tính phân cực và vận chuyển hạn chế qua hàng rào máu – não. Vì vậy khi cần điều trị hoặc dự phòng xâm lấn thần kinh trung ương (như bạch cầu lympho cấp), phải dùng liều rất cao hoặc tiêm trực tiếp vào tủy sống.",
+      "Con số 50–60% là tỉ lệ gắn kết với protein huyết tương của methotrexat theo giáo trình, dễ bị nhầm với tỉ lệ thấm vào dịch não tủy.",
+      "Thấm trên 80% không đúng với methotrexat toàn thân liều thường; chỉ các chất rất tan trong lipid như nhóm nitroure mới thấm mạnh vào thần kinh trung ương."
+    ]
+  },
+  {
+    "id": 1958,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc kháng acid folic vừa trị ung thư nhau nhưng chống chỉ định tuyệt đối cho phụ nữ mang thai:",
+    "options": [
+      "Mercaptopurin",
+      "5-Fluorouracil",
+      "Methotrexat",
+      "Cytarabin"
+    ],
+    "correct": 2,
+    "explanation": "Methotrexat là thuốc kháng acid folic ức chế enzym dihydrofolat reductase, làm cạn kiệt folat hoạt tính cần cho tổng hợp ADN và protein. Đây là thuốc chủ lực điều trị ung thư nhau (u nguyên bào nuôi) nhờ hiệu quả diệt tế bào tăng sinh mạnh, nhưng chống chỉ định tuyệt đối ở phụ nữ mang thai vì ức chế phân chia phôi thai và gây quái thai nặng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Methotrexat",
+    "distractorExplanations": [
+      "Mercaptopurin là thuốc kháng purin dùng trị bệnh bạch cầu cấp, không thuộc nhóm kháng acid folic.",
+      "5-Fluorouracil là thuốc kháng pyrimidin (ức chế thymidylat synthase), không phải thuốc kháng acid folic.",
+      "Methotrexat là thuốc kháng acid folic ức chế enzym dihydrofolat reductase, làm cạn kiệt folat hoạt tính cần cho tổng hợp ADN và protein. Đây là thuốc chủ lực điều trị ung thư nhau (u nguyên bào nuôi) nhờ hiệu quả diệt tế bào tăng sinh mạnh, nhưng chống chỉ định tuyệt đối ở phụ nữ mang thai vì ức chế phân chia phôi thai và gây quái thai nặng.",
+      "Cytarabin là thuốc kháng pyrimidin dùng trị bạch cầu cấp và u lympho, không thuộc nhóm kháng acid folic."
+    ]
+  },
+  {
+    "id": 1959,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN ung thư biểu mô tế bào đáy ở da không phù hợp phẫu thuật, có thể dùng dạng thuốc mỡ 5% của:",
+    "options": [
+      "Methotrexat",
+      "Floxuridin",
+      "Cytarabin",
+      "5-Fluorouracil"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình Bộ Y tế, ngoài đường tiêm tĩnh mạch để điều trị khối u tiêu hóa, vú, buồng trứng, 5-fluorouracil còn được bào chế dạng thuốc mỡ 5% (tuýp 20 gam) để bôi ngoài da trong điều trị ung thư da và tổn thương dày sừng ác tính nhờ thuốc thấm tập trung tại các mô tăng sinh nhanh gấp 6–8 lần mô lành.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Fluorouracil",
+    "distractorExplanations": [
+      "Methotrexat có dạng viên nén 2,5 mg và bột pha tiêm 5–50 mg, không dùng dạng thuốc mỡ 5% để bôi tại chỗ trị ung thư da.",
+      "Floxuridin tương tự 5-FU nhưng chủ yếu dùng đường tiêm động mạch điều trị ung thư đại tràng, không có dạng thuốc mỡ 5% bôi trị ung thư da.",
+      "Cytarabin hấp thu kém qua tiêu hóa, chủ yếu ở dạng bột pha tiêm để truyền tĩnh mạch hoặc tiêm dưới da trị bệnh bạch cầu cấp.",
+      "Theo giáo trình Bộ Y tế, ngoài đường tiêm tĩnh mạch để điều trị khối u tiêu hóa, vú, buồng trứng, 5-fluorouracil còn được bào chế dạng thuốc mỡ 5% (tuýp 20 gam) để bôi ngoài da trong điều trị ung thư da và tổn thương dày sừng ác tính nhờ thuốc thấm tập trung tại các mô tăng sinh nhanh gấp 6–8 lần mô lành."
+    ]
+  },
+  {
+    "id": 1960,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Dẫn xuất của mercaptopurin có cơ chế và chỉ định tương tự trong bệnh bạch cầu cấp:",
+    "options": [
+      "Thioguanin",
+      "Azathioprin",
+      "Floxuridin",
+      "Hydroxyure"
+    ],
+    "correct": 0,
+    "explanation": "Thioguanin (6-thioguanin) là dẫn xuất thuộc nhóm kháng chuyển hóa purin của mercaptopurin, tạo ra các nucleotid giả xen vào acid nucleic để ức chế tổng hợp nucleotid. Thioguanin có đặc điểm tác dụng và chỉ định tương tự mercaptopurin (chủ yếu điều trị bệnh bạch cầu cấp dòng tủy và dòng lympho), với liều dùng 2–3 mg/kg/24 giờ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các thuốc tương tự mercaptopurin",
+    "distractorExplanations": [
+      "Thioguanin (6-thioguanin) là dẫn xuất thuộc nhóm kháng chuyển hóa purin của mercaptopurin, tạo ra các nucleotid giả xen vào acid nucleic để ức chế tổng hợp nucleotid. Thioguanin có đặc điểm tác dụng và chỉ định tương tự mercaptopurin (chủ yếu điều trị bệnh bạch cầu cấp dòng tủy và dòng lympho), với liều dùng 2–3 mg/kg/24 giờ.",
+      "Azathioprin cũng là dẫn xuất của mercaptopurin nhưng có tác dụng ức chế miễn dịch rất mạnh nên chủ yếu dùng làm thuốc ức chế miễn dịch chứ không thay thế trong bạch cầu cấp.",
+      "Floxuridin là thuốc kháng pyrimidin tương tự 5-fluorouracil, dùng đường tiêm động mạch trị ung thư đại tràng.",
+      "Hydroxyure ức chế ribonucleic reductase tác dụng pha S, chủ yếu dùng trị hội chứng tăng sinh tủy như bạch cầu mạn dòng tủy."
+    ]
+  },
+  {
+    "id": 1961,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các điểm khác biệt giữa cyclophosphamid và ifosfamid sau đều đúng, TRỪ:",
+    "options": [
+      "Ifosfamid chỉ dùng đường tiêm",
+      "Cyclophosphamid chỉ dùng đường tiêm",
+      "Ifosfamid có t1/2 dài hơn (~15 giờ)",
+      "Đều có thể gây xuất huyết bàng quang"
+    ],
+    "correct": 1,
+    "explanation": "Cyclophosphamid có sinh khả dụng đường uống cao (trên 70%) nên dùng được cả đường uống và đường tiêm (t1/2 khoảng 6–8 giờ), không phải chỉ dùng đường tiêm. Ngược lại, ifosfamid chỉ dùng đường tiêm tĩnh mạch, thời gian bán thải dài hơn (~15 giờ), và cả hai thuốc đều chuyển hóa ở gan tạo acrolein gây xuất huyết bàng quang.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Cyclophosphamid và ifosfamid",
+    "distractorExplanations": [
+      "Đúng với ifosfamid: theo giáo trình Bộ Y tế, khác với cyclophosphamid uống được, ifosfamid chỉ dùng đường tiêm.",
+      "Cyclophosphamid có sinh khả dụng đường uống cao (trên 70%) nên dùng được cả đường uống và đường tiêm (t1/2 khoảng 6–8 giờ), không phải chỉ dùng đường tiêm. Ngược lại, ifosfamid chỉ dùng đường tiêm tĩnh mạch, thời gian bán thải dài hơn (~15 giờ), và cả hai thuốc đều chuyển hóa ở gan tạo acrolein gây xuất huyết bàng quang.",
+      "Đúng về dược động học: thời gian bán thải của ifosfamid khoảng 15 giờ, dài gấp đôi so với cyclophosphamid (6–8 giờ).",
+      "Đúng về độc tính: cả cyclophosphamid và ifosfamid đều tạo chất chuyển hóa acrolein bài tiết qua nước tiểu gây viêm bàng quang xuất huyết."
+    ]
+  },
+  {
+    "id": 1962,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Khi truyền tĩnh mạch ifosfamid liều 2 g/m2, liều mesna dùng kèm để bảo vệ bàng quang theo giáo trình là:",
+    "options": [
+      "1000 mg/m2",
+      "100 mg/m2",
+      "400 mg/m2",
+      "2000 mg/m2"
+    ],
+    "correct": 2,
+    "explanation": "Ifosfamid chuyển hóa ở gan tạo lượng lớn acrolein thải qua nước tiểu gây viêm bàng quang xuất huyết nặng, do đó bắt buộc phải phối hợp chất bảo vệ đặc hiệu mesna (natri 2-mercaptoethanesulfonat). Theo giáo trình Bộ Y tế, liều mesna dùng kèm bằng 20% liều ifosfamid; với liều ifosfamid 2 g/m2 (2000 mg/m2) thì liều mesna tương ứng là 400 mg/m2.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Cyclophosphamid và ifosfamid",
+    "distractorExplanations": [
+      "1000 mg/m2 tương ứng 50% liều ifosfamid, cao gấp 2,5 lần mức 20% được nêu trong giáo trình.",
+      "100 mg/m2 chỉ tương ứng 5% liều ifosfamid, không đủ nhóm sulfhydryl để trung hòa lượng acrolein sinh ra trong lòng bàng quang.",
+      "Ifosfamid chuyển hóa ở gan tạo lượng lớn acrolein thải qua nước tiểu gây viêm bàng quang xuất huyết nặng, do đó bắt buộc phải phối hợp chất bảo vệ đặc hiệu mesna (natri 2-mercaptoethanesulfonat). Theo giáo trình Bộ Y tế, liều mesna dùng kèm bằng 20% liều ifosfamid; với liều ifosfamid 2 g/m2 (2000 mg/m2) thì liều mesna tương ứng là 400 mg/m2.",
+      "2000 mg/m2 tương ứng 100% liều ifosfamid, không khớp quy chuẩn liều mesna bằng 20% liều ifosfamid theo giáo trình."
+    ]
+  },
+  {
+    "id": 1963,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Dẫn xuất nitrogen mustard dùng đường uống điều trị u lympho Hodgkin và không Hodgkin:",
+    "options": [
+      "Streptozocin",
+      "Mechlorethamin",
+      "Busulfan",
+      "Clorambucil"
+    ],
+    "correct": 3,
+    "explanation": "Clorambucil là dẫn xuất nitrogen mustard có hoạt tính alkyl hóa dịu hơn mechlorethamin, hấp thu tốt qua đường uống (liều 2–10 mg/24 giờ liên tục hoặc 6–10 mg/m2/24 giờ x 5 ngày) và ít gây kích ứng tiêu hóa. Thuốc được chỉ định chính để điều trị u lympho Hodgkin và u lympho không Hodgkin.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Clorambucil",
+    "distractorExplanations": [
+      "Streptozocin thuộc nhóm dẫn xuất nitroure thiên nhiên dùng đường tiêm tĩnh mạch, chỉ định chính trong ung thư đảo tụy.",
+      "Mechlorethamin là nitrogen mustard kích ứng cực mạnh nên chỉ dùng đường tiêm tĩnh mạch (hoặc bôi ngoài trị vẩy nến), không dùng đường uống.",
+      "Busulfan thuộc nhóm dẫn xuất alkylsulfonat (không phải nitrogen mustard), chỉ định chính trong bệnh bạch cầu mạn dòng tủy.",
+      "Clorambucil là dẫn xuất nitrogen mustard có hoạt tính alkyl hóa dịu hơn mechlorethamin, hấp thu tốt qua đường uống (liều 2–10 mg/24 giờ liên tục hoặc 6–10 mg/m2/24 giờ x 5 ngày) và ít gây kích ứng tiêu hóa. Thuốc được chỉ định chính để điều trị u lympho Hodgkin và u lympho không Hodgkin."
+    ]
+  },
+  {
+    "id": 1964,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Hai dẫn xuất nitroure hấp thu tốt qua đường tiêu hóa và thấm mạnh qua hàng rào máu não:",
+    "options": [
+      "Lomustin và semustin",
+      "Carmustin và streptozocin",
+      "Melphalan và clorambucil",
+      "Cisplatin và carboplatin"
+    ],
+    "correct": 0,
+    "explanation": "Trong nhóm dẫn xuất nitroure rất tan trong lipid, lomustin và semustin có ưu thế hấp thu tốt qua đường tiêu hóa (dùng đường uống) và dễ dàng vượt qua hàng rào máu – não để đạt nồng độ điều trị tại hệ thần kinh trung ương, nên được dùng trị u não, đa u tủy và u lympho.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất nitroure",
+    "distractorExplanations": [
+      "Trong nhóm dẫn xuất nitroure rất tan trong lipid, lomustin và semustin có ưu thế hấp thu tốt qua đường tiêu hóa (dùng đường uống) và dễ dàng vượt qua hàng rào máu – não để đạt nồng độ điều trị tại hệ thần kinh trung ương, nên được dùng trị u não, đa u tủy và u lympho.",
+      "Carmustin không bền trong nước và dịch cơ thể nên dùng tiêm tĩnh mạch; còn streptozocin gắn gốc đường ít tan lipid và chủ yếu tiêm trị ung thư đảo tụy.",
+      "Melphalan và clorambucil thuộc nhóm dẫn xuất nitrogen mustard, không phải dẫn xuất nitroure và không ưu tiên qua hàng rào máu não trị u não.",
+      "Cisplatin và carboplatin là hợp chất platin dùng đường tiêm tĩnh mạch, thấm rất kém vào hệ thần kinh trung ương."
+    ]
+  },
+  {
+    "id": 1965,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các đặc điểm dược động học sau đúng với cisplatin, TRỪ:",
+    "options": [
+      "Liên kết protein huyết tương tới 90%",
+      "Thấm rất mạnh vào hệ thần kinh trung ương",
+      "Phân bố tốt ở gan, thận và ruột",
+      "Thải trừ chủ yếu qua nước tiểu"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình Bộ Y tế, cisplatin dùng đường tiêm tĩnh mạch, gắn protein huyết tương khoảng 90%, phân bố tốt vào nhiều mô nhất là gan, thận, ruột nhưng vào hệ thần kinh trung ương rất ít. Thuốc thải trừ chủ yếu qua nước tiểu nên cần truyền nhiều dịch muối đẳng trương để bảo vệ ống thận khỏi hoại tử cấp.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất platin",
+    "distractorExplanations": [
+      "Đúng dược động học cisplatin: thuốc liên kết mạnh với protein huyết tương khoảng 90%.",
+      "Theo giáo trình Bộ Y tế, cisplatin dùng đường tiêm tĩnh mạch, gắn protein huyết tương khoảng 90%, phân bố tốt vào nhiều mô nhất là gan, thận, ruột nhưng vào hệ thần kinh trung ương rất ít. Thuốc thải trừ chủ yếu qua nước tiểu nên cần truyền nhiều dịch muối đẳng trương để bảo vệ ống thận khỏi hoại tử cấp.",
+      "Đúng dược động học cisplatin: sau tiêm tĩnh mạch, thuốc tập trung nồng độ cao ở gan, thận và ruột.",
+      "Đúng dược động học cisplatin: thuốc đào thải chủ yếu qua thận theo nước tiểu, giải thích vì sao ống thận dễ bị tổn thương nặng."
+    ]
+  },
+  {
+    "id": 1966,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN u lympho có chỉ định chiếu xạ tia X vùng gan và tĩnh mạch cửa, cần tránh dùng thuốc nào vì thải qua mật?",
+    "options": [
+      "Cisplatin",
+      "Bleomycin",
+      "Vincristin",
+      "Methotrexat"
+    ],
+    "correct": 2,
+    "explanation": "Các alcaloid dừa cạn (vincristin, vinblastin) chuyển hóa ở gan, tập trung cao ở gan – mật và thải trừ chủ yếu qua đường mật (40–70%). Theo giáo trình Bộ Y tế, chống chỉ định dùng alcaloid dừa cạn khi bệnh nhân đang chiếu xạ tia X vùng tĩnh mạch cửa và gan vì tổn thương gan mật làm ứ đọng thuốc, tăng vọt độc tính thần kinh và toàn thân.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các alcaloid dừa cạn",
+    "distractorExplanations": [
+      "Cisplatin thải trừ chủ yếu qua nước tiểu (thận), không phụ thuộc vào con đường bài xuất mật để gây tích lũy khi xạ trị vùng cửa gan.",
+      "Bleomycin thải trừ chủ yếu qua thận chứ không thải qua mật và không có chống chỉ định đặc thù với chiếu xạ vùng tĩnh mạch cửa.",
+      "Các alcaloid dừa cạn (vincristin, vinblastin) chuyển hóa ở gan, tập trung cao ở gan – mật và thải trừ chủ yếu qua đường mật (40–70%). Theo giáo trình Bộ Y tế, chống chỉ định dùng alcaloid dừa cạn khi bệnh nhân đang chiếu xạ tia X vùng tĩnh mạch cửa và gan vì tổn thương gan mật làm ứ đọng thuốc, tăng vọt độc tính thần kinh và toàn thân.",
+      "Methotrexat thải trừ chủ yếu qua thận dạng còn hoạt tính, không phải thuốc thải qua mật 40–70% chống chỉ định chiếu xạ vùng tĩnh mạch cửa."
+    ]
+  },
+  {
+    "id": 1967,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Dẫn xuất taxan có thời gian bán thải dài hơn (khoảng 11 giờ so với 3–5 giờ):",
+    "options": [
+      "Etoposid",
+      "Paclitaxel",
+      "Vincristin",
+      "Docetaxel"
+    ],
+    "correct": 3,
+    "explanation": "Nhóm dẫn xuất taxan gồm paclitaxel và docetaxel đều dùng đường tiêm tĩnh mạch, gắn tiểu đơn vị beta tubulin để ức chế tháo rời vi ống, chuyển hóa ở gan và thải trừ chủ yếu qua mật. Về dược động học, docetaxel có thời gian bán thải dài hơn hẳn (khoảng 11 giờ) so với paclitaxel (3–5 giờ).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất taxan",
+    "distractorExplanations": [
+      "Etoposid là dẫn xuất bán tổng hợp của podophyllotoxin, ức chế topoisomerase II ở cuối pha S – đầu pha G2 chứ không thuộc nhóm taxan.",
+      "Paclitaxel là chất taxan thiên nhiên đầu tiên, có thời gian bán thải ngắn hơn docetaxel (chỉ khoảng 3–5 giờ).",
+      "Vincristin thuộc nhóm alcaloid dừa cạn (không phải dẫn xuất taxan), có cơ chế ức chế trùng hợp vi ống.",
+      "Nhóm dẫn xuất taxan gồm paclitaxel và docetaxel đều dùng đường tiêm tĩnh mạch, gắn tiểu đơn vị beta tubulin để ức chế tháo rời vi ống, chuyển hóa ở gan và thải trừ chủ yếu qua mật. Về dược động học, docetaxel có thời gian bán thải dài hơn hẳn (khoảng 11 giờ) so với paclitaxel (3–5 giờ)."
+    ]
+  },
+  {
+    "id": 1968,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các tác dụng không mong muốn sau thường gặp khi truyền paclitaxel, TRỪ:",
+    "options": [
+      "Viêm bàng quang chảy máu",
+      "Viêm dây thần kinh ngoại vi",
+      "Phản ứng quá mẫn và sốc phản vệ",
+      "Hoại tử mô nếu thoát mạch nơi tiêm"
+    ],
+    "correct": 0,
+    "explanation": "Paclitaxel thường gây ức chế tủy xương, viêm dây thần kinh ngoại vi, đau cơ khớp, rối loạn nhịp/huyết áp, kích ứng hoại tử nơi tiêm và đặc biệt phản ứng quá mẫn nặng – sốc phản vệ (do dung môi Cremophor EL nên phải tiền mê corticoid + kháng H1). Viêm bàng quang chảy máu không phải ADR của paclitaxel mà đặc trưng cho cyclophosphamid và ifosfamid.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất taxan",
+    "distractorExplanations": [
+      "Paclitaxel thường gây ức chế tủy xương, viêm dây thần kinh ngoại vi, đau cơ khớp, rối loạn nhịp/huyết áp, kích ứng hoại tử nơi tiêm và đặc biệt phản ứng quá mẫn nặng – sốc phản vệ (do dung môi Cremophor EL nên phải tiền mê corticoid + kháng H1). Viêm bàng quang chảy máu không phải ADR của paclitaxel mà đặc trưng cho cyclophosphamid và ifosfamid.",
+      "Đúng ADR của paclitaxel: viêm dây thần kinh ngoại vi (tê bì, dị cảm) rất thường gặp khi điều trị.",
+      "Đúng ADR của paclitaxel: thuốc dễ gây phản ứng quá mẫn cấp nặng và sốc phản vệ ngay khi bắt đầu truyền tĩnh mạch.",
+      "Đúng ADR của paclitaxel: thuốc kích ứng mạch máu rất mạnh, có thể gây viêm tĩnh mạch và hoại tử mô nếu thoát mạch nơi tiêm."
+    ]
+  },
+  {
+    "id": 1969,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Hai thuốc ức chế cuối pha S – đầu pha G2 được bán tổng hợp từ rễ cây Podophyllum peltatum:",
+    "options": [
+      "Paclitaxel và docetaxel",
+      "Etoposid và teniposid",
+      "Vincristin và vinblastin",
+      "Doxorubicin và daunorubicin"
+    ],
+    "correct": 1,
+    "explanation": "Podophyllotoxin có nguồn gốc tự nhiên được chiết xuất từ rễ cây Podophyllum peltatum (cây táo ma). Hai dẫn xuất bán tổng hợp dùng trên lâm sàng là etoposid và teniposid, tác động vào cuối pha S và đầu pha G2 (ức chế topoisomerase II), chỉ định trong bạch cầu cấp, u lympho, ung thư phổi tế bào nhỏ và tinh hoàn.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Dẫn xuất podophyllotoxin",
+    "distractorExplanations": [
+      "Paclitaxel (từ vỏ cây thông đỏ Taxus brevifolia) và docetaxel thuộc nhóm taxan, tác động đặc hiệu trên pha M chứ không phải cuối S – đầu G2.",
+      "Podophyllotoxin có nguồn gốc tự nhiên được chiết xuất từ rễ cây Podophyllum peltatum (cây táo ma). Hai dẫn xuất bán tổng hợp dùng trên lâm sàng là etoposid và teniposid, tác động vào cuối pha S và đầu pha G2 (ức chế topoisomerase II), chỉ định trong bạch cầu cấp, u lympho, ung thư phổi tế bào nhỏ và tinh hoàn.",
+      "Vincristin và vinblastin là alcaloid chiết xuất từ cây dừa cạn (Vinca rosea), tác động trên pha M của chu kỳ tế bào.",
+      "Doxorubicin và daunorubicin là kháng sinh nhóm anthracyclin phân lập từ vi khuẩn Streptomyces, tác động trên nhiều pha chu kỳ."
+    ]
+  },
+  {
+    "id": 1970,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Kháng sinh chống ung thư đầu tiên được tìm ra khi phân lập từ chủng Streptomyces:",
+    "options": [
+      "Bleomycin",
+      "Doxorubicin",
+      "Actinomycin A",
+      "Daunorubicin"
+    ],
+    "correct": 2,
+    "explanation": "Các kháng sinh điều trị ung thư chủ yếu được phân lập từ xạ khuẩn Streptomyces, có tác dụng ức chế đặc hiệu quá trình tổng hợp ADN. Trong lịch sử phát triển nhóm thuốc này theo giáo trình Bộ Y tế, chất đầu tiên được tìm ra từ Streptomyces là actinomycin A (tiền đề để phát triển dactinomycin và các anthracyclin sau này).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Kháng sinh trị ung thư",
+    "distractorExplanations": [
+      "Bleomycin là kháng sinh glycopeptid phân lập từ Streptomyces verticillus được phát hiện sau actinomycin A.",
+      "Doxorubicin thuộc thế hệ kháng sinh anthracyclin tìm ra sau nhóm actinomycin (từ Streptomyces peucetius).",
+      "Các kháng sinh điều trị ung thư chủ yếu được phân lập từ xạ khuẩn Streptomyces, có tác dụng ức chế đặc hiệu quá trình tổng hợp ADN. Trong lịch sử phát triển nhóm thuốc này theo giáo trình Bộ Y tế, chất đầu tiên được tìm ra từ Streptomyces là actinomycin A (tiền đề để phát triển dactinomycin và các anthracyclin sau này).",
+      "Daunorubicin là kháng sinh anthracyclin được tìm ra sau các actinomycin đầu tiên."
+    ]
+  },
+  {
+    "id": 1971,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc tác động pha G2 tạo phức với ADN và Fe2+, oxy hóa thành Fe3+ sinh gốc tự do làm gãy ADN:",
+    "options": [
+      "Mitoxantron",
+      "Dactinomycin",
+      "Daunorubicin",
+      "Bleomycin"
+    ],
+    "correct": 3,
+    "explanation": "Bleomycin tác dụng đặc hiệu trên pha G2 của chu kỳ tế bào theo cơ chế đặc trưng: thuốc tạo phức với ADN và ion Fe2+, sau đó oxy hóa Fe2+ thành Fe3+ đồng thời giải phóng các gốc tự do oxy hóa phản ứng, xen vào giữa hai phân tử ADN làm gãy, đứt chuỗi đơn và chuỗi kép ADN.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Kháng sinh trị ung thư (Tác dụng và cơ chế)",
+    "distractorExplanations": [
+      "Mitoxantron là dẫn xuất anthraquinon tổng hợp có cấu trúc và cơ chế tương tự nhóm anthracyclin, không phải glycopeptid tạo phức Fe2+ đặc hiệu pha G2.",
+      "Dactinomycin xen vào giữa chuỗi xoắn kép ADN ở cặp base guanin – cytosin để ức chế ARN-polymerase phụ thuộc ADN, không dùng phức Fe2+/Fe3+ ở pha G2.",
+      "Daunorubicin thuộc nhóm anthracyclin, xen giữa các cặp base G-C của ADN, ức chế topoisomerase II và ARN-polymerase trên nhiều pha chu kỳ.",
+      "Bleomycin tác dụng đặc hiệu trên pha G2 của chu kỳ tế bào theo cơ chế đặc trưng: thuốc tạo phức với ADN và ion Fe2+, sau đó oxy hóa Fe2+ thành Fe3+ đồng thời giải phóng các gốc tự do oxy hóa phản ứng, xen vào giữa hai phân tử ADN làm gãy, đứt chuỗi đơn và chuỗi kép ADN."
+    ]
+  },
+  {
+    "id": 1972,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN ung thư vú sau truyền hóa chất thấy nước tiểu màu đỏ cam, xét nghiệm không có hồng cầu niệu, do thuốc nào?",
+    "options": [
+      "Doxorubicin",
+      "Cyclophosphamid",
+      "Paclitaxel",
+      "Methotrexat"
+    ],
+    "correct": 0,
+    "explanation": "Doxorubicin (cùng daunorubicin nhóm anthracyclin) có sắc tố màu đỏ đặc trưng của cấu trúc phân tử; khi bài tiết qua thận, thuốc làm nước tiểu nhuốm màu đỏ cam trong 1–2 ngày đầu sau truyền mà hoàn toàn không có hồng cầu niệu. Cần giải thích trước để bệnh nhân yên tâm và phân biệt với tiểu máu thật sự do viêm bàng quang xuất huyết.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Kháng sinh Anthracyclin (Doxorubicin)",
+    "distractorExplanations": [
+      "Doxorubicin (cùng daunorubicin nhóm anthracyclin) có sắc tố màu đỏ đặc trưng của cấu trúc phân tử; khi bài tiết qua thận, thuốc làm nước tiểu nhuốm màu đỏ cam trong 1–2 ngày đầu sau truyền mà hoàn toàn không có hồng cầu niệu. Cần giải thích trước để bệnh nhân yên tâm và phân biệt với tiểu máu thật sự do viêm bàng quang xuất huyết.",
+      "Cyclophosphamid có thể gây nước tiểu đỏ nhưng là do viêm bàng quang xuất huyết (xét nghiệm có rất nhiều hồng cầu niệu kèm tiểu buốt, tiểu rắt).",
+      "Paclitaxel thải trừ chủ yếu qua mật và không có màu sắc làm nhuộm đỏ cam nước tiểu.",
+      "Methotrexat liều cao có thể làm nước tiểu hơi vàng đậm hoặc kết tinh ống thận nếu không kiềm hóa, nhưng không gây nước tiểu đỏ cam."
+    ]
+  },
+  {
+    "id": 1973,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Glucocorticoid (prednisolon, dexamethason) được phối hợp trong điều trị các tình trạng sau, TRỪ:",
+    "options": [
+      "Bệnh bạch cầu cấp và u lympho",
+      "Ung thư biểu mô tuyến tiền liệt",
+      "Thiếu máu tan máu ác tính",
+      "Chảy máu do giảm tiểu cầu"
+    ],
+    "correct": 1,
+    "explanation": "Glucocorticoid (dexamethason, prednisolon) có tác dụng ức chế phân bào và tiêu diệt trực tiếp tế bào dòng lympho, nên được chỉ định trong bệnh bạch cầu cấp, u lympho, chứng thiếu máu tan máu ác tính và các biến chứng chảy máu do giảm tiểu cầu. Trong ung thư tuyến tiền liệt phụ thuộc hormon, nhóm hormon chính là estrogen, kháng androgen hoặc dẫn xuất GnRH.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các glucocorticoid",
+    "distractorExplanations": [
+      "Đúng chỉ định theo giáo trình: glucocorticoid gây tiêu hủy tế bào lympho nên là thành phần cốt lõi trị bạch cầu cấp và u lympho.",
+      "Glucocorticoid (dexamethason, prednisolon) có tác dụng ức chế phân bào và tiêu diệt trực tiếp tế bào dòng lympho, nên được chỉ định trong bệnh bạch cầu cấp, u lympho, chứng thiếu máu tan máu ác tính và các biến chứng chảy máu do giảm tiểu cầu. Trong ung thư tuyến tiền liệt phụ thuộc hormon, nhóm hormon chính là estrogen, kháng androgen hoặc dẫn xuất GnRH.",
+      "Đúng chỉ định theo giáo trình: glucocorticoid ức chế đáp ứng miễn dịch phá hủy hồng cầu trong thiếu máu tan máu ác tính (tự miễn).",
+      "Đúng chỉ định theo giáo trình: glucocorticoid giúp ổn định thành mạch và giảm phá hủy tiểu cầu trong biến chứng chảy máu do giảm tiểu cầu."
+    ]
+  },
+  {
+    "id": 1974,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN nữ ung thư vú phụ thuộc hormon được chỉ định một androgen có tác dụng kháng estrogen, tương đối an toàn:",
+    "options": [
+      "Finasterid",
+      "Flutamid",
+      "Fluoxymesteron",
+      "Diethylstilbestrol"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình Bộ Y tế, fluoxymesteron là thuốc nhóm androgen thường dùng có tác dụng kháng estrogen, được chỉ định điều trị ung thư vú phụ thuộc hormon và được đánh giá là tương đối an toàn hơn so với nhiều hóa chất gây độc tế bào khác (tuy vẫn lưu ý tác dụng nam hóa).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Androgen",
+    "distractorExplanations": [
+      "Finasterid ức chế enzym chuyển testosteron thành dihydrotestosteron, chỉ định trong ung thư tuyến tiền liệt sau cắt tinh hoàn.",
+      "Flutamid là chất đối kháng cạnh tranh tại receptor androgen, được chỉ định trong ung thư tuyến tiền liệt ở nam giới chứ không trị ung thư vú.",
+      "Theo giáo trình Bộ Y tế, fluoxymesteron là thuốc nhóm androgen thường dùng có tác dụng kháng estrogen, được chỉ định điều trị ung thư vú phụ thuộc hormon và được đánh giá là tương đối an toàn hơn so với nhiều hóa chất gây độc tế bào khác (tuy vẫn lưu ý tác dụng nam hóa).",
+      "Diethylstilbestrol là estrogen tổng hợp dùng điều trị ung thư tuyến tiền liệt phụ thuộc hormon nhờ ức chế tiết LH."
+    ]
+  },
+  {
+    "id": 1975,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN u mô đệm đường tiêu hóa (GIST) đột biến c-Kit dùng thuốc nhắm trúng đích bị phù quanh hốc mắt và giữ nước do:",
+    "options": [
+      "Bevacizumab",
+      "Trastuzumab",
+      "Rituximab",
+      "Imatinib"
+    ],
+    "correct": 3,
+    "explanation": "Imatinib là thuốc ức chế chọn lọc tyrosin kinase của protein lai Bcr-Abl (trong bệnh bạch cầu tủy mạn CML) và thụ thể c-Kit (trong u mô đệm đường tiêu hóa GIST có đột biến c-Kit). Tác dụng không mong muốn lâm sàng rất đặc trưng của imatinib là gây giữ nước và phù quanh hốc mắt.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Liệu pháp nhắm trúng đích (Imatinib)",
+    "distractorExplanations": [
+      "Bevacizumab là kháng thể đơn dòng trung hòa VEGF-A chống tạo mạch máu nuôi khối u, không ức chế c-Kit trị GIST và không điển hình bởi phù quanh hốc mắt.",
+      "Trastuzumab là kháng thể đơn dòng kháng thụ thể HER2/neu dùng trong ung thư vú và dạ dày HER2+, độc tính nổi bật là giảm phân suất tống máu thất trái.",
+      "Rituximab là kháng thể đơn dòng kháng CD20 dùng trong u lympho B và bạch cầu lympho mạn, nổi bật với hội chứng giải phóng cytokine và tái hoạt HBV.",
+      "Imatinib là thuốc ức chế chọn lọc tyrosin kinase của protein lai Bcr-Abl (trong bệnh bạch cầu tủy mạn CML) và thụ thể c-Kit (trong u mô đệm đường tiêu hóa GIST có đột biến c-Kit). Tác dụng không mong muốn lâm sàng rất đặc trưng của imatinib là gây giữ nước và phù quanh hốc mắt."
+    ]
+  },
+  {
+    "id": 1976,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN ung thư tuyến tiền liệt sau cắt tinh hoàn cần phối hợp chất kháng androgen cạnh tranh trực tiếp tại receptor:",
+    "options": [
+      "Flutamid",
+      "Finasterid",
+      "Goserelin",
+      "Diethylstilbestrol"
+    ],
+    "correct": 0,
+    "explanation": "Sau khi cắt tinh hoàn, tuyến thượng thận vẫn còn tiết một lượng androgen kích thích khối u tuyến tiền liệt phát triển. Flutamid là thuốc kháng androgen không steroid có cơ chế đối kháng cạnh tranh trực tiếp tại receptor của androgen ở mô đích, giúp phong bế triệt để tác dụng của cả nguồn androgen thượng thận còn sót lại.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các kháng androgen không phải steroid",
+    "distractorExplanations": [
+      "Sau khi cắt tinh hoàn, tuyến thượng thận vẫn còn tiết một lượng androgen kích thích khối u tuyến tiền liệt phát triển. Flutamid là thuốc kháng androgen không steroid có cơ chế đối kháng cạnh tranh trực tiếp tại receptor của androgen ở mô đích, giúp phong bế triệt để tác dụng của cả nguồn androgen thượng thận còn sót lại.",
+      "Finasterid là thuốc kháng androgen không steroid nhưng tác động bằng cách ức chế enzym chuyển testosteron thành dihydrotestosteron, không cạnh tranh trực tiếp ở receptor androgen.",
+      "Goserelin là dẫn xuất GnRH ức chế tuyến yên giải phóng LH để làm giảm tổng hợp androgen tại tinh hoàn (hiệu quả giảm khi bệnh nhân đã cắt tinh hoàn) và không phong bế receptor.",
+      "Diethylstilbestrol là estrogen tổng hợp ức chế tuyến yên tiết LH giảm sản xuất testosteron ở tinh hoàn, không có cơ chế cạnh tranh tại receptor androgen."
+    ]
+  },
+  {
+    "id": 1977,
+    "subject": "duocly2",
+    "chapter": "Thuốc chống ung thư",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các cặp thuốc – cơ chế hoặc độc tính đặc thù sau đây đúng, TRỪ:",
+    "options": [
+      "Procarbazin – oxy hóa tạo gốc tự do",
+      "Mitotan – ức chế tuyến yên tiết LH",
+      "Mitoxantron – tương tự anthracyclin",
+      "Rituximab – giải phóng cytokine lần đầu"
+    ],
+    "correct": 1,
+    "explanation": "Mitotan không ức chế tuyến yên tiết LH (đó là tác dụng của estrogen và dẫn xuất GnRH dùng kéo dài) mà ức chế chọn lọc vỏ tuyến thượng thận làm giảm hormon adrenocorticosteroid và chất chuyển hóa, chủ yếu dùng trị ung thư tuyến thượng thận. Ba cặp còn lại đều chính xác theo giáo trình và tóm tắt trọng tâm.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc điều trị ung thư, Các thuốc khác & Nhắm trúng đích",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: procarbazin tự oxy hóa thành azoprocarbazin, tạo ra các gốc tự do tác động lên chuỗi ADN gây đứt gãy và độc tế bào.",
+      "Mitotan không ức chế tuyến yên tiết LH (đó là tác dụng của estrogen và dẫn xuất GnRH dùng kéo dài) mà ức chế chọn lọc vỏ tuyến thượng thận làm giảm hormon adrenocorticosteroid và chất chuyển hóa, chủ yếu dùng trị ung thư tuyến thượng thận. Ba cặp còn lại đều chính xác theo giáo trình và tóm tắt trọng tâm.",
+      "Đúng theo giáo trình: mitoxantron là dẫn xuất anthraquinon tổng hợp có cấu trúc và cơ chế tác dụng giống nhóm kháng sinh anthracyclin.",
+      "Đúng đặc điểm lâm sàng: rituximab thường gây hội chứng giải phóng cytokine nặng ngay trong lần truyền tĩnh mạch đầu tiên."
+    ]
+  },
+  {
+    "id": 1978,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Triệu chứng đặc trưng gợi ý nhiễm độc chì vô cơ mạn tính là đau bụng tái diễn kèm:",
+    "options": [
+      "Tăng sừng hóa lòng bàn tay chân",
+      "Nhược cơ gấp, mất cảm giác sâu",
+      "Nhược cơ duỗi, không mất cảm giác",
+      "Viêm lợi nặng kèm rụng răng sớm"
+    ],
+    "correct": 2,
+    "explanation": "Trong nhiễm độc chì vô cơ mạn tính, chì gắn hồng cầu và tích lũy lâu dài tại mô mềm (tủy xương, não, thận) rồi gắn bền vững vào xương (t1/2 > 20 năm), gây tổn thương vận động ngoại biên ưu thế các sợi thần kinh vận động. Vì vậy biểu hiện gợi ý điển hình là đau bụng cơn lặp đi lặp lại kèm nhược cơ duỗi (hay gặp liệt rũ cổ tay) nhưng không rối loạn cảm giác. Cần phân biệt với ngộ độc arsen hay thủy ngân mạn để chọn đúng chất tạo chelat giải độc chì.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.1 Chì)",
+    "distractorExplanations": [
+      "Tăng sừng hóa lòng bàn tay, bàn chân kèm bệnh thần kinh cảm giác là dấu hiệu điển hình của ngộ độc mạn tính arsen vô cơ, không phải chì.",
+      "Ngộ độc chì mạn tính gây yếu nhược cơ duỗi và đặc trưng là bảo tồn cảm giác, không gây liệt cơ gấp kèm mất cảm giác sâu.",
+      "Trong nhiễm độc chì vô cơ mạn tính, chì gắn hồng cầu và tích lũy lâu dài tại mô mềm (tủy xương, não, thận) rồi gắn bền vững vào xương (t1/2 > 20 năm), gây tổn thương vận động ngoại biên ưu thế các sợi thần kinh vận động. Vì vậy biểu hiện gợi ý điển hình là đau bụng cơn lặp đi lặp lại kèm nhược cơ duỗi (hay gặp liệt rũ cổ tay) nhưng không rối loạn cảm giác. Cần phân biệt với ngộ độc arsen hay thủy ngân mạn để chọn đúng chất tạo chelat giải độc chì.",
+      "Viêm lợi nặng kèm rụng răng và run tay chân là triệu chứng đặc trưng của ngộ độc mạn tính thủy ngân, không phải nhiễm độc chì."
+    ]
+  },
+  {
+    "id": 1979,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Tác nhân hấp thu qua đường hô hấp gây tan máu mạnh nhất, dẫn đến hemoglobin niệu và suy thận cấp:",
+    "options": [
+      "Hơi thủy ngân",
+      "Tetraethyl chì",
+      "Carbon monoxid",
+      "Khí arsin"
+    ],
+    "correct": 3,
+    "explanation": "Khí arsin (AsH3) hấp thu chủ yếu qua đường thở và là một trong những tác nhân gây tan máu mạnh nhất. Sau khi vào máu, arsin gắn với hemoglobin và bị oxy hóa tạo chất gây phá hủy màng hồng cầu hàng loạt, giải phóng hemoglobin vào huyết tương và nước tiểu (nước tiểu vàng sẫm), làm tổn thương ống thận và dày màng đáy cầu thận dẫn đến suy thận cấp. Ngoài hỗ trợ chức năng sống, ngộ độc cấp khí arsin cần tiến hành thẩm phân máu kịp thời.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.2 Arsen)",
+    "distractorExplanations": [
+      "Hơi thủy ngân khi hít phải gây đau ngực, nôn, tổn thương thận, sau 3–4 ngày gây viêm lợi nặng và rung cơ, không phải tác nhân gây tan máu ồ ạt như khí arsin.",
+      "Tetraethyl chì là chì hữu cơ dễ bay hơi, tan trong lipid, hấp thu qua da và đường thở gây kích thích thần kinh trung ương, ảo giác, co giật chứ không gây tan máu cấp.",
+      "Carbon monoxid (CO) gắn chặt vào Fe2+ của hemoglobin tạo carboxyhemoglobin gây thiếu oxy mô và não, không gây vỡ hồng cầu và hemoglobin niệu.",
+      "Khí arsin (AsH3) hấp thu chủ yếu qua đường thở và là một trong những tác nhân gây tan máu mạnh nhất. Sau khi vào máu, arsin gắn với hemoglobin và bị oxy hóa tạo chất gây phá hủy màng hồng cầu hàng loạt, giải phóng hemoglobin vào huyết tương và nước tiểu (nước tiểu vàng sẫm), làm tổn thương ống thận và dày màng đáy cầu thận dẫn đến suy thận cấp. Ngoài hỗ trợ chức năng sống, ngộ độc cấp khí arsin cần tiến hành thẩm phân máu kịp thời."
+    ]
+  },
+  {
+    "id": 1980,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chất tạo chelat chỉ gắn sắt liên kết lỏng lẻo ở ferritin và hemosiderin, không ảnh hưởng sắt trong cytochrom:",
+    "options": [
+      "Deferoxamin",
+      "Penicillamin",
+      "Dimercaprol",
+      "EDTA calci dinatri"
+    ],
+    "correct": 0,
+    "explanation": "Deferoxamin (phân lập từ Streptomyces pilosus) có ái lực chọn lọc rất cao với ion sắt tự do và sắt liên kết lỏng lẻo trong ferritin, hemosiderin nhưng không rút sắt ra khỏi các hemoprotein thiết yếu như hemoglobin hay cytochrom. Nhờ vậy thuốc giải độc sắt hiệu quả mà không làm tê liệt hô hấp tế bào. Phức hợp ferioxamin tạo thành ít độc, tan trong nước và thải trừ qua thận làm nước tiểu có màu đỏ thẫm đặc trưng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.4 Deferoxamin)",
+    "distractorExplanations": [
+      "Deferoxamin (phân lập từ Streptomyces pilosus) có ái lực chọn lọc rất cao với ion sắt tự do và sắt liên kết lỏng lẻo trong ferritin, hemosiderin nhưng không rút sắt ra khỏi các hemoprotein thiết yếu như hemoglobin hay cytochrom. Nhờ vậy thuốc giải độc sắt hiệu quả mà không làm tê liệt hô hấp tế bào. Phức hợp ferioxamin tạo thành ít độc, tan trong nước và thải trừ qua thận làm nước tiểu có màu đỏ thẫm đặc trưng.",
+      "Penicillamin là chất tạo chelat dùng đặc hiệu cho ngộ độc hoặc quá tải đồng (bệnh Wilson), không phải chất giải độc sắt chọn lọc trên ferritin và hemosiderin.",
+      "Dimercaprol (BAL) cung cấp nhóm -SH để gắp asen, thủy ngân, muối vàng và phối hợp giải độc chì, không dùng giải độc sắt.",
+      "EDTA calci dinatri chủ yếu dùng giải độc chì (có thể gắp thêm coban, đồng, sắt nhưng không đặc hiệu cho ferritin/hemosiderin và kém hơn deferoxamin trong ngộ độc sắt)."
+    ]
+  },
+  {
+    "id": 1981,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Đoạn kháng thể đơn dòng nhân hóa gắn đặc hiệu dabigatran với ái lực gấp 350 lần thrombin:",
+    "options": [
+      "Andexanet alfa",
+      "Idarucizumab",
+      "Protamin sulfat",
+      "Vitamin K1"
+    ],
+    "correct": 1,
+    "explanation": "Idarucizumab là đoạn kháng thể đơn dòng nhân hóa (Fab) được thiết kế đặc hiệu để gắn chặt vào phân tử dabigatran tự do và dabigatran đang gắn thrombin với ái lực cao hơn thrombin khoảng 350 lần. Nhờ gắn và trung hòa trực tiếp chất ức chế thrombin trực tiếp này, idarucizumab đảo ngược hoàn toàn tác dụng chống đông của dabigatran chỉ trong vài phút với liều chuẩn 5 g tiêm tĩnh mạch khi xuất huyết nặng hoặc phẫu thuật khẩn.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Tổng hợp thuốc giải độc đặc hiệu – Dabigatran",
+    "distractorExplanations": [
+      "Andexanet alfa là protein mồi nhử mô phỏng yếu tố Xa bất hoạt, dùng để đảo ngược các thuốc ức chế trực tiếp yếu tố Xa (rivaroxaban, apixaban), không gắn dabigatran.",
+      "Idarucizumab là đoạn kháng thể đơn dòng nhân hóa (Fab) được thiết kế đặc hiệu để gắn chặt vào phân tử dabigatran tự do và dabigatran đang gắn thrombin với ái lực cao hơn thrombin khoảng 350 lần. Nhờ gắn và trung hòa trực tiếp chất ức chế thrombin trực tiếp này, idarucizumab đảo ngược hoàn toàn tác dụng chống đông của dabigatran chỉ trong vài phút với liều chuẩn 5 g tiêm tĩnh mạch khi xuất huyết nặng hoặc phẫu thuật khẩn.",
+      "Protamin sulfat là peptid mang điện tích dương dùng trung hòa heparin không phân đoạn mang điện tích âm, không có tác dụng trên dabigatran.",
+      "Vitamin K1 phục hồi tổng hợp các yếu tố đông máu II, VII, IX, X để giải độc thuốc kháng vitamin K (warfarin, acenocoumarol), không đối kháng trực tiếp dabigatran."
+    ]
+  },
+  {
+    "id": 1982,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc tiêm truyền tĩnh mạch được dùng để xử trí biến chứng phù nề não trong ngộ độc cấp:",
+    "options": [
+      "Furosemid",
+      "Natri bicarbonat",
+      "Mannitol",
+      "Dexamethason"
+    ],
+    "correct": 2,
+    "explanation": "Mannitol là thuốc lợi tiểu thẩm thấu làm tăng áp lực thẩm thấu huyết tương, tạo chênh lệch áp suất kéo nước từ khoảng kẽ và tế bào nhu mô não vào lòng mạch rồi đào thải qua thận. Trong hồi sức ngộ độc cấp, khi bệnh nhân xuất hiện biến chứng phù nề não đe dọa tụt kẹt não, giáo trình chỉ định tiêm truyền dung dịch mannitol để giảm áp lực nội sọ nhanh và bảo vệ tế bào thần kinh.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.1.4 Phù nề não)",
+    "distractorExplanations": [
+      "Furosemid là thuốc lợi tiểu quai dùng phối hợp để tăng bài niệu đẩy nhanh thải trừ chất độc qua thận (alcol, phenobarbital, salicylat), không phải thuốc ưu tiên đơn độc chống phù não theo giáo trình.",
+      "Natri bicarbonat dùng để kiềm hóa nước tiểu (thải acid yếu) hoặc kiềm hóa máu (ngộ độc TCA), không dùng để điều trị phù não do ngộ độc.",
+      "Mannitol là thuốc lợi tiểu thẩm thấu làm tăng áp lực thẩm thấu huyết tương, tạo chênh lệch áp suất kéo nước từ khoảng kẽ và tế bào nhu mô não vào lòng mạch rồi đào thải qua thận. Trong hồi sức ngộ độc cấp, khi bệnh nhân xuất hiện biến chứng phù nề não đe dọa tụt kẹt não, giáo trình chỉ định tiêm truyền dung dịch mannitol để giảm áp lực nội sọ nhanh và bảo vệ tế bào thần kinh.",
+      "Dexamethason là corticosteroid thường dùng trong phù não do u não hoặc viêm, không phải thuốc được chỉ định cho biến chứng phù não trong ngộ độc cấp."
+    ]
+  },
+  {
+    "id": 1983,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Nhóm hóa chất bảo vệ thực vật gây nhiễm độc thần kinh muộn kèm thoái hóa sợi trục do ức chế enzym khác ngoài cholinesterase:",
+    "options": [
+      "Hợp chất thủy ngân hữu cơ",
+      "Thuốc trừ sâu carbamat",
+      "Dẫn chất chlorhydrocarbon",
+      "Dẫn chất phospho hữu cơ"
+    ],
+    "correct": 3,
+    "explanation": "Bên cạnh cơ chế phosphoryl hóa vị trí este làm ức chế cholinesterase gây hội chứng cường cholinergic cấp, một số dẫn chất phospho hữu cơ còn ức chế một enzym khác trong tổ chức thần kinh (esterase đích thần kinh). Hệ quả là xuất hiện nhiễm độc thần kinh muộn với biểu hiện bệnh lý đa thần kinh tiến triển kèm liệt và thoái hóa sợi trục (axon), thường không đáp ứng với atropin.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.1.1 Phospho hữu cơ)",
+    "distractorExplanations": [
+      "Hợp chất thủy ngân hữu cơ (diệt nấm, diệt mối) gây độc thần kinh do gắn nhóm -SH và tổn thương tiểu não, không phải qua cơ chế ức chế enzym este đích của sợi trục.",
+      "Các carbamat cũng ức chế cholinesterase (qua cơ chế carbamoyl hóa) nhưng tác dụng ngắn hơn và hồi phục nhanh hơn, không gây bệnh lý đa thần kinh thoái hóa sợi trục muộn như phospho hữu cơ.",
+      "Dẫn chất chlorhydrocarbon chuyển hóa chậm và bền vững trong môi trường hơn phospho hữu cơ, tác động chủ yếu trên kênh ion màng nơron gây kích thích co giật, không có cơ chế gây thoái hóa sợi trục kiểu này.",
+      "Bên cạnh cơ chế phosphoryl hóa vị trí este làm ức chế cholinesterase gây hội chứng cường cholinergic cấp, một số dẫn chất phospho hữu cơ còn ức chế một enzym khác trong tổ chức thần kinh (esterase đích thần kinh). Hệ quả là xuất hiện nhiễm độc thần kinh muộn với biểu hiện bệnh lý đa thần kinh tiến triển kèm liệt và thoái hóa sợi trục (axon), thường không đáp ứng với atropin."
+    ]
+  },
+  {
+    "id": 1984,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chất tạo chelat phân cực mạnh, gắn kim loại ngoài tế bào tốt hơn trong tế bào, liều cao gây thoái hóa ống thận:",
+    "options": [
+      "EDTA calci dinatri",
+      "Deferoxamin",
+      "Dimercaprol",
+      "Penicillamin"
+    ],
+    "correct": 0,
+    "explanation": "EDTA calci dinatri mang tính phân cực rất mạnh nên hấp thu kém qua đường uống (phải truyền tĩnh mạch chậm hoặc tiêm bắp) và khó thấm qua màng tế bào. Do đó thuốc chủ yếu tạo phức chelat với ion chì và một số kim loại nặng ở khoang ngoài tế bào, còn dùng dưới dạng muối calci dinatri để tránh gắp Ca2+ nội sinh gây hạ calci máu cấp. Khi thải qua thận ở liều cao, phức hợp gây độc trực tiếp làm thoái hóa ống thận, glucose niệu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.3 EDTA calci dinatri)",
+    "distractorExplanations": [
+      "EDTA calci dinatri mang tính phân cực rất mạnh nên hấp thu kém qua đường uống (phải truyền tĩnh mạch chậm hoặc tiêm bắp) và khó thấm qua màng tế bào. Do đó thuốc chủ yếu tạo phức chelat với ion chì và một số kim loại nặng ở khoang ngoài tế bào, còn dùng dưới dạng muối calci dinatri để tránh gắp Ca2+ nội sinh gây hạ calci máu cấp. Khi thải qua thận ở liều cao, phức hợp gây độc trực tiếp làm thoái hóa ống thận, glucose niệu.",
+      "Deferoxamin là chất tạo chelat đặc hiệu với sắt tự do/ferritin, thường gây ban đỏ, mề đay hoặc tụt huyết áp khi tiêm tĩnh mạch, không phải chất gây thoái hóa ống thận điển hình của nhóm giải độc chì.",
+      "Dimercaprol tan trong dầu, thấm tốt vào tế bào để hoạt hóa lại enzym chứa nhóm -SH; tác dụng phụ nổi bật là tăng huyết áp, tim nhanh và ức chế tuyến giáp khi dùng kéo dài.",
+      "Penicillamin dùng đường uống để thải trừ đồng trong bệnh Wilson, đặc trưng bởi nguy cơ dị ứng chéo penicillin và thiếu vitamin B6 hơn là phân cực chỉ gắp ngoài tế bào."
+    ]
+  },
+  {
+    "id": 1985,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trong các chất sau, thuốc nào đối kháng opiat thuần túy mà không có tính chất chủ vận trên thụ thể?",
+    "options": [
+      "Nalorphin",
+      "Naloxon",
+      "Levalorphan",
+      "Propoxyphen"
+    ],
+    "correct": 1,
+    "explanation": "Naloxon là chất đối kháng cạnh tranh thuần túy trên các thụ thể opiat mà hoàn toàn không có hoạt tính chủ vận nội tại. Nhờ đặc điểm này, naloxon đảo ngược hiệu quả tình trạng ức chế thần kinh trung ương và ức chế hô hấp do cả opiat tự nhiên lẫn tổng hợp mà không tự gây thêm suy hô hấp khi dùng cho bệnh nhân hôn mê không do opiat, khắc phục nhược điểm của nalorphin và levalorphan.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.1 Naloxon)",
+    "distractorExplanations": [
+      "Nalorphin tuy đối kháng opiat nhưng vẫn mang tính chất chủ vận một phần trên thụ thể opiat nên có thể tự gây ức chế hô hấp và rối loạn tâm thần.",
+      "Naloxon là chất đối kháng cạnh tranh thuần túy trên các thụ thể opiat mà hoàn toàn không có hoạt tính chủ vận nội tại. Nhờ đặc điểm này, naloxon đảo ngược hiệu quả tình trạng ức chế thần kinh trung ương và ức chế hô hấp do cả opiat tự nhiên lẫn tổng hợp mà không tự gây thêm suy hô hấp khi dùng cho bệnh nhân hôn mê không do opiat, khắc phục nhược điểm của nalorphin và levalorphan.",
+      "Levalorphan tương tự nalorphin: vừa đối kháng opiat vừa có hoạt tính chủ vận trên thụ thể opiat, kém an toàn hơn naloxon.",
+      "Propoxyphen là một opiat tổng hợp có tác dụng chủ vận gây ngộ độc ức chế hô hấp, không phải chất đối kháng giải độc."
+    ]
+  },
+  {
+    "id": 1986,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc giải độc cắt cơn co giật kháng trị do ngộ độc cấp isoniazid theo nguyên tắc gram đổi gram:",
+    "options": [
+      "Diazepam",
+      "Phenobarbital",
+      "Pyridoxin",
+      "Flumazenil"
+    ],
+    "correct": 2,
+    "explanation": "Isoniazid (INH) tạo phức hydrazon làm bất hoạt và tăng thải trừ vitamin B6 (pyridoxin), làm suy giảm hoạt tính enzym glutamat decarboxylase nên cạn kiệt chất dẫn truyền ức chế GABA ở não, dẫn đến co giật liên tục kháng thuốc chống động kinh thông thường. Tiêm tĩnh mạch chậm pyridoxin theo tỷ lệ gram đổi gram với lượng INH đã uống giúp tái sinh GABA nội sinh và cắt cơn co giật đặc hiệu.",
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Ngộ độc Isoniazid)",
+    "distractorExplanations": [
+      "Diazepam tăng cường tác dụng của GABA có sẵn trên thụ thể GABA-A; khi ngộ độc INH làm cạn kiệt nguồn GABA ở não, diazepam đơn độc thường không cắt được cơn co giật.",
+      "Phenobarbital tác động trên kênh Cl- gắn thụ thể GABA-A nhưng không bổ sung được lượng pyridoxin bị bất hoạt để khôi phục tổng hợp GABA.",
+      "Isoniazid (INH) tạo phức hydrazon làm bất hoạt và tăng thải trừ vitamin B6 (pyridoxin), làm suy giảm hoạt tính enzym glutamat decarboxylase nên cạn kiệt chất dẫn truyền ức chế GABA ở não, dẫn đến co giật liên tục kháng thuốc chống động kinh thông thường. Tiêm tĩnh mạch chậm pyridoxin theo tỷ lệ gram đổi gram với lượng INH đã uống giúp tái sinh GABA nội sinh và cắt cơn co giật đặc hiệu.",
+      "Flumazenil đối kháng thụ thể benzodiazepin làm giảm tác dụng ức chế của GABA, hoàn toàn chống chỉ định vì càng làm nặng thêm cơn co giật."
+    ]
+  },
+  {
+    "id": 1987,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các biểu hiện sau thường gặp trong ngộ độc mạn tính arsen vô cơ, TRỪ:",
+    "options": [
+      "Thủng vách ngăn mũi",
+      "Tăng sừng hóa lòng bàn tay",
+      "Bệnh thần kinh cảm giác",
+      "Lắng đọng ở thủy tinh thể"
+    ],
+    "correct": 3,
+    "explanation": "Ngộ độc mạn tính arsen vô cơ gây tổn thương kéo dài tại da, niêm mạc và thần kinh ngoại biên: kích ứng da, thủng vách ngăn mũi, tăng sừng hóa lòng bàn tay bàn chân, viêm giác mạc, rụng tóc, bệnh thần kinh cảm giác, nhiễm mỡ gan và ức chế tủy xương. Ngược lại, hiện tượng lắng đọng kim loại ở thủy tinh thể kèm rối loạn tiểu não, viêm lợi, rụng răng là biểu hiện đặc trưng của ngộ độc mạn tính thủy ngân.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.2 Arsen & 1.2.3 Thủy ngân)",
+    "distractorExplanations": [
+      "Thủng vách ngăn mũi do kích ứng và hoại tử niêm mạc kéo dài là dấu hiệu kinh điển của nhiễm độc mạn tính arsen vô cơ.",
+      "Tăng sừng hóa lòng bàn tay, bàn chân là biểu hiện da đặc trưng khi tiếp xúc mạn tính với arsen vô cơ.",
+      "Bệnh thần kinh cảm giác (tê bì, đau kiểu găng – tất) là biến chứng thường gặp trong ngộ độc mạn tính arsen vô cơ.",
+      "Ngộ độc mạn tính arsen vô cơ gây tổn thương kéo dài tại da, niêm mạc và thần kinh ngoại biên: kích ứng da, thủng vách ngăn mũi, tăng sừng hóa lòng bàn tay bàn chân, viêm giác mạc, rụng tóc, bệnh thần kinh cảm giác, nhiễm mỡ gan và ức chế tủy xương. Ngược lại, hiện tượng lắng đọng kim loại ở thủy tinh thể kèm rối loạn tiểu não, viêm lợi, rụng răng là biểu hiện đặc trưng của ngộ độc mạn tính thủy ngân."
+    ]
+  },
+  {
+    "id": 1988,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Phát biểu nào sau đây SAI khi nói về phương pháp lọc máu qua hộp lọc chứa chất hấp phụ?",
+    "options": [
+      "Không cần dùng thuốc chống đông máu",
+      "Loại được nhiều chất ít tan trong nước",
+      "Loại tốt chất có phân tử lượng lớn",
+      "Có thể gây giảm tế bào máu và tắc mạch"
+    ],
+    "correct": 0,
+    "explanation": "Trong kỹ thuật lọc máu (hemoperfusion), máu bệnh nhân được bơm trực tiếp qua hộp lọc chứa chất hấp phụ (như than hoạt bọc màng) rồi trả về tuần hoàn, nên bắt buộc phải dùng thuốc chống đông heparin để phòng đông máu trong hệ thống lọc. Phương pháp này loại tốt các chất độc phân tử lượng lớn, ít tan trong nước nhưng có nguy cơ gây giảm tiểu cầu/tế bào máu, chảy máu hoặc tắc mạch nên ngày nay ít dùng hơn thận nhân tạo.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.2 Thẩm tách và lọc máu)",
+    "distractorExplanations": [
+      "Trong kỹ thuật lọc máu (hemoperfusion), máu bệnh nhân được bơm trực tiếp qua hộp lọc chứa chất hấp phụ (như than hoạt bọc màng) rồi trả về tuần hoàn, nên bắt buộc phải dùng thuốc chống đông heparin để phòng đông máu trong hệ thống lọc. Phương pháp này loại tốt các chất độc phân tử lượng lớn, ít tan trong nước nhưng có nguy cơ gây giảm tiểu cầu/tế bào máu, chảy máu hoặc tắc mạch nên ngày nay ít dùng hơn thận nhân tạo.",
+      "Đúng vì lọc máu dựa vào ái lực hấp phụ bề mặt chứ không đòi hỏi chất độc phải hòa tan cao trong nước như thẩm tách.",
+      "Đúng với bản chất của lọc máu hấp phụ: chất độc phân tử lượng lớn bám trực tiếp vào vật liệu hấp phụ nên được loại hiệu quả hơn so với màng khuếch tán.",
+      "Đúng vì tiếp xúc trực tiếp máu với cột hấp phụ và heparin dễ gây phá hủy/giảm tế bào máu, xuất huyết hoặc tắc mạch."
+    ]
+  },
+  {
+    "id": 1989,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Vì sao CuSO4 và ZnSO4 hiện nay không còn được dùng để gây nôn trong xử trí ngộ độc cấp?",
+    "options": [
+      "Gây ức chế mạnh trung tâm hô hấp hành não",
+      "Tác dụng kém chắc chắn, gây độc gan thận",
+      "Làm tăng hấp thu chất độc tan trong lipid",
+      "Gây bỏng hoại tử niêm mạc thực quản dạ dày"
+    ],
+    "correct": 1,
+    "explanation": "Trước đây dung dịch CuSO4 và ZnSO4 từng được dùng để kích thích niêm mạc dạ dày gây nôn, nhưng hiện nay đã bị loại bỏ vì hai lý do: hiệu quả gây nôn không chắc chắn, và khi không nôn được chúng bị hấp thu qua đường tiêu hóa gây ngộ độc kim loại với gan, thận cũng như làm tổn thương mao mạch. Hiện tại chỉ ưu tiên bột/siro ipeca hoặc apomorphin khi còn chỉ định gây nôn.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.1 Gây nôn)",
+    "distractorExplanations": [
+      "CuSO4 và ZnSO4 không có cơ chế ức chế trực tiếp trung tâm hô hấp ở hành não như opioid hay thuốc an thần gây ngủ.",
+      "Trước đây dung dịch CuSO4 và ZnSO4 từng được dùng để kích thích niêm mạc dạ dày gây nôn, nhưng hiện nay đã bị loại bỏ vì hai lý do: hiệu quả gây nôn không chắc chắn, và khi không nôn được chúng bị hấp thu qua đường tiêu hóa gây ngộ độc kim loại với gan, thận cũng như làm tổn thương mao mạch. Hiện tại chỉ ưu tiên bột/siro ipeca hoặc apomorphin khi còn chỉ định gây nôn.",
+      "Hai muối vô cơ này không đóng vai trò dung môi hòa tan để làm tăng hấp thu các chất độc thân dầu qua niêm mạc ruột.",
+      "Tổn thương bỏng hoại tử niêm mạc thực quản – dạ dày là đặc điểm của acid mạnh và base mạnh, không phải cơ chế loại bỏ CuSO4/ZnSO4."
+    ]
+  },
+  {
+    "id": 1990,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Biện pháp làm rỗng dạ dày vẫn có thể còn hiệu quả sau 10–12 giờ uống trong ngộ độc các thuốc sau, TRỪ:",
+    "options": [
+      "Salicylat",
+      "Phenytoin",
+      "Paracetamol",
+      "Atropin"
+    ],
+    "correct": 2,
+    "explanation": "Thông thường các biện pháp làm rỗng dạ dày chỉ đạt kết quả tốt trong khoảng 4 giờ đầu sau uống. Ngoại lệ có thể kéo dài đến 10–12 giờ gặp ở salicylat (làm chậm rỗng dạ dày, dễ kết vón), thuốc kháng cholinergic như atropin (giảm mạnh nhu động dạ dày – ruột) và phenytoin (hấp thu chậm, thất thường). Paracetamol hấp thu rất nhanh ở ruột non nên sau 10–12 giờ việc làm rỗng dạ dày không còn giá trị.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.1 Làm giảm hấp thu)",
+    "distractorExplanations": [
+      "Các salicylat làm chậm tháo rỗng dạ dày nên thuốc vẫn có thể tồn lưu trong dạ dày tới 10–12 giờ sau uống.",
+      "Phenytoin hấp thu chậm và thất thường qua ống tiêu hóa nên cửa sổ làm rỗng dạ dày có thể kéo dài tới 10–12 giờ.",
+      "Thông thường các biện pháp làm rỗng dạ dày chỉ đạt kết quả tốt trong khoảng 4 giờ đầu sau uống. Ngoại lệ có thể kéo dài đến 10–12 giờ gặp ở salicylat (làm chậm rỗng dạ dày, dễ kết vón), thuốc kháng cholinergic như atropin (giảm mạnh nhu động dạ dày – ruột) và phenytoin (hấp thu chậm, thất thường). Paracetamol hấp thu rất nhanh ở ruột non nên sau 10–12 giờ việc làm rỗng dạ dày không còn giá trị.",
+      "Atropin thuộc nhóm kháng cholinergic làm giảm nhu động dạ dày và ruột, giữ chất độc ở đường tiêu hóa lâu tới 10–12 giờ."
+    ]
+  },
+  {
+    "id": 1991,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN suy thận mạn uống quá liều thuốc, sau rửa dạ dày và uống than hoạt, chất tẩy nào sau đây cần TRÁNH dùng nhắc lại?",
+    "options": [
+      "Sorbitol",
+      "Natri sulfat",
+      "Polyethylen glycol",
+      "Magie sulfat"
+    ],
+    "correct": 3,
+    "explanation": "Các thuốc tẩy muối như magie sulfat, magie citrat có một phần ion Mg2+ được hấp thu qua niêm mạc ruột và thải trừ qua thận. Ở người suy thận mạn hoặc chức năng thận kém, Mg2+ không được đào thải kịp sẽ tích lũy trong máu gây tăng magie máu (ức chế thần kinh cơ, tụt huyết áp, rối loạn nhịp tim), nhất là khi dùng nhắc lại. Do đó cần tránh các muối magie ở bệnh nhân suy thận.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.1 Dùng các chất tẩy)",
+    "distractorExplanations": [
+      "Sorbitol là chất tẩy thẩm thấu không chứa magie; tuy cần theo dõi cân bằng nước – điện giải khi lặp lại nhưng không gây tích lũy độc tính Mg2+ ở người suy thận.",
+      "Natri sulfat là thuốc tẩy muối không chứa ion Mg2+ nên không gây biến chứng tăng magie máu đặc hiệu như magie sulfat.",
+      "Polyethylen glycol (PEG) là dung dịch rửa toàn bộ ruột đẳng trương không hấp thu, không gây tích lũy muối magie ở bệnh nhân suy thận.",
+      "Các thuốc tẩy muối như magie sulfat, magie citrat có một phần ion Mg2+ được hấp thu qua niêm mạc ruột và thải trừ qua thận. Ở người suy thận mạn hoặc chức năng thận kém, Mg2+ không được đào thải kịp sẽ tích lũy trong máu gây tăng magie máu (ức chế thần kinh cơ, tụt huyết áp, rối loạn nhịp tim), nhất là khi dùng nhắc lại. Do đó cần tránh các muối magie ở bệnh nhân suy thận."
+    ]
+  },
+  {
+    "id": 1992,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Công nhân bị acid sulfuric đậm đặc bắn vào mắt và da cẳng tay. Xử trí sơ cứu đúng ngay lập tức là:",
+    "options": [
+      "Rửa liên tục bằng nước sạch 10–15 phút",
+      "Nhỏ dung dịch kiềm nhẹ để trung hòa ngay",
+      "Lau khô bằng gạc vô khuẩn trước khi rửa",
+      "Băng kín mắt bằng gạc ẩm rồi chuyển viện"
+    ],
+    "correct": 0,
+    "explanation": "Khi acid hoặc base mạnh tiếp xúc trực tiếp da, mắt và niêm mạc, nguyên tắc sơ cứu hàng đầu là rửa ngay lập tức với thật nhiều nước sạch (tại mắt phải rửa liên tục 10–15 phút) rồi chuyển chuyên khoa sớm. Tuyệt đối không dùng acid hoặc base yếu để trung hòa vì phản ứng trung hòa giải phóng nhiệt lượng lớn sẽ làm bỏng sâu và hoại tử nặng thêm tổ chức giác mạc, da.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.1.5 Nhiễm độc tại chỗ)",
+    "distractorExplanations": [
+      "Khi acid hoặc base mạnh tiếp xúc trực tiếp da, mắt và niêm mạc, nguyên tắc sơ cứu hàng đầu là rửa ngay lập tức với thật nhiều nước sạch (tại mắt phải rửa liên tục 10–15 phút) rồi chuyển chuyên khoa sớm. Tuyệt đối không dùng acid hoặc base yếu để trung hòa vì phản ứng trung hòa giải phóng nhiệt lượng lớn sẽ làm bỏng sâu và hoại tử nặng thêm tổ chức giác mạc, da.",
+      "Tuyệt đối cấm nhỏ kiềm hay dung dịch trung hòa đặc hiệu vì phản ứng trung hòa sinh nhiệt sẽ gây bỏng nhiệt cộng hưởng làm hỏng giác mạc và da nặng hơn.",
+      "Chần chừ lau khô trước khi rửa làm kéo dài thời gian tiếp xúc của acid đậm đặc với mô sống và có thể chà xát làm tổn thương thêm biểu mô giác mạc.",
+      "Băng kín mắt mà chưa rửa trôi hóa chất sẽ giữ nguyên acid tại kết mạc và giác mạc, dẫn đến thủng giác mạc và mù vĩnh viễn."
+    ]
+  },
+  {
+    "id": 1993,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trẻ uống nhầm thuốc quá liều được cho uống siro ipeca để gây nôn. Thời điểm thích hợp nhất để uống than hoạt là:",
+    "options": [
+      "Ngay trước khi uống ipeca",
+      "Sau khi trẻ đã nôn xong",
+      "Trộn chung uống cùng ipeca",
+      "Cách 15 phút trước gây nôn"
+    ],
+    "correct": 1,
+    "explanation": "Than hoạt có khả năng hấp phụ không chọn lọc nhiều hoạt chất hữu cơ trong lòng ống tiêu hóa. Nếu uống than hoạt trước hoặc cùng lúc với bột/siro ipeca, than hoạt sẽ hấp phụ ngay các alcaloid gây nôn (emetin, cephaelin) của ipeca; kết quả là bệnh nhân vừa không nôn được để tống chất độc, vừa mất diện tích bề mặt than hoạt để hấp phụ chất độc chính. Vì vậy bắt buộc chỉ uống than hoạt sau khi ipeca đã phát huy tác dụng gây nôn.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.1 Dùng chất hấp phụ)",
+    "distractorExplanations": [
+      "Uống than hoạt trước ipeca khiến than hoạt hấp phụ toàn bộ hoạt chất của ipeca ngay khi vào dạ dày, làm mất tác dụng gây nôn.",
+      "Than hoạt có khả năng hấp phụ không chọn lọc nhiều hoạt chất hữu cơ trong lòng ống tiêu hóa. Nếu uống than hoạt trước hoặc cùng lúc với bột/siro ipeca, than hoạt sẽ hấp phụ ngay các alcaloid gây nôn (emetin, cephaelin) của ipeca; kết quả là bệnh nhân vừa không nôn được để tống chất độc, vừa mất diện tích bề mặt than hoạt để hấp phụ chất độc chính. Vì vậy bắt buộc chỉ uống than hoạt sau khi ipeca đã phát huy tác dụng gây nôn.",
+      "Trộn chung hai thuốc làm chúng bất hoạt lẫn nhau trong dạ dày, vừa không nôn vừa giảm khả năng gắn chất độc của than hoạt.",
+      "Than hoạt còn lưu trong dạ dày sau 15 phút vẫn sẽ bám và vô hiệu hóa siro ipeca uống vào sau đó."
+    ]
+  },
+  {
+    "id": 1994,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trẻ 4 tuổi uống nhầm thuốc ngủ được chỉ định rửa dạ dày cấp cứu. Dung dịch và thể tích mỗi lần bơm phù hợp:",
+    "options": [
+      "Nước cất vô khuẩn, 50–100 mL",
+      "NaCl 0,9% hoặc 0,45%, 200–300 mL",
+      "NaCl 0,9% hoặc 0,45%, 50–100 mL",
+      "Glucose 5% đẳng trương, 150–200 mL"
+    ],
+    "correct": 2,
+    "explanation": "Khi rửa dạ dày ở trẻ em, thể tích dịch bơm mỗi lần phải giới hạn khoảng 50–100 mL (so với 200–300 mL ở người lớn) để tránh giãn dạ dày cấp và đẩy chất độc qua môn vị xuống ruột non. Đặc biệt, trẻ em dung nạp kém với dung dịch không chứa điện giải (dễ ngộ độc nước, hạ natri máu) nên không dùng nước thường mà phải dùng NaCl 0,9% hoặc 0,45%.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.1 Rửa dạ dày)",
+    "distractorExplanations": [
+      "Không dùng nước thường hoặc nước cất không có điện giải để rửa dạ dày ở trẻ em vì nguy cơ hấp thu gây ngộ độc nước và hạ natri máu.",
+      "Thể tích 200–300 mL mỗi lần là liều dùng cho người lớn; bơm lượng này cho trẻ 4 tuổi quá lớn dễ gây trào ngược và tống thuốc xuống ruột.",
+      "Khi rửa dạ dày ở trẻ em, thể tích dịch bơm mỗi lần phải giới hạn khoảng 50–100 mL (so với 200–300 mL ở người lớn) để tránh giãn dạ dày cấp và đẩy chất độc qua môn vị xuống ruột non. Đặc biệt, trẻ em dung nạp kém với dung dịch không chứa điện giải (dễ ngộ độc nước, hạ natri máu) nên không dùng nước thường mà phải dùng NaCl 0,9% hoặc 0,45%.",
+      "Dung dịch không có chất điện giải (như glucose 5%) và thể tích 150–200 mL không phù hợp với tiêu chuẩn rửa dạ dày nhi khoa theo giáo trình."
+    ]
+  },
+  {
+    "id": 1995,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN tiêm bắp dimercaprol liều cao kéo dài nhiều ngày để giải độc kim loại nặng cần theo dõi biến chứng nào sau đây?",
+    "options": [
+      "Thoái hóa ống thận cấp",
+      "Hạ huyết áp tư thế nặng",
+      "Thiếu hụt vitamin B6",
+      "Ức chế chức năng tuyến giáp"
+    ],
+    "correct": 3,
+    "explanation": "Dimercaprol (BAL) là hợp chất dithiol tiêm bắp sâu giúp hoạt hóa lại các enzym chứa nhóm -SH bị kim loại nặng bất hoạt (asen, thủy ngân, vàng, phối hợp giải độc chì). Ngoài các phản ứng cấp như buồn nôn, đau đầu, tim đập nhanh và tăng huyết áp, khi dùng dimercaprol kéo dài nhiều ngày còn có thể gây ức chế chức năng tuyến giáp nên cần lưu ý theo dõi lâm sàng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.5 Dimercaprol)",
+    "distractorExplanations": [
+      "Thoái hóa ống thận cấp khi dùng liều cao là độc tính đặc trưng của EDTA calci dinatri, không phải biến chứng chính của dimercaprol.",
+      "Dimercaprol thường gây tăng huyết áp và nhịp tim nhanh (hạ huyết áp khi tiêm tĩnh mạch là tác dụng bất lợi của deferoxamin).",
+      "Thiếu hụt vitamin B6 là tác dụng phụ cần bù dự phòng khi điều trị bằng penicillamin (không phải dimercaprol).",
+      "Dimercaprol (BAL) là hợp chất dithiol tiêm bắp sâu giúp hoạt hóa lại các enzym chứa nhóm -SH bị kim loại nặng bất hoạt (asen, thủy ngân, vàng, phối hợp giải độc chì). Ngoài các phản ứng cấp như buồn nôn, đau đầu, tim đập nhanh và tăng huyết áp, khi dùng dimercaprol kéo dài nhiều ngày còn có thể gây ức chế chức năng tuyến giáp nên cần lưu ý theo dõi lâm sàng."
+    ]
+  },
+  {
+    "id": 1996,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trong xử trí chảy máu do quá liều heparin không phân đoạn, cứ 1 mg protamin sulfat tĩnh mạch chậm trung hòa khoảng:",
+    "options": [
+      "100 IU heparin",
+      "50 IU heparin",
+      "500 IU heparin",
+      "1000 IU heparin"
+    ],
+    "correct": 0,
+    "explanation": "Protamin sulfat là một peptid có tính base mạnh mang điện tích dương cao, tạo liên kết ion muối bền vững để trung hòa tức thì phân tử heparin không phân đoạn (UFH) mang điện tích âm mạnh. Theo quy chuẩn tính liều, 1 mg protamin sulfat trung hòa được khoảng 100 IU UFH (với heparin trọng lượng phân tử thấp chỉ trung hòa được khoảng 60%) và phải tiêm tĩnh mạch chậm để tránh tụt huyết áp, phản vệ.",
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Heparin không phân đoạn)",
+    "distractorExplanations": [
+      "Protamin sulfat là một peptid có tính base mạnh mang điện tích dương cao, tạo liên kết ion muối bền vững để trung hòa tức thì phân tử heparin không phân đoạn (UFH) mang điện tích âm mạnh. Theo quy chuẩn tính liều, 1 mg protamin sulfat trung hòa được khoảng 100 IU UFH (với heparin trọng lượng phân tử thấp chỉ trung hòa được khoảng 60%) và phải tiêm tĩnh mạch chậm để tránh tụt huyết áp, phản vệ.",
+      "Mức 50 IU heparin cho mỗi 1 mg protamin sulfat là ước lượng thấp hơn thực tế khả năng trung hòa UFH, dễ dẫn đến tính thừa liều protamin gây chống đông nghịch lý.",
+      "Mức 500 IU heparin quá cao so với khả năng trung hòa thực tế của 1 mg protamin sulfat, sẽ gây thiếu liều và không cầm được máu.",
+      "Mức 1000 IU heparin cao gấp 10 lần tỷ lệ thực tế (~100 IU/mg), làm bệnh nhân tiếp tục xuất huyết nặng do không trung hòa đủ heparin."
+    ]
+  },
+  {
+    "id": 1997,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Liệu pháp than hoạt đa liều (MDAC) phát huy hiệu quả giải độc qua cơ chế \"thẩm tách ruột\" ở các thuốc sau, TRỪ:",
+    "options": [
+      "Theophyllin",
+      "Muối sắt",
+      "Phenobarbital",
+      "Carbamazepin"
+    ],
+    "correct": 1,
+    "explanation": "Than hoạt đa liều (0,5 g/kg mỗi 2–4 giờ) cắt đứt chu kỳ gan – ruột và tạo gradient nồng độ kéo chất độc từ máu khuếch tán ngược vào lòng ruột (thẩm tách ruột), rất hiệu quả với các thuốc có thể tích phân bố nhỏ/trung bình và thải qua mật hoặc niêm mạc ruột như theophyllin, carbamazepin, phenobarbital, dapson, quinin. Ngược lại, muối sắt là ion kim loại vô cơ không gắn vào than hoạt nên hoàn toàn không có chỉ định MDAC.",
+    "reference": "Tài liệu Dược lý lâm sàng – Biện pháp hạn chế hấp thu (Than hoạt đa liều)",
+    "distractorExplanations": [
+      "Theophyllin khuếch tán mạnh qua niêm mạc ruột vào lòng ruột và bám tốt vào than hoạt, là chỉ định kinh điển của than hoạt đa liều.",
+      "Than hoạt đa liều (0,5 g/kg mỗi 2–4 giờ) cắt đứt chu kỳ gan – ruột và tạo gradient nồng độ kéo chất độc từ máu khuếch tán ngược vào lòng ruột (thẩm tách ruột), rất hiệu quả với các thuốc có thể tích phân bố nhỏ/trung bình và thải qua mật hoặc niêm mạc ruột như theophyllin, carbamazepin, phenobarbital, dapson, quinin. Ngược lại, muối sắt là ion kim loại vô cơ không gắn vào than hoạt nên hoàn toàn không có chỉ định MDAC.",
+      "Phenobarbital có chu kỳ gan – ruột và đào thải qua niêm mạc ruột nên than hoạt đa liều giúp rút ngắn đáng kể thời gian bán thải.",
+      "Carbamazepin có chu kỳ gan – ruột và hấp thu kéo dài, đáp ứng rất tốt với thẩm tách ruột bằng than hoạt đa liều."
+    ]
+  },
+  {
+    "id": 1998,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "So với dẫn chất phospho hữu cơ, thuốc trừ sâu nhóm carbamat có đặc điểm sau, TRỪ:",
+    "options": [
+      "Ức chế theo cơ chế carbamoyl hóa",
+      "Tương đối bền vững hơn trong nước",
+      "Thời gian ức chế enzym kéo dài hơn",
+      "Khoảng cách liều độc – liều chết lớn hơn"
+    ],
+    "correct": 2,
+    "explanation": "Cả phospho hữu cơ và carbamat đều ức chế cholinesterase gây tăng acetylcholin nội sinh. Tuy nhiên, carbamat ức chế theo cơ chế carbamoyl hóa có tính thuận nghịch cao (chính cholinesterase và các esterase không đặc hiệu phân hủy được carbamat) nên thời gian tác dụng NGẮN hơn nhiều so với phospho hữu cơ và khoảng cách giữa liều độc tối thiểu với liều chết lớn hơn. Trong nước, carbamat cũng tương đối bền vững hơn.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.1.1 & 1.1.2)",
+    "distractorExplanations": [
+      "Đúng với carbamat: enzym cholinesterase bị bất hoạt qua phản ứng carbamoyl hóa tại vị trí este (khác với phosphoryl hóa của phospho hữu cơ).",
+      "Đúng theo giáo trình: trong môi trường nước, dẫn chất phospho hữu cơ kém bền vững hơn so với carbamat và chlorhydrocarbon.",
+      "Cả phospho hữu cơ và carbamat đều ức chế cholinesterase gây tăng acetylcholin nội sinh. Tuy nhiên, carbamat ức chế theo cơ chế carbamoyl hóa có tính thuận nghịch cao (chính cholinesterase và các esterase không đặc hiệu phân hủy được carbamat) nên thời gian tác dụng NGẮN hơn nhiều so với phospho hữu cơ và khoảng cách giữa liều độc tối thiểu với liều chết lớn hơn. Trong nước, carbamat cũng tương đối bền vững hơn.",
+      "Đúng vì khả năng hồi phục enzym nhanh hơn khiến khoảng cách giữa liều độc tối thiểu và liều tử vong của carbamat rộng hơn phospho hữu cơ."
+    ]
+  },
+  {
+    "id": 1999,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN ngộ độc atropin được tiêm tĩnh mạch chậm 1 mg physostigmin, sau đó xuất hiện biểu hiện quá liều cường cholinergic. Liều atropin dùng ngay là:",
+    "options": [
+      "4 mg",
+      "1 mg",
+      "2 mg",
+      "0,5 mg"
+    ],
+    "correct": 3,
+    "explanation": "Physostigmin (liều người lớn 0,5–1 mg tiêm tĩnh mạch chậm) vượt được hàng rào máu – não để đảo ngược mê sảng do kháng cholinergic nhưng có cửa sổ điều trị hẹp, dễ gây ngộ độc cường cholinergic nghiêm trọng (nhịp chậm, co thắt phế quản, co giật). Theo quy tắc xử trí của giáo trình, khi quá liều physostigmin phải tiêm ngay atropin với liều bằng 1/2 liều physostigmin dùng lần cuối (tức 0,5 mg cho lần tiêm 1 mg).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.2 Physostigmin)",
+    "distractorExplanations": [
+      "Liều 4 mg là liều quá lớn so với quy tắc 1/2 liều physostigmin lần cuối, gây tái ngộ độc nặng kháng cholinergic.",
+      "Liều 1 mg tương đương tỷ lệ 1:1 với liều physostigmin vừa tiêm, vượt gấp đôi mức quy định 1/2 liều dễ đẩy bệnh nhân quay lại hội chứng ngộ độc kháng cholinergic.",
+      "Liều 2 mg gấp đôi liều physostigmin dùng lần cuối, hoàn toàn quá liều atropin trong tình huống giải độc ngược.",
+      "Physostigmin (liều người lớn 0,5–1 mg tiêm tĩnh mạch chậm) vượt được hàng rào máu – não để đảo ngược mê sảng do kháng cholinergic nhưng có cửa sổ điều trị hẹp, dễ gây ngộ độc cường cholinergic nghiêm trọng (nhịp chậm, co thắt phế quản, co giật). Theo quy tắc xử trí của giáo trình, khi quá liều physostigmin phải tiêm ngay atropin với liều bằng 1/2 liều physostigmin dùng lần cuối (tức 0,5 mg cho lần tiêm 1 mg)."
+    ]
+  },
+  {
+    "id": 2000,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trẻ ngộ độc chì nặng kèm biểu hiện bệnh não do chì, lựa chọn đường dùng EDTA calci dinatri phù hợp nhất theo giáo trình là:",
+    "options": [
+      "Đường tiêm bắp",
+      "Truyền tĩnh mạch chậm",
+      "Tiêm tĩnh mạch nhanh",
+      "Đường uống chia liều"
+    ],
+    "correct": 0,
+    "explanation": "Thông thường EDTA calci dinatri (15–25 mg/kg, tối đa 50 mg/kg/ngày) được pha loãng trong glucose đẳng trương để tiêm truyền chậm tĩnh mạch. Tuy nhiên, khi ngộ độc chì đã có biểu hiện bệnh não do chì (phù não, tăng áp lực nội sọ), việc truyền tĩnh mạch dịch lượng lớn dễ làm nặng thêm tình trạng phù não và tăng nguy cơ huy động chì ồ ạt vào não; do đó giáo trình quy định chuyển sang đường tiêm bắp.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.3 EDTA calci dinatri)",
+    "distractorExplanations": [
+      "Thông thường EDTA calci dinatri (15–25 mg/kg, tối đa 50 mg/kg/ngày) được pha loãng trong glucose đẳng trương để tiêm truyền chậm tĩnh mạch. Tuy nhiên, khi ngộ độc chì đã có biểu hiện bệnh não do chì (phù não, tăng áp lực nội sọ), việc truyền tĩnh mạch dịch lượng lớn dễ làm nặng thêm tình trạng phù não và tăng nguy cơ huy động chì ồ ạt vào não; do đó giáo trình quy định chuyển sang đường tiêm bắp.",
+      "Truyền tĩnh mạch chậm trong dung dịch glucose đẳng trương là đường dùng chuẩn khi chưa có biến chứng não, nhưng cần tránh khi đã có bệnh não do chì để hạn chế quá tải dịch làm tăng phù não.",
+      "Không bao giờ tiêm tĩnh mạch nhanh EDTA calci dinatri vì nguy cơ độc thận cấp, rối loạn điện giải và huyết động.",
+      "Do mang tính phân cực rất mạnh, EDTA calci dinatri hấp thu kém qua đường tiêu hóa nên không dùng đường uống trong cấp cứu ngộ độc chì nặng."
+    ]
+  },
+  {
+    "id": 2001,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Để tăng thải trừ amphetamin qua thận bằng nguyên tắc bẫy ion, cần dùng thuốc nào và đích pH nước tiểu bao nhiêu?",
+    "options": [
+      "NaHCO3 1,4%, pH nước tiểu 7–8",
+      "NH4Cl, pH nước tiểu 4,5–5,5",
+      "NaHCO3 8,4%, pH nước tiểu 4,5–5,5",
+      "NH4Cl, pH nước tiểu 6,5–7,0"
+    ],
+    "correct": 1,
+    "explanation": "Amphetamin có bản chất là base yếu (tương tự strychnin). Khi acid hóa nước tiểu bằng NH4Cl (liều 75 mg/kg/ngày chia 4 lần uống hoặc tiêm chậm tĩnh mạch) để hạ pH nước tiểu xuống 4,5–5,5, amphetamin chuyển mạnh sang dạng ion hóa (BH+), không khuếch tán thụ động tái hấp thu qua biểu mô ống thận và bị thải nhanh ra ngoài theo cơ chế bẫy ion. Cần giám sát chặt cân bằng acid – base khi áp dụng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.2 Thay đổi pH nước tiểu)",
+    "distractorExplanations": [
+      "NaHCO3 1,4% nâng pH nước tiểu lên 7–8 (kiềm hóa) dùng cho chất có tính acid yếu như phenobarbital hoặc salicylat; nếu dùng cho amphetamin sẽ làm tăng dạng không ion hóa và tăng tái hấp thu.",
+      "Amphetamin có bản chất là base yếu (tương tự strychnin). Khi acid hóa nước tiểu bằng NH4Cl (liều 75 mg/kg/ngày chia 4 lần uống hoặc tiêm chậm tĩnh mạch) để hạ pH nước tiểu xuống 4,5–5,5, amphetamin chuyển mạnh sang dạng ion hóa (BH+), không khuếch tán thụ động tái hấp thu qua biểu mô ống thận và bị thải nhanh ra ngoài theo cơ chế bẫy ion. Cần giám sát chặt cân bằng acid – base khi áp dụng.",
+      "NaHCO3 là chất kiềm hóa chứ không thể hạ pH nước tiểu xuống mức 4,5–5,5.",
+      "NH4Cl đúng là thuốc acid hóa nước tiểu nhưng mức pH 6,5–7,0 chưa đủ acid để bẫy ion hiệu quả đối với các base yếu như amphetamin."
+    ]
+  },
+  {
+    "id": 2002,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Ngộ độc cấp arsen vô cơ thường gây nôn dữ dội, xuất huyết tiêu hóa kèm hơi thở và phân có mùi:",
+    "options": [
+      "Mùi trứng thối nồng nặc",
+      "Mùi hạnh nhân đắng rõ",
+      "Mùi tỏi và tanh kim loại",
+      "Mùi táo thối hoặc aceton"
+    ],
+    "correct": 2,
+    "explanation": "Trong ngộ độc cấp và bán cấp arsen vô cơ, bệnh nhân nôn dữ dội, đau bụng, viêm xuất huyết đường tiêu hóa kèm kích ứng da, thanh phế quản. Một dấu hiệu gợi ý rất đặc trưng trên lâm sàng được giáo trình nhấn mạnh là hơi thở và phân có mùi tỏi kèm vị tanh kim loại. Nhận diện nhanh dấu hiệu này giúp định hướng dùng sớm chất tạo chelat dimercaprol (BAL) tiêm bắp để cứu sống người bệnh.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.2 Arsen)",
+    "distractorExplanations": [
+      "Mùi trứng thối đặc trưng cho khí hydro sulfid (H2S) hoặc bản thân dung dịch dimercaprol, không phải mùi hơi thở và phân do ngộ độc arsen.",
+      "Mùi hạnh nhân đắng ở hơi thở là dấu hiệu gợi ý đặc trưng của ngộ độc cyanid (hydro cyanic), không phải arsen vô cơ.",
+      "Trong ngộ độc cấp và bán cấp arsen vô cơ, bệnh nhân nôn dữ dội, đau bụng, viêm xuất huyết đường tiêu hóa kèm kích ứng da, thanh phế quản. Một dấu hiệu gợi ý rất đặc trưng trên lâm sàng được giáo trình nhấn mạnh là hơi thở và phân có mùi tỏi kèm vị tanh kim loại. Nhận diện nhanh dấu hiệu này giúp định hướng dùng sớm chất tạo chelat dimercaprol (BAL) tiêm bắp để cứu sống người bệnh.",
+      "Mùi táo thối hoặc aceton gặp trong nhiễm toan ceton (đái tháo đường, nhịn đói) hoặc ngộ độc isopropanol, không gặp trong ngộ độc arsen."
+    ]
+  },
+  {
+    "id": 2003,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Protein mồi nhử mô phỏng yếu tố Xa bất hoạt để đảo ngược tác dụng chống đông của rivaroxaban và apixaban:",
+    "options": [
+      "Idarucizumab",
+      "Phức hợp PCC",
+      "Protamin sulfat",
+      "Andexanet alfa"
+    ],
+    "correct": 3,
+    "explanation": "Andexanet alfa là protein tái tổ hợp biến đổi mô phỏng cấu trúc yếu tố Xa nhưng không có hoạt tính đông máu (mồi nhử). Khi truyền tĩnh mạch, thuốc gắn chặt và cô lập các thuốc ức chế trực tiếp yếu tố Xa (rivaroxaban, apixaban) đang lưu hành trong tuần hoàn, giải phóng yếu tố Xa nội sinh để phục hồi quá trình đông máu trong xuất huyết đe dọa tính mạng hoặc phẫu thuật khẩn.",
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Rivaroxaban / Apixaban)",
+    "distractorExplanations": [
+      "Idarucizumab là đoạn kháng thể đơn dòng Fab đặc hiệu để trung hòa thuốc ức chế thrombin trực tiếp dabigatran, không gắn rivaroxaban hay apixaban.",
+      "Phức hợp prothrombin cô đặc (PCC) cung cấp thụ động các yếu tố II, VII, IX, X dùng ưu tiên trong quá liều kháng vitamin K, không phải protein mồi nhử đặc hiệu cho yếu tố Xa.",
+      "Protamin sulfat chỉ trung hòa heparin không phân đoạn (và một phần heparin trọng lượng phân tử thấp), không tác động lên nhóm ức chế Xa đường uống.",
+      "Andexanet alfa là protein tái tổ hợp biến đổi mô phỏng cấu trúc yếu tố Xa nhưng không có hoạt tính đông máu (mồi nhử). Khi truyền tĩnh mạch, thuốc gắn chặt và cô lập các thuốc ức chế trực tiếp yếu tố Xa (rivaroxaban, apixaban) đang lưu hành trong tuần hoàn, giải phóng yếu tố Xa nội sinh để phục hồi quá trình đông máu trong xuất huyết đe dọa tính mạng hoặc phẫu thuật khẩn."
+    ]
+  },
+  {
+    "id": 2004,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chất kích thích thần kinh trung ương đặc biệt có thể gây rung giật nhãn cầu khi ngộ độc cấp:",
+    "options": [
+      "Phencyclidin",
+      "Scopolamin",
+      "Amphetamin",
+      "Meperidin"
+    ],
+    "correct": 0,
+    "explanation": "Ngộ độc các chất kích thích thần kinh trung ương điển hình gây kích động, loạn thần, co giật, nhịp nhanh, tăng huyết áp, tăng trương lực cơ và tăng thân nhiệt kèm đổ mồ hôi. Riêng phencyclidin (PCP) còn tạo ra dấu hiệu rung giật nhãn cầu (theo chiều ngang, dọc hoặc xoay), là chi tiết lâm sàng đắt giá giúp nhận diện tác nhân gây kích thích TKTW này.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.3.1 Thuốc kích thích TKTW)",
+    "distractorExplanations": [
+      "Ngộ độc các chất kích thích thần kinh trung ương điển hình gây kích động, loạn thần, co giật, nhịp nhanh, tăng huyết áp, tăng trương lực cơ và tăng thân nhiệt kèm đổ mồ hôi. Riêng phencyclidin (PCP) còn tạo ra dấu hiệu rung giật nhãn cầu (theo chiều ngang, dọc hoặc xoay), là chi tiết lâm sàng đắt giá giúp nhận diện tác nhân gây kích thích TKTW này.",
+      "Scopolamin là chất kháng muscarinic gây ảo giác, giãn đồng tử, da khô nóng và bí tiểu, không thuộc nhóm kích thích TKTW gây rung giật nhãn cầu.",
+      "Amphetamin gây kích động, nhịp nhanh, tăng huyết áp, vã mồ hôi và giãn đồng tử nhưng không có dấu hiệu rung giật nhãn cầu đặc trưng như phencyclidin.",
+      "Meperidin là thuốc giảm đau nhóm opioid gây ức chế thần kinh trung ương, ức chế hô hấp và co đồng tử chứ không phải chất kích thích TKTW."
+    ]
+  },
+  {
+    "id": 2005,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Dung dịch đẳng trương dùng để rửa toàn bộ ruột (WBI) khi bệnh nhân uống viên sắt liều lớn hoặc thuốc phóng thích kéo dài:",
+    "options": [
+      "Magie sulfat",
+      "Polyethylen glycol",
+      "Sorbitol 70%",
+      "Natri bicarbonat"
+    ],
+    "correct": 1,
+    "explanation": "Rửa toàn bộ ruột (Whole Bowel Irrigation) dùng dung dịch điện giải đẳng trương chứa polyethylen glycol (PEG) truyền qua sonde dạ dày tốc độ 1–2 L/giờ cho tới khi dịch tháo hậu môn trong hoàn toàn. Nhờ tính đẳng trương và không hấp thu, PEG tống cơ học toàn bộ viên nén chưa tan (viên sắt, chế phẩm phóng thích kéo dài SR/ER/CR, gói ma túy) ra khỏi ruột mà không gây rối loạn nước – điện giải.",
+    "reference": "Tài liệu Dược lý lâm sàng – Biện pháp hạn chế hấp thu (Rửa toàn bộ ruột)",
+    "distractorExplanations": [
+      "Magie sulfat là thuốc tẩy muối ưu trương dùng liều ngắn, không phải dung dịch đẳng trương truyền liên tục rửa toàn bộ ruột và có nguy cơ tích lũy Mg2+ nếu suy thận.",
+      "Rửa toàn bộ ruột (Whole Bowel Irrigation) dùng dung dịch điện giải đẳng trương chứa polyethylen glycol (PEG) truyền qua sonde dạ dày tốc độ 1–2 L/giờ cho tới khi dịch tháo hậu môn trong hoàn toàn. Nhờ tính đẳng trương và không hấp thu, PEG tống cơ học toàn bộ viên nén chưa tan (viên sắt, chế phẩm phóng thích kéo dài SR/ER/CR, gói ma túy) ra khỏi ruột mà không gây rối loạn nước – điện giải.",
+      "Sorbitol 70% là chất tẩy thẩm thấu ưu trương thường phối hợp liều đơn với than hoạt, không dùng truyền lượng lớn để rửa toàn bộ ruột do dễ gây mất nước và rối loạn điện giải.",
+      "Natri bicarbonat 1,4% là dung dịch truyền tĩnh mạch để kiềm hóa nước tiểu hoặc kiềm hóa máu, không dùng làm dịch rửa toàn bộ ruột."
+    ]
+  },
+  {
+    "id": 2006,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Dẫn chất chì hữu cơ dễ bay hơi trong nhiên liệu động cơ ôtô, tan trong lipid và hấp thu mạnh qua da, hô hấp:",
+    "options": [
+      "Chì acetat",
+      "Chì oxyd",
+      "Tetraethyl chì",
+      "Chì carbonat"
+    ],
+    "correct": 2,
+    "explanation": "Tetraethyl chì (cùng tetramethyl chì) là các hợp chất chì hữu cơ có trong nhiên liệu động cơ đốt trong. Khác với muối chì vô cơ thấm kém qua da, chì hữu cơ rất dễ bay hơi và tan mạnh trong lipid nên xâm nhập nhanh qua cả da và đường hô hấp, dễ vượt qua hàng rào máu – não gây rối loạn thần kinh trung ương, ảo giác, mất ngủ, kích thích, co giật và hôn mê.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.1 Ngộ độc chì hữu cơ)",
+    "distractorExplanations": [
+      "Chì acetat là muối chì vô cơ/muối acid đơn giản hấp thu kém qua da và không bay hơi như tetraethyl chì.",
+      "Chì oxyd là dạng chì vô cơ thường gặp trong ngộ độc công nghiệp qua đường hít, không bay hơi và không phải phụ gia nhiên liệu ôtô như chì hữu cơ.",
+      "Tetraethyl chì (cùng tetramethyl chì) là các hợp chất chì hữu cơ có trong nhiên liệu động cơ đốt trong. Khác với muối chì vô cơ thấm kém qua da, chì hữu cơ rất dễ bay hơi và tan mạnh trong lipid nên xâm nhập nhanh qua cả da và đường hô hấp, dễ vượt qua hàng rào máu – não gây rối loạn thần kinh trung ương, ảo giác, mất ngủ, kích thích, co giật và hôn mê.",
+      "Chì carbonat là muối chì vô cơ kém tan, hấp thu kém qua da và không có tính chất bay hơi trong nhiên liệu động cơ."
+    ]
+  },
+  {
+    "id": 2007,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Dạng arsen gây tổn thương trực tiếp mao mạch, tăng tính thấm thành mạch dẫn đến mất nước và choáng nặng:",
+    "options": [
+      "Khí arsin (AsH3)",
+      "Muối arsenat hóa trị 5",
+      "Arsen nguyên tố",
+      "Arsen hóa trị 3"
+    ],
+    "correct": 3,
+    "explanation": "Trong các dạng arsen gây ngộ độc, arsen hóa trị 3 và khí arsin quan trọng nhất về lâm sàng nhưng cơ chế gây độc khác nhau. Arsen vô cơ hóa trị 3 gắn mạnh vào nhóm -SH của enzym, gây tổn thương nội mô mao mạch, làm tăng tính thấm thành mạch ồ ạt dẫn tới thoát dịch, tiêu chảy mất nước nặng, tụt huyết áp, choáng và tử vong nếu không bù dịch – điện giải kèm tiêm dimercaprol kịp thời.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.2 Arsen)",
+    "distractorExplanations": [
+      "Khí arsin (AsH3) hấp thu qua đường hô hấp, gắn hemoglobin gây tan máu ồ ạt, hemoglobin niệu và suy thận cấp chứ không gây choáng qua cơ chế tổn thương mao mạch tiêu hóa như arsen III.",
+      "Arsen hóa trị 5 (arsenat) chủ yếu thay thế phosphat trong quá trình phosphoryl hóa và thường phải khử thành dạng hóa trị 3 mới phát huy độc tính mạnh trên mao mạch.",
+      "Arsen nguyên tố hầu như không tan và ít hấp thu nên độc tính cấp thấp hơn nhiều so với arsen vô cơ hóa trị 3.",
+      "Trong các dạng arsen gây ngộ độc, arsen hóa trị 3 và khí arsin quan trọng nhất về lâm sàng nhưng cơ chế gây độc khác nhau. Arsen vô cơ hóa trị 3 gắn mạnh vào nhóm -SH của enzym, gây tổn thương nội mô mao mạch, làm tăng tính thấm thành mạch ồ ạt dẫn tới thoát dịch, tiêu chảy mất nước nặng, tụt huyết áp, choáng và tử vong nếu không bù dịch – điện giải kèm tiêm dimercaprol kịp thời."
+    ]
+  },
+  {
+    "id": 2008,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc giải độc đặc hiệu gắn glycosid tim tự do trong huyết tương, chỉ định khi kali máu trên 5,0 mEq/L hoặc loạn nhịp nặng:",
+    "options": [
+      "Digoxin Immune Fab",
+      "Andexanet alfa",
+      "Idarucizumab",
+      "Glucagon tiêm tĩnh mạch"
+    ],
+    "correct": 0,
+    "explanation": "Digoxin Immune Fab là đoạn kháng thể đặc hiệu gắn chặt các phân tử digoxin tự do trong huyết tương tạo phức hợp không hoạt tính thải qua thận. Khi nồng độ digoxin tự do giảm mạnh, chênh lệch nồng độ sẽ kéo digoxin tách ra khỏi thụ thể Na+/K+-ATPase của màng tế bào cơ tim, nhanh chóng đảo ngược tình trạng tăng kali máu (> 5,0 mEq/L) và các rối loạn nhịp đe dọa tính mạng.",
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Digoxin / Glycosid tim)",
+    "distractorExplanations": [
+      "Digoxin Immune Fab là đoạn kháng thể đặc hiệu gắn chặt các phân tử digoxin tự do trong huyết tương tạo phức hợp không hoạt tính thải qua thận. Khi nồng độ digoxin tự do giảm mạnh, chênh lệch nồng độ sẽ kéo digoxin tách ra khỏi thụ thể Na+/K+-ATPase của màng tế bào cơ tim, nhanh chóng đảo ngược tình trạng tăng kali máu (> 5,0 mEq/L) và các rối loạn nhịp đe dọa tính mạng.",
+      "Andexanet alfa là protein mồi nhử đảo ngược các thuốc ức chế yếu tố Xa (rivaroxaban, apixaban), không dùng trong ngộ độc glycosid tim.",
+      "Idarucizumab là đoạn kháng thể Fab đặc hiệu trung hòa dabigatran (thuốc chống đông ức chế thrombin), không gắn glycosid tim.",
+      "Glucagon tiêm tĩnh mạch làm tăng cAMP nội bào độc lập thụ thể beta, là thuốc giải độc cho ngộ độc thuốc chẹn beta giao cảm chứ không gắn trực tiếp glycosid tim."
+    ]
+  },
+  {
+    "id": 2009,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Nhóm thuốc gây ngộ độc tiến triển từ thoát ức chế đến hôn mê nhẹ có rung giật nhãn cầu, hôn mê sâu co đồng tử và hạ thân nhiệt:",
+    "options": [
+      "Thuốc nhóm opioid",
+      "Thuốc an thần, gây ngủ",
+      "Chất kích thích TKTW",
+      "Chất kháng muscarinic"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình, ngộ độc cấp nhóm thuốc an thần, gây ngủ biểu hiện biến đổi rõ rệt theo từng giai đoạn ức chế thần kinh trung ương: mở đầu là giai đoạn thoát ức chế (kích thích nghịch thường), kế tiếp ngủ lịm và hôn mê. Đặc biệt ở giai đoạn hôn mê nhẹ xuất hiện rung giật nhãn cầu; khi chuyển sang hôn mê sâu sẽ thấy co đồng tử, hạ huyết áp, hạ thân nhiệt và giảm trương lực cơ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.3.1 Thuốc an thần, gây ngủ)",
+    "distractorExplanations": [
+      "Ngộ độc opioid gây buồn ngủ, ngủ lịm đến hôn mê kèm thở chậm/ngừng thở và đồng tử co nhỏ như đầu đinh ghim, không có giai đoạn thoát ức chế và rung giật nhãn cầu đặc trưng lúc hôn mê nhẹ.",
+      "Theo giáo trình, ngộ độc cấp nhóm thuốc an thần, gây ngủ biểu hiện biến đổi rõ rệt theo từng giai đoạn ức chế thần kinh trung ương: mở đầu là giai đoạn thoát ức chế (kích thích nghịch thường), kế tiếp ngủ lịm và hôn mê. Đặc biệt ở giai đoạn hôn mê nhẹ xuất hiện rung giật nhãn cầu; khi chuyển sang hôn mê sâu sẽ thấy co đồng tử, hạ huyết áp, hạ thân nhiệt và giảm trương lực cơ.",
+      "Thuốc kích thích TKTW gây kích động, co giật, nhịp nhanh, tăng huyết áp, tăng trương lực cơ và sốt cao vã mồ hôi, trái ngược với hôn mê sâu hạ thân nhiệt.",
+      "Các chất kháng muscarinic gây ảo giác, hoang tưởng, nhịp nhanh, tăng thân nhiệt, da khô và giãn đồng tử chứ không gây co đồng tử hay hạ thân nhiệt."
+    ]
+  },
+  {
+    "id": 2010,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Phát biểu nào sau đây SAI khi nói về thẩm tách phúc mạc trong cấp cứu thải trừ chất độc?",
+    "options": [
+      "Chống chỉ định sau phẫu thuật vùng bụng",
+      "Chống chỉ định khi nhiễm trùng phúc mạc",
+      "Thời gian thải độc nhanh hơn thận nhân tạo",
+      "Đưa dịch thẩm tách nhỏ giọt vào ổ bụng"
+    ],
+    "correct": 2,
+    "explanation": "Thẩm tách phúc mạc truyền nhỏ giọt dung dịch thẩm tách vào khoang phúc mạc để chất độc khuếch tán qua màng bụng. Tuy có thể chuyển được lượng chất độc tương đương thận nhân tạo nhưng thời gian tiến hành lâu hơn và hiệu quả tức thời kém hơn thận nhân tạo. Kỹ thuật này chống chỉ định tuyệt đối khi bệnh nhân có nhiễm trùng phúc mạc hoặc vừa mới phẫu thuật vùng bụng.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.2 Thẩm tách)",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: bệnh nhân vừa mới phẫu thuật vùng bụng không được thẩm tách phúc mạc do nguy cơ bục vết mổ, chảy máu và rò dịch.",
+      "Đúng theo giáo trình: nhiễm trùng phúc mạc là chống chỉ định của thẩm tách phúc mạc vì dễ làm lan rộng ổ nhiễm khuẩn và giảm khả năng trao đổi qua màng.",
+      "Thẩm tách phúc mạc truyền nhỏ giọt dung dịch thẩm tách vào khoang phúc mạc để chất độc khuếch tán qua màng bụng. Tuy có thể chuyển được lượng chất độc tương đương thận nhân tạo nhưng thời gian tiến hành lâu hơn và hiệu quả tức thời kém hơn thận nhân tạo. Kỹ thuật này chống chỉ định tuyệt đối khi bệnh nhân có nhiễm trùng phúc mạc hoặc vừa mới phẫu thuật vùng bụng.",
+      "Đúng về mặt kỹ thuật: dung dịch thẩm tách có thành phần xác định được nhỏ giọt trực tiếp vào khoang phúc mạc rồi rút ra."
+    ]
+  },
+  {
+    "id": 2011,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trong ngộ độc cấp dẫn chất phospho hữu cơ, các biểu hiện sau thuộc hội chứng muscarin, TRỪ:",
+    "options": [
+      "Co đồng tử, chảy nước mắt",
+      "Chậm nhịp tim, hạ huyết áp",
+      "Tăng tiết dịch, phù phổi cấp",
+      "Rung cơ và liệt cơ hô hấp"
+    ],
+    "correct": 3,
+    "explanation": "Khi acetylcholin ứ đọng quá mức do ức chế cholinesterase, kích thích thụ thể muscarinic gây hội chứng muscarin: tăng tiết nước bọt, nôn, đau bụng, ỉa chảy, tăng tiết dịch phế quản – phù phổi cấp, co đồng tử, chảy nước mắt, chậm nhịp tim và hạ huyết áp. Ngược lại, rung cơ, liệt cơ vân dẫn đến liệt hô hấp và rối loạn nhịp tim nặng là biểu hiện của hội chứng nicotin ở bản vận động cơ xương và hạch giao cảm.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.1.1 Phospho hữu cơ)",
+    "distractorExplanations": [
+      "Co đồng tử, chảy nước mắt và giảm thị lực là triệu chứng kinh điển tại mắt của hội chứng muscarin.",
+      "Chậm nhịp tim và hạ huyết áp do cường phó giao cảm quá mức tại nút xoang, nút nhĩ thất thuộc hội chứng muscarin.",
+      "Tăng tiết dịch phế quản, co thắt thanh quản và phù phổi cấp là hậu quả nguy hiểm của kích thích thụ thể muscarinic trên đường hô hấp.",
+      "Khi acetylcholin ứ đọng quá mức do ức chế cholinesterase, kích thích thụ thể muscarinic gây hội chứng muscarin: tăng tiết nước bọt, nôn, đau bụng, ỉa chảy, tăng tiết dịch phế quản – phù phổi cấp, co đồng tử, chảy nước mắt, chậm nhịp tim và hạ huyết áp. Ngược lại, rung cơ, liệt cơ vân dẫn đến liệt hô hấp và rối loạn nhịp tim nặng là biểu hiện của hội chứng nicotin ở bản vận động cơ xương và hạch giao cảm."
+    ]
+  },
+  {
+    "id": 2012,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các đặc điểm dược động học sau đúng với chì vô cơ trong cơ thể người, TRỪ:",
+    "options": [
+      "Không qua được hàng rào rau thai",
+      "Thời gian bán thải ở mô mềm ~30 ngày",
+      "Hấp thu qua tiêu hóa khoảng 10%",
+      "Liên kết ở xương t1/2 trên 20 năm"
+    ],
+    "correct": 0,
+    "explanation": "Chì vô cơ khi uống chỉ hấp thu khoảng 10% (90% thải trực tiếp qua phân), gắn vào hồng cầu rồi phân bố tới mô mềm (não, thận, tủy xương, tinh hoàn) với t1/2 khoảng 30 ngày trước khi tích lũy bền vững ở xương với t1/2 trên 20 năm. Đáng lưu ý, chì hoàn toàn vượt qua được hàng rào rau thai để phân bố vào thai nhi gây độc cho thai, đồng thời bài tiết một phần qua sữa mẹ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.1 Chì)",
+    "distractorExplanations": [
+      "Chì vô cơ khi uống chỉ hấp thu khoảng 10% (90% thải trực tiếp qua phân), gắn vào hồng cầu rồi phân bố tới mô mềm (não, thận, tủy xương, tinh hoàn) với t1/2 khoảng 30 ngày trước khi tích lũy bền vững ở xương với t1/2 trên 20 năm. Đáng lưu ý, chì hoàn toàn vượt qua được hàng rào rau thai để phân bố vào thai nhi gây độc cho thai, đồng thời bài tiết một phần qua sữa mẹ.",
+      "Đúng theo giáo trình: thời gian bán thải của chì tại các tổ chức mềm như tủy xương, não, thận, tinh hoàn vào khoảng 30 ngày.",
+      "Đúng theo giáo trình: muối chì vô cơ khi xâm nhập qua đường tiêu hóa chỉ khoảng 10% được hấp thu, 90% còn lại đào thải theo phân.",
+      "Đúng theo giáo trình: phần lớn lượng chì cuối cùng gắn chặt vào khung xương và có thời gian bán thải trên 20 năm."
+    ]
+  },
+  {
+    "id": 2013,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Lý do EDTA phải được sử dụng dưới dạng muối calci dinatri khi tạo chelat giải độc kim loại nặng:",
+    "options": [
+      "Tăng khả năng thấm qua màng tế bào",
+      "Tránh gắp calci gây hạ calci máu",
+      "Ngăn nguy cơ độc tính trên ống thận",
+      "Giúp hấp thu tốt qua đường uống"
+    ],
+    "correct": 1,
+    "explanation": "Bản thân acid ethylendiamintetraacetic (EDTA) tạo chelat mạnh với nhiều ion kim loại hóa trị 2 và 3, bao gồm cả ion calci (Ca2+) thiết yếu trong huyết tương; nếu dùng dạng natri đơn thuần sẽ gây hạ calci máu cấp tính (co giật, tetani, ngừng tim). Chuyển sang dạng muối calci dinatri giúp EDTA trao đổi trực tiếp ion Ca2+ với ion chì có ái lực cao hơn mà không làm tụt calci máu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.3 EDTA calci dinatri)",
+    "distractorExplanations": [
+      "Ngay cả ở dạng muối calci dinatri, phân tử vẫn phân cực rất mạnh và thấm qua màng tế bào kém, chủ yếu tạo chelat ở dịch ngoại bào.",
+      "Bản thân acid ethylendiamintetraacetic (EDTA) tạo chelat mạnh với nhiều ion kim loại hóa trị 2 và 3, bao gồm cả ion calci (Ca2+) thiết yếu trong huyết tương; nếu dùng dạng natri đơn thuần sẽ gây hạ calci máu cấp tính (co giật, tetani, ngừng tim). Chuyển sang dạng muối calci dinatri giúp EDTA trao đổi trực tiếp ion Ca2+ với ion chì có ái lực cao hơn mà không làm tụt calci máu.",
+      "Dạng muối calci dinatri vẫn gây độc thận và thoái hóa ống thận khi dùng liều cao chứ không triệt tiêu được độc tính trên ống thận.",
+      "EDTA calci dinatri hấp thu rất kém qua đường uống do tính phân cực mạnh nên vẫn phải dùng đường truyền tĩnh mạch chậm hoặc tiêm bắp."
+    ]
+  },
+  {
+    "id": 2014,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các trường hợp ngộ độc cấp sau đây chống chỉ định áp dụng biện pháp gây nôn, TRỪ:",
+    "options": [
+      "Đang lên cơn co giật toàn thân",
+      "Uống nhầm acid hoặc base mạnh",
+      "Uống quá liều paracetamol còn tỉnh",
+      "Ức chế rõ rệt thần kinh trung ương"
+    ],
+    "correct": 2,
+    "explanation": "Gây nôn chỉ có hiệu quả khi trung tâm nôn còn đáp ứng và đường thở được bảo vệ tốt. Phải chống chỉ định gây nôn khi bệnh nhân ức chế rõ rệt thần kinh trung ương hoặc đang co giật (nguy cơ hít sặc chất nôn vào phổi gây viêm phổi nặng), hoặc khi uống acid/base mạnh (chất nôn trào ngược làm bỏng tái nhiễm thực quản và khoang miệng). Người uống paracetamol đến sớm còn tỉnh không thuộc các chống chỉ định này.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.1 Gây nôn)",
+    "distractorExplanations": [
+      "Bệnh nhân đang co giật không kiểm soát được phản xạ bảo vệ thanh quản nên gây nôn sẽ dẫn đến sặc chất độc vào phổi.",
+      "Uống acid mạnh hoặc base mạnh là chống chỉ định tuyệt đối của gây nôn vì làm niêm mạc thực quản, họng và miệng bị bỏng lần thứ hai khi trào ngược.",
+      "Gây nôn chỉ có hiệu quả khi trung tâm nôn còn đáp ứng và đường thở được bảo vệ tốt. Phải chống chỉ định gây nôn khi bệnh nhân ức chế rõ rệt thần kinh trung ương hoặc đang co giật (nguy cơ hít sặc chất nôn vào phổi gây viêm phổi nặng), hoặc khi uống acid/base mạnh (chất nôn trào ngược làm bỏng tái nhiễm thực quản và khoang miệng). Người uống paracetamol đến sớm còn tỉnh không thuộc các chống chỉ định này.",
+      "Bệnh nhân bị ức chế rõ rệt thần kinh trung ương vừa giảm đáp ứng trung tâm nôn vừa mất phản xạ ho bảo vệ, rất dễ hít chất nôn vào đường thở."
+    ]
+  },
+  {
+    "id": 2015,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các tình trạng sau là chống chỉ định hoặc phải xử trí trước khi kiềm hóa nước tiểu bằng NaHCO3 1,4%, TRỪ:",
+    "options": [
+      "Suy thận nặng vô niệu",
+      "Hạ kali máu chưa được bù",
+      "Phù phổi cấp tiến triển",
+      "Ngộ độc nặng phenobarbital"
+    ],
+    "correct": 3,
+    "explanation": "Kiềm hóa nước tiểu bằng NaHCO3 1,4% là chỉ định kinh điển cho ngộ độc nặng các acid yếu như phenobarbital hay salicylat để tăng ion hóa và ngăn tái hấp thu tại ống thận. Tuy nhiên, biện pháp này chống chỉ định khi suy thận nặng vô niệu hoặc phù phổi cấp (gây quá tải dịch, natri và kiềm chuyển hóa nặng). Nếu có hạ kali máu phải bù đủ kali trước, vì thiếu K+ khiến ống thận tăng tái hấp thu HCO3- và bài tiết H+, làm không kiềm hóa được nước tiểu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Dược lý lâm sàng – Kiềm hóa nước tiểu",
+    "distractorExplanations": [
+      "Suy thận nặng vô niệu không thể bài xuất nước tiểu và lượng Na+ truyền vào, dẫn đến quá tải tuần hoàn và kiềm chuyển hóa nguy hiểm.",
+      "Hạ kali máu cản trở khả năng kiềm hóa nước tiểu ở ống lượn xa (hiện tượng acid niệu nghịch thường) và càng nặng hơn khi kiềm hóa máu, nên bắt buộc bù đủ K+ trước.",
+      "Phù phổi cấp hoặc suy tim sung huyết nặng chống chỉ định truyền NaHCO3 do lượng natri và dịch truyền làm nặng thêm sung huyết phổi.",
+      "Kiềm hóa nước tiểu bằng NaHCO3 1,4% là chỉ định kinh điển cho ngộ độc nặng các acid yếu như phenobarbital hay salicylat để tăng ion hóa và ngăn tái hấp thu tại ống thận. Tuy nhiên, biện pháp này chống chỉ định khi suy thận nặng vô niệu hoặc phù phổi cấp (gây quá tải dịch, natri và kiềm chuyển hóa nặng). Nếu có hạ kali máu phải bù đủ kali trước, vì thiếu K+ khiến ống thận tăng tái hấp thu HCO3- và bài tiết H+, làm không kiềm hóa được nước tiểu."
+    ]
+  },
+  {
+    "id": 2016,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN hôn mê sâu sau uống lượng lớn thuốc ngủ, đến viện giờ thứ nhất. Trước khi tiến hành rửa dạ dày bắt buộc phải:",
+    "options": [
+      "Đặt ống nội khí quản bảo vệ đường thở",
+      "Cho uống ngay 100 g than hoạt",
+      "Tiêm tĩnh mạch chậm thuốc gây nôn",
+      "Truyền dung dịch NaHCO3 1,4%"
+    ],
+    "correct": 0,
+    "explanation": "Ở bệnh nhân hôn mê sâu do quá liều thuốc ức chế thần kinh trung ương, các phản xạ ho và đóng nắp thanh môn bảo vệ đường thở bị suy giảm hoặc mất hoàn toàn. Nếu đưa ống rửa dạ dày và bơm dịch trực tiếp mà chưa bảo vệ đường thở, dịch rửa lẫn chất độc dễ trào ngược vào khí quản gây sặc phổi tử vong. Vì vậy giáo trình nhấn mạnh phải đặt ống nội khí quản trước khi rửa dạ dày ở người hôn mê.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.1 Rửa dạ dày)",
+    "distractorExplanations": [
+      "Ở bệnh nhân hôn mê sâu do quá liều thuốc ức chế thần kinh trung ương, các phản xạ ho và đóng nắp thanh môn bảo vệ đường thở bị suy giảm hoặc mất hoàn toàn. Nếu đưa ống rửa dạ dày và bơm dịch trực tiếp mà chưa bảo vệ đường thở, dịch rửa lẫn chất độc dễ trào ngược vào khí quản gây sặc phổi tử vong. Vì vậy giáo trình nhấn mạnh phải đặt ống nội khí quản trước khi rửa dạ dày ở người hôn mê.",
+      "Không cho bệnh nhân hôn mê uống trực tiếp than hoạt qua miệng vì nguy cơ sặc; than hoạt chỉ bơm qua sonde sau khi đã đặt nội khí quản và rửa dạ dày xong.",
+      "Gây nôn chống chỉ định tuyệt đối ở bệnh nhân hôn mê sâu vì không còn phản xạ bảo vệ đường thở và trung tâm nôn cũng bị ức chế.",
+      "Truyền NaHCO3 1,4% là bước đẩy nhanh thải trừ sau (chỉ áp dụng nếu xác định thuốc ngủ là acid yếu như phenobarbital), không phải biện pháp bắt buộc trước khi đặt sonde rửa dạ dày."
+    ]
+  },
+  {
+    "id": 2017,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trẻ uống nhầm dung dịch tẩy rửa chứa kiềm mạnh, còn tỉnh, niêm mạc miệng bỏng rát. Xử trí bước đầu phù hợp là:",
+    "options": [
+      "Đặt sonde rửa dạ dày ngay bằng NaCl 0,9%",
+      "Cho uống sữa hoặc nước để pha loãng",
+      "Cho uống siro ipeca để gây nôn tống kiềm",
+      "Cho uống giấm loãng để trung hòa kiềm"
+    ],
+    "correct": 1,
+    "explanation": "Uống phải acid mạnh hoặc base mạnh là chống chỉ định tuyệt đối của cả gây nôn (trào ngược gây bỏng tái nhiễm thực quản, hầu họng) và đặt ống rửa dạ dày (đầu sonde dễ làm rách, thủng thành thực quản và dạ dày đang bị hoại tử). Không được dùng dung dịch trung hòa vì phản ứng tỏa nhiệt gây bỏng sâu thêm; xử trí bước đầu đúng theo giáo trình là cho bệnh nhân uống sữa hoặc nước để pha loãng chất ăn mòn.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.1 Rửa dạ dày)",
+    "distractorExplanations": [
+      "Đặt sonde rửa dạ dày chống chỉ định ở người uống kiềm mạnh vì ống thông có thể chọc thủng thực quản hoặc dạ dày đang tổn thương hoại tử.",
+      "Uống phải acid mạnh hoặc base mạnh là chống chỉ định tuyệt đối của cả gây nôn (trào ngược gây bỏng tái nhiễm thực quản, hầu họng) và đặt ống rửa dạ dày (đầu sonde dễ làm rách, thủng thành thực quản và dạ dày đang bị hoại tử). Không được dùng dung dịch trung hòa vì phản ứng tỏa nhiệt gây bỏng sâu thêm; xử trí bước đầu đúng theo giáo trình là cho bệnh nhân uống sữa hoặc nước để pha loãng chất ăn mòn.",
+      "Gây nôn bằng ipeca chống chỉ định tuyệt đối khi uống chất ăn mòn mạnh vì đẩy chất kiềm quay ngược lên gây bỏng thực quản, thanh quản lần hai.",
+      "Cấm cho uống acid yếu (giấm) để trung hòa kiềm mạnh vì phản ứng trung hòa sinh nhiệt cao làm bỏng nhiệt nặng thêm đường tiêu hóa trên."
+    ]
+  },
+  {
+    "id": 2018,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Nông dân bị dung dịch thuốc trừ sâu phospho hữu cơ dạng nhũ dầu đổ ướt áo và da tay. Xử trí tại chỗ đúng nhất:",
+    "options": [
+      "Chỉ lau khô bằng khăn sạch không rửa",
+      "Rửa ngay bằng cồn 70° để hòa tan thuốc",
+      "Cởi bỏ áo nhiễm, rửa nước và xà phòng",
+      "Chờ xử trí toàn thân trước khi tẩy rửa"
+    ],
+    "correct": 2,
+    "explanation": "Các dẫn chất phospho hữu cơ rất thân dầu, khi dính lên quần áo và da vừa gây kích ứng tại chỗ vừa tiếp tục thấm nhanh qua da vào tuần hoàn gây ngộ độc toàn thân. Do đó cần song song xử trí toàn thân và khử nhiễm tại chỗ ngay lập tức: tháo bỏ toàn bộ quần áo nhiễm độc để tránh tái nhiễm, đồng thời dùng nước sạch và xà phòng rửa kỹ vùng da phơi nhiễm (vì chất độc tan trong dầu mỡ).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.1.5 Nhiễm độc tại chỗ)",
+    "distractorExplanations": [
+      "Chỉ lau khô không loại bỏ được lớp dầu chứa phospho hữu cơ bám trên da, khiến thuốc tiếp tục hấp thu kéo dài.",
+      "Dùng dung môi hữu cơ như cồn làm tăng hòa tan chất độc thân dầu và thúc đẩy thuốc trừ sâu thấm qua lớp sừng biểu bì vào máu nhanh hơn.",
+      "Các dẫn chất phospho hữu cơ rất thân dầu, khi dính lên quần áo và da vừa gây kích ứng tại chỗ vừa tiếp tục thấm nhanh qua da vào tuần hoàn gây ngộ độc toàn thân. Do đó cần song song xử trí toàn thân và khử nhiễm tại chỗ ngay lập tức: tháo bỏ toàn bộ quần áo nhiễm độc để tránh tái nhiễm, đồng thời dùng nước sạch và xà phòng rửa kỹ vùng da phơi nhiễm (vì chất độc tan trong dầu mỡ).",
+      "Trì hoãn tẩy rửa da và giữ nguyên áo thấm thuốc làm lượng phospho hữu cơ hấp thu vào máu tăng liên tục, khiến ngộ độc toàn thân nặng thêm."
+    ]
+  },
+  {
+    "id": 2019,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN bệnh Wilson đang điều trị giải độc đồng kéo dài bằng penicillamin cần được bổ sung thêm vitamin nào để phòng thiếu hụt?",
+    "options": [
+      "Acid folic (vitamin B9)",
+      "Phytomenadion (K1)",
+      "Cyanocobalamin (B12)",
+      "Pyridoxin (vitamin B6)"
+    ],
+    "correct": 3,
+    "explanation": "Penicillamin (D-penicillamine) tạo phức chelat hòa tan với ion đồng (Cu2+) để đào thải qua thận trong điều trị bệnh Wilson hoặc quá tải đồng. Tuy nhiên, penicillamin có tác dụng đối kháng và tạo phức bất hoạt pyridoxin (vitamin B6), dễ gây thiếu hụt B6 (biểu hiện viêm dây thần kinh ngoại biên, co giật) khi dùng kéo dài, nên cần bổ sung dự phòng vitamin B6 đồng thời lưu ý nguy cơ dị ứng chéo với penicillin.",
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Penicillamine)",
+    "distractorExplanations": [
+      "Penicillamin không gây thiếu hụt acid folic là biến chứng đặc trưng như các thuốc kháng folat (methotrexat, trimethoprim).",
+      "Vitamin K1 dùng để đảo ngược thuốc kháng vitamin K hoặc rối loạn đông máu phụ thuộc vitamin K, không liên quan đến tác dụng phụ của penicillamin.",
+      "Vitamin B12 không bị penicillamin bất hoạt và cũng không phải vitamin bổ sung thường quy để phòng tác dụng phụ của thuốc gắp đồng này.",
+      "Penicillamin (D-penicillamine) tạo phức chelat hòa tan với ion đồng (Cu2+) để đào thải qua thận trong điều trị bệnh Wilson hoặc quá tải đồng. Tuy nhiên, penicillamin có tác dụng đối kháng và tạo phức bất hoạt pyridoxin (vitamin B6), dễ gây thiếu hụt B6 (biểu hiện viêm dây thần kinh ngoại biên, co giật) khi dùng kéo dài, nên cần bổ sung dự phòng vitamin B6 đồng thời lưu ý nguy cơ dị ứng chéo với penicillin."
+    ]
+  },
+  {
+    "id": 2020,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Đặc điểm dược động học của nhóm thuốc trừ sâu carbamat mang nhóm amonium bậc bốn so với bậc ba:",
+    "options": [
+      "Phân cực, ít thấm qua da và phổi",
+      "Qua hàng rào máu – não dễ dàng hơn",
+      "Tan mạnh trong lipid, thấm nhanh qua da",
+      "Không bị esterase huyết tương phân hủy"
+    ],
+    "correct": 0,
+    "explanation": "Các carbamat là este của acid carbamic chứa nhóm amonium bậc ba hoặc bậc bốn. Những hợp chất mang amonium bậc bốn mang điện tích thường trực nên phân cực mạnh, ít tan trong lipid, dẫn đến ít được hấp thu qua da, phổi và tổ chức liên kết cũng như khó qua hàng rào máu – não; khi dùng đường uống phải dùng liều cao hơn nhiều so với đường tiêm mới đạt nồng độ tương đương.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.1.2 Các carbamat)",
+    "distractorExplanations": [
+      "Các carbamat là este của acid carbamic chứa nhóm amonium bậc ba hoặc bậc bốn. Những hợp chất mang amonium bậc bốn mang điện tích thường trực nên phân cực mạnh, ít tan trong lipid, dẫn đến ít được hấp thu qua da, phổi và tổ chức liên kết cũng như khó qua hàng rào máu – não; khi dùng đường uống phải dùng liều cao hơn nhiều so với đường tiêm mới đạt nồng độ tương đương.",
+      "Do không tan trong lipid và mang điện tích, nhóm amonium bậc bốn hầu như không qua được hàng rào máu – não (khác với amin bậc ba như physostigmin).",
+      "Ngược lại, tính phân cực cao của amonium bậc bốn làm các carbamat này ít tan trong lipid nên rất khó thấm qua da và phổi.",
+      "Trong cơ thể, các carbamat vẫn bị thủy phân chuyển hóa bởi các esterase không đặc hiệu và ngay bởi chính cholinesterase."
+    ]
+  },
+  {
+    "id": 2021,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN ngộ độc thuốc chống trầm cảm ba vòng có giãn đồng tử, da khô nóng và phức bộ QRS giãn rộng 130 ms. Các xử trí sau phù hợp, TRỪ:",
+    "options": [
+      "Truyền dung dịch natri bicarbonat",
+      "Tiêm tĩnh mạch physostigmin hoặc flumazenil",
+      "Theo dõi điện tâm đồ liên tục",
+      "Truyền dịch và thuốc vận mạch nếu tụt HA"
+    ],
+    "correct": 1,
+    "explanation": "Thuốc chống trầm cảm ba vòng (TCA) gây hội chứng kháng cholinergic kèm chẹn kênh Na+ nhanh cơ tim làm giãn rộng QRS (> 100 ms), có nguy cơ rung thất đột tử. Cấp cứu hàng đầu là truyền tĩnh mạch NaHCO3 để kiềm hóa máu và bổ sung Na+ đẩy TCA khỏi kênh Na+, kết hợp bù dịch – vận mạch và theo dõi ECG. Tuyệt đối tránh physostigmin khi QRS giãn rộng (nguy cơ block dẫn truyền nặng, vô tâm thu) và tránh flumazenil (kích phát co giật kháng trị tử vong).",
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (TCA, Physostigmin, Flumazenil)",
+    "distractorExplanations": [
+      "Natri bicarbonat là thuốc giải độc hàng đầu trong ngộ độc TCA có giãn QRS nhờ nâng pH máu và tăng Na+ ngoại bào cạnh tranh đẩy TCA khỏi kênh natri cơ tim.",
+      "Thuốc chống trầm cảm ba vòng (TCA) gây hội chứng kháng cholinergic kèm chẹn kênh Na+ nhanh cơ tim làm giãn rộng QRS (> 100 ms), có nguy cơ rung thất đột tử. Cấp cứu hàng đầu là truyền tĩnh mạch NaHCO3 để kiềm hóa máu và bổ sung Na+ đẩy TCA khỏi kênh Na+, kết hợp bù dịch – vận mạch và theo dõi ECG. Tuyệt đối tránh physostigmin khi QRS giãn rộng (nguy cơ block dẫn truyền nặng, vô tâm thu) và tránh flumazenil (kích phát co giật kháng trị tử vong).",
+      "Theo dõi ECG liên tục là bắt buộc để đánh giá diễn biến độ rộng phức bộ QRS và phát hiện sớm loạn nhịp thất nguy hiểm.",
+      "Truyền dịch đẳng trương và dùng thuốc vận mạch (như noradrenalin) là cần thiết để xử trí tụt huyết áp do chẹn thụ thể alpha và ức chế cơ tim của TCA."
+    ]
+  },
+  {
+    "id": 2022,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN đang dùng warfarin bị xuất huyết tiêu hóa nặng đe dọa tính mạng, INR 8,5. Phác đồ đảo ngược đông máu khẩn cấp tối ưu:",
+    "options": [
+      "Tiêm tĩnh mạch chậm protamin sulfat 50 mg",
+      "Tiêm bắp ngay vitamin K1 liều cao đơn độc",
+      "Phức hợp 4-PCC và vitamin K1 tiêm tĩnh mạch",
+      "Truyền ngay idarucizumab 5 g tĩnh mạch"
+    ],
+    "correct": 2,
+    "explanation": "Trong xuất huyết nặng đe dọa tính mạng do thuốc kháng vitamin K (warfarin), vitamin K1 cần vài giờ mới giúp gan tổng hợp đủ yếu tố đông máu mới nên dùng đơn độc sẽ không kịp cầm máu. Phác đồ tối ưu là phối hợp tức thì phức hợp prothrombin cô đặc 4 yếu tố (4-PCC) truyền tĩnh mạch để bổ sung ngay yếu tố II, VII, IX, X cùng vitamin K1 5–10 mg tiêm tĩnh mạch chậm duy trì hiệu quả; không tiêm bắp vitamin K1 do nguy cơ tụ máu khối lớn.",
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Kháng Vitamin K)",
+    "distractorExplanations": [
+      "Protamin sulfat chỉ trung hòa heparin không phân đoạn, hoàn toàn không có tác dụng với thuốc kháng vitamin K đường uống.",
+      "Không tiêm bắp vitamin K1 khi INR tăng cao (8,5) vì dễ gây ổ tụ máu lớn vùng tiêm, đồng thời vitamin K1 đơn độc tác dụng quá chậm trong xuất huyết tối cấp.",
+      "Trong xuất huyết nặng đe dọa tính mạng do thuốc kháng vitamin K (warfarin), vitamin K1 cần vài giờ mới giúp gan tổng hợp đủ yếu tố đông máu mới nên dùng đơn độc sẽ không kịp cầm máu. Phác đồ tối ưu là phối hợp tức thì phức hợp prothrombin cô đặc 4 yếu tố (4-PCC) truyền tĩnh mạch để bổ sung ngay yếu tố II, VII, IX, X cùng vitamin K1 5–10 mg tiêm tĩnh mạch chậm duy trì hiệu quả; không tiêm bắp vitamin K1 do nguy cơ tụ máu khối lớn.",
+      "Idarucizumab chỉ đảo ngược đặc hiệu dabigatran (ức chế thrombin trực tiếp), không giải độc được warfarin."
+    ]
+  },
+  {
+    "id": 2023,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trẻ uống lượng lớn viên sắt, nôn nhiều, tụt huyết áp, lơ mơ nhưng chưa có kết quả sắt huyết thanh. Xử trí phù hợp nhất:",
+    "options": [
+      "Chờ sắt huyết thanh > 350 µg/dL mới điều trị",
+      "Tiêm tĩnh mạch nhanh deferoxamin để nâng huyết áp",
+      "Uống ngay 50 g than hoạt để hấp phụ viên sắt",
+      "Tiêm bắp deferoxamin ngay không chờ xét nghiệm"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình, chỉ định deferoxamin dựa vào sắt tự do huyết tương (350–500 µg/dL), nhưng ở bệnh nhân nhiễm độc sắt nặng đã có nôn nhiều, hạ huyết áp hoặc rối loạn ý thức/hôn mê phải dùng ngay deferoxamin trước khi có kết quả xét nghiệm. Do bệnh nhân đang tụt huyết áp và tiêm tĩnh mạch deferoxamin dễ gây hạ huyết áp nặng thêm, lựa chọn đường tiêm bắp (trẻ em 90 mg/kg mỗi 8 giờ) là an toàn và kịp thời nhất.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.4 Deferoxamin)",
+    "distractorExplanations": [
+      "Trì hoãn chờ xét nghiệm khi trẻ đã có dấu hiệu nhiễm độc nặng (nôn nhiều, tụt huyết áp, lơ mơ) sẽ làm tổn thương đa cơ quan tiến triển không hồi phục.",
+      "Tiêm tĩnh mạch nhanh deferoxamin có thể gây hạ huyết áp nghiêm trọng (phản vệ/giãn mạch), càng làm trầm trọng thêm tình trạng sốc của trẻ.",
+      "Than hoạt không hấp phụ được ion kim loại nặng như muối sắt nên dùng than hoạt hoàn toàn vô ích trong ngộ độc viên sắt.",
+      "Theo giáo trình, chỉ định deferoxamin dựa vào sắt tự do huyết tương (350–500 µg/dL), nhưng ở bệnh nhân nhiễm độc sắt nặng đã có nôn nhiều, hạ huyết áp hoặc rối loạn ý thức/hôn mê phải dùng ngay deferoxamin trước khi có kết quả xét nghiệm. Do bệnh nhân đang tụt huyết áp và tiêm tĩnh mạch deferoxamin dễ gây hạ huyết áp nặng thêm, lựa chọn đường tiêm bắp (trẻ em 90 mg/kg mỗi 8 giờ) là an toàn và kịp thời nhất."
+    ]
+  },
+  {
+    "id": 2024,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trong cấp cứu ngộ độc phospho hữu cơ, pralidoxim (2-PAM) bắt buộc phải dùng sớm trong 24–48 giờ đầu chủ yếu nhằm:",
+    "options": [
+      "Phục hồi AChE trước khi enzym lão hóa vĩnh viễn",
+      "Tăng tốc độ thủy phân acetylcholin ở huyết tương",
+      "Đối kháng trực tiếp thụ thể muscarinic trung ương",
+      "Cạnh tranh ngăn phospho hữu cơ hấp thu qua ruột"
+    ],
+    "correct": 0,
+    "explanation": "Phospho hữu cơ gắn cộng hóa trị vào vị trí este của acetylcholinesterase (AChE). Theo thời gian (thường sau 24–48 giờ), phức hợp phospho – enzym mất dần nhóm alkyl trở nên bền vững vĩnh viễn gọi là hiện tượng \"lão hóa\" (aging), lúc này cơ thể phải chờ tổng hợp enzym mới. Dùng sớm pralidoxim giúp cắt đứt liên kết phospho trước khi lão hóa xảy ra, tái hoạt hóa AChE để giải quyết hiệu quả cả hội chứng nicotin (liệt cơ).",
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Phospho hữu cơ & Carbamat)",
+    "distractorExplanations": [
+      "Phospho hữu cơ gắn cộng hóa trị vào vị trí este của acetylcholinesterase (AChE). Theo thời gian (thường sau 24–48 giờ), phức hợp phospho – enzym mất dần nhóm alkyl trở nên bền vững vĩnh viễn gọi là hiện tượng \"lão hóa\" (aging), lúc này cơ thể phải chờ tổng hợp enzym mới. Dùng sớm pralidoxim giúp cắt đứt liên kết phospho trước khi lão hóa xảy ra, tái hoạt hóa AChE để giải quyết hiệu quả cả hội chứng nicotin (liệt cơ).",
+      "Pralidoxim không đóng vai trò như một esterase giả để tự thủy phân acetylcholin mà tác động lên chính enzym AChE bị gắn gốc phospho.",
+      "Thuốc đối kháng trực tiếp thụ thể muscarinic là atropin (giải quyết triệu chứng tiết dịch, co thắt phế quản, nhịp chậm), không phải cơ chế của pralidoxim.",
+      "Pralidoxim tiêm tĩnh mạch để tác động tại synap thần kinh cơ và thần kinh – tạng, không có tác dụng hấp phụ chất độc trong lòng ống tiêu hóa."
+    ]
+  },
+  {
+    "id": 2025,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Hoạt chất trừ sâu nào sau đây thuộc nhóm dẫn chất phospho hữu cơ?",
+    "options": [
+      "Physostigmin",
+      "Diazinon",
+      "Neostigmin",
+      "Carbachol"
+    ],
+    "correct": 1,
+    "explanation": "Diazinon (cùng với dichlorvos, leptophos, malathion, trichlorfon) là các thuốc trừ sâu thuộc nhóm dẫn chất phospho hữu cơ. Trong cơ thể chúng thực hiện quá trình phosphoryl hóa ở vị trí este làm ức chế bền vững enzym cholinesterase, gây tích tụ acetylcholin dẫn tới hội chứng muscarin, hội chứng nicotin và ức chế thần kinh trung ương.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.1.1 Phospho hữu cơ)",
+    "distractorExplanations": [
+      "Physostigmin là alcaloid nhóm carbamat có amin bậc ba dùng làm thuốc ức chế cholinesterase thuận nghịch (và giải độc kháng cholinergic), không phải phospho hữu cơ.",
+      "Diazinon (cùng với dichlorvos, leptophos, malathion, trichlorfon) là các thuốc trừ sâu thuộc nhóm dẫn chất phospho hữu cơ. Trong cơ thể chúng thực hiện quá trình phosphoryl hóa ở vị trí este làm ức chế bền vững enzym cholinesterase, gây tích tụ acetylcholin dẫn tới hội chứng muscarin, hội chứng nicotin và ức chế thần kinh trung ương.",
+      "Neostigmin là dẫn chất carbamat có nhóm amonium bậc bốn dùng trong nhược cơ và giải giãn cơ, không thuộc nhóm phospho hữu cơ.",
+      "Carbachol là este của acid carbamic với cholin có tác dụng chủ vận trực tiếp lên thụ thể cholinergic, không phải dẫn chất phospho hữu cơ."
+    ]
+  },
+  {
+    "id": 2026,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chất tạo chelat giải độc sắt được phân lập từ chủng xạ khuẩn Streptomyces pilosus:",
+    "options": [
+      "Dimercaprol",
+      "Penicillamin",
+      "Deferoxamin",
+      "Succimer"
+    ],
+    "correct": 2,
+    "explanation": "Deferoxamin là chất tạo phức chelat đặc hiệu với sắt tự do và sắt liên kết lỏng lẻo (ferritin, hemosiderin), được phân lập từ xạ khuẩn Streptomyces pilosus. Khi tạo phức ferioxamin tan trong nước và ít độc, thuốc đào thải chủ yếu qua thận làm nước tiểu có màu đỏ thẫm; vì hấp thu uống kém nên phải dùng đường tiêm bắp hoặc truyền tĩnh mạch.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.4 Deferoxamin)",
+    "distractorExplanations": [
+      "Dimercaprol (BAL) là hợp chất tổng hợp dithiol được người Anh phát triển trong Thế chiến II để chống hơi độc chứa asen/thủy ngân, không phân lập từ Streptomyces pilosus.",
+      "Penicillamin là sản phẩm thoái biến của penicillin (từ nấm Penicillium) dùng để tạo chelat giải độc đồng trong bệnh Wilson, không dùng giải độc sắt.",
+      "Deferoxamin là chất tạo phức chelat đặc hiệu với sắt tự do và sắt liên kết lỏng lẻo (ferritin, hemosiderin), được phân lập từ xạ khuẩn Streptomyces pilosus. Khi tạo phức ferioxamin tan trong nước và ít độc, thuốc đào thải chủ yếu qua thận làm nước tiểu có màu đỏ thẫm; vì hấp thu uống kém nên phải dùng đường tiêm bắp hoặc truyền tĩnh mạch.",
+      "Succimer (DMSA) là dẫn xuất tổng hợp tan trong nước của dimercaprol, dùng đường uống để giải độc chì ở trẻ em chứ không phân lập từ Streptomyces pilosus."
+    ]
+  },
+  {
+    "id": 2027,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Dung dịch thuốc cổ điển (dung dịch Fowler) trước thời kỳ penicillin từng được dùng trị giang mai có chứa thành phần độc chất:",
+    "options": [
+      "Muối chì",
+      "Thủy ngân",
+      "Muối vàng",
+      "Arsen"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình, từ thời La Mã và Hy Lạp cổ đại đến tận trước khi phát hiện ra penicillin, arsen vừa được dùng làm chất độc vừa được sử dụng trong y học để điều trị giang mai và làm thuốc bổ dưới dạng dung dịch Fowler. Ngày nay các dẫn chất arsen không còn dùng trong điều trị mà chỉ còn gặp trong thuốc trừ sâu, diệt cỏ, bảo vệ gỗ và công nghệ hợp kim, bán dẫn.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.2 Arsen)",
+    "distractorExplanations": [
+      "Chì là nguyên tố kim loại nặng gây bệnh nghề nghiệp đầu tiên được phát hiện, không phải thành phần của dung dịch Fowler trị giang mai.",
+      "Thủy ngân cũng từng xuất hiện trong lịch sử y học nhưng dung dịch Fowler kinh điển nêu trong giáo trình chứa thành phần arsen.",
+      "Muối vàng là hợp chất kim loại đôi khi dùng trong viêm khớp dạng thấp và có thể giải độc bằng dimercaprol, không phải thành phần của dung dịch Fowler.",
+      "Theo giáo trình, từ thời La Mã và Hy Lạp cổ đại đến tận trước khi phát hiện ra penicillin, arsen vừa được dùng làm chất độc vừa được sử dụng trong y học để điều trị giang mai và làm thuốc bổ dưới dạng dung dịch Fowler. Ngày nay các dẫn chất arsen không còn dùng trong điều trị mà chỉ còn gặp trong thuốc trừ sâu, diệt cỏ, bảo vệ gỗ và công nghệ hợp kim, bán dẫn."
+    ]
+  },
+  {
+    "id": 2028,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chất chuyển hóa độc trực tiếp gây mù mắt và toan chuyển hóa nặng trong ngộ độc cấp methanol:",
+    "options": [
+      "Acid formic",
+      "Acid acetic",
+      "Acid lactic",
+      "Acid oxalic"
+    ],
+    "correct": 0,
+    "explanation": "Bản thân methanol chỉ gây say nhẹ, nhưng khi qua gan bị enzym alcohol dehydrogenase (ADH) và aldehyd dehydrogenase oxy hóa thành formaldehyd rồi thành acid formic. Acid formic gây toan chuyển hóa nặng có khoảng trống anion tăng và ức chế hô hấp ty thể tại dây thần kinh thị giác dẫn tới mù lòa vĩnh viễn. Do đó dùng fomepizol hoặc ethanol để ức chế cạnh tranh ADH là chìa khóa ngăn tạo acid formic.",
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Methanol & Ethylene Glycol)",
+    "distractorExplanations": [
+      "Bản thân methanol chỉ gây say nhẹ, nhưng khi qua gan bị enzym alcohol dehydrogenase (ADH) và aldehyd dehydrogenase oxy hóa thành formaldehyd rồi thành acid formic. Acid formic gây toan chuyển hóa nặng có khoảng trống anion tăng và ức chế hô hấp ty thể tại dây thần kinh thị giác dẫn tới mù lòa vĩnh viễn. Do đó dùng fomepizol hoặc ethanol để ức chế cạnh tranh ADH là chìa khóa ngăn tạo acid formic.",
+      "Acid acetic là sản phẩm chuyển hóa bình thường của ethanol (rượu uống), ít độc hơn nhiều và không gây mù mắt như acid formic.",
+      "Acid lactic là sản phẩm chuyển hóa kỵ khí khi thiếu oxy mô hoặc ngộ độc metformin/cyanid, không phải chất chuyển hóa trực tiếp của methanol.",
+      "Acid oxalic là chất chuyển hóa độc của ethylen glycol (chất chống đông) gây kết tinh oxalat calci dẫn đến hoại tử ống thận cấp, không phải sản phẩm chính của methanol."
+    ]
+  },
+  {
+    "id": 2029,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc giải độc kim loại nặng hoạt hóa lại các enzym chứa nhóm sulfhydryl (-SH) theo đường tiêm bắp:",
+    "options": [
+      "Deferoxamin",
+      "Dimercaprol",
+      "EDTA calci dinatri",
+      "Hydroxocobalamin"
+    ],
+    "correct": 1,
+    "explanation": "Dimercaprol (BAL) là chất lỏng sánh mùi trứng thối hấp thu qua đường tiêm bắp sâu. Trong máu và dịch mô, hai nhóm -SH tự do của dimercaprol cạnh tranh gắn vào kim loại nặng (asen, thủy ngân, muối vàng, phối hợp với EDTA giải độc chì), qua đó giải phóng và hoạt hóa trở lại các enzym sinh học chứa nhóm sulfhydryl đang bị bất hoạt.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.5 Dimercaprol)",
+    "distractorExplanations": [
+      "Deferoxamin chỉ tạo phức chelat chọn lọc với Fe3+ tự do và ferritin/hemosiderin chứ không dùng cơ chế dithiol hoạt hóa enzym -SH của nhiều kim loại nặng.",
+      "Dimercaprol (BAL) là chất lỏng sánh mùi trứng thối hấp thu qua đường tiêm bắp sâu. Trong máu và dịch mô, hai nhóm -SH tự do của dimercaprol cạnh tranh gắn vào kim loại nặng (asen, thủy ngân, muối vàng, phối hợp với EDTA giải độc chì), qua đó giải phóng và hoạt hóa trở lại các enzym sinh học chứa nhóm sulfhydryl đang bị bất hoạt.",
+      "EDTA calci dinatri gắn ion kim loại ở dịch ngoại bào thông qua các nhóm carboxyl và amin (không phải phân tử dithiol phục hồi enzym -SH) và chủ yếu truyền tĩnh mạch chậm.",
+      "Hydroxocobalamin gắn trực tiếp ion CN- bằng nguyên tử cobalt tạo vitamin B12 để giải độc cyanid, không dùng gắp kim loại nặng."
+    ]
+  },
+  {
+    "id": 2030,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thuốc giải độc được sử dụng trong lâm sàng để chẩn đoán loại trừ hôn mê không phải do ngộ độc opiat:",
+    "options": [
+      "Flumazenil",
+      "Physostigmin",
+      "Naloxon",
+      "Atropin"
+    ],
+    "correct": 2,
+    "explanation": "Naloxon đối kháng cạnh tranh thuần túy trên thụ thể opiat mà không có hoạt tính chủ vận, nên an toàn khi dùng thử ở bệnh nhân hôn mê chưa rõ nguyên nhân. Nếu tiêm chậm tĩnh mạch 0,4–2 mg naloxon mà bệnh nhân không cải thiện tri giác và hô hấp thì có thể loại trừ nguyên nhân hôn mê đơn thuần do opiat, ngược lại nếu tỉnh lại giúp xác định nhanh chẩn đoán.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.1 Naloxon)",
+    "distractorExplanations": [
+      "Flumazenil bị cảnh báo tuyệt đối không dùng làm test chẩn đoán ở bệnh nhân hôn mê chưa rõ nguyên nhân vì dễ khởi phát cơn co giật kháng trị tử vong nếu có ngộ độc TCA hoặc lệ thuộc benzodiazepin.",
+      "Physostigmin có cửa sổ an toàn rất hẹp và dễ gây co giật, nhịp chậm nên chỉ dùng khi đã xác định rõ hội chứng kháng cholinergic chứ không dùng sàng lọc hôn mê.",
+      "Naloxon đối kháng cạnh tranh thuần túy trên thụ thể opiat mà không có hoạt tính chủ vận, nên an toàn khi dùng thử ở bệnh nhân hôn mê chưa rõ nguyên nhân. Nếu tiêm chậm tĩnh mạch 0,4–2 mg naloxon mà bệnh nhân không cải thiện tri giác và hô hấp thì có thể loại trừ nguyên nhân hôn mê đơn thuần do opiat, ngược lại nếu tỉnh lại giúp xác định nhanh chẩn đoán.",
+      "Atropin chỉ dùng giải độc cường muscarinic (phospho hữu cơ, carbamat), không có giá trị chẩn đoán loại trừ hôn mê do opiat."
+    ]
+  },
+  {
+    "id": 2031,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Kim loại nặng mà EDTA calci dinatri tạo phức chelat kém hiệu quả hơn nên ít được ưu tiên giải độc đơn độc:",
+    "options": [
+      "Chì vô cơ",
+      "Sắt tự do",
+      "Đồng (Cu)",
+      "Thủy ngân"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình, EDTA calci dinatri tạo phức chelat bền vững với chì và nhiều kim loại nặng như sắt, coban, đồng ở khoang ngoài tế bào, nhưng lại tạo chelat kém đối với thủy ngân (vì thủy ngân gắn ái lực cực mạnh vào nhóm -SH nội bào mà EDTA phân cực kém thấm vào tế bào). Do đó trong ngộ độc thủy ngân, người ta ưu tiên dimercaprol hơn EDTA calci dinatri.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.3 EDTA calci dinatri)",
+    "distractorExplanations": [
+      "Chì vô cơ là chỉ định hàng đầu của EDTA calci dinatri do thuốc tạo phức chelat rất tốt với ion chì.",
+      "Giáo trình xếp sắt cùng với chì, coban, đồng vào nhóm kim loại được EDTA calci dinatri tạo chelat tốt (dù lâm sàng dùng deferoxamin đặc hiệu hơn cho sắt).",
+      "Đồng (Cu) nằm trong nhóm kim loại nặng có thể tạo chelat tốt với EDTA calci dinatri theo phân loại của giáo trình.",
+      "Theo giáo trình, EDTA calci dinatri tạo phức chelat bền vững với chì và nhiều kim loại nặng như sắt, coban, đồng ở khoang ngoài tế bào, nhưng lại tạo chelat kém đối với thủy ngân (vì thủy ngân gắn ái lực cực mạnh vào nhóm -SH nội bào mà EDTA phân cực kém thấm vào tế bào). Do đó trong ngộ độc thủy ngân, người ta ưu tiên dimercaprol hơn EDTA calci dinatri."
+    ]
+  },
+  {
+    "id": 2032,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Kim loại duy nhất tồn tại ở thể lỏng trong điều kiện thường, ngộ độc mạn gây rối loạn tiểu não, run chi và lắng đọng thủy tinh thể:",
+    "options": [
+      "Thủy ngân",
+      "Arsen",
+      "Đồng",
+      "Chì"
+    ],
+    "correct": 0,
+    "explanation": "Thủy ngân là kim loại duy nhất ở thể lỏng trong điều kiện bình thường, có hơi độc dễ xâm nhập qua đường hô hấp. Ngộ độc mạn tính thủy ngân gây tổn thương đặc trưng tại miệng (viêm lợi, rụng răng), thận (suy thận) và hệ thần kinh – giác quan gồm run ngón tay/cánh tay/cẳng chân, rối loạn tiểu não, rối loạn tâm thần và lắng đọng thủy ngân ở thủy tinh thể.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.3 Thủy ngân)",
+    "distractorExplanations": [
+      "Thủy ngân là kim loại duy nhất ở thể lỏng trong điều kiện bình thường, có hơi độc dễ xâm nhập qua đường hô hấp. Ngộ độc mạn tính thủy ngân gây tổn thương đặc trưng tại miệng (viêm lợi, rụng răng), thận (suy thận) và hệ thần kinh – giác quan gồm run ngón tay/cánh tay/cẳng chân, rối loạn tiểu não, rối loạn tâm thần và lắng đọng thủy ngân ở thủy tinh thể.",
+      "Arsen là á kim thể rắn, ngộ độc mạn gây thủng vách ngăn mũi, tăng sừng hóa lòng bàn tay chân và bệnh thần kinh cảm giác.",
+      "Đồng là kim loại rắn tích lũy ở gan, não và giác mạc (vòng Kayser-Fleischer trong bệnh Wilson), không tồn tại thể lỏng ở điều kiện thường.",
+      "Chì ở thể rắn và ngộ độc mạn đặc trưng bởi đau bụng tái diễn, nhược cơ duỗi không mất cảm giác chứ không gây lắng đọng thủy tinh thể hay rối loạn tiểu não kiểu thủy ngân."
+    ]
+  },
+  {
+    "id": 2033,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Chất độc có bản chất base yếu (cùng nhóm với amphetamin) tăng thải trừ qua thận khi acid hóa nước tiểu bằng NH4Cl:",
+    "options": [
+      "Phenobarbital",
+      "Strychnin",
+      "Salicylat",
+      "Methotrexat"
+    ],
+    "correct": 1,
+    "explanation": "Theo nguyên tắc bẫy ion, để đẩy nhanh thải trừ chất độc qua ống thận phải làm tăng dạng ion hóa không tái hấp thu được. Strychnin và amphetamin là các base yếu nên khi acid hóa nước tiểu bằng NH4Cl (75 mg/kg/ngày) xuống pH 4,5–5,5, chúng bị proton hóa mạnh thành dạng ion dương và đào thải nhanh theo nước tiểu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.2 Thay đổi pH nước tiểu)",
+    "distractorExplanations": [
+      "Phenobarbital có bản chất acid yếu nên phải kiềm hóa nước tiểu bằng NaHCO3 1,4% (không acid hóa) để tăng thải trừ.",
+      "Theo nguyên tắc bẫy ion, để đẩy nhanh thải trừ chất độc qua ống thận phải làm tăng dạng ion hóa không tái hấp thu được. Strychnin và amphetamin là các base yếu nên khi acid hóa nước tiểu bằng NH4Cl (75 mg/kg/ngày) xuống pH 4,5–5,5, chúng bị proton hóa mạnh thành dạng ion dương và đào thải nhanh theo nước tiểu.",
+      "Các salicylat (aspirin) là acid yếu, việc acid hóa nước tiểu sẽ làm tăng dạng không ion hóa và tăng tái hấp thu độc chất vào máu.",
+      "Methotrexat là acid yếu cần kiềm hóa nước tiểu để tăng hòa tan và thải trừ qua thận, tránh kết tủa tại ống thận."
+    ]
+  },
+  {
+    "id": 2034,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trong xử trí triệu chứng co giật khi ngộ độc cấp theo giáo trình, các biện pháp sau được áp dụng, TRỪ:",
+    "options": [
+      "Dùng thuốc mềm cơ phòng thương tổn",
+      "Tiêm chậm tĩnh mạch diazepam",
+      "Tiêm tĩnh mạch ngay flumazenil",
+      "Truyền glucose nếu do hạ đường huyết"
+    ],
+    "correct": 2,
+    "explanation": "Co giật khi ngộ độc cấp có thể do tác nhân kích thích TKTW trực tiếp hoặc gián tiếp do hạ đường huyết, thiếu oxy máu. Giáo trình hướng dẫn phòng ngừa chấn thương bằng thuốc mềm cơ, truyền dung dịch glucose nếu nguyên nhân hạ đường huyết và tiêm chậm tĩnh mạch diazepam hoặc barbiturat để cắt cơn. Tuyệt đối không dùng flumazenil vì đối kháng GABA-A sẽ làm cơn co giật bùng phát dữ dội hơn.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.1.2 Co giật)",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: xử trí đầu tiên khi bệnh nhân co giật là dùng thuốc mềm cơ để phòng tránh các thương tổn cơ học (gãy xương, cắn lưỡi).",
+      "Đúng theo giáo trình: tiêm chậm tĩnh mạch diazepam hoặc dung dịch barbiturat giúp tăng cường ức chế GABA-A để cắt cơn co giật.",
+      "Co giật khi ngộ độc cấp có thể do tác nhân kích thích TKTW trực tiếp hoặc gián tiếp do hạ đường huyết, thiếu oxy máu. Giáo trình hướng dẫn phòng ngừa chấn thương bằng thuốc mềm cơ, truyền dung dịch glucose nếu nguyên nhân hạ đường huyết và tiêm chậm tĩnh mạch diazepam hoặc barbiturat để cắt cơn. Tuyệt đối không dùng flumazenil vì đối kháng GABA-A sẽ làm cơn co giật bùng phát dữ dội hơn.",
+      "Đúng theo giáo trình: nếu xác định co giật gián tiếp do hạ đường huyết thì phải tiêm truyền ngay dung dịch glucose."
+    ]
+  },
+  {
+    "id": 2035,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Các chất sau khi tiếp xúc da hoặc niêm mạc vừa gây tổn thương tại chỗ vừa dễ hấp thu gây độc toàn thân, TRỪ:",
+    "options": [
+      "Dẫn chất phospho hữu cơ",
+      "Thuốc trừ sâu carbamat",
+      "Dẫn chất halogen carbon",
+      "Acid sulfuric đậm đặc"
+    ],
+    "correct": 3,
+    "explanation": "Theo mục nhiễm độc tại chỗ của giáo trình, các dẫn chất phospho hữu cơ, các carbamat và các dẫn chất halogen của carbon không chỉ gây kích ứng tại chỗ mà còn thấm tốt qua da, niêm mạc vào tuần hoàn gây độc toàn thân nặng nên bắt buộc điều trị đồng thời tại chỗ và toàn thân. Ngược lại, acid sulfuric đậm đặc chủ yếu gây bỏng hoại tử ăn mòn tại chỗ chứ không hấp thu qua da gây độc hệ thống theo cơ chế trên.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.1.5 Nhiễm độc tại chỗ)",
+    "distractorExplanations": [
+      "Dẫn chất phospho hữu cơ thân dầu thấm nhanh qua da nguyên vẹn vào máu gây hội chứng cường cholinergic toàn thân, cần xử trí cả tại chỗ và toàn thân.",
+      "Thuốc trừ sâu carbamat (nhất là dạng amin bậc ba thân dầu) khi dính da niêm mạc có thể hấp thu gây ngộ độc toàn thân.",
+      "Dẫn chất halogen của carbon được giáo trình liệt kê cùng nhóm với phospho hữu cơ và carbamat do dễ hấp thu qua da gây độc nội tạng toàn thân.",
+      "Theo mục nhiễm độc tại chỗ của giáo trình, các dẫn chất phospho hữu cơ, các carbamat và các dẫn chất halogen của carbon không chỉ gây kích ứng tại chỗ mà còn thấm tốt qua da, niêm mạc vào tuần hoàn gây độc toàn thân nặng nên bắt buộc điều trị đồng thời tại chỗ và toàn thân. Ngược lại, acid sulfuric đậm đặc chủ yếu gây bỏng hoại tử ăn mòn tại chỗ chứ không hấp thu qua da gây độc hệ thống theo cơ chế trên."
+    ]
+  },
+  {
+    "id": 2036,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Phát biểu nào sau đây SAI khi nói về thuốc giải độc naloxon?",
+    "options": [
+      "Có hoạt tính chủ vận nhẹ trên thụ thể",
+      "Tác dụng ngắn hơn methadon nhiều",
+      "Có thể tiêm nhắc lại khi tái hôn mê",
+      "Đối kháng được cả opiat tổng hợp"
+    ],
+    "correct": 0,
+    "explanation": "Naloxon là thuốc đối kháng opiat thuần túy, hoàn toàn KHÔNG có hoạt tính chủ vận trên thụ thể opiat (đây chính là ưu điểm lớn hơn nalorphin và levalorphan). Thuốc đảo ngược được cả opiat tự nhiên lẫn opiat tổng hợp (heroin, meperidin, propoxyphen), nhưng thời gian tác dụng ngắn hơn methadon hay diphenoxylat nên cần theo dõi sát và tiêm nhắc lại khi tái suy hô hấp.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.1 Naloxon)",
+    "distractorExplanations": [
+      "Naloxon là thuốc đối kháng opiat thuần túy, hoàn toàn KHÔNG có hoạt tính chủ vận trên thụ thể opiat (đây chính là ưu điểm lớn hơn nalorphin và levalorphan). Thuốc đảo ngược được cả opiat tự nhiên lẫn opiat tổng hợp (heroin, meperidin, propoxyphen), nhưng thời gian tác dụng ngắn hơn methadon hay diphenoxylat nên cần theo dõi sát và tiêm nhắc lại khi tái suy hô hấp.",
+      "Đúng theo giáo trình: thời gian tác dụng đối kháng của naloxon ngắn hơn các chất gây độc tác dụng dài như methadon hoặc diphenoxylat.",
+      "Đúng theo giáo trình: do thời gian bán thải ngắn, bệnh nhân dễ tái ngộ độc nên cần theo dõi sát để tiêm nhắc lại naloxon hoặc tăng liều phù hợp.",
+      "Đúng theo giáo trình: naloxon đối kháng cạnh tranh hiệu quả với cả opiat tự nhiên (morphin) và opiat tổng hợp (heroin, meperidin, propoxyphen)."
+    ]
+  },
+  {
+    "id": 2037,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Biện pháp gây lợi tiểu bằng mannitol hoặc furosemid thường được chỉ định đẩy nhanh thải trừ các chất độc sau, TRỪ:",
+    "options": [
+      "Phenobarbital",
+      "Khí arsin",
+      "Các salicylat",
+      "Isoniazid"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình, gây lợi tiểu bằng mannitol hoặc furosemid làm tăng lưu lượng nước tiểu và giảm tái hấp thu ở ống thận, thường chỉ định trong ngộ độc alcol, phenobarbital, bromua, amphetamin, isoniazid, các salicylat và strychnin. Ngộ độc khí arsin gây tan máu ồ ạt làm tắc và tổn thương ống thận dẫn tới suy thận cấp, nên biện pháp thải trừ bắt buộc là thẩm phân máu chứ không phải gây lợi tiểu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.2 Gây lợi tiểu & 1.2.2 Arsen)",
+    "distractorExplanations": [
+      "Phenobarbital nằm trong nhóm thuốc có thể đẩy nhanh thải trừ qua thận bằng biện pháp gây lợi tiểu (kết hợp kiềm hóa nước tiểu).",
+      "Theo giáo trình, gây lợi tiểu bằng mannitol hoặc furosemid làm tăng lưu lượng nước tiểu và giảm tái hấp thu ở ống thận, thường chỉ định trong ngộ độc alcol, phenobarbital, bromua, amphetamin, isoniazid, các salicylat và strychnin. Ngộ độc khí arsin gây tan máu ồ ạt làm tắc và tổn thương ống thận dẫn tới suy thận cấp, nên biện pháp thải trừ bắt buộc là thẩm phân máu chứ không phải gây lợi tiểu.",
+      "Các salicylat được chỉ định gây lợi tiểu kết hợp kiềm hóa nước tiểu để giảm tái hấp thu ở ống thận.",
+      "Isoniazid thải trừ chủ yếu qua thận nên gây lợi tiểu nằm trong danh mục chỉ định của giáo trình."
+    ]
+  },
+  {
+    "id": 2038,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Công nhân hít phải hơi độc nhập viện vì đau bụng dữ dội, nước tiểu vàng sẫm do tan máu và suy thận cấp. Ngoài hồi sức, biện pháp cần tiến hành:",
+    "options": [
+      "Truyền kiềm hóa nước tiểu",
+      "Uống than hoạt đa liều",
+      "Thẩm phân máu cấp cứu",
+      "Tiêm truyền mannitol lợi tiểu"
+    ],
+    "correct": 2,
+    "explanation": "Bệnh cảnh tan máu ồ ạt, tiểu hemoglobin (nước tiểu vàng sẫm), đau bụng dữ dội và suy thận cấp sau hít hơi độc rất điển hình cho ngộ độc cấp khí arsin (AsH3). Khi hồng cầu vỡ hàng loạt làm tổn thương ống thận và dày màng đáy cầu thận, thận mất khả năng tự thải độc; do đó giáo trình chỉ định bên cạnh hồi sức chức năng sống bắt buộc phải tiến hành thẩm phân máu.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.2 Ngộ độc khí arsin)",
+    "distractorExplanations": [
+      "Truyền NaHCO3 để kiềm hóa nước tiểu không áp dụng hiệu quả khi bệnh nhân đã suy thận cấp vô niệu/thiểu niệu và không loại bỏ được phức hợp hemoglobin – độc chất đang lưu hành.",
+      "Khí arsin hấp thu qua đường hô hấp vào thẳng máu gây tan máu chứ không nằm trong ống tiêu hóa nên uống than hoạt đa liều không có tác dụng.",
+      "Bệnh cảnh tan máu ồ ạt, tiểu hemoglobin (nước tiểu vàng sẫm), đau bụng dữ dội và suy thận cấp sau hít hơi độc rất điển hình cho ngộ độc cấp khí arsin (AsH3). Khi hồng cầu vỡ hàng loạt làm tổn thương ống thận và dày màng đáy cầu thận, thận mất khả năng tự thải độc; do đó giáo trình chỉ định bên cạnh hồi sức chức năng sống bắt buộc phải tiến hành thẩm phân máu.",
+      "Tiêm truyền mannitol lợi tiểu không giải quyết được tình trạng suy thận cấp do hoại tử ống thận nặng và thậm chí có nguy cơ quá tải tuần hoàn khi thận không đáp ứng."
+    ]
+  },
+  {
+    "id": 2039,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN hít hơi kim loại nặng nồng độ cao bị đau ngực, nôn và tổn thương thận; sau 3–4 ngày xuất hiện viêm lợi nặng. Thuốc giải độc cần dùng:",
+    "options": [
+      "Deferoxamin tiêm bắp",
+      "Atropin tiêm tĩnh mạch",
+      "Xanh methylen tĩnh mạch",
+      "Dimercaprol tiêm bắp"
+    ],
+    "correct": 3,
+    "explanation": "Triệu chứng đau ngực, nôn, tổn thương thận cấp sau hít hơi kim loại kèm viêm lợi nặng và viêm đường tiêu hóa sau 3–4 ngày là biểu hiện kinh điển của ngộ độc cấp thủy ngân. Vì EDTA calci dinatri tạo chelat kém với thủy ngân, phác đồ điều trị đặc hiệu theo giáo trình là tiêm bắp dimercaprol (BAL) 3–5 mg/kg mỗi 4 giờ trong 48 giờ đầu, sau đó mỗi 12 giờ trong 10 ngày.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.3 Thủy ngân)",
+    "distractorExplanations": [
+      "Deferoxamin là thuốc tạo chelat đặc hiệu cho ngộ độc sắt tự do (ferritin, hemosiderin), không có tác dụng giải độc thủy ngân.",
+      "Atropin đối kháng thụ thể muscarinic để điều trị ngộ độc phospho hữu cơ và carbamat, không gắn và thải trừ kim loại nặng thủy ngân.",
+      "Xanh methylen chỉ định đặc hiệu để khử Fe3+ thành Fe2+ trong methemoglobin máu, hoàn toàn không giải độc hơi thủy ngân.",
+      "Triệu chứng đau ngực, nôn, tổn thương thận cấp sau hít hơi kim loại kèm viêm lợi nặng và viêm đường tiêu hóa sau 3–4 ngày là biểu hiện kinh điển của ngộ độc cấp thủy ngân. Vì EDTA calci dinatri tạo chelat kém với thủy ngân, phác đồ điều trị đặc hiệu theo giáo trình là tiêm bắp dimercaprol (BAL) 3–5 mg/kg mỗi 4 giờ trong 48 giờ đầu, sau đó mỗi 12 giờ trong 10 ngày."
+    ]
+  },
+  {
+    "id": 2040,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN ngộ độc methadon tỉnh lại sau tiêm 0,8 mg naloxon tĩnh mạch nhưng 60 phút sau lơ mơ, thở chậm trở lại. Xử trí đúng lúc này:",
+    "options": [
+      "Tiêm nhắc lại naloxon và theo dõi sát",
+      "Tiêm atropin để kích thích hô hấp",
+      "Ngừng naloxon vì đã quá liều tối đa",
+      "Chuyển sang tiêm flumazenil tĩnh mạch"
+    ],
+    "correct": 0,
+    "explanation": "Methadon (cũng như diphenoxylat) là opiat có thời gian tác dụng kéo dài nhiều giờ, trong khi thời gian bán thải và tác dụng đối kháng của naloxon rất ngắn (chỉ khoảng 30–90 phút). Do đó sau 60 phút, nồng độ naloxon giảm khiến methadon gắn lại thụ thể gây tái ức chế hô hấp. Liều naloxon thường dùng 0,4–2 mg TM và cần tiêm nhắc lại hoặc truyền duy trì kèm theo dõi sát.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.1 Naloxon)",
+    "distractorExplanations": [
+      "Methadon (cũng như diphenoxylat) là opiat có thời gian tác dụng kéo dài nhiều giờ, trong khi thời gian bán thải và tác dụng đối kháng của naloxon rất ngắn (chỉ khoảng 30–90 phút). Do đó sau 60 phút, nồng độ naloxon giảm khiến methadon gắn lại thụ thể gây tái ức chế hô hấp. Liều naloxon thường dùng 0,4–2 mg TM và cần tiêm nhắc lại hoặc truyền duy trì kèm theo dõi sát.",
+      "Atropin chỉ đối kháng thụ thể muscarinic làm tăng nhịp tim và giảm tiết dịch, không đảo ngược được tình trạng ức chế trung tâm hô hấp do opiat.",
+      "Liều 0,8 mg vẫn nằm trong khoảng khởi đầu thông thường (0,4–2 mg) và hoàn toàn có thể tiêm nhắc lại hoặc tăng liều khi bệnh nhân tái suy hô hấp.",
+      "Flumazenil chỉ đối kháng thụ thể benzodiazepin (GABA-A), không có tác dụng trên thụ thể opioid và có thể gây co giật nếu bệnh nhân có ngộ độc phối hợp."
+    ]
+  },
+  {
+    "id": 2041,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN mê sảng do quá liều scopolamin hết kích động sau tiêm 0,5 mg physostigmin, nhưng 45 phút sau triệu chứng tái phát. Lý do và xử trí:",
+    "options": [
+      "Kháng thuốc cấp tính, phải đổi sang neostigmin",
+      "Tác dụng ngắn 30–60 phút, có thể tiêm nhắc lại",
+      "Quá liều physostigmin, tiêm ngay 1 mg atropin",
+      "Đã hết thời gian giải độc, ngừng thuốc theo dõi"
+    ],
+    "correct": 1,
+    "explanation": "Physostigmin (0,5–1 mg tiêm chậm tĩnh mạch) dễ dàng vượt hàng rào máu – não để đảo ngược triệu chứng mê sảng trung ương của các chất kháng cholinergic như scopolamin, nhưng bị thủy phân nhanh nên thời gian tác dụng chỉ kéo dài 30–60 phút. Trong khi đó scopolamin có thời gian tác dụng dài hơn nhiều, nên khi dấu hiệu kháng cholinergic tái hiện có thể tiêm nhắc lại physostigmin cẩn thận.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.2 Physostigmin)",
+    "distractorExplanations": [
+      "Neostigmin mang amonium bậc bốn phân cực mạnh nên không qua được hàng rào máu – não để điều trị mê sảng, ảo giác trung ương do scopolamin.",
+      "Physostigmin (0,5–1 mg tiêm chậm tĩnh mạch) dễ dàng vượt hàng rào máu – não để đảo ngược triệu chứng mê sảng trung ương của các chất kháng cholinergic như scopolamin, nhưng bị thủy phân nhanh nên thời gian tác dụng chỉ kéo dài 30–60 phút. Trong khi đó scopolamin có thời gian tác dụng dài hơn nhiều, nên khi dấu hiệu kháng cholinergic tái hiện có thể tiêm nhắc lại physostigmin cẩn thận.",
+      "Sự tái phát mê sảng, kích động của scopolamin chứng tỏ hết tác dụng physostigmin chứ không phải quá liều physostigmin; tiêm thêm atropin sẽ làm nặng thêm hội chứng kháng cholinergic.",
+      "Ngừng thuốc trong khi bệnh nhân tái phát mê sảng nặng sẽ bỏ sót điều trị triệu chứng thần kinh trung ương nguy hiểm."
+    ]
+  },
+  {
+    "id": 2042,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN ngộ độc thuốc xuất hiện biến chứng loạn nhịp tim cần dùng thuốc chống loạn nhịp. Theo giáo trình, hai thuốc thường được lựa chọn:",
+    "options": [
+      "Digoxin hoặc verapamil",
+      "Atropin hoặc isoproterenol",
+      "Lidocain hoặc propranolol",
+      "Dopamin hoặc noradrenalin"
+    ],
+    "correct": 2,
+    "explanation": "Loạn nhịp tim khi ngộ độc thuốc có thể do độc chất tác động trực tiếp lên cơ tim hoặc gián tiếp do rối loạn kiềm – toan, thiếu oxy máu. Bên cạnh điều chỉnh rối loạn nền và đặt máy tạo nhịp nếu cần, giáo trình nêu rõ hai thuốc chống loạn nhịp thường được dùng để xử trí là lidocain (nhóm Ib, ổn định màng tế bào cơ tim) hoặc propranolol (chẹn beta giảm tính tự động và nhịp nhanh).",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.1.3 Biến chứng tim mạch)",
+    "distractorExplanations": [
+      "Digoxin có khoảng điều trị rất hẹp dễ gây loạn nhịp nặng thêm, còn verapamil có thể gây tụt huyết áp và ức chế dẫn truyền nguy hiểm khi bệnh nhân ngộ độc thuốc chưa ổn định.",
+      "Atropin và isoproterenol làm tăng nhịp tim, chỉ dùng trong nhịp chậm có triệu chứng hoặc block dẫn truyền chứ không phải cặp thuốc chống loạn nhịp nhanh chuẩn mực được nêu.",
+      "Loạn nhịp tim khi ngộ độc thuốc có thể do độc chất tác động trực tiếp lên cơ tim hoặc gián tiếp do rối loạn kiềm – toan, thiếu oxy máu. Bên cạnh điều chỉnh rối loạn nền và đặt máy tạo nhịp nếu cần, giáo trình nêu rõ hai thuốc chống loạn nhịp thường được dùng để xử trí là lidocain (nhóm Ib, ổn định màng tế bào cơ tim) hoặc propranolol (chẹn beta giảm tính tự động và nhịp nhanh).",
+      "Dopamin và noradrenalin là thuốc co mạch dùng để xử trí hạ huyết áp có giảm tưới máu mô trong ngộ độc, thậm chí có thể làm nặng thêm loạn nhịp nhanh."
+    ]
+  },
+  {
+    "id": 2043,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Trong cấp cứu ngộ độc nặng thuốc chẹn kênh canxi (CCB), các nguyên tắc xử trí sau đều đúng, TRỪ:",
+    "options": [
+      "Canxi clorid chứa Ca nguyên tố gấp 3 gluconat",
+      "Phối hợp liệu pháp insulin liều cao – glucose",
+      "Tạo gradient Ca2+ vượt sự phong bế kênh canxi",
+      "Ưu tiên truyền canxi clorid qua TM ngoại biên"
+    ],
+    "correct": 3,
+    "explanation": "Ngộ độc thuốc chẹn kênh canxi gây giãn mạch tụt huyết áp và nhịp chậm nặng. Bù canxi ngoại bào tạo gradient nồng độ vượt qua sự phong bế kênh Ca2+ (kết hợp liệu pháp insulin liều cao kèm glucose – HIET để tăng chuyển hóa cơ tim). Mặc dù canxi clorid chứa nồng độ Ca nguyên tố gấp 3 lần canxi gluconat, nó kích ứng tĩnh mạch cực mạnh và dễ gây hoại tử nếu thoát mạch nên phải ưu tiên truyền qua catheter tĩnh mạch trung tâm, tránh đường ngoại biên.",
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Thuốc chẹn kênh Canxi)",
+    "distractorExplanations": [
+      "Đúng theo dược lâm sàng: dung dịch canxi clorid 10% cung cấp lượng ion Ca2+ nguyên tố cao gấp khoảng 3 lần so với cùng thể tích canxi gluconat 10%.",
+      "Đúng vì phối hợp liệu pháp insulin liều cao đẳng đường (HIET) giúp cải thiện thu nhận glucose và co bóp cơ tim đang suy kiệt do ngộ độc CCB.",
+      "Đúng về cơ chế: tăng nồng độ Ca2+ ngoại bào tạo chênh lệch gradient để đẩy dòng canxi đi vào tế bào cơ tim và cơ trơn mạch máu vượt qua sự ức chế của CCB.",
+      "Ngộ độc thuốc chẹn kênh canxi gây giãn mạch tụt huyết áp và nhịp chậm nặng. Bù canxi ngoại bào tạo gradient nồng độ vượt qua sự phong bế kênh Ca2+ (kết hợp liệu pháp insulin liều cao kèm glucose – HIET để tăng chuyển hóa cơ tim). Mặc dù canxi clorid chứa nồng độ Ca nguyên tố gấp 3 lần canxi gluconat, nó kích ứng tĩnh mạch cực mạnh và dễ gây hoại tử nếu thoát mạch nên phải ưu tiên truyền qua catheter tĩnh mạch trung tâm, tránh đường ngoại biên."
+    ]
+  },
+  {
+    "id": 2044,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Thai phụ 24 tuần ngạt khói than tổ ong, còn tỉnh táo, xét nghiệm nồng độ HbCO máu 18%. Chỉ định điều trị tối ưu nhất là:",
+    "options": [
+      "Thở oxy cao áp ngay lập tức",
+      "Truyền tĩnh mạch xanh methylen",
+      "Truyền tĩnh mạch hydroxocobalamin",
+      "Chỉ theo dõi và thở khí trời"
+    ],
+    "correct": 0,
+    "explanation": "Ở người lớn không mang thai, ngưỡng HbCO chỉ định oxy cao áp (HBO) thường là > 25% hoặc khi có rối loạn ý thức, toan chuyển hóa, thiếu máu cơ tim. Tuy nhiên ở phụ nữ có thai, hemoglobin bào thai (HbF) có ái lực với CO cao hơn HbA của mẹ và thải CO chậm hơn nhiều, khiến thai nhi thiếu oxy nghiêm trọng ngay cả khi mẹ còn tỉnh. Do đó ngưỡng chỉ định oxy cao áp ở thai phụ hạ xuống chỉ cần HbCO > 15%.",
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Khí Carbon Monoxid)",
+    "distractorExplanations": [
+      "Ở người lớn không mang thai, ngưỡng HbCO chỉ định oxy cao áp (HBO) thường là > 25% hoặc khi có rối loạn ý thức, toan chuyển hóa, thiếu máu cơ tim. Tuy nhiên ở phụ nữ có thai, hemoglobin bào thai (HbF) có ái lực với CO cao hơn HbA của mẹ và thải CO chậm hơn nhiều, khiến thai nhi thiếu oxy nghiêm trọng ngay cả khi mẹ còn tỉnh. Do đó ngưỡng chỉ định oxy cao áp ở thai phụ hạ xuống chỉ cần HbCO > 15%.",
+      "Xanh methylen dùng điều trị methemoglobin máu (Fe3+), hoàn toàn không có tác dụng đẩy CO ra khỏi carboxyhemoglobin.",
+      "Hydroxocobalamin là thuốc giải độc cyanid (nếu nghi hít khói đám cháy nhựa/len), không giải phóng được CO đang gắn trên hemoglobin bằng cách hiệu quả như oxy cao áp.",
+      "Nếu chỉ thở khí trời, t1/2 của HbCO kéo dài tới 320 phút và thai nhi càng chịu tình trạng thiếu oxy kéo dài dẫn đến tổn thương não hoặc thai lưu."
+    ]
+  },
+  {
+    "id": 2045,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "BN nhập viện vì kích động, ảo giác, nhịp nhanh 130 lần/phút, tăng huyết áp, sốt 39°C, giãn đồng tử và vã mồ hôi ướt đẫm áo. Nhóm tác nhân phù hợp nhất:",
+    "options": [
+      "Chất kháng muscarinic",
+      "Thuốc kích thích TKTW",
+      "Chất giống cholinergic",
+      "Thuốc nhóm opioid"
+    ],
+    "correct": 1,
+    "explanation": "Cả thuốc kích thích TKTW và chất kháng muscarinic đều gây kích động, ảo giác, nhịp tim nhanh, tăng huyết áp, sốt cao và giãn đồng tử. Điểm phân biệt bản chất ở lâm sàng là tuyến mồ hôi chi phối bởi sợi hậu hạch giao cảm cholinergic (thụ thể muscarinic): chất kháng muscarinic ức chế tiết mồ hôi gây DA KHÔ NÓNG và bí tiểu, trong khi thuốc kích thích TKTW gây DA NÓNG ĐỔ MỒ HÔI ướt đẫm kèm tăng trương lực cơ.",
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.3.1 Triệu chứng các nhóm thuốc)",
+    "distractorExplanations": [
+      "Chất kháng muscarinic (atropin, scopolamin, TCA) ức chế tuyến mồ hôi nên đặc trưng là da khô đỏ chứ không vã mồ hôi ướt đẫm áo.",
+      "Cả thuốc kích thích TKTW và chất kháng muscarinic đều gây kích động, ảo giác, nhịp tim nhanh, tăng huyết áp, sốt cao và giãn đồng tử. Điểm phân biệt bản chất ở lâm sàng là tuyến mồ hôi chi phối bởi sợi hậu hạch giao cảm cholinergic (thụ thể muscarinic): chất kháng muscarinic ức chế tiết mồ hôi gây DA KHÔ NÓNG và bí tiểu, trong khi thuốc kích thích TKTW gây DA NÓNG ĐỔ MỒ HÔI ướt đẫm kèm tăng trương lực cơ.",
+      "Chất giống cholinergic gây tăng tiết mồ hôi và nước bọt nhưng đồng tử co nhỏ (không giãn đồng tử), thường kèm đau bụng, tiêu chảy và nhịp chậm hoặc biến đổi chứ không gây tam chứng kích thích giao cảm điển hình này.",
+      "Opioid gây ức chế thần kinh trung ương (ngủ lịm, hôn mê), co đồng tử như đầu đinh, giảm huyết áp và giảm nhịp tim."
+    ]
+  },
+  {
+    "id": 2046,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Natri bicarbonat cấp cứu ngộ độc thuốc chống trầm cảm ba vòng (TCA) có giãn phức bộ QRS theo cơ chế kép nào sau đây?",
+    "options": [
+      "Tăng thải TCA qua thận và ức chế CYP2D6",
+      "Hoạt hóa kênh Ca2+ tim và đối kháng muscarin",
+      "Tăng pH máu và tăng Na+ đẩy TCA khỏi kênh Na+",
+      "Hạ pH máu và chelat hóa TCA tự do huyết tương"
+    ],
+    "correct": 2,
+    "explanation": "TCA chẹn kênh Na+ nhanh của tế bào cơ tim làm giãn rộng QRS (> 100 ms) dễ dẫn tới rung thất tử vong. Truyền natri bicarbonat (NaHCO3) cứu sống bệnh nhân qua hai cơ chế đồng thời: (1) kiềm hóa máu (nâng pH lên 7,45–7,55) làm tăng tỷ lệ TCA không ion hóa gắn protein và giảm ái lực thuốc với kênh Na+, và (2) cung cấp nồng độ Na+ ngoại bào cao cạnh tranh trực tiếp đẩy TCA ra khỏi kênh Na+, giúp thu hẹp nhanh QRS.",
+    "reference": "Tài liệu Dược lý lâm sàng – Điểm chú ý đặc biệt (Cơ chế NaHCO3 trong ngộ độc TCA)",
+    "distractorExplanations": [
+      "TCA có bản chất base yếu tan mạnh trong lipid nên kiềm hóa nước tiểu không giúp đẩy nhanh thải trừ TCA qua thận, và NaHCO3 không ức chế CYP2D6.",
+      "Natri bicarbonat không phải chất chủ vận kênh Ca2+ hay chất tác động lên thụ thể muscarinic để thu hẹp QRS.",
+      "TCA chẹn kênh Na+ nhanh của tế bào cơ tim làm giãn rộng QRS (> 100 ms) dễ dẫn tới rung thất tử vong. Truyền natri bicarbonat (NaHCO3) cứu sống bệnh nhân qua hai cơ chế đồng thời: (1) kiềm hóa máu (nâng pH lên 7,45–7,55) làm tăng tỷ lệ TCA không ion hóa gắn protein và giảm ái lực thuốc với kênh Na+, và (2) cung cấp nồng độ Na+ ngoại bào cao cạnh tranh trực tiếp đẩy TCA ra khỏi kênh Na+, giúp thu hẹp nhanh QRS.",
+      "Natri bicarbonat làm tăng (kiềm hóa) chứ không hạ pH máu, và cũng không tạo phức chelat hóa với phân tử TCA."
+    ]
+  },
+  {
+    "id": 2047,
+    "subject": "duocly2",
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "source": "BYT",
+    "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
+    "question": "Khi không có fomepizol để giải độc cấp methanol, cần dùng ethanol truyền tĩnh mạch hoặc uống duy trì nồng độ cồn máu trong khoảng:",
+    "options": [
+      "20–40 mg/dL",
+      "250–300 mg/dL",
+      "400–500 mg/dL",
+      "100–150 mg/dL"
+    ],
+    "correct": 3,
+    "explanation": "Ethanol có ái lực với enzym alcohol dehydrogenase (ADH) cao hơn methanol, nên cạnh tranh bão hòa enzym này nhằm ngăn chuyển hóa methanol thành formaldehyd và acid formic. Để bão hòa hoàn toàn ADH trong suốt quá trình chờ lọc máu thải trừ methanol nguyên dạng, phải điều chỉnh tốc độ dùng ethanol duy trì nồng độ cồn máu đạt ngưỡng 100–150 mg/dL (khoảng 1–1,5 g/L), đồng thời theo dõi sát nguy cơ hạ đường huyết và ức chế hô hấp.",
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Methanol & Ethylene Glycol)",
+    "distractorExplanations": [
+      "Nồng độ cồn máu 20–40 mg/dL quá thấp, không đủ bão hòa enzym ADH nên methanol vẫn tiếp tục bị oxy hóa thành acid formic gây mù mắt và toan máu.",
+      "Duy trì nồng độ 250–300 mg/dL vượt quá mức cần thiết để bão hòa ADH, làm tăng mạnh nguy cơ say nặng, tụt huyết áp, hạ đường huyết và ức chế hô hấp.",
+      "Nồng độ 400–500 mg/dL là ngưỡng gây ngộ độc ethanol cấp tính nghiêm trọng dẫn tới hôn mê sâu và ngừng thở tử vong.",
+      "Ethanol có ái lực với enzym alcohol dehydrogenase (ADH) cao hơn methanol, nên cạnh tranh bão hòa enzym này nhằm ngăn chuyển hóa methanol thành formaldehyd và acid formic. Để bão hòa hoàn toàn ADH trong suốt quá trình chờ lọc máu thải trừ methanol nguyên dạng, phải điều chỉnh tốc độ dùng ethanol duy trì nồng độ cồn máu đạt ngưỡng 100–150 mg/dL (khoảng 1–1,5 g/L), đồng thời theo dõi sát nguy cơ hạ đường huyết và ức chế hô hấp."
     ]
   }
 ];

@@ -1,0 +1,462 @@
+[
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "question": "Ngộ độc cấp arsen vô cơ thường gây nôn dữ dội, xuất huyết tiêu hóa kèm hơi thở và phân có mùi:",
+    "options": [
+      "Mùi tỏi và tanh kim loại",
+      "Mùi hạnh nhân đắng rõ",
+      "Mùi trứng thối nồng nặc",
+      "Mùi táo thối hoặc aceton"
+    ],
+    "correct": 0,
+    "explanation": "Trong ngộ độc cấp và bán cấp arsen vô cơ, bệnh nhân nôn dữ dội, đau bụng, viêm xuất huyết đường tiêu hóa kèm kích ứng da, thanh phế quản. Một dấu hiệu gợi ý rất đặc trưng trên lâm sàng được giáo trình nhấn mạnh là hơi thở và phân có mùi tỏi kèm vị tanh kim loại. Nhận diện nhanh dấu hiệu này giúp định hướng dùng sớm chất tạo chelat dimercaprol (BAL) tiêm bắp để cứu sống người bệnh.",
+    "distractorExplanations": [
+      "Trong ngộ độc cấp và bán cấp arsen vô cơ, bệnh nhân nôn dữ dội, đau bụng, viêm xuất huyết đường tiêu hóa kèm kích ứng da, thanh phế quản. Một dấu hiệu gợi ý rất đặc trưng trên lâm sàng được giáo trình nhấn mạnh là hơi thở và phân có mùi tỏi kèm vị tanh kim loại. Nhận diện nhanh dấu hiệu này giúp định hướng dùng sớm chất tạo chelat dimercaprol (BAL) tiêm bắp để cứu sống người bệnh.",
+      "Mùi hạnh nhân đắng ở hơi thở là dấu hiệu gợi ý đặc trưng của ngộ độc cyanid (hydro cyanic), không phải arsen vô cơ.",
+      "Mùi trứng thối đặc trưng cho khí hydro sulfid (H2S) hoặc bản thân dung dịch dimercaprol, không phải mùi hơi thở và phân do ngộ độc arsen.",
+      "Mùi táo thối hoặc aceton gặp trong nhiễm toan ceton (đái tháo đường, nhịn đói) hoặc ngộ độc isopropanol, không gặp trong ngộ độc arsen."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.2 Arsen)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "question": "Protein mồi nhử mô phỏng yếu tố Xa bất hoạt để đảo ngược tác dụng chống đông của rivaroxaban và apixaban:",
+    "options": [
+      "Idarucizumab",
+      "Andexanet alfa",
+      "Protamin sulfat",
+      "Phức hợp PCC"
+    ],
+    "correct": 1,
+    "explanation": "Andexanet alfa là protein tái tổ hợp biến đổi mô phỏng cấu trúc yếu tố Xa nhưng không có hoạt tính đông máu (mồi nhử). Khi truyền tĩnh mạch, thuốc gắn chặt và cô lập các thuốc ức chế trực tiếp yếu tố Xa (rivaroxaban, apixaban) đang lưu hành trong tuần hoàn, giải phóng yếu tố Xa nội sinh để phục hồi quá trình đông máu trong xuất huyết đe dọa tính mạng hoặc phẫu thuật khẩn.",
+    "distractorExplanations": [
+      "Idarucizumab là đoạn kháng thể đơn dòng Fab đặc hiệu để trung hòa thuốc ức chế thrombin trực tiếp dabigatran, không gắn rivaroxaban hay apixaban.",
+      "Andexanet alfa là protein tái tổ hợp biến đổi mô phỏng cấu trúc yếu tố Xa nhưng không có hoạt tính đông máu (mồi nhử). Khi truyền tĩnh mạch, thuốc gắn chặt và cô lập các thuốc ức chế trực tiếp yếu tố Xa (rivaroxaban, apixaban) đang lưu hành trong tuần hoàn, giải phóng yếu tố Xa nội sinh để phục hồi quá trình đông máu trong xuất huyết đe dọa tính mạng hoặc phẫu thuật khẩn.",
+      "Protamin sulfat chỉ trung hòa heparin không phân đoạn (và một phần heparin trọng lượng phân tử thấp), không tác động lên nhóm ức chế Xa đường uống.",
+      "Phức hợp prothrombin cô đặc (PCC) cung cấp thụ động các yếu tố II, VII, IX, X dùng ưu tiên trong quá liều kháng vitamin K, không phải protein mồi nhử đặc hiệu cho yếu tố Xa."
+    ],
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Rivaroxaban / Apixaban)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "question": "Chất kích thích thần kinh trung ương đặc biệt có thể gây rung giật nhãn cầu khi ngộ độc cấp:",
+    "options": [
+      "Amphetamin",
+      "Scopolamin",
+      "Phencyclidin",
+      "Meperidin"
+    ],
+    "correct": 2,
+    "explanation": "Ngộ độc các chất kích thích thần kinh trung ương điển hình gây kích động, loạn thần, co giật, nhịp nhanh, tăng huyết áp, tăng trương lực cơ và tăng thân nhiệt kèm đổ mồ hôi. Riêng phencyclidin (PCP) còn tạo ra dấu hiệu rung giật nhãn cầu (theo chiều ngang, dọc hoặc xoay), là chi tiết lâm sàng đắt giá giúp nhận diện tác nhân gây kích thích TKTW này.",
+    "distractorExplanations": [
+      "Amphetamin gây kích động, nhịp nhanh, tăng huyết áp, vã mồ hôi và giãn đồng tử nhưng không có dấu hiệu rung giật nhãn cầu đặc trưng như phencyclidin.",
+      "Scopolamin là chất kháng muscarinic gây ảo giác, giãn đồng tử, da khô nóng và bí tiểu, không thuộc nhóm kích thích TKTW gây rung giật nhãn cầu.",
+      "Ngộ độc các chất kích thích thần kinh trung ương điển hình gây kích động, loạn thần, co giật, nhịp nhanh, tăng huyết áp, tăng trương lực cơ và tăng thân nhiệt kèm đổ mồ hôi. Riêng phencyclidin (PCP) còn tạo ra dấu hiệu rung giật nhãn cầu (theo chiều ngang, dọc hoặc xoay), là chi tiết lâm sàng đắt giá giúp nhận diện tác nhân gây kích thích TKTW này.",
+      "Meperidin là thuốc giảm đau nhóm opioid gây ức chế thần kinh trung ương, ức chế hô hấp và co đồng tử chứ không phải chất kích thích TKTW."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.3.1 Thuốc kích thích TKTW)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "question": "Dung dịch đẳng trương dùng để rửa toàn bộ ruột (WBI) khi bệnh nhân uống viên sắt liều lớn hoặc thuốc phóng thích kéo dài:",
+    "options": [
+      "Magie sulfat",
+      "Natri bicarbonat",
+      "Sorbitol 70%",
+      "Polyethylen glycol"
+    ],
+    "correct": 3,
+    "explanation": "Rửa toàn bộ ruột (Whole Bowel Irrigation) dùng dung dịch điện giải đẳng trương chứa polyethylen glycol (PEG) truyền qua sonde dạ dày tốc độ 1–2 L/giờ cho tới khi dịch tháo hậu môn trong hoàn toàn. Nhờ tính đẳng trương và không hấp thu, PEG tống cơ học toàn bộ viên nén chưa tan (viên sắt, chế phẩm phóng thích kéo dài SR/ER/CR, gói ma túy) ra khỏi ruột mà không gây rối loạn nước – điện giải.",
+    "distractorExplanations": [
+      "Magie sulfat là thuốc tẩy muối ưu trương dùng liều ngắn, không phải dung dịch đẳng trương truyền liên tục rửa toàn bộ ruột và có nguy cơ tích lũy Mg2+ nếu suy thận.",
+      "Natri bicarbonat 1,4% là dung dịch truyền tĩnh mạch để kiềm hóa nước tiểu hoặc kiềm hóa máu, không dùng làm dịch rửa toàn bộ ruột.",
+      "Sorbitol 70% là chất tẩy thẩm thấu ưu trương thường phối hợp liều đơn với than hoạt, không dùng truyền lượng lớn để rửa toàn bộ ruột do dễ gây mất nước và rối loạn điện giải.",
+      "Rửa toàn bộ ruột (Whole Bowel Irrigation) dùng dung dịch điện giải đẳng trương chứa polyethylen glycol (PEG) truyền qua sonde dạ dày tốc độ 1–2 L/giờ cho tới khi dịch tháo hậu môn trong hoàn toàn. Nhờ tính đẳng trương và không hấp thu, PEG tống cơ học toàn bộ viên nén chưa tan (viên sắt, chế phẩm phóng thích kéo dài SR/ER/CR, gói ma túy) ra khỏi ruột mà không gây rối loạn nước – điện giải."
+    ],
+    "reference": "Tài liệu Dược lý lâm sàng – Biện pháp hạn chế hấp thu (Rửa toàn bộ ruột)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Nhận biết",
+    "question": "Dẫn chất chì hữu cơ dễ bay hơi trong nhiên liệu động cơ ôtô, tan trong lipid và hấp thu mạnh qua da, hô hấp:",
+    "options": [
+      "Tetraethyl chì",
+      "Chì oxyd",
+      "Chì acetat",
+      "Chì carbonat"
+    ],
+    "correct": 0,
+    "explanation": "Tetraethyl chì (cùng tetramethyl chì) là các hợp chất chì hữu cơ có trong nhiên liệu động cơ đốt trong. Khác với muối chì vô cơ thấm kém qua da, chì hữu cơ rất dễ bay hơi và tan mạnh trong lipid nên xâm nhập nhanh qua cả da và đường hô hấp, dễ vượt qua hàng rào máu – não gây rối loạn thần kinh trung ương, ảo giác, mất ngủ, kích thích, co giật và hôn mê.",
+    "distractorExplanations": [
+      "Tetraethyl chì (cùng tetramethyl chì) là các hợp chất chì hữu cơ có trong nhiên liệu động cơ đốt trong. Khác với muối chì vô cơ thấm kém qua da, chì hữu cơ rất dễ bay hơi và tan mạnh trong lipid nên xâm nhập nhanh qua cả da và đường hô hấp, dễ vượt qua hàng rào máu – não gây rối loạn thần kinh trung ương, ảo giác, mất ngủ, kích thích, co giật và hôn mê.",
+      "Chì oxyd là dạng chì vô cơ thường gặp trong ngộ độc công nghiệp qua đường hít, không bay hơi và không phải phụ gia nhiên liệu ôtô như chì hữu cơ.",
+      "Chì acetat là muối chì vô cơ/muối acid đơn giản hấp thu kém qua da và không bay hơi như tetraethyl chì.",
+      "Chì carbonat là muối chì vô cơ kém tan, hấp thu kém qua da và không có tính chất bay hơi trong nhiên liệu động cơ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.1 Ngộ độc chì hữu cơ)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "question": "Dạng arsen gây tổn thương trực tiếp mao mạch, tăng tính thấm thành mạch dẫn đến mất nước và choáng nặng:",
+    "options": [
+      "Khí arsin (AsH3)",
+      "Arsen hóa trị 3",
+      "Arsen nguyên tố",
+      "Muối arsenat hóa trị 5"
+    ],
+    "correct": 1,
+    "explanation": "Trong các dạng arsen gây ngộ độc, arsen hóa trị 3 và khí arsin quan trọng nhất về lâm sàng nhưng cơ chế gây độc khác nhau. Arsen vô cơ hóa trị 3 gắn mạnh vào nhóm -SH của enzym, gây tổn thương nội mô mao mạch, làm tăng tính thấm thành mạch ồ ạt dẫn tới thoát dịch, tiêu chảy mất nước nặng, tụt huyết áp, choáng và tử vong nếu không bù dịch – điện giải kèm tiêm dimercaprol kịp thời.",
+    "distractorExplanations": [
+      "Khí arsin (AsH3) hấp thu qua đường hô hấp, gắn hemoglobin gây tan máu ồ ạt, hemoglobin niệu và suy thận cấp chứ không gây choáng qua cơ chế tổn thương mao mạch tiêu hóa như arsen III.",
+      "Trong các dạng arsen gây ngộ độc, arsen hóa trị 3 và khí arsin quan trọng nhất về lâm sàng nhưng cơ chế gây độc khác nhau. Arsen vô cơ hóa trị 3 gắn mạnh vào nhóm -SH của enzym, gây tổn thương nội mô mao mạch, làm tăng tính thấm thành mạch ồ ạt dẫn tới thoát dịch, tiêu chảy mất nước nặng, tụt huyết áp, choáng và tử vong nếu không bù dịch – điện giải kèm tiêm dimercaprol kịp thời.",
+      "Arsen nguyên tố hầu như không tan và ít hấp thu nên độc tính cấp thấp hơn nhiều so với arsen vô cơ hóa trị 3.",
+      "Arsen hóa trị 5 (arsenat) chủ yếu thay thế phosphat trong quá trình phosphoryl hóa và thường phải khử thành dạng hóa trị 3 mới phát huy độc tính mạnh trên mao mạch."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.2 Arsen)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "question": "Thuốc giải độc đặc hiệu gắn glycosid tim tự do trong huyết tương, chỉ định khi kali máu trên 5,0 mEq/L hoặc loạn nhịp nặng:",
+    "options": [
+      "Idarucizumab",
+      "Andexanet alfa",
+      "Digoxin Immune Fab",
+      "Glucagon tiêm tĩnh mạch"
+    ],
+    "correct": 2,
+    "explanation": "Digoxin Immune Fab là đoạn kháng thể đặc hiệu gắn chặt các phân tử digoxin tự do trong huyết tương tạo phức hợp không hoạt tính thải qua thận. Khi nồng độ digoxin tự do giảm mạnh, chênh lệch nồng độ sẽ kéo digoxin tách ra khỏi thụ thể Na+/K+-ATPase của màng tế bào cơ tim, nhanh chóng đảo ngược tình trạng tăng kali máu (> 5,0 mEq/L) và các rối loạn nhịp đe dọa tính mạng.",
+    "distractorExplanations": [
+      "Idarucizumab là đoạn kháng thể Fab đặc hiệu trung hòa dabigatran (thuốc chống đông ức chế thrombin), không gắn glycosid tim.",
+      "Andexanet alfa là protein mồi nhử đảo ngược các thuốc ức chế yếu tố Xa (rivaroxaban, apixaban), không dùng trong ngộ độc glycosid tim.",
+      "Digoxin Immune Fab là đoạn kháng thể đặc hiệu gắn chặt các phân tử digoxin tự do trong huyết tương tạo phức hợp không hoạt tính thải qua thận. Khi nồng độ digoxin tự do giảm mạnh, chênh lệch nồng độ sẽ kéo digoxin tách ra khỏi thụ thể Na+/K+-ATPase của màng tế bào cơ tim, nhanh chóng đảo ngược tình trạng tăng kali máu (> 5,0 mEq/L) và các rối loạn nhịp đe dọa tính mạng.",
+      "Glucagon tiêm tĩnh mạch làm tăng cAMP nội bào độc lập thụ thể beta, là thuốc giải độc cho ngộ độc thuốc chẹn beta giao cảm chứ không gắn trực tiếp glycosid tim."
+    ],
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Digoxin / Glycosid tim)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "question": "Nhóm thuốc gây ngộ độc tiến triển từ thoát ức chế đến hôn mê nhẹ có rung giật nhãn cầu, hôn mê sâu co đồng tử và hạ thân nhiệt:",
+    "options": [
+      "Thuốc nhóm opioid",
+      "Chất kháng muscarinic",
+      "Chất kích thích TKTW",
+      "Thuốc an thần, gây ngủ"
+    ],
+    "correct": 3,
+    "explanation": "Theo giáo trình, ngộ độc cấp nhóm thuốc an thần, gây ngủ biểu hiện biến đổi rõ rệt theo từng giai đoạn ức chế thần kinh trung ương: mở đầu là giai đoạn thoát ức chế (kích thích nghịch thường), kế tiếp ngủ lịm và hôn mê. Đặc biệt ở giai đoạn hôn mê nhẹ xuất hiện rung giật nhãn cầu; khi chuyển sang hôn mê sâu sẽ thấy co đồng tử, hạ huyết áp, hạ thân nhiệt và giảm trương lực cơ.",
+    "distractorExplanations": [
+      "Ngộ độc opioid gây buồn ngủ, ngủ lịm đến hôn mê kèm thở chậm/ngừng thở và đồng tử co nhỏ như đầu đinh ghim, không có giai đoạn thoát ức chế và rung giật nhãn cầu đặc trưng lúc hôn mê nhẹ.",
+      "Các chất kháng muscarinic gây ảo giác, hoang tưởng, nhịp nhanh, tăng thân nhiệt, da khô và giãn đồng tử chứ không gây co đồng tử hay hạ thân nhiệt.",
+      "Thuốc kích thích TKTW gây kích động, co giật, nhịp nhanh, tăng huyết áp, tăng trương lực cơ và sốt cao vã mồ hôi, trái ngược với hôn mê sâu hạ thân nhiệt.",
+      "Theo giáo trình, ngộ độc cấp nhóm thuốc an thần, gây ngủ biểu hiện biến đổi rõ rệt theo từng giai đoạn ức chế thần kinh trung ương: mở đầu là giai đoạn thoát ức chế (kích thích nghịch thường), kế tiếp ngủ lịm và hôn mê. Đặc biệt ở giai đoạn hôn mê nhẹ xuất hiện rung giật nhãn cầu; khi chuyển sang hôn mê sâu sẽ thấy co đồng tử, hạ huyết áp, hạ thân nhiệt và giảm trương lực cơ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.3.1 Thuốc an thần, gây ngủ)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "question": "Phát biểu nào sau đây SAI khi nói về thẩm tách phúc mạc trong cấp cứu thải trừ chất độc?",
+    "options": [
+      "Thời gian thải độc nhanh hơn thận nhân tạo",
+      "Chống chỉ định khi nhiễm trùng phúc mạc",
+      "Chống chỉ định sau phẫu thuật vùng bụng",
+      "Đưa dịch thẩm tách nhỏ giọt vào ổ bụng"
+    ],
+    "correct": 0,
+    "explanation": "Thẩm tách phúc mạc truyền nhỏ giọt dung dịch thẩm tách vào khoang phúc mạc để chất độc khuếch tán qua màng bụng. Tuy có thể chuyển được lượng chất độc tương đương thận nhân tạo nhưng thời gian tiến hành lâu hơn và hiệu quả tức thời kém hơn thận nhân tạo. Kỹ thuật này chống chỉ định tuyệt đối khi bệnh nhân có nhiễm trùng phúc mạc hoặc vừa mới phẫu thuật vùng bụng.",
+    "distractorExplanations": [
+      "Thẩm tách phúc mạc truyền nhỏ giọt dung dịch thẩm tách vào khoang phúc mạc để chất độc khuếch tán qua màng bụng. Tuy có thể chuyển được lượng chất độc tương đương thận nhân tạo nhưng thời gian tiến hành lâu hơn và hiệu quả tức thời kém hơn thận nhân tạo. Kỹ thuật này chống chỉ định tuyệt đối khi bệnh nhân có nhiễm trùng phúc mạc hoặc vừa mới phẫu thuật vùng bụng.",
+      "Đúng theo giáo trình: nhiễm trùng phúc mạc là chống chỉ định của thẩm tách phúc mạc vì dễ làm lan rộng ổ nhiễm khuẩn và giảm khả năng trao đổi qua màng.",
+      "Đúng theo giáo trình: bệnh nhân vừa mới phẫu thuật vùng bụng không được thẩm tách phúc mạc do nguy cơ bục vết mổ, chảy máu và rò dịch.",
+      "Đúng về mặt kỹ thuật: dung dịch thẩm tách có thành phần xác định được nhỏ giọt trực tiếp vào khoang phúc mạc rồi rút ra."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.2 Thẩm tách)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "question": "Trong ngộ độc cấp dẫn chất phospho hữu cơ, các biểu hiện sau thuộc hội chứng muscarin, TRỪ:",
+    "options": [
+      "Co đồng tử, chảy nước mắt",
+      "Rung cơ và liệt cơ hô hấp",
+      "Tăng tiết dịch, phù phổi cấp",
+      "Chậm nhịp tim, hạ huyết áp"
+    ],
+    "correct": 1,
+    "explanation": "Khi acetylcholin ứ đọng quá mức do ức chế cholinesterase, kích thích thụ thể muscarinic gây hội chứng muscarin: tăng tiết nước bọt, nôn, đau bụng, ỉa chảy, tăng tiết dịch phế quản – phù phổi cấp, co đồng tử, chảy nước mắt, chậm nhịp tim và hạ huyết áp. Ngược lại, rung cơ, liệt cơ vân dẫn đến liệt hô hấp và rối loạn nhịp tim nặng là biểu hiện của hội chứng nicotin ở bản vận động cơ xương và hạch giao cảm.",
+    "distractorExplanations": [
+      "Co đồng tử, chảy nước mắt và giảm thị lực là triệu chứng kinh điển tại mắt của hội chứng muscarin.",
+      "Khi acetylcholin ứ đọng quá mức do ức chế cholinesterase, kích thích thụ thể muscarinic gây hội chứng muscarin: tăng tiết nước bọt, nôn, đau bụng, ỉa chảy, tăng tiết dịch phế quản – phù phổi cấp, co đồng tử, chảy nước mắt, chậm nhịp tim và hạ huyết áp. Ngược lại, rung cơ, liệt cơ vân dẫn đến liệt hô hấp và rối loạn nhịp tim nặng là biểu hiện của hội chứng nicotin ở bản vận động cơ xương và hạch giao cảm.",
+      "Tăng tiết dịch phế quản, co thắt thanh quản và phù phổi cấp là hậu quả nguy hiểm của kích thích thụ thể muscarinic trên đường hô hấp.",
+      "Chậm nhịp tim và hạ huyết áp do cường phó giao cảm quá mức tại nút xoang, nút nhĩ thất thuộc hội chứng muscarin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.1.1 Phospho hữu cơ)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "question": "Các đặc điểm dược động học sau đúng với chì vô cơ trong cơ thể người, TRỪ:",
+    "options": [
+      "Hấp thu qua tiêu hóa khoảng 10%",
+      "Thời gian bán thải ở mô mềm ~30 ngày",
+      "Không qua được hàng rào rau thai",
+      "Liên kết ở xương t1/2 trên 20 năm"
+    ],
+    "correct": 2,
+    "explanation": "Chì vô cơ khi uống chỉ hấp thu khoảng 10% (90% thải trực tiếp qua phân), gắn vào hồng cầu rồi phân bố tới mô mềm (não, thận, tủy xương, tinh hoàn) với t1/2 khoảng 30 ngày trước khi tích lũy bền vững ở xương với t1/2 trên 20 năm. Đáng lưu ý, chì hoàn toàn vượt qua được hàng rào rau thai để phân bố vào thai nhi gây độc cho thai, đồng thời bài tiết một phần qua sữa mẹ.",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: muối chì vô cơ khi xâm nhập qua đường tiêu hóa chỉ khoảng 10% được hấp thu, 90% còn lại đào thải theo phân.",
+      "Đúng theo giáo trình: thời gian bán thải của chì tại các tổ chức mềm như tủy xương, não, thận, tinh hoàn vào khoảng 30 ngày.",
+      "Chì vô cơ khi uống chỉ hấp thu khoảng 10% (90% thải trực tiếp qua phân), gắn vào hồng cầu rồi phân bố tới mô mềm (não, thận, tủy xương, tinh hoàn) với t1/2 khoảng 30 ngày trước khi tích lũy bền vững ở xương với t1/2 trên 20 năm. Đáng lưu ý, chì hoàn toàn vượt qua được hàng rào rau thai để phân bố vào thai nhi gây độc cho thai, đồng thời bài tiết một phần qua sữa mẹ.",
+      "Đúng theo giáo trình: phần lớn lượng chì cuối cùng gắn chặt vào khung xương và có thời gian bán thải trên 20 năm."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.2.1 Chì)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Thông hiểu",
+    "question": "Lý do EDTA phải được sử dụng dưới dạng muối calci dinatri khi tạo chelat giải độc kim loại nặng:",
+    "options": [
+      "Tăng khả năng thấm qua màng tế bào",
+      "Giúp hấp thu tốt qua đường uống",
+      "Ngăn nguy cơ độc tính trên ống thận",
+      "Tránh gắp calci gây hạ calci máu"
+    ],
+    "correct": 3,
+    "explanation": "Bản thân acid ethylendiamintetraacetic (EDTA) tạo chelat mạnh với nhiều ion kim loại hóa trị 2 và 3, bao gồm cả ion calci (Ca2+) thiết yếu trong huyết tương; nếu dùng dạng natri đơn thuần sẽ gây hạ calci máu cấp tính (co giật, tetani, ngừng tim). Chuyển sang dạng muối calci dinatri giúp EDTA trao đổi trực tiếp ion Ca2+ với ion chì có ái lực cao hơn mà không làm tụt calci máu.",
+    "distractorExplanations": [
+      "Ngay cả ở dạng muối calci dinatri, phân tử vẫn phân cực rất mạnh và thấm qua màng tế bào kém, chủ yếu tạo chelat ở dịch ngoại bào.",
+      "EDTA calci dinatri hấp thu rất kém qua đường uống do tính phân cực mạnh nên vẫn phải dùng đường truyền tĩnh mạch chậm hoặc tiêm bắp.",
+      "Dạng muối calci dinatri vẫn gây độc thận và thoái hóa ống thận khi dùng liều cao chứ không triệt tiêu được độc tính trên ống thận.",
+      "Bản thân acid ethylendiamintetraacetic (EDTA) tạo chelat mạnh với nhiều ion kim loại hóa trị 2 và 3, bao gồm cả ion calci (Ca2+) thiết yếu trong huyết tương; nếu dùng dạng natri đơn thuần sẽ gây hạ calci máu cấp tính (co giật, tetani, ngừng tim). Chuyển sang dạng muối calci dinatri giúp EDTA trao đổi trực tiếp ion Ca2+ với ion chì có ái lực cao hơn mà không làm tụt calci máu."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.3 EDTA calci dinatri)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "question": "Các trường hợp ngộ độc cấp sau đây chống chỉ định áp dụng biện pháp gây nôn, TRỪ:",
+    "options": [
+      "Uống quá liều paracetamol còn tỉnh",
+      "Uống nhầm acid hoặc base mạnh",
+      "Đang lên cơn co giật toàn thân",
+      "Ức chế rõ rệt thần kinh trung ương"
+    ],
+    "correct": 0,
+    "explanation": "Gây nôn chỉ có hiệu quả khi trung tâm nôn còn đáp ứng và đường thở được bảo vệ tốt. Phải chống chỉ định gây nôn khi bệnh nhân ức chế rõ rệt thần kinh trung ương hoặc đang co giật (nguy cơ hít sặc chất nôn vào phổi gây viêm phổi nặng), hoặc khi uống acid/base mạnh (chất nôn trào ngược làm bỏng tái nhiễm thực quản và khoang miệng). Người uống paracetamol đến sớm còn tỉnh không thuộc các chống chỉ định này.",
+    "distractorExplanations": [
+      "Gây nôn chỉ có hiệu quả khi trung tâm nôn còn đáp ứng và đường thở được bảo vệ tốt. Phải chống chỉ định gây nôn khi bệnh nhân ức chế rõ rệt thần kinh trung ương hoặc đang co giật (nguy cơ hít sặc chất nôn vào phổi gây viêm phổi nặng), hoặc khi uống acid/base mạnh (chất nôn trào ngược làm bỏng tái nhiễm thực quản và khoang miệng). Người uống paracetamol đến sớm còn tỉnh không thuộc các chống chỉ định này.",
+      "Uống acid mạnh hoặc base mạnh là chống chỉ định tuyệt đối của gây nôn vì làm niêm mạc thực quản, họng và miệng bị bỏng lần thứ hai khi trào ngược.",
+      "Bệnh nhân đang co giật không kiểm soát được phản xạ bảo vệ thanh quản nên gây nôn sẽ dẫn đến sặc chất độc vào phổi.",
+      "Bệnh nhân bị ức chế rõ rệt thần kinh trung ương vừa giảm đáp ứng trung tâm nôn vừa mất phản xạ ho bảo vệ, rất dễ hít chất nôn vào đường thở."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.1 Gây nôn)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "question": "Các tình trạng sau là chống chỉ định hoặc phải xử trí trước khi kiềm hóa nước tiểu bằng NaHCO3 1,4%, TRỪ:",
+    "options": [
+      "Suy thận nặng vô niệu",
+      "Ngộ độc nặng phenobarbital",
+      "Phù phổi cấp tiến triển",
+      "Hạ kali máu chưa được bù"
+    ],
+    "correct": 1,
+    "explanation": "Kiềm hóa nước tiểu bằng NaHCO3 1,4% là chỉ định kinh điển cho ngộ độc nặng các acid yếu như phenobarbital hay salicylat để tăng ion hóa và ngăn tái hấp thu tại ống thận. Tuy nhiên, biện pháp này chống chỉ định khi suy thận nặng vô niệu hoặc phù phổi cấp (gây quá tải dịch, natri và kiềm chuyển hóa nặng). Nếu có hạ kali máu phải bù đủ kali trước, vì thiếu K+ khiến ống thận tăng tái hấp thu HCO3- và bài tiết H+, làm không kiềm hóa được nước tiểu.",
+    "distractorExplanations": [
+      "Suy thận nặng vô niệu không thể bài xuất nước tiểu và lượng Na+ truyền vào, dẫn đến quá tải tuần hoàn và kiềm chuyển hóa nguy hiểm.",
+      "Kiềm hóa nước tiểu bằng NaHCO3 1,4% là chỉ định kinh điển cho ngộ độc nặng các acid yếu như phenobarbital hay salicylat để tăng ion hóa và ngăn tái hấp thu tại ống thận. Tuy nhiên, biện pháp này chống chỉ định khi suy thận nặng vô niệu hoặc phù phổi cấp (gây quá tải dịch, natri và kiềm chuyển hóa nặng). Nếu có hạ kali máu phải bù đủ kali trước, vì thiếu K+ khiến ống thận tăng tái hấp thu HCO3- và bài tiết H+, làm không kiềm hóa được nước tiểu.",
+      "Phù phổi cấp hoặc suy tim sung huyết nặng chống chỉ định truyền NaHCO3 do lượng natri và dịch truyền làm nặng thêm sung huyết phổi.",
+      "Hạ kali máu cản trở khả năng kiềm hóa nước tiểu ở ống lượn xa (hiện tượng acid niệu nghịch thường) và càng nặng hơn khi kiềm hóa máu, nên bắt buộc bù đủ K+ trước."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế & Dược lý lâm sàng – Kiềm hóa nước tiểu"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "question": "BN hôn mê sâu sau uống lượng lớn thuốc ngủ, đến viện giờ thứ nhất. Trước khi tiến hành rửa dạ dày bắt buộc phải:",
+    "options": [
+      "Tiêm tĩnh mạch chậm thuốc gây nôn",
+      "Cho uống ngay 100 g than hoạt",
+      "Đặt ống nội khí quản bảo vệ đường thở",
+      "Truyền dung dịch NaHCO3 1,4%"
+    ],
+    "correct": 2,
+    "explanation": "Ở bệnh nhân hôn mê sâu do quá liều thuốc ức chế thần kinh trung ương, các phản xạ ho và đóng nắp thanh môn bảo vệ đường thở bị suy giảm hoặc mất hoàn toàn. Nếu đưa ống rửa dạ dày và bơm dịch trực tiếp mà chưa bảo vệ đường thở, dịch rửa lẫn chất độc dễ trào ngược vào khí quản gây sặc phổi tử vong. Vì vậy giáo trình nhấn mạnh phải đặt ống nội khí quản trước khi rửa dạ dày ở người hôn mê.",
+    "distractorExplanations": [
+      "Gây nôn chống chỉ định tuyệt đối ở bệnh nhân hôn mê sâu vì không còn phản xạ bảo vệ đường thở và trung tâm nôn cũng bị ức chế.",
+      "Không cho bệnh nhân hôn mê uống trực tiếp than hoạt qua miệng vì nguy cơ sặc; than hoạt chỉ bơm qua sonde sau khi đã đặt nội khí quản và rửa dạ dày xong.",
+      "Ở bệnh nhân hôn mê sâu do quá liều thuốc ức chế thần kinh trung ương, các phản xạ ho và đóng nắp thanh môn bảo vệ đường thở bị suy giảm hoặc mất hoàn toàn. Nếu đưa ống rửa dạ dày và bơm dịch trực tiếp mà chưa bảo vệ đường thở, dịch rửa lẫn chất độc dễ trào ngược vào khí quản gây sặc phổi tử vong. Vì vậy giáo trình nhấn mạnh phải đặt ống nội khí quản trước khi rửa dạ dày ở người hôn mê.",
+      "Truyền NaHCO3 1,4% là bước đẩy nhanh thải trừ sau (chỉ áp dụng nếu xác định thuốc ngủ là acid yếu như phenobarbital), không phải biện pháp bắt buộc trước khi đặt sonde rửa dạ dày."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.1 Rửa dạ dày)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "question": "Trẻ uống nhầm dung dịch tẩy rửa chứa kiềm mạnh, còn tỉnh, niêm mạc miệng bỏng rát. Xử trí bước đầu phù hợp là:",
+    "options": [
+      "Đặt sonde rửa dạ dày ngay bằng NaCl 0,9%",
+      "Cho uống giấm loãng để trung hòa kiềm",
+      "Cho uống siro ipeca để gây nôn tống kiềm",
+      "Cho uống sữa hoặc nước để pha loãng"
+    ],
+    "correct": 3,
+    "explanation": "Uống phải acid mạnh hoặc base mạnh là chống chỉ định tuyệt đối của cả gây nôn (trào ngược gây bỏng tái nhiễm thực quản, hầu họng) và đặt ống rửa dạ dày (đầu sonde dễ làm rách, thủng thành thực quản và dạ dày đang bị hoại tử). Không được dùng dung dịch trung hòa vì phản ứng tỏa nhiệt gây bỏng sâu thêm; xử trí bước đầu đúng theo giáo trình là cho bệnh nhân uống sữa hoặc nước để pha loãng chất ăn mòn.",
+    "distractorExplanations": [
+      "Đặt sonde rửa dạ dày chống chỉ định ở người uống kiềm mạnh vì ống thông có thể chọc thủng thực quản hoặc dạ dày đang tổn thương hoại tử.",
+      "Cấm cho uống acid yếu (giấm) để trung hòa kiềm mạnh vì phản ứng trung hòa sinh nhiệt cao làm bỏng nhiệt nặng thêm đường tiêu hóa trên.",
+      "Gây nôn bằng ipeca chống chỉ định tuyệt đối khi uống chất ăn mòn mạnh vì đẩy chất kiềm quay ngược lên gây bỏng thực quản, thanh quản lần hai.",
+      "Uống phải acid mạnh hoặc base mạnh là chống chỉ định tuyệt đối của cả gây nôn (trào ngược gây bỏng tái nhiễm thực quản, hầu họng) và đặt ống rửa dạ dày (đầu sonde dễ làm rách, thủng thành thực quản và dạ dày đang bị hoại tử). Không được dùng dung dịch trung hòa vì phản ứng tỏa nhiệt gây bỏng sâu thêm; xử trí bước đầu đúng theo giáo trình là cho bệnh nhân uống sữa hoặc nước để pha loãng chất ăn mòn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.2.1 Rửa dạ dày)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "question": "Nông dân bị dung dịch thuốc trừ sâu phospho hữu cơ dạng nhũ dầu đổ ướt áo và da tay. Xử trí tại chỗ đúng nhất:",
+    "options": [
+      "Cởi bỏ áo nhiễm, rửa nước và xà phòng",
+      "Rửa ngay bằng cồn 70° để hòa tan thuốc",
+      "Chỉ lau khô bằng khăn sạch không rửa",
+      "Chờ xử trí toàn thân trước khi tẩy rửa"
+    ],
+    "correct": 0,
+    "explanation": "Các dẫn chất phospho hữu cơ rất thân dầu, khi dính lên quần áo và da vừa gây kích ứng tại chỗ vừa tiếp tục thấm nhanh qua da vào tuần hoàn gây ngộ độc toàn thân. Do đó cần song song xử trí toàn thân và khử nhiễm tại chỗ ngay lập tức: tháo bỏ toàn bộ quần áo nhiễm độc để tránh tái nhiễm, đồng thời dùng nước sạch và xà phòng rửa kỹ vùng da phơi nhiễm (vì chất độc tan trong dầu mỡ).",
+    "distractorExplanations": [
+      "Các dẫn chất phospho hữu cơ rất thân dầu, khi dính lên quần áo và da vừa gây kích ứng tại chỗ vừa tiếp tục thấm nhanh qua da vào tuần hoàn gây ngộ độc toàn thân. Do đó cần song song xử trí toàn thân và khử nhiễm tại chỗ ngay lập tức: tháo bỏ toàn bộ quần áo nhiễm độc để tránh tái nhiễm, đồng thời dùng nước sạch và xà phòng rửa kỹ vùng da phơi nhiễm (vì chất độc tan trong dầu mỡ).",
+      "Dùng dung môi hữu cơ như cồn làm tăng hòa tan chất độc thân dầu và thúc đẩy thuốc trừ sâu thấm qua lớp sừng biểu bì vào máu nhanh hơn.",
+      "Chỉ lau khô không loại bỏ được lớp dầu chứa phospho hữu cơ bám trên da, khiến thuốc tiếp tục hấp thu kéo dài.",
+      "Trì hoãn tẩy rửa da và giữ nguyên áo thấm thuốc làm lượng phospho hữu cơ hấp thu vào máu tăng liên tục, khiến ngộ độc toàn thân nặng thêm."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.1.5 Nhiễm độc tại chỗ)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "question": "BN bệnh Wilson đang điều trị giải độc đồng kéo dài bằng penicillamin cần được bổ sung thêm vitamin nào để phòng thiếu hụt?",
+    "options": [
+      "Acid folic (vitamin B9)",
+      "Pyridoxin (vitamin B6)",
+      "Cyanocobalamin (B12)",
+      "Phytomenadion (K1)"
+    ],
+    "correct": 1,
+    "explanation": "Penicillamin (D-penicillamine) tạo phức chelat hòa tan với ion đồng (Cu2+) để đào thải qua thận trong điều trị bệnh Wilson hoặc quá tải đồng. Tuy nhiên, penicillamin có tác dụng đối kháng và tạo phức bất hoạt pyridoxin (vitamin B6), dễ gây thiếu hụt B6 (biểu hiện viêm dây thần kinh ngoại biên, co giật) khi dùng kéo dài, nên cần bổ sung dự phòng vitamin B6 đồng thời lưu ý nguy cơ dị ứng chéo với penicillin.",
+    "distractorExplanations": [
+      "Penicillamin không gây thiếu hụt acid folic là biến chứng đặc trưng như các thuốc kháng folat (methotrexat, trimethoprim).",
+      "Penicillamin (D-penicillamine) tạo phức chelat hòa tan với ion đồng (Cu2+) để đào thải qua thận trong điều trị bệnh Wilson hoặc quá tải đồng. Tuy nhiên, penicillamin có tác dụng đối kháng và tạo phức bất hoạt pyridoxin (vitamin B6), dễ gây thiếu hụt B6 (biểu hiện viêm dây thần kinh ngoại biên, co giật) khi dùng kéo dài, nên cần bổ sung dự phòng vitamin B6 đồng thời lưu ý nguy cơ dị ứng chéo với penicillin.",
+      "Vitamin B12 không bị penicillamin bất hoạt và cũng không phải vitamin bổ sung thường quy để phòng tác dụng phụ của thuốc gắp đồng này.",
+      "Vitamin K1 dùng để đảo ngược thuốc kháng vitamin K hoặc rối loạn đông máu phụ thuộc vitamin K, không liên quan đến tác dụng phụ của penicillamin."
+    ],
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Penicillamine)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng",
+    "question": "Đặc điểm dược động học của nhóm thuốc trừ sâu carbamat mang nhóm amonium bậc bốn so với bậc ba:",
+    "options": [
+      "Tan mạnh trong lipid, thấm nhanh qua da",
+      "Qua hàng rào máu – não dễ dàng hơn",
+      "Phân cực, ít thấm qua da và phổi",
+      "Không bị esterase huyết tương phân hủy"
+    ],
+    "correct": 2,
+    "explanation": "Các carbamat là este của acid carbamic chứa nhóm amonium bậc ba hoặc bậc bốn. Những hợp chất mang amonium bậc bốn mang điện tích thường trực nên phân cực mạnh, ít tan trong lipid, dẫn đến ít được hấp thu qua da, phổi và tổ chức liên kết cũng như khó qua hàng rào máu – não; khi dùng đường uống phải dùng liều cao hơn nhiều so với đường tiêm mới đạt nồng độ tương đương.",
+    "distractorExplanations": [
+      "Ngược lại, tính phân cực cao của amonium bậc bốn làm các carbamat này ít tan trong lipid nên rất khó thấm qua da và phổi.",
+      "Do không tan trong lipid và mang điện tích, nhóm amonium bậc bốn hầu như không qua được hàng rào máu – não (khác với amin bậc ba như physostigmin).",
+      "Các carbamat là este của acid carbamic chứa nhóm amonium bậc ba hoặc bậc bốn. Những hợp chất mang amonium bậc bốn mang điện tích thường trực nên phân cực mạnh, ít tan trong lipid, dẫn đến ít được hấp thu qua da, phổi và tổ chức liên kết cũng như khó qua hàng rào máu – não; khi dùng đường uống phải dùng liều cao hơn nhiều so với đường tiêm mới đạt nồng độ tương đương.",
+      "Trong cơ thể, các carbamat vẫn bị thủy phân chuyển hóa bởi các esterase không đặc hiệu và ngay bởi chính cholinesterase."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 1.1.2 Các carbamat)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "question": "BN ngộ độc thuốc chống trầm cảm ba vòng có giãn đồng tử, da khô nóng và phức bộ QRS giãn rộng 130 ms. Các xử trí sau phù hợp, TRỪ:",
+    "options": [
+      "Truyền dung dịch natri bicarbonat",
+      "Truyền dịch và thuốc vận mạch nếu tụt HA",
+      "Theo dõi điện tâm đồ liên tục",
+      "Tiêm tĩnh mạch physostigmin hoặc flumazenil"
+    ],
+    "correct": 3,
+    "explanation": "Thuốc chống trầm cảm ba vòng (TCA) gây hội chứng kháng cholinergic kèm chẹn kênh Na+ nhanh cơ tim làm giãn rộng QRS (> 100 ms), có nguy cơ rung thất đột tử. Cấp cứu hàng đầu là truyền tĩnh mạch NaHCO3 để kiềm hóa máu và bổ sung Na+ đẩy TCA khỏi kênh Na+, kết hợp bù dịch – vận mạch và theo dõi ECG. Tuyệt đối tránh physostigmin khi QRS giãn rộng (nguy cơ block dẫn truyền nặng, vô tâm thu) và tránh flumazenil (kích phát co giật kháng trị tử vong).",
+    "distractorExplanations": [
+      "Natri bicarbonat là thuốc giải độc hàng đầu trong ngộ độc TCA có giãn QRS nhờ nâng pH máu và tăng Na+ ngoại bào cạnh tranh đẩy TCA khỏi kênh natri cơ tim.",
+      "Truyền dịch đẳng trương và dùng thuốc vận mạch (như noradrenalin) là cần thiết để xử trí tụt huyết áp do chẹn thụ thể alpha và ức chế cơ tim của TCA.",
+      "Theo dõi ECG liên tục là bắt buộc để đánh giá diễn biến độ rộng phức bộ QRS và phát hiện sớm loạn nhịp thất nguy hiểm.",
+      "Thuốc chống trầm cảm ba vòng (TCA) gây hội chứng kháng cholinergic kèm chẹn kênh Na+ nhanh cơ tim làm giãn rộng QRS (> 100 ms), có nguy cơ rung thất đột tử. Cấp cứu hàng đầu là truyền tĩnh mạch NaHCO3 để kiềm hóa máu và bổ sung Na+ đẩy TCA khỏi kênh Na+, kết hợp bù dịch – vận mạch và theo dõi ECG. Tuyệt đối tránh physostigmin khi QRS giãn rộng (nguy cơ block dẫn truyền nặng, vô tâm thu) và tránh flumazenil (kích phát co giật kháng trị tử vong)."
+    ],
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (TCA, Physostigmin, Flumazenil)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "question": "BN đang dùng warfarin bị xuất huyết tiêu hóa nặng đe dọa tính mạng, INR 8,5. Phác đồ đảo ngược đông máu khẩn cấp tối ưu:",
+    "options": [
+      "Phức hợp 4-PCC và vitamin K1 tiêm tĩnh mạch",
+      "Tiêm bắp ngay vitamin K1 liều cao đơn độc",
+      "Tiêm tĩnh mạch chậm protamin sulfat 50 mg",
+      "Truyền ngay idarucizumab 5 g tĩnh mạch"
+    ],
+    "correct": 0,
+    "explanation": "Trong xuất huyết nặng đe dọa tính mạng do thuốc kháng vitamin K (warfarin), vitamin K1 cần vài giờ mới giúp gan tổng hợp đủ yếu tố đông máu mới nên dùng đơn độc sẽ không kịp cầm máu. Phác đồ tối ưu là phối hợp tức thì phức hợp prothrombin cô đặc 4 yếu tố (4-PCC) truyền tĩnh mạch để bổ sung ngay yếu tố II, VII, IX, X cùng vitamin K1 5–10 mg tiêm tĩnh mạch chậm duy trì hiệu quả; không tiêm bắp vitamin K1 do nguy cơ tụ máu khối lớn.",
+    "distractorExplanations": [
+      "Trong xuất huyết nặng đe dọa tính mạng do thuốc kháng vitamin K (warfarin), vitamin K1 cần vài giờ mới giúp gan tổng hợp đủ yếu tố đông máu mới nên dùng đơn độc sẽ không kịp cầm máu. Phác đồ tối ưu là phối hợp tức thì phức hợp prothrombin cô đặc 4 yếu tố (4-PCC) truyền tĩnh mạch để bổ sung ngay yếu tố II, VII, IX, X cùng vitamin K1 5–10 mg tiêm tĩnh mạch chậm duy trì hiệu quả; không tiêm bắp vitamin K1 do nguy cơ tụ máu khối lớn.",
+      "Không tiêm bắp vitamin K1 khi INR tăng cao (8,5) vì dễ gây ổ tụ máu lớn vùng tiêm, đồng thời vitamin K1 đơn độc tác dụng quá chậm trong xuất huyết tối cấp.",
+      "Protamin sulfat chỉ trung hòa heparin không phân đoạn, hoàn toàn không có tác dụng với thuốc kháng vitamin K đường uống.",
+      "Idarucizumab chỉ đảo ngược đặc hiệu dabigatran (ức chế thrombin trực tiếp), không giải độc được warfarin."
+    ],
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Kháng Vitamin K)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "question": "Trẻ uống lượng lớn viên sắt, nôn nhiều, tụt huyết áp, lơ mơ nhưng chưa có kết quả sắt huyết thanh. Xử trí phù hợp nhất:",
+    "options": [
+      "Chờ sắt huyết thanh > 350 µg/dL mới điều trị",
+      "Tiêm bắp deferoxamin ngay không chờ xét nghiệm",
+      "Uống ngay 50 g than hoạt để hấp phụ viên sắt",
+      "Tiêm tĩnh mạch nhanh deferoxamin để nâng huyết áp"
+    ],
+    "correct": 1,
+    "explanation": "Theo giáo trình, chỉ định deferoxamin dựa vào sắt tự do huyết tương (350–500 µg/dL), nhưng ở bệnh nhân nhiễm độc sắt nặng đã có nôn nhiều, hạ huyết áp hoặc rối loạn ý thức/hôn mê phải dùng ngay deferoxamin trước khi có kết quả xét nghiệm. Do bệnh nhân đang tụt huyết áp và tiêm tĩnh mạch deferoxamin dễ gây hạ huyết áp nặng thêm, lựa chọn đường tiêm bắp (trẻ em 90 mg/kg mỗi 8 giờ) là an toàn và kịp thời nhất.",
+    "distractorExplanations": [
+      "Trì hoãn chờ xét nghiệm khi trẻ đã có dấu hiệu nhiễm độc nặng (nôn nhiều, tụt huyết áp, lơ mơ) sẽ làm tổn thương đa cơ quan tiến triển không hồi phục.",
+      "Theo giáo trình, chỉ định deferoxamin dựa vào sắt tự do huyết tương (350–500 µg/dL), nhưng ở bệnh nhân nhiễm độc sắt nặng đã có nôn nhiều, hạ huyết áp hoặc rối loạn ý thức/hôn mê phải dùng ngay deferoxamin trước khi có kết quả xét nghiệm. Do bệnh nhân đang tụt huyết áp và tiêm tĩnh mạch deferoxamin dễ gây hạ huyết áp nặng thêm, lựa chọn đường tiêm bắp (trẻ em 90 mg/kg mỗi 8 giờ) là an toàn và kịp thời nhất.",
+      "Than hoạt không hấp phụ được ion kim loại nặng như muối sắt nên dùng than hoạt hoàn toàn vô ích trong ngộ độc viên sắt.",
+      "Tiêm tĩnh mạch nhanh deferoxamin có thể gây hạ huyết áp nghiêm trọng (phản vệ/giãn mạch), càng làm trầm trọng thêm tình trạng sốc của trẻ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Bài Ngộ độc cấp và điều trị ngộ độc cấp (Mục 2.3.4 Deferoxamin)"
+  },
+  {
+    "chapter": "Thuốc/trong điều trị ngộ độc",
+    "level": "Vận dụng cao",
+    "question": "Trong cấp cứu ngộ độc phospho hữu cơ, pralidoxim (2-PAM) bắt buộc phải dùng sớm trong 24–48 giờ đầu chủ yếu nhằm:",
+    "options": [
+      "Đối kháng trực tiếp thụ thể muscarinic trung ương",
+      "Tăng tốc độ thủy phân acetylcholin ở huyết tương",
+      "Phục hồi AChE trước khi enzym lão hóa vĩnh viễn",
+      "Cạnh tranh ngăn phospho hữu cơ hấp thu qua ruột"
+    ],
+    "correct": 2,
+    "explanation": "Phospho hữu cơ gắn cộng hóa trị vào vị trí este của acetylcholinesterase (AChE). Theo thời gian (thường sau 24–48 giờ), phức hợp phospho – enzym mất dần nhóm alkyl trở nên bền vững vĩnh viễn gọi là hiện tượng \"lão hóa\" (aging), lúc này cơ thể phải chờ tổng hợp enzym mới. Dùng sớm pralidoxim giúp cắt đứt liên kết phospho trước khi lão hóa xảy ra, tái hoạt hóa AChE để giải quyết hiệu quả cả hội chứng nicotin (liệt cơ).",
+    "distractorExplanations": [
+      "Thuốc đối kháng trực tiếp thụ thể muscarinic là atropin (giải quyết triệu chứng tiết dịch, co thắt phế quản, nhịp chậm), không phải cơ chế của pralidoxim.",
+      "Pralidoxim không đóng vai trò như một esterase giả để tự thủy phân acetylcholin mà tác động lên chính enzym AChE bị gắn gốc phospho.",
+      "Phospho hữu cơ gắn cộng hóa trị vào vị trí este của acetylcholinesterase (AChE). Theo thời gian (thường sau 24–48 giờ), phức hợp phospho – enzym mất dần nhóm alkyl trở nên bền vững vĩnh viễn gọi là hiện tượng \"lão hóa\" (aging), lúc này cơ thể phải chờ tổng hợp enzym mới. Dùng sớm pralidoxim giúp cắt đứt liên kết phospho trước khi lão hóa xảy ra, tái hoạt hóa AChE để giải quyết hiệu quả cả hội chứng nicotin (liệt cơ).",
+      "Pralidoxim tiêm tĩnh mạch để tác động tại synap thần kinh cơ và thần kinh – tạng, không có tác dụng hấp phụ chất độc trong lòng ống tiêu hóa."
+    ],
+    "reference": "Tài liệu Dược lý lâm sàng – Bảng giải độc đặc hiệu (Phospho hữu cơ & Carbamat)"
+  }
+]

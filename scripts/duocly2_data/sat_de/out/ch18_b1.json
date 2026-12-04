@@ -1,0 +1,542 @@
+[
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "question": "Virus nào sau đây có nhân chứa acid nucleic dạng ADN theo phân loại trong giáo trình:",
+    "options": [
+      "Virus viêm gan B",
+      "Virus viêm gan A",
+      "Orthomyxovirus",
+      "Rhabdovirus"
+    ],
+    "correct": 0,
+    "explanation": "Mỗi hạt virus chỉ mang một loại acid nucleic là ADN hoặc ARN. Virus viêm gan B (HBV), Herpes, Adenovirus và Poxvirus thuộc nhóm virus ADN nên sao mã trong nhân tế bào chủ nhờ ARN polymerase vật chủ rồi phiên mã ngược qua HBV polymerase. Việc phân biệt nhóm ADN/ARN quyết định cơ chế và vị trí đích của thuốc kháng virus.",
+    "distractorExplanations": [
+      "Mỗi hạt virus chỉ mang một loại acid nucleic là ADN hoặc ARN. Virus viêm gan B (HBV), Herpes, Adenovirus và Poxvirus thuộc nhóm virus ADN nên sao mã trong nhân tế bào chủ nhờ ARN polymerase vật chủ rồi phiên mã ngược qua HBV polymerase. Việc phân biệt nhóm ADN/ARN quyết định cơ chế và vị trí đích của thuốc kháng virus.",
+      "Virus viêm gan A (HAV) là virus mang nhân ARN gây bệnh viêm gan A cấp, khác với virus viêm gan B mang nhân ADN.",
+      "Orthomyxovirus (virus cúm Influenza) thuộc nhóm virus có cấu trúc nhân ARN.",
+      "Rhabdovirus (virus gây bệnh dại) thuộc nhóm virus có nhân acid nucleic dạng ARN."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 1.1"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "question": "Chất điều hòa miễn dịch gắn receptor màng tế bào, ức chế enzym dịch mã ARNm của virus:",
+    "options": [
+      "Globulin miễn dịch",
+      "Interferon",
+      "Palivizumab",
+      "Ribavirin"
+    ],
+    "correct": 1,
+    "explanation": "Interferon là thuốc điều hòa miễn dịch không tác động trực tiếp lên hạt virus mà gắn đặc hiệu vào receptor trên màng tế bào vật chủ. Quá trình này cảm ứng tạo các protein ức chế enzym tham gia dịch mã ARNm virus thành protein cấu trúc và enzym virus, qua đó chấm dứt sự nhân lên của virus hô hấp và virus viêm gan.",
+    "distractorExplanations": [
+      "Globulin miễn dịch (gamma-globulin) chứa kháng thể tác động trực tiếp lên lớp vỏ envelop để bất hoạt virus ngoài tế bào, không gắn receptor điều hòa dịch mã.",
+      "Interferon là thuốc điều hòa miễn dịch không tác động trực tiếp lên hạt virus mà gắn đặc hiệu vào receptor trên màng tế bào vật chủ. Quá trình này cảm ứng tạo các protein ức chế enzym tham gia dịch mã ARNm virus thành protein cấu trúc và enzym virus, qua đó chấm dứt sự nhân lên của virus hô hấp và virus viêm gan.",
+      "Palivizumab là kháng thể đơn dòng gắn trực tiếp vào protein bề mặt của virus hợp bào hô hấp (RSV) để trung hòa virus.",
+      "Ribavirin là dẫn xuất guanosin ức chế tạo GTP và ARN polymerase của virus, không phải chất điều hòa miễn dịch gắn receptor màng tế bào."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 1.3.1"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "question": "Thuốc ức chế protein M2 ngăn thoát vỏ virus cúm A nhưng KHÔNG qua hàng rào máu não:",
+    "options": [
+      "Amantadin",
+      "Oseltamivir",
+      "Rimantadin",
+      "Zanamivir"
+    ],
+    "correct": 2,
+    "explanation": "Rimantadin là dẫn xuất alpha-methyl của amantadin, ức chế protein M2 của virus Influenza A nên ngăn hòa tan vỏ và giải phóng vật liệu di truyền, hoạt tính mạnh gấp 4–10 lần amantadin. Do không qua được hàng rào máu não và chuyển hóa ở gan (t1/2 24–36 giờ), rimantadin ít gây rối loạn thần kinh trung ương hơn hẳn amantadin.",
+    "distractorExplanations": [
+      "Amantadin cùng cơ chế ức chế protein M2 nhưng xâm nhập nhanh vào hệ thần kinh trung ương qua hàng rào máu não nên hay gây mất ngủ, ảo giác.",
+      "Oseltamivir ức chế enzym neuraminidase ngăn virus cúm A và B nảy chồi, không ức chế protein M2.",
+      "Rimantadin là dẫn xuất alpha-methyl của amantadin, ức chế protein M2 của virus Influenza A nên ngăn hòa tan vỏ và giải phóng vật liệu di truyền, hoạt tính mạnh gấp 4–10 lần amantadin. Do không qua được hàng rào máu não và chuyển hóa ở gan (t1/2 24–36 giờ), rimantadin ít gây rối loạn thần kinh trung ương hơn hẳn amantadin.",
+      "Zanamivir là thuốc dạng bột hít ức chế enzym neuraminidase ở khâu giải phóng virus, không tác động lên protein M2."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3.1"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "question": "Phát biểu nào sau đây KHÔNG đúng về amantadin:",
+    "options": [
+      "Hấp thu tốt qua đường uống, ít chuyển hóa ở gan",
+      "Có tác dụng trên virus cúm A và virus Rubella",
+      "Thận trọng ở người có tiền sử rối loạn tâm thần",
+      "Ức chế chọn lọc enzym neuraminidase của virus cúm"
+    ],
+    "correct": 3,
+    "explanation": "Amantadin không ức chế neuraminidase mà ức chế protein kênh ion M2 ở màng virus, ngăn cản sự thoát vỏ nên virus không giải phóng ARN vào bào tương. Thuốc hấp thu tốt đường uống, ít chuyển hóa, thải qua thận (t1/2 12–18 giờ), chỉ tác dụng trên Influenza A và Rubella, qua hàng rào máu não nhanh nên cần thận trọng ở người rối loạn tâm thần.",
+    "distractorExplanations": [
+      "Đúng với amantadin: thuốc hấp thu tốt qua đường tiêu hóa, ít chuyển hóa ở gan và thải trừ chủ yếu qua thận.",
+      "Đúng với amantadin: thuốc ức chế đặc hiệu sự sao chép của virus Influenza A và Rubella ở nồng độ 0,03–1 mcg/mL.",
+      "Đúng với amantadin: thuốc vào thần kinh trung ương nhanh gây chóng mặt, ảo giác, động kinh nên phải thận trọng ở người rối loạn tâm thần.",
+      "Amantadin không ức chế neuraminidase mà ức chế protein kênh ion M2 ở màng virus, ngăn cản sự thoát vỏ nên virus không giải phóng ARN vào bào tương. Thuốc hấp thu tốt đường uống, ít chuyển hóa, thải qua thận (t1/2 12–18 giờ), chỉ tác dụng trên Influenza A và Rubella, qua hàng rào máu não nhanh nên cần thận trọng ở người rối loạn tâm thần."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3.1"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "question": "BN hen phế quản mới khởi phát cúm A dưới 48 giờ, thuốc kháng virus nào cần TRÁNH dùng:",
+    "options": [
+      "Zanamivir",
+      "Oseltamivir",
+      "Rimantadin",
+      "Amantadin"
+    ],
+    "correct": 0,
+    "explanation": "Zanamivir bào chế dưới dạng bột hít qua đường miệng để tác động tại chỗ trên niêm mạc hô hấp, do đó có thể kích thích đường thở gây co thắt phế quản cấp nặng ở người bệnh hen phế quản hoặc COPD. Trong trường hợp này nên chọn oseltamivir đường uống để ức chế neuraminidase mà không gây kích ứng đường hô hấp.",
+    "distractorExplanations": [
+      "Zanamivir bào chế dưới dạng bột hít qua đường miệng để tác động tại chỗ trên niêm mạc hô hấp, do đó có thể kích thích đường thở gây co thắt phế quản cấp nặng ở người bệnh hen phế quản hoặc COPD. Trong trường hợp này nên chọn oseltamivir đường uống để ức chế neuraminidase mà không gây kích ứng đường hô hấp.",
+      "Oseltamivir dùng đường uống, không gây kích thích phế quản tại chỗ nên là lựa chọn phù hợp cho bệnh nhân hen bị cúm trong 48 giờ đầu.",
+      "Rimantadin dùng đường uống, không gây co thắt phế quản ở bệnh nhân hen hoặc COPD.",
+      "Amantadin dùng đường uống, không chống chỉ định do co thắt phế quản ở bệnh nhân hen phế quản."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "question": "Các virus sau đây nhạy cảm với ribavirin, TRỪ:",
+    "options": [
+      "Virus hợp bào hô hấp",
+      "Rhinovirus",
+      "Influenza typ A và B",
+      "Virus viêm gan A, B cấp"
+    ],
+    "correct": 1,
+    "explanation": "Ribavirin ức chế tạo guanosin triphosphat (GTP), từ đó gián tiếp ức chế tổng hợp ARNm và enzym ARN polymerase của virus. Những virus không tổng hợp ARNm trong tế bào vật chủ như Rhinovirus và Enterovirus không phụ thuộc vào cơ chế này nên thường kháng ribavirin. Ngược lại, RSV, Influenza A/B và virus viêm gan A/B cấp nằm trong phổ chỉ định.",
+    "distractorExplanations": [
+      "Virus hợp bào hô hấp (RSV) là chỉ định kinh điển của ribavirin dạng phun mù ở trẻ nhỏ.",
+      "Ribavirin ức chế tạo guanosin triphosphat (GTP), từ đó gián tiếp ức chế tổng hợp ARNm và enzym ARN polymerase của virus. Những virus không tổng hợp ARNm trong tế bào vật chủ như Rhinovirus và Enterovirus không phụ thuộc vào cơ chế này nên thường kháng ribavirin. Ngược lại, RSV, Influenza A/B và virus viêm gan A/B cấp nằm trong phổ chỉ định.",
+      "Virus cúm Influenza typ A và B đều nhạy cảm với ribavirin thông qua ức chế tổng hợp ARNm.",
+      "Giáo trình ghi nhận ribavirin có phổ tác dụng và chỉ định trên bệnh nhân viêm gan A, B cấp."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3.2"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "question": "Cơ chế kháng virus chính của ribavirin trên virus cúm là:",
+    "options": [
+      "Ức chế protein M2 màng virus, ngăn cản thoát vỏ",
+      "Ức chế neuraminidase, ngăn virus nảy chồi ra ngoài",
+      "Ức chế tạo GTP, gián tiếp ức chế ARNm và ARN polymerase",
+      "Gắn trực tiếp vào vị trí pyrophosphat của ADN polymerase"
+    ],
+    "correct": 2,
+    "explanation": "Ribavirin là dẫn xuất guanosin tổng hợp. Sau khi vào tế bào, thuốc ức chế enzym tổng hợp guanosin triphosphat (GTP), dẫn đến thiếu hụt cơ chất nên gián tiếp ức chế tổng hợp ARNm của virus đồng thời ức chế enzym ARN polymerase. Do cơ chế liên quan đến ARNm và ARN polymerase, thuốc có phổ rộng trên nhiều virus hô hấp và viêm gan nhưng chống chỉ định ở thai phụ.",
+    "distractorExplanations": [
+      "Ức chế protein M2 ngăn cản thoát vỏ là cơ chế của amantadin và rimantadin trên virus cúm A.",
+      "Ức chế enzym neuraminidase ngăn nảy chồi và giải phóng virus là cơ chế của oseltamivir và zanamivir.",
+      "Ribavirin là dẫn xuất guanosin tổng hợp. Sau khi vào tế bào, thuốc ức chế enzym tổng hợp guanosin triphosphat (GTP), dẫn đến thiếu hụt cơ chất nên gián tiếp ức chế tổng hợp ARNm của virus đồng thời ức chế enzym ARN polymerase. Do cơ chế liên quan đến ARNm và ARN polymerase, thuốc có phổ rộng trên nhiều virus hô hấp và viêm gan nhưng chống chỉ định ở thai phụ.",
+      "Gắn trực tiếp vào vị trí liên kết pyrophosphat của ADN polymerase virus là cơ chế của foscarnet."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 3.2"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "question": "Thông số dược động học đúng của acyclovir khi dùng đường toàn thân:",
+    "options": [
+      "Sinh khả dụng uống 60–70%, gắn protein huyết tương ~90%",
+      "Sinh khả dụng uống >90%, thức ăn làm giảm hấp thu rõ",
+      "Thải trừ chủ yếu qua phân dạng còn hoạt tính, t1/2 ~24 giờ",
+      "Sinh khả dụng uống 15–30%, dịch não tủy đạt ~50% huyết thanh"
+    ],
+    "correct": 3,
+    "explanation": "Acyclovir hấp thu kém và không hoàn toàn qua đường tiêu hóa với sinh khả dụng uống chỉ 15–30% (không bị thức ăn ảnh hưởng), gắn protein huyết tương thấp (~20%). Thuốc phân bố rộng, nồng độ trong dịch não tủy xấp xỉ 50% nồng độ huyết thanh nên hiệu quả trong viêm não do HSV, thải trừ qua thận với t1/2 khoảng 3–4 giờ.",
+    "distractorExplanations": [
+      "Acyclovir gắn protein huyết tương rất thấp (~20%), còn sinh khả dụng uống 60–70% là của tiền chất valacyclovir (hoặc zidovudin).",
+      "Sinh khả dụng uống >90% và không bị thức ăn ảnh hưởng là đặc điểm của nevirapin; acyclovir hấp thu kém hơn nhiều.",
+      "Acyclovir thải trừ chủ yếu qua thận với t1/2 khoảng 3–4 giờ, không phải thải qua phân với t1/2 24 giờ.",
+      "Acyclovir hấp thu kém và không hoàn toàn qua đường tiêu hóa với sinh khả dụng uống chỉ 15–30% (không bị thức ăn ảnh hưởng), gắn protein huyết tương thấp (~20%). Thuốc phân bố rộng, nồng độ trong dịch não tủy xấp xỉ 50% nồng độ huyết thanh nên hiệu quả trong viêm não do HSV, thải trừ qua thận với t1/2 khoảng 3–4 giờ."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.1"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "question": "Thuốc kháng Herpes dẫn xuất thymidin, độc tính toàn thân cao nên chỉ dùng tại chỗ trị viêm giác mạc và miệng:",
+    "options": [
+      "Idoxuridin",
+      "Vidarabin",
+      "Sorivudin",
+      "Trifluridin"
+    ],
+    "correct": 0,
+    "explanation": "Idoxuridin là dẫn xuất thymidin có tác dụng kháng virus Herpes và Poxvirus. Vì thuốc tích hợp không chọn lọc vào cả ADN tế bào vật chủ nên có độc tính toàn thân rất cao (độc tủy, độc gan), không được dùng đường uống hay tiêm mà chủ yếu dùng tại chỗ điều trị viêm giác mạc, miệng, sinh dục do HSV và zona.",
+    "distractorExplanations": [
+      "Idoxuridin là dẫn xuất thymidin có tác dụng kháng virus Herpes và Poxvirus. Vì thuốc tích hợp không chọn lọc vào cả ADN tế bào vật chủ nên có độc tính toàn thân rất cao (độc tủy, độc gan), không được dùng đường uống hay tiêm mà chủ yếu dùng tại chỗ điều trị viêm giác mạc, miệng, sinh dục do HSV và zona.",
+      "Vidarabin là dẫn xuất adenosin, có thể dùng điều trị viêm não do Herpes và không có tác dụng trên Herpes sinh dục.",
+      "Sorivudin là dẫn xuất pyrimidin (không phải dẫn xuất thymidin), có thể dùng cả đường uống, tiêm và tại chỗ.",
+      "Trifluridin là dẫn xuất pyrimidin gắn nhóm trifluoromethyl, chủ yếu nhỏ mắt trị viêm giác mạc và kết mạc do Herpes."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.3"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "question": "Về các thuốc kháng virus Herpes ngoài acyclovir, phát biểu nào sau đây SAI:",
+    "options": [
+      "Sorivudin mạnh hơn acyclovir nhưng không diệt HSV2 và CMV",
+      "Vidarabin hiệu lực tốt trên cả Herpes não và Herpes sinh dục",
+      "Trifluridin là dẫn xuất pyrimidin trị viêm giác mạc do Herpes",
+      "Idoxuridin độc tính toàn thân cao nên chỉ dùng đường tại chỗ"
+    ],
+    "correct": 1,
+    "explanation": "Vidarabin là dẫn xuất adenosin có phổ trên virus Herpes (kể cả chủng kháng acyclovir), Poxvirus và Rhabdovirus; thuốc được dùng trị viêm não, viêm loét da, giác mạc và kết mạc do Herpes nhưng KHÔNG có tác dụng đối với Herpes sinh dục. Các nhận định về phổ sorivudin, chỉ định tại chỗ của trifluridin và độc tính của idoxuridin đều đúng.",
+    "distractorExplanations": [
+      "Đúng theo giáo trình: sorivudin là dẫn xuất pyrimidin tác dụng trên HSV1, EBV, VZV mạnh hơn acyclovir nhưng không tác dụng trên HSV2 và CMV.",
+      "Vidarabin là dẫn xuất adenosin có phổ trên virus Herpes (kể cả chủng kháng acyclovir), Poxvirus và Rhabdovirus; thuốc được dùng trị viêm não, viêm loét da, giác mạc và kết mạc do Herpes nhưng KHÔNG có tác dụng đối với Herpes sinh dục. Các nhận định về phổ sorivudin, chỉ định tại chỗ của trifluridin và độc tính của idoxuridin đều đúng.",
+      "Đúng theo giáo trình: trifluridin là dẫn xuất pyrimidin chống HSV1, HSV2, CMV và chủ yếu dùng tại chỗ điều trị viêm giác mạc, kết mạc.",
+      "Đúng theo giáo trình: idoxuridin có độc tính toàn thân cao nên chỉ dùng tại chỗ điều trị viêm giác mạc, miệng, sinh dục do HSV và zona."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.3"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "question": "BN AIDS viêm võng mạc CMV kháng ganciclovir, chuyển sang foscarnet truyền nhanh bị co giật và loạn nhịp tim do:",
+    "options": [
+      "Tăng kali máu và toan chuyển hóa",
+      "Thiếu máu cấp và giảm tiểu cầu",
+      "Hạ calci máu và hạ magie máu",
+      "Kéo dài khoảng QT do ức chế CYP3A4"
+    ],
+    "correct": 2,
+    "explanation": "Foscarnet là dẫn xuất pyrophosphat vô cơ có khả năng tạo phức chelat trực tiếp với các ion hóa trị hai trong huyết tương, đặc biệt gây hạ calci máu và hạ magie máu nặng (nồng độ tự do giảm mạnh khi truyền tĩnh mạch nhanh). Rối loạn điện giải cấp này làm tăng kích thích thần kinh cơ gây co giật, dị cảm và dễ khởi phát loạn nhịp tim nguy hiểm.",
+    "distractorExplanations": [
+      "Foscarnet gây độc ống thận và hoại tử ống thận cấp, nhưng biến chứng co giật và loạn nhịp cấp khi truyền nhanh đặc trưng bởi hạ Ca2+ và Mg2+ máu, không phải tăng K+ máu.",
+      "Foscarnet có thể gây thiếu máu hoặc giảm bạch cầu khi dùng kéo dài, nhưng các triệu chứng thần kinh – tim mạch cấp này do rối loạn điện giải Ca2+/Mg2+.",
+      "Foscarnet là dẫn xuất pyrophosphat vô cơ có khả năng tạo phức chelat trực tiếp với các ion hóa trị hai trong huyết tương, đặc biệt gây hạ calci máu và hạ magie máu nặng (nồng độ tự do giảm mạnh khi truyền tĩnh mạch nhanh). Rối loạn điện giải cấp này làm tăng kích thích thần kinh cơ gây co giật, dị cảm và dễ khởi phát loạn nhịp tim nguy hiểm.",
+      "Foscarnet thải trừ nguyên vẹn qua thận, không chuyển hóa qua CYP3A4 và không gây tương tác ức chế enzym gan."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.2"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "question": "Thuốc kháng Herpes dẫn xuất pyrophosphat vô cơ, KHÔNG cần kinase hoạt hóa và ức chế được cả HIV:",
+    "options": [
+      "Ganciclovir",
+      "Valacyclovir",
+      "Sorivudin",
+      "Foscarnet"
+    ],
+    "correct": 3,
+    "explanation": "Foscarnet là chất tương tự pyrophosphat vô cơ, khác với các chất tương tự nucleosid ở chỗ nó gắn trực tiếp vào vị trí liên kết pyrophosphat trên ADN polymerase của virus Herpes và enzym sao chép ngược (RT) của HIV mà không cần bất kỳ enzym kinase nào hoạt hóa. Do hấp thu uống kém nên foscarnet phải tiêm truyền tĩnh mạch, dùng trị CMV kháng ganciclovir và HSV kháng acyclovir.",
+    "distractorExplanations": [
+      "Ganciclovir là dẫn xuất guanosin, bắt buộc phải được phosphoryl hóa bước đầu bởi UL97 kinase của CMV mới có hoạt tính.",
+      "Valacyclovir là tiền dược của acyclovir, vẫn cần enzym thymidin kinase của virus Herpes hoạt hóa bước một.",
+      "Sorivudin là dẫn xuất pyrimidin kháng HSV1, EBV, VZV nhưng không phải chất tương tự pyrophosphat và không ức chế HIV.",
+      "Foscarnet là chất tương tự pyrophosphat vô cơ, khác với các chất tương tự nucleosid ở chỗ nó gắn trực tiếp vào vị trí liên kết pyrophosphat trên ADN polymerase của virus Herpes và enzym sao chép ngược (RT) của HIV mà không cần bất kỳ enzym kinase nào hoạt hóa. Do hấp thu uống kém nên foscarnet phải tiêm truyền tĩnh mạch, dùng trị CMV kháng ganciclovir và HSV kháng acyclovir."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.2"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "question": "BN nhiễm HIV đang dùng zidovudin bị zona cấp, khi phối hợp thêm acyclovir cần theo dõi tương tác nào:",
+    "options": [
+      "Tăng trạng thái ngủ lơ mơ",
+      "Giảm hấp thu acyclovir ở ruột",
+      "Tăng chuyển hóa zidovudin ở gan",
+      "Hội chứng Stevens-Johnson bạo phát"
+    ],
+    "correct": 0,
+    "explanation": "Theo giáo trình, khi kết hợp acyclovir với zidovudin ở bệnh nhân HIV/AIDS sẽ làm tăng rõ rệt trạng thái ngủ lơ mơ và ức chế thần kinh trung ương (thường do hiệp đồng tác dụng bất lợi trên TKTW và cạnh tranh thải trừ/độc tính tủy xương cần theo dõi sát). Do đó cần giám sát tri giác và công thức máu trong thời gian phối hợp hai thuốc này.",
+    "distractorExplanations": [
+      "Theo giáo trình, khi kết hợp acyclovir với zidovudin ở bệnh nhân HIV/AIDS sẽ làm tăng rõ rệt trạng thái ngủ lơ mơ và ức chế thần kinh trung ương (thường do hiệp đồng tác dụng bất lợi trên TKTW và cạnh tranh thải trừ/độc tính tủy xương cần theo dõi sát). Do đó cần giám sát tri giác và công thức máu trong thời gian phối hợp hai thuốc này.",
+      "Zidovudin không làm giảm hấp thu acyclovir tại niêm mạc ruột.",
+      "Zidovudin chuyển hóa liên hợp glucuronid ở gan; acyclovir thải qua thận và không cảm ứng chuyển hóa zidovudin.",
+      "Hội chứng Stevens-Johnson bạo phát là đặc trưng dị ứng da nặng của nevirapin, không phải tương tác acyclovir – zidovudin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.1"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "question": "BN viêm gan B mạn tính có tiền sử kháng lamivudin, thuốc nào có nguy cơ kháng thuốc cao nên TRÁNH chọn:",
+    "options": [
+      "Tenofovir disoproxil",
+      "Entecavir",
+      "Tenofovir alafenamid",
+      "Interferon"
+    ],
+    "correct": 1,
+    "explanation": "Entecavir là đồng phân guanosin có hàng rào kháng thuốc rất cao ở bệnh nhân chưa từng điều trị. Tuy nhiên, các đột biến kháng lamivudin trên gen HBV polymerase gây kháng chéo một phần và tạo nền để virus tích lũy nhanh đột biến kháng entecavir, dẫn đến tỷ lệ kháng thuốc tăng cao. Do đó ở bệnh nhân đã kháng lamivudin nên ưu tiên chuyển sang tenofovir (TDF hoặc TAF).",
+    "distractorExplanations": [
+      "Tenofovir disoproxil (TDF) là chất tương tự nucleotid có hàng rào kháng thuốc rất cao và không bị kháng chéo với lamivudin.",
+      "Entecavir là đồng phân guanosin có hàng rào kháng thuốc rất cao ở bệnh nhân chưa từng điều trị. Tuy nhiên, các đột biến kháng lamivudin trên gen HBV polymerase gây kháng chéo một phần và tạo nền để virus tích lũy nhanh đột biến kháng entecavir, dẫn đến tỷ lệ kháng thuốc tăng cao. Do đó ở bệnh nhân đã kháng lamivudin nên ưu tiên chuyển sang tenofovir (TDF hoặc TAF).",
+      "Tenofovir alafenamid (TAF) giữ nguyên phổ và rào cản kháng thuốc cao như TDF, có hiệu lực tốt trên HBV đã kháng lamivudin.",
+      "Interferon tác động điều hòa miễn dịch lên tế bào chủ để ức chế dịch mã virus nên không bị kháng chéo bởi đột biến kháng lamivudin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan B"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "question": "Đặc điểm tác dụng lên HBV polymerase của entecavir là:",
+    "options": [
+      "Gắn vị trí dị lập thể làm biến đổi phức hợp NS5A",
+      "Cần thymidin kinase của HBV để phosphoryl hóa bước 1",
+      "Ức chế cả mồi chuỗi, phiên mã ngược âm và tổng hợp dương",
+      "Ức chế giải phóng virion qua bất hoạt men neuraminidase"
+    ],
+    "correct": 2,
+    "explanation": "Entecavir là đồng phân guanosin được phosphoryl hóa bởi enzym tế bào chủ thành dạng triphosphat hoạt tính, cạnh tranh với deoxyguanosin triphosphat tự nhiên để ức chế đồng thời cả 3 giai đoạn hoạt động của HBV polymerase: mồi chuỗi (priming), phiên mã ngược chuỗi ADN âm và tổng hợp chuỗi ADN dương. Nhờ đánh vào cả 3 khâu nên entecavir giảm tải lượng HBV-DNA rất mạnh.",
+    "distractorExplanations": [
+      "Ức chế phức hợp nhân lên NS5A là cơ chế của nhóm thuốc trị viêm gan C như velpatasvir, không phải entecavir.",
+      "Entecavir được hoạt hóa bởi các kinase của tế bào gan vật chủ, không phụ thuộc thymidin kinase của virus như acyclovir.",
+      "Entecavir là đồng phân guanosin được phosphoryl hóa bởi enzym tế bào chủ thành dạng triphosphat hoạt tính, cạnh tranh với deoxyguanosin triphosphat tự nhiên để ức chế đồng thời cả 3 giai đoạn hoạt động của HBV polymerase: mồi chuỗi (priming), phiên mã ngược chuỗi ADN âm và tổng hợp chuỗi ADN dương. Nhờ đánh vào cả 3 khâu nên entecavir giảm tải lượng HBV-DNA rất mạnh.",
+      "Ức chế enzym neuraminidase ngăn giải phóng virion là cơ chế của thuốc trị cúm như oseltamivir và zanamivir."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan B"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "question": "BN viêm gan C mạn đang dùng amiodaron chống loạn nhịp, phối hợp phác đồ DAA chứa sofosbuvir có nguy cơ gây:",
+    "options": [
+      "Hoại tử thượng bì Stevens-Johnson",
+      "Suy tủy cấp giảm bạch cầu hạt",
+      "Hội chứng Fanconi và loãng xương",
+      "Nhịp tim chậm nặng và ngừng tim"
+    ],
+    "correct": 3,
+    "explanation": "Phác đồ thuốc kháng virus tác động trực tiếp (DAA) chứa sofosbuvir (ức chế RNA polymerase NS5B của HCV) có tương tác chống chỉ định với thuốc chống loạn nhịp amiodaron. Phối hợp này có thể gây chậm nhịp tim nặng có triệu chứng, block nhĩ thất và ngừng tim nguy kịch, đặc biệt ở người bệnh có dùng kèm thuốc chẹn beta hoặc có bệnh tim cấu trúc.",
+    "distractorExplanations": [
+      "Hội chứng Stevens-Johnson và hoại tử thượng bì nhiễm độc là phản ứng quá mẫn đặc trưng của nevirapin, không phải tương tác sofosbuvir – amiodaron.",
+      "Suy tủy giảm bạch cầu hạt nặng là độc tính đặc trưng của ganciclovir và zidovudin, không phải biến cố do phối hợp sofosbuvir với amiodaron.",
+      "Hội chứng Fanconi (tổn thương ống lượn gần) và giảm mật độ xương là độc tính của tenofovir disoproxil (TDF).",
+      "Phác đồ thuốc kháng virus tác động trực tiếp (DAA) chứa sofosbuvir (ức chế RNA polymerase NS5B của HCV) có tương tác chống chỉ định với thuốc chống loạn nhịp amiodaron. Phối hợp này có thể gây chậm nhịp tim nặng có triệu chứng, block nhĩ thất và ngừng tim nguy kịch, đặc biệt ở người bệnh có dùng kèm thuốc chẹn beta hoặc có bệnh tim cấu trúc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan C"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "question": "Trước khi khởi trị viêm gan C mạn bằng sofosbuvir + velpatasvir, xét nghiệm nào BẮT BUỘC phải tầm soát:",
+    "options": [
+      "HBsAg (viêm gan B)",
+      "Alen HLA-B*5701",
+      "Kiểu hướng thụ thể CCR5",
+      "Đột biến gen UL97"
+    ],
+    "correct": 0,
+    "explanation": "Ở bệnh nhân đồng nhiễm HCV và HBV, khi phác đồ DAA (sofosbuvir + velpatasvir) quét sạch nhanh chóng HCV thường làm mất sự ức chế miễn dịch – cạnh tranh của HCV đối với HBV, dẫn đến nguy cơ bùng phát viêm gan B tái hoạt nặng, thậm chí suy gan tối cấp. Vì vậy bắt buộc xét nghiệm tầm soát HBsAg (và anti-HBc) trước khi bắt đầu điều trị DAA.",
+    "distractorExplanations": [
+      "Ở bệnh nhân đồng nhiễm HCV và HBV, khi phác đồ DAA (sofosbuvir + velpatasvir) quét sạch nhanh chóng HCV thường làm mất sự ức chế miễn dịch – cạnh tranh của HCV đối với HBV, dẫn đến nguy cơ bùng phát viêm gan B tái hoạt nặng, thậm chí suy gan tối cấp. Vì vậy bắt buộc xét nghiệm tầm soát HBsAg (và anti-HBc) trước khi bắt đầu điều trị DAA.",
+      "Xét nghiệm alen HLA-B*5701 bắt buộc trước khi dùng abacavir điều trị HIV để phòng phản ứng quá mẫn toàn thân.",
+      "Xét nghiệm kiểu hướng thụ thể (tropism test) CCR5 bắt buộc trước khi chỉ định maraviroc điều trị HIV.",
+      "Đột biến gen UL97 liên quan đến tính kháng ganciclovir của virus CMV, không dùng để sàng lọc trước khi trị HCV."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan C"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "question": "So với tenofovir disoproxil (TDF), tenofovir alafenamid (TAF) có các ưu điểm sau, TRỪ:",
+    "options": [
+      "Ít gây độc tính ống thận và hội chứng Fanconi",
+      "Làm giảm rõ rệt cholesterol và LDL-C máu",
+      "Giảm nguy cơ giảm mật độ khoáng xương, loãng xương",
+      "Dùng liều 25 mg thấp hơn nhiều nhưng tập trung vào gan"
+    ],
+    "correct": 1,
+    "explanation": "TAF là tiền chất thế hệ mới phân phối chọn lọc vào tế bào gan và tế bào lympho nên chỉ cần liều 25 mg (bằng 1/12 liều TDF 300 mg), giúp nồng độ tenofovir huyết tương thấp hơn hẳn (~90%), từ đó giảm độc tính trên ống thận và xương. Tuy nhiên TAF không làm giảm lipid máu mà ngược lại có thể gây tăng nhẹ cholesterol toàn phần và LDL-C.",
+    "distractorExplanations": [
+      "Đúng là ưu điểm của TAF: nồng độ tenofovir lưu hành trong huyết tương thấp hơn nhiều so với TDF nên ít gây tổn thương ống lượn gần và hội chứng Fanconi.",
+      "TAF là tiền chất thế hệ mới phân phối chọn lọc vào tế bào gan và tế bào lympho nên chỉ cần liều 25 mg (bằng 1/12 liều TDF 300 mg), giúp nồng độ tenofovir huyết tương thấp hơn hẳn (~90%), từ đó giảm độc tính trên ống thận và xương. Tuy nhiên TAF không làm giảm lipid máu mà ngược lại có thể gây tăng nhẹ cholesterol toàn phần và LDL-C.",
+      "Đúng là ưu điểm của TAF: thuốc giảm đáng kể nguy cơ giảm mật độ khoáng xương và loãng xương ở người cao tuổi so với TDF.",
+      "Đúng là ưu điểm của TAF: nhờ ổn định hơn trong huyết tương và hoạt hóa tại mô đích, liều chỉ 25 mg/ngày thay vì 300 mg/ngày như TDF."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị viêm gan B"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "question": "Chủng HSV đột biến thiếu hụt hoàn toàn enzym thymidin kinase sẽ có kiểu nhạy cảm thuốc như thế nào:",
+    "options": [
+      "Kháng foscarnet, còn nhạy acyclovir",
+      "Kháng cả acyclovir và foscarnet",
+      "Kháng acyclovir, còn nhạy foscarnet",
+      "Nhạy cả acyclovir và valacyclovir"
+    ],
+    "correct": 2,
+    "explanation": "Acyclovir (và tiền dược valacyclovir) bắt buộc phải qua bước monophosphoryl hóa nhờ thymidin kinase đặc hiệu của virus Herpes mới chuyển hóa tiếp thành dạng triphosphat hoạt tính; vì vậy HSV thiếu thymidin kinase sẽ kháng acyclovir. Ngược lại, foscarnet là dẫn xuất pyrophosphat ức chế trực tiếp ADN polymerase mà không cần bất kỳ kinase nào hoạt hóa nên vẫn giữ nguyên hiệu lực.",
+    "distractorExplanations": [
+      "Ngược với thực tế: thiếu thymidin kinase làm acyclovir mất bước hoạt hóa đầu tiên nên virus kháng acyclovir, trong khi foscarnet không phụ thuộc enzym này.",
+      "Foscarnet ức chế trực tiếp tại vị trí gắn pyrophosphat của ADN polymerase virus không cần kinase nên chủng thiếu thymidin kinase vẫn nhạy foscarnet.",
+      "Acyclovir (và tiền dược valacyclovir) bắt buộc phải qua bước monophosphoryl hóa nhờ thymidin kinase đặc hiệu của virus Herpes mới chuyển hóa tiếp thành dạng triphosphat hoạt tính; vì vậy HSV thiếu thymidin kinase sẽ kháng acyclovir. Ngược lại, foscarnet là dẫn xuất pyrophosphat ức chế trực tiếp ADN polymerase mà không cần bất kỳ kinase nào hoạt hóa nên vẫn giữ nguyên hiệu lực.",
+      "Valacyclovir giải phóng acyclovir trong tuần hoàn nên có cùng cơ chế phụ thuộc thymidin kinase và cũng bị kháng chéo hoàn toàn."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 2.1 và 2.2"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Nhận biết",
+    "question": "Zidovudin triphosphat kết thúc sớm chuỗi ADN của HIV vì cấu trúc phân tử thiếu nhóm nào ở vị trí 3':",
+    "options": [
+      "Nhóm phosphat",
+      "Nhóm -NH2",
+      "Nhóm methyl",
+      "Nhóm -OH"
+    ],
+    "correct": 3,
+    "explanation": "Zidovudin (AZT) là dẫn xuất thymidin được tế bào chủ phosphoryl hóa 3 lần thành dạng triphosphat gắn cạnh tranh với thymidin triphosphat vào enzym sao chép ngược (RT). Do vị trí 3' bị thay thế bằng nhóm azido nên thiếu nhóm -OH tự do, dây nối phosphodiester 3'–5' với nucleotid kế tiếp không thể hình thành, làm quá trình tổng hợp ADN virus bị kết thúc sớm.",
+    "distractorExplanations": [
+      "Zidovudin hoạt hóa thành dạng zidovudin triphosphat nên vẫn mang 3 nhóm phosphat ở vị trí 5' để gắn vào chuỗi ADN đang kéo dài.",
+      "Nhóm -NH2 không phải nhóm chức thực hiện liên kết phosphodiester 3'–5' trên khung đường deoxyribose của ADN.",
+      "Nhóm methyl có trên vòng pyrimidin của thymidin nhưng không đóng vai trò nối chuỗi tại vị trí 3' của đường.",
+      "Zidovudin (AZT) là dẫn xuất thymidin được tế bào chủ phosphoryl hóa 3 lần thành dạng triphosphat gắn cạnh tranh với thymidin triphosphat vào enzym sao chép ngược (RT). Do vị trí 3' bị thay thế bằng nhóm azido nên thiếu nhóm -OH tự do, dây nối phosphodiester 3'–5' với nucleotid kế tiếp không thể hình thành, làm quá trình tổng hợp ADN virus bị kết thúc sớm."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.1"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "question": "BN HIV có bạch cầu trung tính 0,6 × 10^9/L và hemoglobin 70 g/L, thuốc ARV nào CHỐNG CHỈ ĐỊNH:",
+    "options": [
+      "Zidovudin",
+      "Lamivudin",
+      "Nevirapin",
+      "Dolutegravir"
+    ],
+    "correct": 0,
+    "explanation": "Zidovudin gây độc tính suy tủy rõ rệt (thiếu máu hồng cầu to và giảm bạch cầu trung tính). Theo giáo trình, thuốc chống chỉ định khi bạch cầu trung tính dưới 0,75 × 10^9/L hoặc hemoglobin dưới 75 g/L. Bệnh nhân này đều vượt ngưỡng chống chỉ định trên cả hai chỉ số nên phải thay thế bằng NRTI ít độc tủy hơn như lamivudin hoặc tenofovir.",
+    "distractorExplanations": [
+      "Zidovudin gây độc tính suy tủy rõ rệt (thiếu máu hồng cầu to và giảm bạch cầu trung tính). Theo giáo trình, thuốc chống chỉ định khi bạch cầu trung tính dưới 0,75 × 10^9/L hoặc hemoglobin dưới 75 g/L. Bệnh nhân này đều vượt ngưỡng chống chỉ định trên cả hai chỉ số nên phải thay thế bằng NRTI ít độc tủy hơn như lamivudin hoặc tenofovir.",
+      "Lamivudin dung nạp tốt, ít gây ức chế tủy xương nên không chống chỉ định ở ngưỡng giảm bạch cầu và thiếu máu này.",
+      "Nevirapin thuộc nhóm NNRTI, độc tính chủ yếu là dị ứng da nặng và độc gan, không chống chỉ định do suy tủy.",
+      "Dolutegravir thuộc nhóm ức chế integrase, ít tác dụng phụ toàn thân và không gây suy tủy xương nặng như zidovudin."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.1"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "question": "Các thuốc sau làm tăng độc tính của zidovudin do giảm chuyển hóa ở gan, TRỪ:",
+    "options": [
+      "Acid valproic",
+      "Amphotericin B",
+      "Paracetamol",
+      "Probenecid"
+    ],
+    "correct": 1,
+    "explanation": "Zidovudin chuyển hóa ở gan chủ yếu qua liên hợp glucuronid và bài xuất qua thận. Các thuốc như acid valproic, paracetamol, probenecid và methadon làm giảm chuyển hóa ở gan dẫn đến tích lũy zidovudin. Ngược lại, amphotericin B (cùng dapson, pentamidin) làm tăng độc tính zidovudin theo cơ chế giảm bài xuất thuốc qua thận chứ không phải giảm chuyển hóa ở gan.",
+    "distractorExplanations": [
+      "Acid valproic ức chế chuyển hóa liên hợp glucuronid của zidovudin ở gan, làm tăng nồng độ và độc tính của zidovudin.",
+      "Zidovudin chuyển hóa ở gan chủ yếu qua liên hợp glucuronid và bài xuất qua thận. Các thuốc như acid valproic, paracetamol, probenecid và methadon làm giảm chuyển hóa ở gan dẫn đến tích lũy zidovudin. Ngược lại, amphotericin B (cùng dapson, pentamidin) làm tăng độc tính zidovudin theo cơ chế giảm bài xuất thuốc qua thận chứ không phải giảm chuyển hóa ở gan.",
+      "Theo giáo trình, paracetamol nằm trong nhóm thuốc làm giảm chuyển hóa zidovudin ở gan, làm tăng nguy cơ độc tính.",
+      "Theo giáo trình, probenecid ức chế glucuronid hóa làm giảm chuyển hóa zidovudin (đồng thời giảm thải qua thận), làm tăng độc tính thuốc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.1"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "question": "BN HIV dùng thuốc nhóm NRTI xuất hiện toan chuyển hóa tăng lactat và gan nhiễm mỡ; cơ chế là do ức chế:",
+    "options": [
+      "RNA polymerase II trong nhân",
+      "Thymidin kinase của virus",
+      "DNA polymerase-gamma ty thể",
+      "Enzym integrase tế bào chủ"
+    ],
+    "correct": 2,
+    "explanation": "Độc tính nhóm của các chất ức chế sao chép ngược nucleosid (NRTI) là tổn thương ty thể do dạng triphosphat của thuốc ức chế nhầm enzym DNA polymerase-gamma của ty thể người bệnh. Hậu quả làm suy giảm ADN ty thể và chuỗi hô hấp tế bào, khiến tế bào chuyển sang đường phân yếm khí sinh acid lactic (nhiễm toan lactic) và ứ đọng lipid gây thoái hóa mỡ gan.",
+    "distractorExplanations": [
+      "RNA polymerase II trong nhân là enzym phiên mã ADN người thành ARNm, không phải đích gây độc tính ty thể của NRTI.",
+      "Thymidin kinase của virus (như HSV) hoạt hóa acyclovir, không phải enzym ty thể gây nhiễm toan lactic ở người dùng NRTI.",
+      "Độc tính nhóm của các chất ức chế sao chép ngược nucleosid (NRTI) là tổn thương ty thể do dạng triphosphat của thuốc ức chế nhầm enzym DNA polymerase-gamma của ty thể người bệnh. Hậu quả làm suy giảm ADN ty thể và chuỗi hô hấp tế bào, khiến tế bào chuyển sang đường phân yếm khí sinh acid lactic (nhiễm toan lactic) và ứ đọng lipid gây thoái hóa mỡ gan.",
+      "Enzym integrase là của virus HIV (tế bào chủ không có enzym này) và là đích tác dụng của dolutegravir, raltegravir."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, thuốc điều trị HIV"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Thông hiểu",
+    "question": "Phát biểu nào sau đây SAI về nhóm ức chế reverse transcriptase không nucleosid (NNRTI):",
+    "options": [
+      "Không cần phosphoryl hóa để tạo dạng hoạt tính",
+      "Phải phối hợp thuốc để tránh kháng thuốc nhanh",
+      "Gắn trực tiếp vào enzym RT làm mất hoạt tính",
+      "Hiệu lực mạnh tương đương trên cả HIV-1 và HIV-2"
+    ],
+    "correct": 3,
+    "explanation": "Nhóm NNRTI (nevirapin, efavirenz, delavirdin) gắn trực tiếp vào vị trí dị lập thể gần tâm hoạt động của enzym RT mà không cần phosphoryl hóa, làm biến đổi cấu hình bất hoạt enzym. Tuy nhiên, vị trí gắn này chỉ đặc hiệu cho enzym RT của HIV-1 nên NNRTI hầu như KHÔNG có tác dụng trên HIV-2, đồng thời rất dễ xuất hiện đột biến kháng thuốc nếu dùng đơn độc.",
+    "distractorExplanations": [
+      "Đúng với NNRTI: bản thân thuốc đã có hoạt tính, không cần qua 3 lần phosphoryl hóa nội bào như nhóm NRTI.",
+      "Đúng với NNRTI: dùng đơn độc rất nhanh kháng thuốc nên luôn phải phối hợp trong phác đồ kháng retrovirus.",
+      "Đúng với NNRTI: thuốc gắn trực tiếp vào túi kỵ nước dị lập thể trên enzym RT làm biến đổi cấu hình và bất hoạt enzym.",
+      "Nhóm NNRTI (nevirapin, efavirenz, delavirdin) gắn trực tiếp vào vị trí dị lập thể gần tâm hoạt động của enzym RT mà không cần phosphoryl hóa, làm biến đổi cấu hình bất hoạt enzym. Tuy nhiên, vị trí gắn này chỉ đặc hiệu cho enzym RT của HIV-1 nên NNRTI hầu như KHÔNG có tác dụng trên HIV-2, đồng thời rất dễ xuất hiện đột biến kháng thuốc nếu dùng đơn độc."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.2"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "question": "Khi khởi trị nevirapin phải dùng 200 mg/ngày trong 14 ngày đầu trước khi tăng gấp đôi liều nhằm giảm nguy cơ:",
+    "options": [
+      "Phát ban nặng và hội chứng Stevens-Johnson",
+      "Nhiễm toan acid lactic và suy thận cấp",
+      "Ác mộng dữ dội và rối loạn tâm thần",
+      "Loạn dưỡng mỡ và tăng đường huyết"
+    ],
+    "correct": 0,
+    "explanation": "Nevirapin khởi đầu 200 mg × 1 lần/ngày trong 14 ngày đầu rồi mới tăng lên 200 mg × 2 lần/ngày (cũng để thích nghi với việc thuốc tự cảm ứng CYP450). Cách tăng liều bậc thang này giúp giảm đáng kể tỷ lệ phản ứng quá mẫn da nghiêm trọng như phát ban lan tỏa, hoại tử biểu bì nhiễm độc và hội chứng Stevens-Johnson cũng như tổn thương gan bạo phát.",
+    "distractorExplanations": [
+      "Nevirapin khởi đầu 200 mg × 1 lần/ngày trong 14 ngày đầu rồi mới tăng lên 200 mg × 2 lần/ngày (cũng để thích nghi với việc thuốc tự cảm ứng CYP450). Cách tăng liều bậc thang này giúp giảm đáng kể tỷ lệ phản ứng quá mẫn da nghiêm trọng như phát ban lan tỏa, hoại tử biểu bì nhiễm độc và hội chứng Stevens-Johnson cũng như tổn thương gan bạo phát.",
+      "Nhiễm toan acid lactic do độc tính ty thể là tác dụng phụ điển hình của nhóm NRTI, không phải của nevirapin.",
+      "Ác mộng dữ dội, ảo giác, mất ngủ và trầm cảm nặng là tác dụng phụ đặc trưng trên TKTW của efavirenz.",
+      "Hội chứng loạn dưỡng mỡ và tăng đường huyết là tác dụng không mong muốn điển hình của nhóm ức chế protease (PI)."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.1.2"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng",
+    "question": "Thuốc kháng HIV ngăn virion trưởng thành, giảm hấp thu khi ăn nhiều chất béo và thải trừ chủ yếu qua phân:",
+    "options": [
+      "Zidovudin",
+      "Indinavir",
+      "Nevirapin",
+      "Efavirenz"
+    ],
+    "correct": 1,
+    "explanation": "Indinavir thuộc nhóm ức chế protease của HIV, gắn thuận nghịch vào protease ngăn cắt polyprotein nên hạt virus không trưởng thành và mất khả năng lây nhiễm. Thuốc có sinh khả dụng ~65%, giảm hấp thu khi thức ăn giàu chất béo nên phải uống cách xa bữa ăn, chuyển hóa ở gan và thải trừ chủ yếu qua phân (t1/2 ~2 giờ).",
+    "distractorExplanations": [
+      "Zidovudin cũng giảm hấp thu khi ăn nhiều chất béo nhưng thuộc nhóm NRTI (ức chế sao chép ngược) và thải trừ phần lớn qua nước tiểu.",
+      "Indinavir thuộc nhóm ức chế protease của HIV, gắn thuận nghịch vào protease ngăn cắt polyprotein nên hạt virus không trưởng thành và mất khả năng lây nhiễm. Thuốc có sinh khả dụng ~65%, giảm hấp thu khi thức ăn giàu chất béo nên phải uống cách xa bữa ăn, chuyển hóa ở gan và thải trừ chủ yếu qua phân (t1/2 ~2 giờ).",
+      "Nevirapin thuộc nhóm NNRTI, hấp thu >90% không bị thức ăn ảnh hưởng và thải trừ chủ yếu qua nước tiểu.",
+      "Efavirenz thuộc nhóm NNRTI (không ức chế sự trưởng thành qua protease), dùng 1 lần/ngày trước khi đi ngủ lúc đói."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.2"
+  },
+  {
+    "chapter": "Thuốc kháng virus",
+    "level": "Vận dụng cao",
+    "question": "BN HIV đang dùng indinavir được kê thêm ketoconazol trị nấm miệng; tương tác giữa hai thuốc làm:",
+    "options": [
+      "Giảm mạnh nồng độ indinavir huyết tương",
+      "Giảm hấp thu ketoconazol ở đường tiêu hóa",
+      "Tăng nồng độ indinavir trong huyết tương",
+      "Tăng thải trừ indinavir qua đường mật"
+    ],
+    "correct": 2,
+    "explanation": "Indinavir được chuyển hóa chủ yếu qua hệ enzym gan (đặc biệt là CYP3A4). Các thuốc azol chống nấm như ketoconazol là chất ức chế mạnh CYP3A4 nên khi dùng đồng thời sẽ ngăn cản chuyển hóa indinavir, làm tăng nồng độ indinavir trong huyết tương và tăng nguy cơ độc tính (sỏi thận, rối loạn tiêu hóa, tăng đường huyết), cần hiệu chỉnh liều hoặc theo dõi sát.",
+    "distractorExplanations": [
+      "Ketoconazol là chất ức chế enzym gan chứ không cảm ứng enzym, nên không làm giảm nồng độ indinavir như rifampicin.",
+      "Tương tác chính được giáo trình lưu ý giữa azol chống nấm và indinavir là thay đổi chuyển hóa làm tăng nồng độ indinavir, không phải giảm hấp thu ketoconazol.",
+      "Indinavir được chuyển hóa chủ yếu qua hệ enzym gan (đặc biệt là CYP3A4). Các thuốc azol chống nấm như ketoconazol là chất ức chế mạnh CYP3A4 nên khi dùng đồng thời sẽ ngăn cản chuyển hóa indinavir, làm tăng nồng độ indinavir trong huyết tương và tăng nguy cơ độc tính (sỏi thận, rối loạn tiêu hóa, tăng đường huyết), cần hiệu chỉnh liều hoặc theo dõi sát.",
+      "Ketoconazol ức chế chuyển hóa ở gan chứ không làm tăng thanh thải mật của indinavir."
+    ],
+    "reference": "Giáo trình Dược lý 2 Bộ Y tế – Thuốc kháng virus, mục 4.2"
+  }
+]

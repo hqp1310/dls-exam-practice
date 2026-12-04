@@ -126,7 +126,7 @@ function applySubjectUI() {
   const btnUnseen = document.getElementById('btn-exam-unseen');
   const textUnseen = document.getElementById('btn-text-unseen');
   if (btnUnseen) {
-    const dl2Count = (typeof DUOCLY2_EXAM_BANK !== 'undefined') ? DUOCLY2_EXAM_BANK.length : 1698;
+    const dl2Count = (typeof DUOCLY2_EXAM_BANK !== 'undefined') ? DUOCLY2_EXAM_BANK.length : 2047;
     btnUnseen.title = isDL2
       ? `Tạo đề thi 60 câu chưa từng làm để quét sạch toàn bộ ${dl2Count.toLocaleString('vi-VN')} câu trong ngân hàng Dược lý 2`
       : 'Tạo đề thi 80 câu chưa từng làm để quét sạch toàn bộ 1.589 câu trong ngân hàng đề';
@@ -253,7 +253,7 @@ const EXAM_MODE_DEFINITIONS = {
     pillDuocly2: '✓ 100% Câu Mới Toanh',
     pillDls: '✓ 100% Câu Mới Toanh',
     get descDuocly2() {
-    const cnt = (typeof DUOCLY2_EXAM_BANK !== 'undefined') ? DUOCLY2_EXAM_BANK.length.toLocaleString('vi-VN') : '1.698';
+    const cnt = (typeof DUOCLY2_EXAM_BANK !== 'undefined') ? DUOCLY2_EXAM_BANK.length.toLocaleString('vi-VN') : '2.047';
     return `Lọc và bốc chính xác 60 câu bạn chưa từng gặp lần nào để quét sạch ${cnt} câu trong kho đề Dược lý 2.`;
   },
     descDls: 'Lọc và bốc chính xác 80 câu bạn chưa từng gặp lần nào để quét sạch 1.589 câu trong kho đề.'

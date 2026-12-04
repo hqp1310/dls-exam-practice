@@ -135,7 +135,7 @@ function validateFile(file, globalPool) {
 }
 
 function buildGlobalPool() {
-  const pool = DUOCLY2_EXAM_BANK.map(q => ({ file: null, label: `câu #${q.id} ngân hàng hiện có`, text: q.question, sig: sig(q) }));
+  const pool = DUOCLY2_EXAM_BANK.filter(q => q.id <= 507).map(q => ({ file: null, label: `câu gốc #${q.id}`, text: q.question, sig: sig(q) }));
   if (fs.existsSync(OUT_DIR)) {
     fs.readdirSync(OUT_DIR).filter(f => f.endsWith('.json')).forEach(f => {
       const full = path.join(OUT_DIR, f);
