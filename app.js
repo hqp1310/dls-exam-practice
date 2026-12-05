@@ -1794,6 +1794,12 @@ const timerDisplay = document.getElementById('timer-display');
 const timerWidget = document.getElementById('timer-widget');
 const timerIcon = document.getElementById('timer-icon');
 const btnTimerToggle = document.getElementById('btn-timer-toggle');
+const paletteTimerWidget = document.getElementById('palette-timer-widget');
+const paletteTimerDisplay = document.getElementById('palette-timer-display');
+const paletteTimerIcon = document.getElementById('palette-timer-icon');
+const paletteTimerLabel = document.getElementById('palette-timer-label');
+const btnPaletteTimerToggle = document.getElementById('btn-palette-timer-toggle');
+const dockTimerDisplay = document.getElementById('dock-timer-display');
 const progressFill = document.getElementById('progress-fill');
 const progressText = document.getElementById('progress-text');
 const questionCard = document.getElementById('question-card');
@@ -1976,35 +1982,59 @@ function updateMobileDock(index) {
 
 // Timer Functions & Start/Pause Logic
 function updateTimerButton() {
-  if (!btnTimerToggle) return;
+  let stateClass = 'state-start';
+  let headerHtml = '<span>▶️</span> Bắt đầu làm bài';
+  let paletteHtml = '<span>▶️</span> Bắt đầu';
+  let titleText = `Bắt đầu tính giờ ${EXAM_DURATION_MINUTES} phút làm bài`;
+  let iconText = '⏳';
+  let labelText = 'Chưa bắt đầu';
+  let disabled = false;
+
   if (isExamSubmitted) {
-    btnTimerToggle.className = 'btn-timer-action';
-    btnTimerToggle.style.opacity = '0.6';
-    btnTimerToggle.style.pointerEvents = 'none';
-    btnTimerToggle.innerHTML = '<span>🏁</span> Đã nộp bài';
-    if (timerIcon) timerIcon.textContent = '⏱️';
-    return;
+    stateClass = '';
+    headerHtml = '<span>🏁</span> Đã nộp bài';
+    paletteHtml = '<span>🏁</span> Đã nộp';
+    titleText = 'Đã nộp bài thi';
+    iconText = '⏱️';
+    labelText = 'Đã nộp bài';
+    disabled = true;
+  } else if (isExamStarted && isExamPaused) {
+    stateClass = 'state-paused';
+    headerHtml = '<span>▶️</span> Tiếp tục';
+    paletteHtml = '<span>▶️</span> Tiếp tục';
+    titleText = 'Tiếp tục làm bài và tính giờ';
+    iconText = '⏸️';
+    labelText = 'Đang tạm dừng';
+  } else if (isExamStarted) {
+    stateClass = 'state-running';
+    headerHtml = '<span>⏸️</span> Tạm dừng';
+    paletteHtml = '<span>⏸️</span> Tạm dừng';
+    titleText = 'Tạm dừng thời gian làm bài';
+    iconText = '⏳';
+    labelText = 'Thời gian còn lại';
   }
 
-  btnTimerToggle.style.opacity = '1';
-  btnTimerToggle.style.pointerEvents = 'auto';
+  [
+    { el: btnTimerToggle, baseClass: 'btn-timer-action', html: headerHtml },
+    { el: btnPaletteTimerToggle, baseClass: 'btn-timer-action btn-palette-timer-toggle', html: paletteHtml }
+  ].forEach(({ el, baseClass, html }) => {
+    if (!el) return;
+    el.className = stateClass ? `${baseClass} ${stateClass}` : baseClass;
+    el.style.opacity = disabled ? '0.6' : '1';
+    el.style.pointerEvents = disabled ? 'none' : 'auto';
+    el.innerHTML = html;
+    el.title = titleText;
+  });
 
-  if (!isExamStarted) {
-    btnTimerToggle.className = 'btn-timer-action state-start';
-    btnTimerToggle.innerHTML = '<span>▶️</span> Bắt đầu làm bài';
-    btnTimerToggle.title = `Bắt đầu tính giờ ${EXAM_DURATION_MINUTES} phút làm bài`;
-    if (timerIcon) timerIcon.textContent = '⏳';
-  } else if (isExamPaused) {
-    btnTimerToggle.className = 'btn-timer-action state-paused';
-    btnTimerToggle.innerHTML = '<span>▶️</span> Tiếp tục';
-    btnTimerToggle.title = 'Tiếp tục làm bài và tính giờ';
-    if (timerIcon) timerIcon.textContent = '⏸️';
-  } else {
-    btnTimerToggle.className = 'btn-timer-action state-running';
-    btnTimerToggle.innerHTML = '<span>⏸️</span> Tạm dừng';
-    btnTimerToggle.title = 'Tạm dừng thời gian làm bài';
-    if (timerIcon) timerIcon.textContent = '⏳';
-  }
+  [timerIcon, paletteTimerIcon].forEach(el => {
+    if (el) el.textContent = iconText;
+  });
+  if (paletteTimerLabel) paletteTimerLabel.textContent = labelText;
+
+  const isPausedState = isExamStarted && isExamPaused && !isExamSubmitted;
+  [timerWidget, paletteTimerWidget].forEach(el => {
+    if (el) el.classList.toggle('paused', isPausedState);
+  });
 }
 
 function toggleExamTimerAction() {
@@ -2071,9 +2101,23 @@ function startTimer() {
 function updateTimerDisplay() {
   const m = Math.floor(timeRemaining / 60);
   const s = timeRemaining % 60;
+  const formatted = `${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
   if (timerDisplay) {
-    timerDisplay.textContent = `${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+    timerDisplay.textContent = formatted;
   }
+  if (paletteTimerDisplay) {
+    paletteTimerDisplay.textContent = formatted;
+  }
+  if (dockTimerDisplay) {
+    dockTimerDisplay.textContent = `⏳ ${formatted}`;
+  }
+  const isWarning = !isExamSubmitted && ((timerWidget && timerWidget.classList.contains('warning')) || (isExamStarted && timeRemaining <= 600));
+  const isPausedState = isExamStarted && isExamPaused && !isExamSubmitted;
+  [timerWidget, paletteTimerWidget].forEach(el => {
+    if (!el) return;
+    el.classList.toggle('warning', Boolean(isWarning));
+    el.classList.toggle('paused', Boolean(isPausedState));
+  });
 }
 
 // Universal Cross-Browser Vietnamese Text-To-Speech (TTS) Engine

@@ -271,6 +271,21 @@
         </div>
       </div>
 
+      <div class="palette-timer-bar" id="palette-timer-widget" title="Thời gian làm bài còn lại" aria-live="polite">
+        <div class="palette-timer-left">
+          <span class="palette-timer-icon" id="palette-timer-icon" aria-hidden="true">⏳</span>
+          <div class="palette-timer-meta">
+            <span class="palette-timer-label" id="palette-timer-label">Chưa bắt đầu</span>
+            <span class="palette-timer-value" id="palette-timer-display">60:00</span>
+          </div>
+        </div>
+        <button class="btn-timer-action btn-palette-timer-toggle state-start" id="btn-palette-timer-toggle"
+          onclick="toggleExamTimerAction()" title="Bắt đầu hoặc Tạm dừng / Tiếp tục tính giờ"
+          aria-label="Bắt đầu hoặc Tạm dừng đếm thời gian thi">
+          <span aria-hidden="true">▶️</span> Bắt đầu
+        </button>
+      </div>
+
       <div class="palette-legend">
         <div class="legend-item"><span class="legend-dot answered" aria-hidden="true"></span> Đã làm (<span
             id="answered-count">0 / 80</span>)</div>
@@ -384,7 +399,10 @@
     </button>
     <button class="dock-palette-trigger" onclick="toggleMobilePalette()" title="Mở bảng 60 câu để chọn câu nhanh"
       aria-label="Mở bảng chọn 60 câu hỏi">
-      <span class="dock-q-num">Câu <span id="dock-current-q">1</span> / <span id="dock-total-q">60</span></span>
+      <div class="dock-q-top">
+        <span class="dock-q-num">Câu <span id="dock-current-q">1</span> / <span id="dock-total-q">60</span></span>
+        <span class="dock-timer-pill" id="dock-timer-display">⏳ 60:00</span>
+      </div>
       <span class="dock-q-sub" id="dock-status-text">Bảng câu hỏi ▲</span>
     </button>
     <button class="dock-nav-btn next-btn" id="dock-btn-next" onclick="nextQuestion()" title="Câu tiếp theo"
