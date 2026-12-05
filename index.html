@@ -171,38 +171,28 @@
               <input type="checkbox" id="chk-prioritize-unseen" checked onchange="togglePrioritizeUnseen(this.checked)">
               <span>🎯 Ưu tiên câu chưa làm</span>
             </label>
-            <button class="btn btn-secondary btn-exam-mode btn-dls-pdf-exam" id="btn-exam-dls-pdf"
-              onclick="generateSubjectStandardExam()"
-              title="Tạo đề thi 60 câu bám sát 100% Giáo trình Dược lý 2 Bộ Y tế (60 phút)">
-              <span class="btn-text" id="btn-text-standard">📝 Đề Chuẩn Sách Bộ Y Tế (60 Câu)</span>
-              <span class="active-badge-indicator"><span class="badge-dot"></span> ĐANG CHỌN</span>
-            </button>
-            <button class="btn btn-secondary btn-exam-mode btn-unseen-exam" id="btn-exam-unseen"
-              onclick="generateUnseenExam()"
-              title="Tạo đề thi với 100% là các câu bạn CHƯA TỪNG LÀM để quét sạch toàn bộ ngân hàng đề">
-              <span class="btn-text" id="btn-text-unseen">✨ Đề 60 Câu Chưa Làm</span>
-              <span class="active-badge-indicator"><span class="badge-dot"></span> ĐANG CHỌN</span>
-            </button>
-            <button class="btn btn-secondary btn-exam-mode" id="btn-exam-schools" onclick="openUniversityExamModal()"
-              title="Lựa chọn làm đề thi chuyên sâu của ĐH Dược Hà Nội, ĐH Y Dược TP.HCM, ĐH Y Hà Nội"
-              style="display: none;">
-              <span class="btn-text">🏛️ Đề Các Trường Y Dược</span>
-              <span class="active-badge-indicator"><span class="badge-dot"></span> ĐANG CHỌN</span>
-            </button>
             <button class="btn btn-secondary btn-exam-mode btn-graded-exam" id="btn-exam-graded"
               onclick="generateGradedExam()"
               title="Tạo đề thi phân hóa chuẩn 3 cấp độ: Nhận biết (20%), Vận dụng (40%), Vận dụng cao (40%)">
               <span class="btn-text" id="btn-text-graded">🎯 Đề Phân Hóa (2:4:4)</span>
               <span class="active-badge-indicator"><span class="badge-dot"></span> ĐANG CHỌN</span>
             </button>
-            <button class="btn btn-secondary btn-exam-mode btn-random-exam" id="btn-exam-random"
-              onclick="generateRandomExam()" title="Tạo đề trộn ngẫu nhiên theo chuẩn ma trận">
-              <span class="btn-text" id="btn-text-random">🎲 Tạo Đề Random Mới (60 Câu)</span>
-              <span class="active-badge-indicator"><span class="badge-dot"></span> ĐANG CHỌN</span>
-            </button>
             <button class="btn btn-secondary" style="padding: 0.42rem 0.85rem; font-size: 0.82rem;"
               onclick="confirmSubmitExam()">
               Nộp bài sớm
+            </button>
+          </div>
+          <!-- Hidden legacy exam mode buttons for script compatibility -->
+          <div style="display: none;" aria-hidden="true">
+            <button id="btn-exam-dls-pdf" onclick="generateSubjectStandardExam()">
+              <span id="btn-text-standard"></span>
+            </button>
+            <button id="btn-exam-unseen" onclick="generateUnseenExam()">
+              <span id="btn-text-unseen"></span>
+            </button>
+            <button id="btn-exam-schools" onclick="openUniversityExamModal()"></button>
+            <button id="btn-exam-random" onclick="generateRandomExam()">
+              <span id="btn-text-random"></span>
             </button>
           </div>
         </div>

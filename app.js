@@ -179,8 +179,8 @@ function switchSubject(subjectKey, force = false) {
   topicSourceFilter = 'all';
   topicLevelFilter = 'all';
 
-  // Generate new standard exam for the selected subject
-  generateSubjectStandardExam(true);
+  // Generate new graded (2:4:4) exam for the selected subject
+  generateGradedExam(true);
 
   if (currentTab === 'topic') {
     renderTopicStudyView();
@@ -389,7 +389,7 @@ function regenerateCurrentExam(force = false) {
       generateUniversityExam(currentExamMode, force);
       break;
     default:
-      generateDlsPdfExam(force);
+      generateGradedExam(force);
       break;
   }
 }
@@ -3100,8 +3100,8 @@ function renderExamQuestion(index) {
         </button>
       </div>
       <div class="card-nav-extra">
-        <button class="btn btn-secondary" onclick="generateRandomExam()" title="Tạo đề ngẫu nhiên mới và đảo vị trí đáp án">
-          🎲 Đề ngẫu nhiên mới
+        <button class="btn btn-secondary" onclick="generateGradedExam()" title="Tạo Đề Phân Hóa (2:4:4) mới và đảo vị trí đáp án">
+          🎯 Đề Phân Hóa (2:4:4) mới
         </button>
         ${!isExamSubmitted ? `
           <button class="btn btn-submit" onclick="confirmSubmitExam()">
@@ -8851,8 +8851,8 @@ function openCoverageModal() {
           <button class="btn btn-secondary btn-unseen-exam" onclick="closeCoverageModal(); generateUnseenExam();" style="padding: 0.45rem 1rem; font-size: 0.82rem;">
             ${currentSubject === 'duocly2' ? '✨ Thi Đề 60 Câu Chưa Làm (100%)' : '✨ Thi Đề 80 Câu Chưa Làm (100%)'}
           </button>
-          <button class="btn btn-primary" onclick="closeCoverageModal(); generateRandomExam();" style="padding: 0.45rem 1rem; font-size: 0.82rem;">
-            🎲 Đề Ưu Tiên Câu Chưa Làm
+          <button class="btn btn-primary" onclick="closeCoverageModal(); generateGradedExam();" style="padding: 0.45rem 1rem; font-size: 0.82rem;">
+            🎯 Đề Phân Hóa Ưu Tiên Câu Chưa Làm
           </button>
         </div>
       </div>
@@ -8913,9 +8913,9 @@ window.addEventListener('DOMContentLoaded', () => {
   loadFlashcardState();
   const restored = restoreExamDraft();
   if (!restored) {
-    generateSubjectStandardExam(true);
+    generateGradedExam(true);
   }
-  setActiveExamMode(currentExamMode || (currentSubject === 'duocly2' ? 'standard' : 'dls-pdf'));
+  setActiveExamMode(currentExamMode || 'graded');
   updateCoverageDisplays();
   const chkUnseen = document.getElementById('chk-prioritize-unseen');
   if (chkUnseen) chkUnseen.checked = prioritizeUnseenQuestions;
