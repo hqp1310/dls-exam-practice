@@ -179,11 +179,11 @@ header.app-header {
 .header-container {
   max-width: 1440px;
   margin: 0 auto;
-  padding: 0.75rem 1.5rem;
+  padding: 0.55rem 1.25rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.75rem;
 }
 
 .header-top-row {
@@ -1387,9 +1387,9 @@ main.app-main.full-width-view .palette-container {
   flex-direction: column;
   gap: 0.85rem;
   height: fit-content;
-  max-height: calc(100vh - 100px);
+  max-height: calc(100vh - 94px);
   position: sticky;
-  top: 85px;
+  top: 78px;
 }
 
 .palette-timer-bar {
