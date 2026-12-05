@@ -96,11 +96,12 @@ function validateFile(file, globalPool) {
         if (c > maxOther * 1.35 && c - maxOther > 8) E(`đáp án đúng dài nổi bật (${c} vs ${maxOther} ký tự) – cân bằng độ dài`);
         else if (c > maxOther * 1.15 && c - maxOther > 6) W(`đáp án đúng là phương án dài nhất (${c} vs ${maxOther})`);
         if (minAll >= 10 && maxAll / minAll > 2.4) W(`độ dài phương án chênh lệch lớn (${minAll}–${maxAll})`);
-        // word echo: correct option shares a distinctive long token with the stem that no distractor shares
+        // word echo: correct option shares a distinctive token (>= 5 chars) with the stem that no distractor shares
+        const ECHO_IGNORE = new Set(['thuoc', 'duong', 'chung', 'nhieu', 'nhanh', 'chinh', 'trong', 'ngoai', 'khong', 'khuan', 'trung', 'huyet', 'trieu', 'luong', 'tranh', 'nguoi', 'trang', 'giong', 'nhung']);
         const stemT = tokens(q.question);
-        const corrT = [...tokens(opts[q.correct])].filter(t => t.length >= 5 && stemT.has(t));
+        const corrT = [...tokens(opts[q.correct])].filter(t => t.length >= 5 && !ECHO_IGNORE.has(t) && stemT.has(t));
         const echo = corrT.filter(t => !opts.some((o, k) => k !== q.correct && tokens(o).has(t)));
-        if (echo.length >= 2) W(`đáp án đúng lặp từ khóa của câu hỏi (${echo.join(', ')}) – dễ đoán`);
+        if (echo.length >= 1) W(`đáp án đúng lặp từ khóa của câu hỏi (${echo.join(', ')}) – dễ đoán (cân nhắc bỏ khỏi đáp án đúng hoặc gài vào nhiễu)`);
       }
     }
 

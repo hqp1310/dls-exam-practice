@@ -277,8 +277,8 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Vì sao việc tiêm tĩnh mạch muối Calci (như Calci clorid hoặc Calci gluconat) bị coi là chống chỉ định tuyệt đối trên bệnh nhân đang dùng hoặc nghi ngờ ngộ độc Glycosid tim?",
     "options": [
       "Làm tăng đào thải glycosid qua thận gây suy tim cấp",
-      "Tạo tủa chelate gây tắc nghẽn hệ vi tuần hoàn phổi",
-      "Làm tăng calci nội bào gây rung thất hoặc ngừng tim tâm thu",
+      "Tạo tủa chelat với calci gây tắc vi tuần hoàn phổi",
+      "Làm tăng Ca2+ nội bào gây rung thất hoặc ngừng tim tâm thu",
       "Cạnh tranh thụ thể phế vị ở hành não gây hạ huyết áp"
     ],
     "correct": 2,
@@ -286,7 +286,7 @@ const DUOCLY2_EXAM_BANK = [
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
       "Phương án này không đúng vì \"Làm tăng đào thải glycosid qua thận gây suy tim cấp\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
-      "Phương án này không đúng vì \"Tạo tủa chelate gây tắc nghẽn hệ vi tuần hoàn phổi\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Tạo tủa chelat với calci gây tắc vi tuần hoàn phổi\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Bản thân Digitalis đã làm tích tụ một lượng lớn Ca2+ tự do trong tế bào cơ tim. Tiêm thêm Calci đường tĩnh mạch sẽ gây quá tải Ca2+ nội bào trầm trọng, kích hoạt hiện tượng hậu khử cực muộn (DADs) gây rung thất hoặc ngừng tim ở thì tâm thu (Stone heart).",
       "Phương án này không đúng vì \"Cạnh tranh thụ thể phế vị ở hành não gây hạ huyết áp\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
     ]
@@ -996,8 +996,8 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Để ngăn ngừa hiện tượng dung nạp Nitrat (tolerance) trong điều trị dự phòng đau thắt ngực mạn tính, biện pháp sử dụng thuốc nào sau đây bắt buộc phải được áp dụng?",
     "options": [
-      "Uống thuốc kèm dung dịch kiềm nhẹ tăng hấp thu",
-      "Bố trí khoảng thời gian trống không có nitrat từ 8 đến 12 giờ",
+      "Uống nitrat kèm dung dịch kiềm nhẹ tăng hấp thu",
+      "Bố trí khoảng thời gian trống thuốc từ 8 đến 12 giờ",
       "Chủ động tăng liều gấp đôi sau mỗi ba ngày điều trị",
       "Phối hợp ngay từ đầu với một thuốc chống đông kháng vitamin K"
     ],
@@ -1005,7 +1005,7 @@ const DUOCLY2_EXAM_BANK = [
     "explanation": "Bắt buộc phải tạo khoảng thời gian 'sạch thuốc' (Nitrate-free interval) từ 8-12 giờ mỗi ngày (thường tháo miếng dán hoặc không uống thuốc vào ban đêm đối với đau thắt ngực gắng sức) để mô cơ trơn tái tạo lại các nhóm -SH tự do.",
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
-      "Phương án này không đúng vì \"Uống thuốc kèm dung dịch kiềm nhẹ tăng hấp thu\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Uống nitrat kèm dung dịch kiềm nhẹ tăng hấp thu\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Bắt buộc phải tạo khoảng thời gian 'sạch thuốc' (Nitrate-free interval) từ 8-12 giờ mỗi ngày (thường tháo miếng dán hoặc không uống thuốc vào ban đêm đối với đau thắt ngực gắng sức) để mô cơ trơn tái tạo lại các nhóm -SH tự do.",
       "Phương án này không đúng vì \"Chủ động tăng liều gấp đôi sau mỗi ba ngày điều trị\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Phối hợp ngay từ đầu với một thuốc chống đông kháng vitamin K\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
@@ -1018,7 +1018,7 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
-    "question": "Chất chuyển hóa có hoạt tính của Isosorbid dinitrat được phân lập dưới dạng thuốc đơn độc có sinh khả dụng đường uống gần 100% và không bị chuyển hóa bước đầu qua gan là hoạt chất nào?",
+    "question": "Chất chuyển hóa có hoạt tính của tiền chất nitrat hữu cơ nhóm dinitrat, có sinh khả dụng đường uống gần 100% và không bị chuyển hóa bước đầu qua gan là hoạt chất nào?",
     "options": [
       "Isosorbid-2-mononitrat",
       "Pentaerythritol tetranitrat",
@@ -1285,8 +1285,8 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Vị trí tác động và hệ thống đồng vận chuyển ion nào tại nephron là đích sinh học bị ức chế trực tiếp bởi nhóm thuốc lợi tiểu quai (như Furosemid, Bumetanid)?",
     "options": [
       "Đồng vận chuyển Na+-Cl- tại ống lượn xa",
-      "Đồng vận chuyển Na+-K+-2Cl- ở quai Henle",
-      "Kênh natri biểu mô ENaC tại vùng ống góp",
+      "Đồng vận chuyển Na+-K+-2Cl- tại đoạn dày nhánh lên",
+      "Kênh natri biểu mô ENaC dọc quai xuống cận tủy",
       "Hệ thống trao đổi Na+-H+ ở ống lượn gần"
     ],
     "correct": 1,
@@ -1548,16 +1548,16 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Tại sao các thuốc ức chế bơm proton (PPI như Omeprazol, Esomeprazol) bắt buộc phải được bào chế dưới dạng viên bao tan trong ruột hoặc pellet bao kháng acid?",
     "options": [
-      "Thuốc bị men pepsin dạ dày phân hủy tạo độc tố",
+      "Thuốc tạo phức không tan với acid và pepsin gây độc",
       "Hoạt chất gây kích ứng trực tiếp niêm mạc dạ dày",
-      "Tiền chất PPI base yếu dễ bị phá hủy bởi acid dịch vị",
+      "Tiền chất PPI base yếu dễ bị phá hủy bởi dịch vị pH thấp",
       "Dược chất bị phân hủy bởi các enzym tại nước bọt"
     ],
     "correct": 2,
     "explanation": "PPI là base yếu, rất kém bền trong môi trường acid (bị chuyển hóa thành dạng sulfenamid ngay trong lòng dạ dày và không hấp thu được). Viên bao kháng acid giúp thuốc qua dạ dày an toàn xuống ruột non hấp thu vào máu.",
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
-      "Phương án này không đúng vì \"Thuốc bị men pepsin dạ dày phân hủy tạo độc tố\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Thuốc tạo phức không tan với acid và pepsin gây độc\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Hoạt chất gây kích ứng trực tiếp niêm mạc dạ dày\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "PPI là base yếu, rất kém bền trong môi trường acid (bị chuyển hóa thành dạng sulfenamid ngay trong lòng dạ dày và không hấp thu được). Viên bao kháng acid giúp thuốc qua dạ dày an toàn xuống ruột non hấp thu vào máu.",
       "Phương án này không đúng vì \"Dược chất bị phân hủy bởi các enzym tại nước bọt\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
@@ -2172,8 +2172,8 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Ivermectin là thuốc lựa chọn hàng đầu điều trị bệnh giun chỉ Onchocerca (gây mù do giun chỉ ở sông) và bệnh ấu trùng giun lươn (Strongyloides stercoralis) nhờ cơ chế phân tử nào?",
     "options": [
-      "Gắn kênh clo phụ thuộc glutamat gây ưu phân cực và liệt mềm giun",
-      "Ức chế tiểu phần 30S của ribosom ngừng sinh tổng hợp protein",
+      "Gắn kênh clo phụ thuộc glutamat gây ưu phân cực và liệt mềm ký sinh trùng",
+      "Ức chế tiểu phần 30S ngừng tổng hợp protein của giun",
       "Ức chế enzym 14-alpha demethylase làm ngừng tổng hợp ergosterol",
       "Chẹn kênh calci phụ thuộc điện thế ở màng trước synap"
     ],
@@ -2182,7 +2182,7 @@ const DUOCLY2_EXAM_BANK = [
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
       "Ivermectin gắn đặc hiệu vào các kênh Clo nhạy cảm Glutamat (GluCl) - kênh chỉ có ở động vật không xương sống (không có ở người). Thuốc làm tăng tính thấm ion Cl- vào tế bào, gây ưu phân cực màng, làm tê liệt mềm (flaccid paralysis) cơ quan vận động và họng của giun khiến chúng chết đói.",
-      "Phương án này không đúng vì \"Ức chế tiểu phần 30S của ribosom ngừng sinh tổng hợp protein\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Ức chế tiểu phần 30S ngừng tổng hợp protein của giun\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Ức chế enzym 14-alpha demethylase làm ngừng tổng hợp ergosterol\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Chẹn kênh calci phụ thuộc điện thế ở màng trước synap\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
     ]
@@ -2246,8 +2246,8 @@ const DUOCLY2_EXAM_BANK = [
     "options": [
       "Tiếp tục dùng metronidazol duy trì kéo dài trong ba tháng",
       "Tiêm bắp phối hợp dung dịch emetin định kỳ sau mỗi đợt",
-      "Dùng tiếp một đợt thuốc diệt amip lòng ruột (Paromomycin)",
-      "Cho uống kháng sinh aminoglycosid kết hợp thụt tháo ruột"
+      "Dùng tiếp một đợt thuốc diệt thể kén ở lòng ruột (Paromomycin)",
+      "Cho uống kháng sinh aminoglycosid diệt thể hoạt động amip"
     ],
     "correct": 2,
     "explanation": "Metronidazol chỉ diệt thể amip hoạt động (trophozoite) xâm lấn ở mô ruột và gan, hoàn toàn không có tác dụng trên thể bào nang (cyst) trong lòng ruột. Nếu không dùng thêm thuốc diệt amip lòng ruột (như Diloxanid furoat), bào nang sẽ tiếp tục tồn tại, tái phát bệnh và làm người bệnh trở thành nguồn lây mầm bệnh.",
@@ -2256,7 +2256,7 @@ const DUOCLY2_EXAM_BANK = [
       "Phương án này không đúng vì \"Tiếp tục dùng metronidazol duy trì kéo dài trong ba tháng\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Tiêm bắp phối hợp dung dịch emetin định kỳ sau mỗi đợt\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Metronidazol chỉ diệt thể amip hoạt động (trophozoite) xâm lấn ở mô ruột và gan, hoàn toàn không có tác dụng trên thể bào nang (cyst) trong lòng ruột. Nếu không dùng thêm thuốc diệt amip lòng ruột (như Diloxanid furoat), bào nang sẽ tiếp tục tồn tại, tái phát bệnh và làm người bệnh trở thành nguồn lây mầm bệnh.",
-      "Phương án này không đúng vì \"Cho uống kháng sinh aminoglycosid kết hợp thụt tháo ruột\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
+      "Phương án này không đúng vì \"Cho uống kháng sinh aminoglycosid diệt thể hoạt động amip\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
     ]
   },
   {
@@ -2290,12 +2290,12 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
-    "question": "Chống chỉ định quan trọng nào sau đây áp dụng cho Albendazol và Mebendazol do độc tính trên sự phát triển của thai nhi?",
+    "question": "Chống chỉ định quan trọng nào sau đây áp dụng cho Albendazol và Mebendazol do nguy cơ gây độc và dị tật bào thai?",
     "options": [
       "Bệnh nhân tăng huyết áp vô căn giai đoạn một",
       "Người cao tuổi mắc bệnh phổi tắc nghẽn mạn",
       "Bệnh nhân đái tháo đường typ hai kiểm soát",
-      "Phụ nữ mang thai và trẻ em dưới một tuổi"
+      "Phụ nữ có thai và trẻ em dưới một tuổi"
     ],
     "correct": 3,
     "explanation": "Albendazol và Mebendazol ức chế trùng hợp tubulin của phôi thai, có bằng chứng gây dị tật thai nhi và tiêu thai trên động vật thực nghiệm. Thuốc chống chỉ định trong thai kỳ (đặc biệt 3 tháng đầu) và thận trọng cho phụ nữ có ý định mang thai (cần tránh thai 1 tháng sau khi uống thuốc).",
@@ -2746,10 +2746,10 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
-    "question": "Tương tác dược lực học đối kháng (Antagonism) xảy ra giữa thuốc giãn phế quản chủ vận beta-2 adrenergic (Salbutamol) và thuốc hạ áp nào sau đây có thể đẩy bệnh nhân hen vào cơn suy hô hấp cấp tính?",
+    "question": "Tương tác dược lực học đối kháng xảy ra giữa Salbutamol (chủ vận chọn lọc tại phế quản) và thuốc hạ áp nào sau đây có thể đẩy bệnh nhân hen vào cơn suy hô hấp cấp tính?",
     "options": [
       "Thuốc chẹn kênh calci nhóm dihydropyridin chọn lọc",
-      "Thuốc chẹn thụ thể beta adrenergic không chọn lọc",
+      "Thuốc chẹn beta-adrenergic không chọn lọc",
       "Thuốc ức chế men chuyển thụ thể angiotensin huyết",
       "Thuốc lợi tiểu quai ức chế tái hấp thu natri thận"
     ],
@@ -2773,7 +2773,7 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Một phụ nữ 24 tuổi đang dùng thuốc tránh thai đường uống kết hợp (chứa Ethinylestradiol và Levonorgestrel) được bác sĩ kê đơn điều trị bệnh lao bằng phác đồ có Rifampicin. Sau 2 tháng, bệnh nhân phát hiện có thai ngoài ý muốn. Cơ chế tương tác dược động học dẫn đến thất bại này là gì?",
     "options": [
       "Rifampicin làm kiềm hóa nước tiểu tăng đào thải hormon",
-      "Rifampicin cảm ứng CYP3A4 tăng thoái giáng hormon tránh thai",
+      "Rifampicin cảm ứng CYP3A4 tăng thoái giáng estrogen và progestin",
       "Rifampicin gắn vào niêm mạc tử cung thúc đẩy phôi làm tổ",
       "Rifampicin đối kháng tại thụ thể estrogen vùng dưới đồi"
     ],
@@ -3084,9 +3084,9 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Quy tắc an toàn dược lâm sàng nào bắt buộc phải thực hiện khi bệnh nhân đang dùng Metformin cần chụp X-quang hoặc chụp cắt lớp có tiêm thuốc cản quang tĩnh mạch chứa Iod?",
     "options": [
-      "Tạm ngừng Metformin trước thủ thuật và dùng lại sau 48 giờ",
+      "Tạm ngừng thuốc trước thủ thuật và chỉ dùng lại sau 48 giờ nếu chức năng thận ổn",
       "Tăng gấp đôi liều Metformin kết hợp truyền dung dịch điện giải",
-      "Dùng đồng thời thuốc lợi tiểu quai liều cao trước thủ thuật",
+      "Dùng đồng thời metformin với lợi tiểu quai liều cao trước thủ thuật",
       "Bổ sung dung dịch kiềm hóa natri bicarbonat liên tục"
     ],
     "correct": 0,
@@ -3095,7 +3095,7 @@ const DUOCLY2_EXAM_BANK = [
     "distractorExplanations": [
       "Thuốc cản quang chứa iod có thể gây suy thận cấp thoáng qua do co mạch và hoại tử ống thận. Nếu bệnh nhân tiếp tục dùng Metformin, suy thận sẽ làm Metformin không đào thải được, tích lũy gây nhiễm toan lactic tử vong. Bắt buộc ngưng thuốc trước 48h và đánh giá lại eGFR sau 48h.",
       "Phương án này không đúng vì \"Tăng gấp đôi liều Metformin kết hợp truyền dung dịch điện giải\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
-      "Phương án này không đúng vì \"Dùng đồng thời thuốc lợi tiểu quai liều cao trước thủ thuật\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Dùng đồng thời metformin với lợi tiểu quai liều cao trước thủ thuật\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Bổ sung dung dịch kiềm hóa natri bicarbonat liên tục\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
     ]
   },
@@ -3158,8 +3158,8 @@ const DUOCLY2_EXAM_BANK = [
     "options": [
       "Tăng áp lực lọc cầu thận kết hợp ức chế tái hấp thu nước",
       "Kích hoạt thoái giáng đường tự do thành các thể ceton đào thải",
-      "Ức chế enzym phosphorylase tại biểu mô ống lượn xa",
-      "Ức chế protein đồng vận chuyển Na+-glucose SGLT-2 ở ống lượn gần"
+      "Hoạt hóa kênh SGLT-2 tại biểu mô ống lượn xa",
+      "Ức chế protein đồng vận chuyển Na+-glucose ở ống lượn gần"
     ],
     "correct": 3,
     "explanation": "Khoảng 90% lượng glucose trong dịch lọc cầu thận được tái hấp thu ở đoạn S1 ống lượn gần nhờ chất vận chuyển SGLT-2. Thuốc ức chế SGLT-2 ngăn cản quá trình này, làm thải trừ khoảng 70-80g glucose ra nước tiểu mỗi ngày (tương đương 300 kcal), giúp hạ đường huyết và giảm cân.",
@@ -3167,7 +3167,7 @@ const DUOCLY2_EXAM_BANK = [
     "distractorExplanations": [
       "Phương án này không đúng vì \"Tăng áp lực lọc cầu thận kết hợp ức chế tái hấp thu nước\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Kích hoạt thoái giáng đường tự do thành các thể ceton đào thải\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
-      "Phương án này không đúng vì \"Ức chế enzym phosphorylase tại biểu mô ống lượn xa\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Hoạt hóa kênh SGLT-2 tại biểu mô ống lượn xa\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Khoảng 90% lượng glucose trong dịch lọc cầu thận được tái hấp thu ở đoạn S1 ống lượn gần nhờ chất vận chuyển SGLT-2. Thuốc ức chế SGLT-2 ngăn cản quá trình này, làm thải trừ khoảng 70-80g glucose ra nước tiểu mỗi ngày (tương đương 300 kcal), giúp hạ đường huyết và giảm cân."
     ]
   },
@@ -3852,9 +3852,9 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Các tác nhân alkyl hóa (Alkylating agents như Cyclophosphamid, Clorambucil, Melphalan) tiêu diệt tế bào ung thư thông qua phản ứng hóa học nào trên chuỗi xoắn kép DNA?",
     "options": [
-      "Gắn alkyl vào vị trí N7 của guanin tạo liên kết chéo làm đứt DNA",
+      "Tạo liên kết cộng hóa trị với vị trí N7 của guanin làm đứt DNA",
       "Chèn trực tiếp giữa các cặp base nitơ ngăn cản mở xoắn DNA",
-      "Phosphoryl hóa đầu 5-phosphate làm ức chế enzym nối DNA ligase",
+      "Phosphoryl hóa và khử nhóm alkyl đầu 5-phosphate ức chế DNA ligase",
       "Thủy phân liên kết phosphodiester làm tan rã màng bao bọc nhân"
     ],
     "correct": 0,
@@ -3863,7 +3863,7 @@ const DUOCLY2_EXAM_BANK = [
     "distractorExplanations": [
       "Tác nhân alkyl hóa tạo ion carbonium mang điện tích dương mạnh, tấn công ái nhân vào nguyên tử nitơ ở vị trí N7 của bazơ guanin trên DNA. Tạo cầu nối chéo giữa 2 chuỗi DNA (interstrand cross-link) ngăn cản tháo xoắn nhân đôi và phiên mã, kích hoạt con đường tự chết của tế bào (apoptosis).",
       "Phương án này không đúng vì \"Chèn trực tiếp giữa các cặp base nitơ ngăn cản mở xoắn DNA\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
-      "Phương án này không đúng vì \"Phosphoryl hóa đầu 5-phosphate làm ức chế enzym nối DNA ligase\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Phosphoryl hóa và khử nhóm alkyl đầu 5-phosphate ức chế DNA ligase\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Thủy phân liên kết phosphodiester làm tan rã màng bao bọc nhân\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
     ]
   },
@@ -3877,16 +3877,16 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Biến chứng Viêm bàng quang chảy máu vô trùng (Hemorrhagic cystitis) gây đái ra máu dữ dội do độc tính của Cyclophosphamid và Ifosfamid bắt nguồn từ chất chuyển hóa độc hại nào?",
     "options": [
       "Chất chuyển hóa có hoạt tính phosphoramid mustard",
-      "Dẫn xuất trung gian chuyển hóa 4-hydroxycyclophosphamid",
+      "Dẫn xuất trung gian 4-hydroxycyclophosphamid ứ đọng ở bàng quang",
       "Dẫn xuất bất hoạt carboxyphosphamid đào thải qua thận",
-      "Chất chuyển hóa acrolein tích tụ gây tổn thương bàng quang"
+      "Chất chuyển hóa acrolein tích tụ gây kích ứng và xuất huyết đường tiểu dưới"
     ],
     "correct": 3,
     "explanation": "Cyclophosphamid qua gan chuyển hóa thành 4-hydroxycyclophosphamid, sau đó phân cắt tự phát thành phosphoramid mustard (chất diệt ung thư) và Acrolein. Acrolein là một aldehyde có độc tính cực cao với mô niêm mạc, tích tụ trong nước tiểu gây ăn mòn, loét hoại tử và chảy máu bàng quang dữ dội.",
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
       "Phương án này không đúng vì \"Chất chuyển hóa có hoạt tính phosphoramid mustard\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
-      "Phương án này không đúng vì \"Dẫn xuất trung gian chuyển hóa 4-hydroxycyclophosphamid\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Dẫn xuất trung gian 4-hydroxycyclophosphamid ứ đọng ở bàng quang\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Dẫn xuất bất hoạt carboxyphosphamid đào thải qua thận\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Cyclophosphamid qua gan chuyển hóa thành 4-hydroxycyclophosphamid, sau đó phân cắt tự phát thành phosphoramid mustard (chất diệt ung thư) và Acrolein. Acrolein là một aldehyde có độc tính cực cao với mô niêm mạc, tích tụ trong nước tiểu gây ăn mòn, loét hoại tử và chảy máu bàng quang dữ dội."
     ]
@@ -4164,16 +4164,16 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Flumazenil là chất giải độc đặc hiệu đối kháng cạnh tranh trên thụ thể GABA-A được chỉ định trong ngộ độc nhóm thuốc an thần gây ngủ nào?",
     "options": [
-      "Nhóm barbiturat gây tăng thời gian mở kênh clorid",
+      "Nhóm barbiturat gắn trực tiếp vị trí trung tâm thụ thể GABA-A",
       "Nhóm thuốc chống trầm cảm ba vòng ức chế tái hấp thu monoamin",
       "Nhóm an thần kinh thế hệ một đối kháng thụ thể dopamin D2",
-      "Nhóm benzodiazepin điều hòa dị lập thể thụ thể GABA-A"
+      "Nhóm benzodiazepin điều hòa dị lập thể tăng tần số mở kênh clorid"
     ],
     "correct": 3,
     "explanation": "Flumazenil gắn cạnh tranh đặc hiệu tại vị trí gắn benzodiazepin trên thụ thể GABA-A, hóa giải nhanh chóng tác dụng an thần, gây ngủ và ức chế hô hấp của các thuốc nhóm Benzodiazepin trong vòng 1-2 phút sau khi tiêm tĩnh mạch.",
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
-      "Phương án này không đúng vì \"Nhóm barbiturat gây tăng thời gian mở kênh clorid\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Nhóm barbiturat gắn trực tiếp vị trí trung tâm thụ thể GABA-A\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Nhóm thuốc chống trầm cảm ba vòng ức chế tái hấp thu monoamin\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Nhóm an thần kinh thế hệ một đối kháng thụ thể dopamin D2\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Flumazenil gắn cạnh tranh đặc hiệu tại vị trí gắn benzodiazepin trên thụ thể GABA-A, hóa giải nhanh chóng tác dụng an thần, gây ngủ và ức chế hô hấp của các thuốc nhóm Benzodiazepin trong vòng 1-2 phút sau khi tiêm tĩnh mạch."
@@ -4933,8 +4933,8 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Tương tác thuốc đáng lo ngại giữa Omeprazol và thuốc kháng kết tập tiểu cầu Clopidogrel xảy ra do cơ chế cạnh tranh enzym chuyển hóa nào tại gan?",
     "options": [
       "Cạnh tranh liên kết với albumin huyết tương",
-      "Ức chế bơm vận chuyển P-glycoprotein ở đường mật",
-      "Ức chế enzym CYP2C19 làm giảm hoạt hóa clopidogrel",
+      "Ức chế bơm vận chuyển P-glycoprotein ngăn đào thải clopidogrel",
+      "Ức chế enzym CYP2C19 làm giảm chuyển tiền thuốc thành dạng hoạt tính",
       "Cảm ứng enzym CYP3A4 làm tăng đào thải thuốc"
     ],
     "correct": 2,
@@ -4942,7 +4942,7 @@ const DUOCLY2_EXAM_BANK = [
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
       "Phương án này không đúng vì \"Cạnh tranh liên kết với albumin huyết tương\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
-      "Phương án này không đúng vì \"Ức chế bơm vận chuyển P-glycoprotein ở đường mật\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Ức chế bơm vận chuyển P-glycoprotein ngăn đào thải clopidogrel\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Clopidogrel là tiền chất cần CYP2C19 chuyển hóa thành chất có hoạt tính. Omeprazol và Esomeprazol ức chế CYP2C19 làm giảm nồng độ chất chuyển hóa hoạt tính của Clopidogrel, làm giảm tác dụng chống đông tăng nguy cơ huyết khối stent.",
       "Phương án này không đúng vì \"Cảm ứng enzym CYP3A4 làm tăng đào thải thuốc\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
     ]
@@ -5074,10 +5074,10 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
-    "question": "Cyproheptadin là một thuốc kháng H1 thế hệ 1 có đặc tính đối kháng thêm thụ thể nào sau đây, dẫn đến tác dụng phụ kích thích ăn ngon miệng và làm tăng cân?",
+    "question": "Cyproheptadin là một thuốc kháng H1 thế hệ 1 có đặc tính phong bế thêm thụ thể nào sau đây, dẫn đến tác dụng phụ kích thích ăn ngon miệng và làm tăng cân?",
     "options": [
       "Kích thích chọn lọc thụ thể Dopamin D2 ở tuyến yên",
-      "Đối kháng thụ thể Serotonin năm HT hai vùng dưới đồi",
+      "Phong bế thụ thể Serotonin năm HT hai vùng dưới đồi",
       "Ức chế dẫn truyền thụ thể Leptin tại mô mỡ toàn thân",
       "Kích thích nhạy cảm thụ thể Insulin tại tế bào cơ vân"
     ],
@@ -5196,8 +5196,8 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Nhựa gắn acid mật (Bile acid sequestrants như Cholestyramin, Colestipol) hạ lipid máu theo cơ chế nào sau đây?",
     "options": [
-      "Kích thích tế bào gan tăng bài xuất cholesterol vào mật",
-      "Gắn acid mật trong ruột, thúc đẩy gan dùng cholesterol tạo mật",
+      "Kích thích tế bào gan tăng tổng hợp acid mật từ cholesterol",
+      "Tạo phức không tan với muối mật ở ruột, buộc gan tăng tiêu thụ cholesterol",
       "Ức chế quá trình đóng gói và bài xuất chylomicron vào ruột",
       "Tăng hoạt tính thủy phân của enzym Lipoprotein Lipase"
     ],
@@ -5205,7 +5205,7 @@ const DUOCLY2_EXAM_BANK = [
     "explanation": "Cholestyramin là nhựa trao đổi anion không hấp thu. Trong ruột non, thuốc gắn không thuận nghịch với acid mật mang điện tích âm, tống ra ngoài theo phân. Mất acid mật làm gián đoạn chu kỳ gan-ruột, kích thích gan huy động cholesterol nội bào để tổng hợp acid mật mới, làm tăng thụ thể LDL kéo LDL-C máu giảm.",
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
-      "Phương án này không đúng vì \"Kích thích tế bào gan tăng bài xuất cholesterol vào mật\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Kích thích tế bào gan tăng tổng hợp acid mật từ cholesterol\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Cholestyramin là nhựa trao đổi anion không hấp thu. Trong ruột non, thuốc gắn không thuận nghịch với acid mật mang điện tích âm, tống ra ngoài theo phân. Mất acid mật làm gián đoạn chu kỳ gan-ruột, kích thích gan huy động cholesterol nội bào để tổng hợp acid mật mới, làm tăng thụ thể LDL kéo LDL-C máu giảm.",
       "Phương án này không đúng vì \"Ức chế quá trình đóng gói và bài xuất chylomicron vào ruột\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Tăng hoạt tính thủy phân của enzym Lipoprotein Lipase\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
@@ -5295,7 +5295,7 @@ const DUOCLY2_EXAM_BANK = [
       "Tiêu diệt toàn bộ thể giao bào ngăn muỗi Anopheles truyền bệnh",
       "Dẫn chất artemisinin đắt đỏ phối hợp giảm chi phí điều trị",
       "Ngăn ngừa nguy cơ hạ thân nhiệt đột ngột ở bệnh nhân sốt cao",
-      "Artemisinin thải trừ nhanh, dùng đơn độc dễ kháng thuốc"
+      "Thuốc thải trừ rất nhanh, dùng đơn độc dễ dẫn tới kháng thuốc"
     ],
     "correct": 3,
     "explanation": "Artemisinin làm sạch ký sinh trùng trong máu rất nhanh nhưng bán thải rất ngắn (< 2h). Thuốc phối hợp đi kèm (như Lumefantrine, Piperaquine, Mefloquine) có bán thải dài (vài tuần) sẽ tiêu diệt nốt những ký sinh trùng còn sót lại, ngăn ngừa sốt rét tái phát và triệt tiêu khả năng đột biến kháng Artemisinin.",
@@ -5364,8 +5364,8 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Tương tác đẩy protein huyết tương (Displacement from plasma protein binding) xảy ra khi phối hợp thuốc chống viêm NSAID (Aspirin, Phenylbutazon) với thuốc chống đông Warfarin dẫn tới hậu quả lâm sàng nguy hiểm nào?",
     "options": [
-      "Tăng mạnh nồng độ warfarin tự do gây xuất huyết nặng",
-      "Cảm ứng men gan làm mất hoàn toàn tác dụng chống đông",
+      "Tăng mạnh nồng độ thuốc chống đông tự do gây xuất huyết nặng",
+      "Cảm ứng men gan làm tăng chuyển hóa warfarin mất tác dụng",
       "Phong tỏa thụ thể làm mất hoàn toàn hiệu lực hạ sốt",
       "Kết tủa protein tại cầu thận gây suy thận cấp tính"
     ],
@@ -5374,7 +5374,7 @@ const DUOCLY2_EXAM_BANK = [
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
       "Warfarin gắn protein huyết tương tới 99% (chỉ 1% tự do có hoạt tính). NSAID đẩy một lượng nhỏ Warfarin từ dạng gắn thành tự do (ví dụ tăng từ 1% lên 2% tự do, tương đương tăng gấp đôi nồng độ có hoạt tính). Kết hợp với tác dụng kháng tiểu cầu và loét dạ dày của NSAID, xuất huyết tiêu hóa ồ ạt là điều khó tránh khỏi.",
-      "Phương án này không đúng vì \"Cảm ứng men gan làm mất hoàn toàn tác dụng chống đông\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Cảm ứng men gan làm tăng chuyển hóa warfarin mất tác dụng\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Phong tỏa thụ thể làm mất hoàn toàn hiệu lực hạ sốt\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Kết tủa protein tại cầu thận gây suy thận cấp tính\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
     ]
@@ -5508,8 +5508,8 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Nhóm thuốc đồng vận thụ thể GLP-1 (như Liraglutid, Semaglutid) mang lại tác dụng hạ đường huyết phụ thuộc glucose và giảm cân mạnh mẽ thông qua các tác động sinh học nào?",
     "options": [
-      "Tăng giải phóng adiponectin và ức chế thụ thể ghrelin dạ dày",
-      "Kích thích tiết insulin phụ thuộc glucose, chậm rỗng dạ dày",
+      "Tăng giải phóng adiponectin bất kể mức glucose máu",
+      "Kích thích tụy tiết insulin khi đường huyết tăng và làm chậm rỗng dạ dày",
       "Tăng chuyển hóa cơ bản thông qua thụ thể beta-3 tại mỡ nâu",
       "Ức chế hoạt tính lipase tụy tại tá tràng ngăn hấp thu lipid"
     ],
@@ -5517,7 +5517,7 @@ const DUOCLY2_EXAM_BANK = [
     "explanation": "GLP-1 RA bắt chước hormon incretin nội sinh: chỉ kích thích tiết insulin khi đường máu tăng (do đó không gây hạ đường huyết đơn trị liệu), ức chế bài tiết glucagon từ tế bào alpha, làm chậm nhu động dạ dày gây no lâu và ức chế trung tâm thèm ăn ở não, giúp hạ HbA1c và giảm cân rõ rệt.",
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
-      "Phương án này không đúng vì \"Tăng giải phóng adiponectin và ức chế thụ thể ghrelin dạ dày\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Tăng giải phóng adiponectin bất kể mức glucose máu\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "GLP-1 RA bắt chước hormon incretin nội sinh: chỉ kích thích tiết insulin khi đường máu tăng (do đó không gây hạ đường huyết đơn trị liệu), ức chế bài tiết glucagon từ tế bào alpha, làm chậm nhu động dạ dày gây no lâu và ức chế trung tâm thèm ăn ở não, giúp hạ HbA1c và giảm cân rõ rệt.",
       "Phương án này không đúng vì \"Tăng chuyển hóa cơ bản thông qua thụ thể beta-3 tại mỡ nâu\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Ức chế hoạt tính lipase tụy tại tá tràng ngăn hấp thu lipid\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
@@ -5821,7 +5821,7 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Nhóm thuốc ức chế men sao chép ngược không nucleosid (NNRTI như Efavirenz, Nevirapin) ức chế enzym Reverse Transcriptase của HIV-1 theo cơ chế nào?",
     "options": [
       "Gắn cạnh tranh trực tiếp tại vị trí gắn cơ chất nucleotid",
-      "Gắn vào vị trí dị lập thể làm biến đổi cấu hình men sao chép",
+      "Gắn vào vị trí dị lập thể làm biến đổi cấu hình enzym phiên mã ngược",
       "Ức chế tích hợp DNA tiền virus vào bộ gen tế bào người bệnh",
       "Thủy phân vỏ protein capsid của virus trước khi xâm nhập"
     ],
@@ -6377,12 +6377,12 @@ const DUOCLY2_EXAM_BANK = [
       "Thuốc chẹn beta thúc đẩy gan tăng chuyển hóa thuốc giãn tĩnh mạch thành NO",
       "Cả hai thuốc cùng ức chế enzym tổng hợp thromboxan A2 phòng ngừa huyết khối"
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": "Sự phối hợp hoàn hảo: Nitrat gây hạ áp kéo theo phản xạ giao cảm làm tim nhanh và tăng co bóp $\\rightarrow$ Chẹn Beta sẽ triệt tiêu phản xạ này. Ngược lại, Chẹn Beta làm tim đập chậm kéo dài tâm trương làm tăng thể tích thất trái $\\rightarrow$ Nitrat làm giãn tĩnh mạch giảm hồi lưu sẽ triệt tiêu tác dụng phụ này.",
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
-      "Phương án này không đúng vì \"Thuốc chẹn beta giảm nhịp tim phản xạ, thuốc giãn tĩnh mạch giảm tiền gánh\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Sự phối hợp hoàn hảo: Nitrat gây hạ áp kéo theo phản xạ giao cảm làm tim nhanh và tăng co bóp $\\rightarrow$ Chẹn Beta sẽ triệt tiêu phản xạ này. Ngược lại, Chẹn Beta làm tim đập chậm kéo dài tâm trương làm tăng thể tích thất trái $\\rightarrow$ Nitrat làm giãn tĩnh mạch giảm hồi lưu sẽ triệt tiêu tác dụng phụ này.",
+      "Phương án này không đúng vì \"Thuốc giãn tĩnh mạch làm tăng nhịp phản xạ triệt tiêu co thắt tiểu phế quản\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Thuốc chẹn beta thúc đẩy gan tăng chuyển hóa thuốc giãn tĩnh mạch thành NO\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Cả hai thuốc cùng ức chế enzym tổng hợp thromboxan A2 phòng ngừa huyết khối\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
     ]
@@ -6423,7 +6423,7 @@ const DUOCLY2_EXAM_BANK = [
       "Tăng nguy cơ gây xơ hóa mô kẽ phổi tiến triển",
       "Hội chứng tiêu cơ vân cấp gây tổn thương thận",
       "Gây suy tủy xương bất sản nặng không hồi phục",
-      "Tăng tỷ lệ tử vong do loạn nhịp thất ác tính"
+      "Tăng tỷ lệ tử vong do rung thất và xoắn đỉnh ác tính"
     ],
     "correct": 3,
     "explanation": "Thử nghiệm CAST chứng minh: mặc dù Flecainid và Encainid triệt tiêu rất tốt các ngoại tâm thu thất trên Holter ECG, nhưng trên bệnh nhân sau nhồi máu cơ tim có tổn thương thực thể cơ tim, thuốc lại làm tăng gấp 2.5 lần tỷ lệ tử vong do khởi phát các cơn loạn nhịp thất ác tính (hiệu ứng proarrhythmia).",
@@ -6996,8 +6996,8 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Thuốc chống kết tập tiểu cầu Clopidogrel ức chế sự kết tập tiểu cầu thông qua cơ chế thụ thể nào sau đây?",
     "options": [
-      "Ức chế không hồi phục thụ thể ADP P2Y12 trên bề mặt tiểu cầu",
-      "Đối kháng cạnh tranh tại thụ thể glycoprotein IIb/IIIa",
+      "Ức chế không hồi phục thụ thể ADP P2Y12 trên màng tế bào đích",
+      "Đối kháng cạnh tranh thụ thể glycoprotein IIb/IIIa của tiểu cầu",
       "Khóa thụ thể thromboxan A2 ngăn truyền tín hiệu co mạch",
       "Hoạt hóa trực tiếp thụ thể prostacyclin IP làm tăng cAMP"
     ],
@@ -7006,7 +7006,7 @@ const DUOCLY2_EXAM_BANK = [
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
       "Clopidogrel là tiền chất dẫn xuất thienopyridin, qua gan chuyển hóa tạo chất có hoạt tính gắn cộng hóa trị vào gốc cystein của thụ thể P2Y12, ức chế vĩnh viễn sự gắn của ADP lên thụ thể này, ngăn cản con đường hoạt hóa phức hợp GP IIb/IIIa.",
-      "Phương án này không đúng vì \"Đối kháng cạnh tranh tại thụ thể glycoprotein IIb/IIIa\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Đối kháng cạnh tranh thụ thể glycoprotein IIb/IIIa của tiểu cầu\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Khóa thụ thể thromboxan A2 ngăn truyền tín hiệu co mạch\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Hoạt hóa trực tiếp thụ thể prostacyclin IP làm tăng cAMP\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
     ]
@@ -7116,7 +7116,7 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Vitamin nào sau đây được tổng hợp một lượng đáng kể bởi hệ vi khuẩn đường ruột (vi khuẩn cộng sinh đại tràng) và trẻ sơ sinh thường phải tiêm bắp ngay sau sinh để phòng ngừa xuất huyết não?",
     "options": [
-      "Vitamin K chống xuất huyết",
+      "Vitamin K (phylloquinon / menaquinon)",
       "Vitamin B1 tan trong nước",
       "Vitamin A tan trong dầu",
       "Vitamin B12 nguồn gốc động vật"
@@ -7236,7 +7236,7 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Trong ngộ độc cấp tính khí Carbon Monoxide (CO - khói đám cháy, bếp than tổ ong), biện pháp điều trị giải độc cứu sống tế bào não hàng đầu là gì?",
     "options": [
-      "Liệu pháp thở oxy liều cao qua mặt nạ có túi hoặc oxy cao áp",
+      "Thở oxy 100% lưu lượng cao qua mặt nạ có túi hoặc oxy cao áp",
       "Truyền natri bicarbonat kiềm hóa máu chống toan lactic",
       "Tiêm tĩnh mạch atropin sulfat liều cao kích thích hô hấp",
       "Truyền khối hồng cầu kết hợp lọc máu hấp phụ than hoạt"
@@ -7476,8 +7476,8 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Biến chứng nguy hiểm đến tính mạng nào sau đây có thể xuất hiện khi phối hợp thuốc lợi tiểu tiết kiệm Kali (Spironolacton hoặc Amilorid) với thuốc ức chế men chuyển (ACEI) hoặc thuốc chẹn thụ thể ARB?",
     "options": [
-      "Hạ natri máu nặng gây phù não cấp tính",
-      "Tăng kali máu nặng đe dọa ngừng tim",
+      "Hạ natri và hạ kali máu nặng gây phù não cấp tính",
+      "Tăng K+ huyết thanh nặng đe dọa ngừng tim",
       "Nhiễm kiềm chuyển hóa kèm cơn co cứng cơ",
       "Cơn bão giáp kịch phát đe dọa tính mạng"
     ],
@@ -7485,7 +7485,7 @@ const DUOCLY2_EXAM_BANK = [
     "explanation": "Cả thuốc ức chế hệ RAA (ACEI/ARB) và thuốc lợi tiểu tiết kiệm Kali đều làm giảm bài tiết K+ tại ống thận. Phối hợp đồng thời hai nhóm này làm tăng vọt nguy cơ tăng Kali máu ác tính (đặc biệt ở người có suy thận hoặc đái tháo đường), có thể gây ngừng tim đột ngột.",
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
-      "Phương án này không đúng vì \"Hạ natri máu nặng gây phù não cấp tính\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Hạ natri và hạ kali máu nặng gây phù não cấp tính\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Cả thuốc ức chế hệ RAA (ACEI/ARB) và thuốc lợi tiểu tiết kiệm Kali đều làm giảm bài tiết K+ tại ống thận. Phối hợp đồng thời hai nhóm này làm tăng vọt nguy cơ tăng Kali máu ác tính (đặc biệt ở người có suy thận hoặc đái tháo đường), có thể gây ngừng tim đột ngột.",
       "Phương án này không đúng vì \"Nhiễm kiềm chuyển hóa kèm cơn co cứng cơ\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Cơn bão giáp kịch phát đe dọa tính mạng\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
@@ -7649,13 +7649,13 @@ const DUOCLY2_EXAM_BANK = [
       "Ức chế enzym beta-lactamase kiểu tự sát bảo vệ phân tử kháng sinh",
       "Phong bế bơm đẩy kháng sinh qua màng giúp tăng tích lũy thuốc nội bào"
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": "Bản thân Acid Clavulanic có hoạt tính kháng khuẩn rất yếu. Tuy nhiên, nó gắn cộng hóa trị không hồi phục vào enzym Beta-lactamase do vi khuẩn tiết ra (chất ức chế tự sát - suicide inhibitor), làm tê liệt enzym này, bảo vệ phân tử Amoxicillin nguyên vẹn để tiêu diệt các chủng vi khuẩn tiết men kháng thuốc.",
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
-      "Bản thân Acid Clavulanic có hoạt tính kháng khuẩn rất yếu. Tuy nhiên, nó gắn cộng hóa trị không hồi phục vào enzym Beta-lactamase do vi khuẩn tiết ra (chất ức chế tự sát - suicide inhibitor), làm tê liệt enzym này, bảo vệ phân tử Amoxicillin nguyên vẹn để tiêu diệt các chủng vi khuẩn tiết men kháng thuốc.",
+      "Phương án này không đúng vì \"Mở rộng phổ tác dụng bằng cách ức chế tổng hợp thành tế bào vi khuẩn\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Kích hoạt trực tiếp enzym autolysin làm đẩy nhanh quá trình ly giải màng\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
-      "Phương án này không đúng vì \"Ức chế enzym beta-lactamase kiểu tự sát bảo vệ phân tử kháng sinh\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Bản thân Acid Clavulanic có hoạt tính kháng khuẩn rất yếu. Tuy nhiên, nó gắn cộng hóa trị không hồi phục vào enzym Beta-lactamase do vi khuẩn tiết ra (chất ức chế tự sát - suicide inhibitor), làm tê liệt enzym này, bảo vệ phân tử Amoxicillin nguyên vẹn để tiêu diệt các chủng vi khuẩn tiết men kháng thuốc.",
       "Phương án này không đúng vì \"Phong bế bơm đẩy kháng sinh qua màng giúp tăng tích lũy thuốc nội bào\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
     ]
   },
@@ -8290,7 +8290,7 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
-    "question": "Thuốc nào sau đây điều trị nhiễm trùng roi âm đạo (Trichomonas vaginalis) có thể dùng phác đồ liều duy nhất 2g đường uống cho cả bệnh nhân và bạn tình?",
+    "question": "Thuốc nào sau đây điều trị nhiễm trùng roi âm đạo (Trichomonas vaginalis) hiệu quả theo phác đồ liều duy nhất dùng cho cả bệnh nhân và bạn tình?",
     "options": [
       "Albendazol dạng viên nhai 400 mg",
       "Metronidazol đường uống liều 2 g",
@@ -8341,8 +8341,8 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Tại sao nhóm thuốc nhựa gắn acid mật (Cholestyramin) lại bị chống chỉ định ở bệnh nhân có nồng độ Triglycerid máu tăng cao (> 400 - 500 mg/dL)?",
     "options": [
       "Gây tan máu cấp tính ở người thiếu men G6PD do vỡ màng",
-      "Ức chế phản xạ bài xuất dịch mật gây ứ mật trong gan",
-      "Kích thích gan tăng tổng hợp Triglycerid và VLDL bù trừ",
+      "Ức chế bài xuất mật gây ứ triglycerid trong tế bào gan",
+      "Kích thích gan tăng tổng hợp VLDL nội sinh bù trừ",
       "Tạo phức chelate không tan với protein gây tắc mao mạch"
     ],
     "correct": 2,
@@ -8350,7 +8350,7 @@ const DUOCLY2_EXAM_BANK = [
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
       "Phương án này không đúng vì \"Gây tan máu cấp tính ở người thiếu men G6PD do vỡ màng\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
-      "Phương án này không đúng vì \"Ức chế phản xạ bài xuất dịch mật gây ứ mật trong gan\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Ức chế bài xuất mật gây ứ triglycerid trong tế bào gan\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Khi acid mật bị mất qua phân, gan tăng cường chuyển hóa chuyển đổi các nguồn năng lượng thành acid mật bù trừ, kéo theo kích thích tổng hợp acid béo và bài tiết lipoprotein VLDL (giàu triglycerid). Nếu bệnh nhân đã có triglycerid cao từ trước, dùng nhựa gắn acid mật sẽ làm triglycerid tăng bùng phát.",
       "Phương án này không đúng vì \"Tạo phức chelate không tan với protein gây tắc mao mạch\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
     ]
@@ -8506,7 +8506,7 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
-    "question": "Một bệnh nhân nữ điều trị tăng huyết áp than phiền mỗi khi ra lạnh các đầu ngón tay bị tê cóng, chuyển sang trắng bệch rồi tím tái do co thắt mạch đầu chi (hiện tượng Raynaud thứ phát). Thuốc hạ áp nào có nguy cơ cao nhất gây ra biến chứng này do phong bế thụ thể beta-2 làm tăng trương lực thụ thể alpha-1 co mạch ngoại vi?",
+    "question": "Một bệnh nhân nữ điều trị tăng huyết áp than phiền mỗi khi ra lạnh các đầu ngón tay bị tê cóng, chuyển sang trắng bệch rồi tím tái do co thắt mạch đầu chi (hiện tượng Raynaud thứ phát). Thuốc hạ áp nào có nguy cơ cao nhất gây ra biến chứng này?",
     "options": [
       "Bisoprolol chẹn chọn lọc trên thụ thể beta-1 ở tim",
       "Amlodipin chẹn kênh calci gây giãn cơ trơn mạch máu",
@@ -8822,7 +8822,7 @@ const DUOCLY2_EXAM_BANK = [
     "options": [
       "Thụ thể Histamin H2 liên kết Gs làm tăng AMP vòng",
       "Thụ thể Histamin H3 liên kết Gi ở màng trước synap",
-      "Thụ thể Histamin H1 liên kết Gq kích thích đầu tận thần kinh",
+      "Thụ thể Histamin H1 liên kết Gq kích thích đầu tận sợi cảm giác",
       "Thụ thể Histamin H4 liên kết Gi trên màng tế bào miễn dịch"
     ],
     "correct": 2,
@@ -8941,16 +8941,16 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Khi điều trị bệnh Parkinson, việc phối hợp Levodopa với Carbidopa (hoặc Benserazid) mang lại ưu thế dược động học quyết định nào?",
     "options": [
       "Kích thích tổng hợp và giải phóng dopamin tại vùng vỏ não",
-      "Tăng bài tiết acid uric và tăng thanh thải qua nước tiểu",
+      "Tăng thanh thải levodopa bất hoạt qua nước tiểu",
       "Đối kháng chọn lọc thụ thể muscarinic tại thể vân của não",
-      "Ức chế dopa decarboxylase ngoại vi, tăng levodopa vào não"
+      "Ức chế dopa decarboxylase ngoại vi tăng thu nhận ở não"
     ],
     "correct": 3,
     "explanation": "Dopamin không qua được hàng rào máu não nhưng Levodopa qua được. Enzym Dopa-decarboxylase ở ngoại vi chuyển hóa 99% Levodopa thành dopamin ngay ngoài máu gây nôn mửa và tụt HA. Carbidopa chỉ ức chế enzym này ở ngoại vi (không vào não), bảo vệ Levodopa vào não tăng gấp 5 lần và triệt tiêu tác dụng phụ ngoại vi.",
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
       "Phương án này không đúng vì \"Kích thích tổng hợp và giải phóng dopamin tại vùng vỏ não\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
-      "Phương án này không đúng vì \"Tăng bài tiết acid uric và tăng thanh thải qua nước tiểu\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Tăng thanh thải levodopa bất hoạt qua nước tiểu\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Đối kháng chọn lọc thụ thể muscarinic tại thể vân của não\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Dopamin không qua được hàng rào máu não nhưng Levodopa qua được. Enzym Dopa-decarboxylase ở ngoại vi chuyển hóa 99% Levodopa thành dopamin ngay ngoài máu gây nôn mửa và tụt HA. Carbidopa chỉ ức chế enzym này ở ngoại vi (không vào não), bảo vệ Levodopa vào não tăng gấp 5 lần và triệt tiêu tác dụng phụ ngoại vi."
     ]
@@ -9012,7 +9012,7 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Thuốc ức chế enzym Alpha-glucosidase (Acarbose, Miglitol) làm giảm đường huyết sau ăn theo cơ chế sinh lý nào tại đường tiêu hóa?",
     "options": [
-      "Ức chế enzym alpha-glucosidase tại diềm bàn chải ruột non",
+      "Ức chế thuận nghịch enzym tiêu hóa disaccharid ở ruột non",
       "Ức chế enzym pepsin dạ dày làm giảm nhũ tương hóa tinh bột",
       "Kích thích vi khuẩn kỵ khí đại tràng tăng chuyển hóa đường",
       "Tạo phức chelate không tan với phân tử đường đơn ở ruột"
@@ -9349,7 +9349,7 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Vernakalant là một thuốc chống loạn nhịp mới có tác dụng chuyển nhịp rung nhĩ cấp tính chọn lọc trên tâm nhĩ nhờ cơ chế nào?",
     "options": [
       "Chẹn kênh calci typ T ở màng tế bào tâm thất kéo dài trơ thất",
-      "Chẹn dòng Kali chọn lọc ở nhĩ và chẹn kênh Natri khi nhịp nhanh",
+      "Chẹn dòng Kali chọn lọc ở nhĩ và chẹn kênh Natri phụ thuộc tần số",
       "Ức chế thụ thể adenosin A2A tại tiểu động mạch vành giảm tiêu thụ O2",
       "Kích hoạt bơm Na+/K+-ATPase làm tăng phân cực màng nhĩ thất"
     ],
@@ -9876,7 +9876,7 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Cửa sổ thời gian vàng tối đa được khuyến cáo để chỉ định thuốc tiêu sợi huyết Alteplase (rtPA) đường tĩnh mạch trong điều trị Nhồi máu não cấp tính (đột quỵ thiếu máu não) là bao lâu kể từ khi khởi phát triệu chứng?",
     "options": [
-      "Trước 4.5 giờ kể từ khi khởi phát và đã loại trừ xuất huyết",
+      "Trong vòng 4,5 giờ đầu sau khi loại trừ xuất huyết não",
       "Trước 12 giờ kể từ khi xuất hiện các triệu chứng thần kinh",
       "Trong vòng 24 đến 48 giờ sau đột quỵ thiếu máu cục bộ",
       "Bất kỳ thời điểm nào trong tuần đầu tiên nếu bệnh nhân tỉnh"
@@ -9970,7 +9970,7 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
-    "question": "Dạng sắt tiêm tĩnh mạch nào sau đây (như Sắt Dextran thế hệ cũ) có nguy cơ cao nhất gây sốc phản vệ đe dọa tính mạng đòi hỏi phải tiêm liều thử nghiệm (Test dose) trước khi truyền?",
+    "question": "Dạng sắt tiêm tĩnh mạch thế hệ cũ nào sau đây có nguy cơ cao nhất gây sốc phản vệ đe dọa tính mạng đòi hỏi phải tiêm liều thử nghiệm (Test dose) trước khi truyền?",
     "options": [
       "Phức hợp sắt carboxymaltose phân tử lượng cao",
       "Phức hợp sắt isomaltoside liên kết polyme bền",
@@ -10189,7 +10189,7 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Tương tác thuốc làm giảm hấp thu các hoạt chất kháng nấm đường uống như Ketoconazol hoặc Itraconazol khi dùng chung với PPI hoặc Antacid xảy ra do cơ chế nào?",
     "options": [
       "Tạo phức chelate không tan với ion kim loại lòng ruột",
-      "Tăng pH dạ dày làm giảm hòa tan thuốc kháng nấm",
+      "Tăng pH dạ dày làm giảm hòa tan dẫn chất azol",
       "Cảm ứng enzym cytochrom P450 làm tăng thoái giáng gan",
       "Cạnh tranh vị trí gắn albumin làm tăng đào thải thận"
     ],
@@ -10478,7 +10478,7 @@ const DUOCLY2_EXAM_BANK = [
     "options": [
       "Tăng tỷ lệ dạng không ion hóa thúc đẩy tái hấp thu vào máu",
       "Không làm biến đổi động học thanh thải qua màng lọc cầu thận",
-      "Tăng ion hóa thuốc base yếu, giảm tái hấp thu, tăng đào thải",
+      "Tăng tỷ lệ dạng ion hóa, giảm tái hấp thu, tăng đào thải",
       "Làm giảm độ tan của thuốc dẫn tới kết tinh tạo sỏi thận"
     ],
     "correct": 2,
@@ -10548,7 +10548,7 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Biến chứng teo mô mỡ (Lipoatrophy) hoặc phì đại mô mỡ (Lipohypertrophy) tại vị trí tiêm một loại hormon peptide điều hòa đường huyết dưới da thường xảy ra do nguyên nhân nào và làm ảnh hưởng ra sao đến điều trị?",
     "options": [
-      "Tiêm lặp lại một vị trí làm hấp thu hormon bị biến động thất thường",
+      "Tiêm lặp lại một vị trí làm hấp thu hoạt chất bị biến động thất thường",
       "Phản ứng dị ứng qua kháng thể IgE làm xơ hóa tổ chức liên kết dưới da",
       "Vi khuẩn kỵ khí xâm nhập vào mô mỡ gây phản ứng viêm mủ cục bộ mạn tính",
       "Kích thích tăng sinh quá mức tế bào thượng bì tạo các khối u xơ biểu mô"
@@ -11074,10 +11074,10 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
-    "question": "Thuốc tẩy giun Mebendazol dạng viên nhai 500 mg được khuyến cáo tẩy giun định kỳ trong cộng đồng với chế độ liều như thế nào?",
+    "question": "Thuốc tẩy giun Mebendazol 500 mg được khuyến cáo tẩy giun định kỳ trong cộng đồng với chế độ liều như thế nào?",
     "options": [
       "Uống 1 viên 500 mg duy nhất mỗi ngày trong 1 tháng",
-      "Uống 1 viên nhai duy nhất 500 mg nhắc lại định kỳ mỗi 6 tháng",
+      "Uống 1 viên duy nhất 500 mg nhắc lại định kỳ mỗi 6 tháng",
       "Uống 2 viên trước mỗi bữa ăn liên tục trong 3 ngày",
       "Uống 1 viên 500 mg duy nhất kèm dung dịch dầu thầu dầu"
     ],
@@ -11244,8 +11244,8 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
     "question": "Tương tác dược lực học đối kháng giữa kháng sinh diệt khuẩn tác động lên thành tế bào vi khuẩn đang phân chia (như Penicillin, Cephalosporin) và kháng sinh kìm khuẩn ức chế tổng hợp protein (như Tetracyclin, Chloramphenicol) dẫn tới hậu quả gì?",
     "options": [
-      "Giảm hoặc mất hiệu lực diệt khuẩn của penicillin",
-      "Tăng mạnh tần suất sốc phản vệ đe dọa tính mạng",
+      "Giảm hoặc mất hiệu lực của kháng sinh tác động lên vách tế bào",
+      "Tăng mạnh tần suất dị ứng và sốc phản vệ do penicillin",
       "Gây đột biến gen chọn lọc tạo chủng vi khuẩn kháng thuốc",
       "Gây ly giải cơ vân cấp tính gây hoại tử ống thận"
     ],
@@ -11254,7 +11254,7 @@ const DUOCLY2_EXAM_BANK = [
     "reference": "Giáo trình Dược lý 2 Bộ Y tế (PGS.TS. Mai Tất Tố)",
     "distractorExplanations": [
       "Penicillin chỉ diệt khuẩn khi vi khuẩn đang trong pha phân chia tích cực (logarithmic phase) để ức chế tổng hợp thành peptidoglycan mới. Kháng sinh kìm khuẩn (Tetracyclin, Erythromycin) ức chế tổng hợp protein làm vi khuẩn ngừng phân chia, khiến Penicillin mất đích tác động, làm giảm hiệu lực điều trị.",
-      "Phương án này không đúng vì \"Tăng mạnh tần suất sốc phản vệ đe dọa tính mạng\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
+      "Phương án này không đúng vì \"Tăng mạnh tần suất dị ứng và sốc phản vệ do penicillin\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Gây đột biến gen chọn lọc tạo chủng vi khuẩn kháng thuốc\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này.",
       "Phương án này không đúng vì \"Gây ly giải cơ vân cấp tính gây hoại tử ống thận\" không phù hợp với cơ chế tác dụng, chỉ định hoặc tiêu chuẩn lâm sàng trong câu hỏi này."
     ]
@@ -11509,7 +11509,7 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Oprelvekin (Interleukin-11 tái tổ hợp) và Romiplostim được chỉ định trong huyết học nhằm mục đích tăng sinh dòng tế bào máu nào?",
     "options": [
       "Dòng tế bào tiền thân hồng cầu tại hệ thống tủy xương",
-      "Dòng tế bào nhân khổng lồ tăng sinh tiểu cầu",
+      "Dòng mẫu tiểu cầu biệt hóa tạo tiểu cầu",
       "Dòng bạch cầu lympho tăng cường miễn dịch dịch thể",
       "Dòng bạch cầu đơn nhân và đại thực bào chống nhiễm trùng"
     ],
@@ -11943,7 +11943,7 @@ const DUOCLY2_EXAM_BANK = [
       "Tích lũy quá liều ion sắt tự do gây hoại tử tế bào tủy",
       "Chỉ điểm phản ứng quá mẫn miễn dịch đòi hỏi ngừng phác đồ",
       "Phản ánh tình trạng tan máu ồ ạt trong mạch do độc tính sắt",
-      "Cho thấy tủy xương đáp ứng tốt và tăng sinh hồng cầu mới"
+      "Cho thấy tủy xương đáp ứng tốt với liệu pháp bù sắt"
     ],
     "correct": 3,
     "explanation": "Số lượng hồng cầu lưới (hồng cầu non mới rời tủy xương) tăng vọt đạt đỉnh sau 5-7 ngày dùng sắt (gấp 3-5 lần bình thường) là bằng chứng xác thực đầu tiên trên xét nghiệm chứng minh tủy xương đã nhận được sắt và đang tăng tốc sản xuất hồng cầu hiệu quả.",
@@ -12037,7 +12037,7 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Maraviroc là thuốc kháng retrovirus độc đáo nhắm vào tế bào vật chủ của người thay vì nhắm vào virus HIV thông qua cơ chế nào?",
     "options": [
       "Ức chế thụ thể CD4 bề mặt tế bào lympho T người",
-      "Đối kháng thụ thể CCR5 ngăn virus xâm nhập",
+      "Phong bế đồng thụ thể CCR5 ngăn virus xâm nhập",
       "Kích thích tế bào lympho T tự thực bào hạt virus",
       "Bất hoạt thụ thể chemokine CXCR4 tại tủy xương"
     ],
@@ -12154,7 +12154,7 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Vận dụng",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế",
-    "question": "Thuốc tạo phức chelate Natri Calci Edetat (CaNa2-EDTA) và Succimer (DMSA) được chỉ định ưu tiên hàng đầu trong điều trị ngộ độc kim loại nặng tích lũy nào?",
+    "question": "Thuốc tạo phức chelate Natri Calci Edetat (CaNa2-EDTA) và Succimer (DMSA) được chỉ định ưu tiên hàng đầu trong điều trị ngộ độc kim loại nặng nào?",
     "options": [
       "Ngộ độc Sắt cấp tính",
       "Ngộ độc Chì tích lũy",
@@ -12301,7 +12301,7 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Trong phần genin của glycosid tim, yếu tố quyết định tính tan trong lipid là:",
     "options": [
       "Độ bão hòa của vòng lacton",
-      "Số nhóm -OH gắn vào genin",
+      "Số nhóm -OH gắn trên khung steroid",
       "Số vòng của nhân steroid",
       "Loại cầu nối ở vị trí C3"
     ],
@@ -13983,7 +13983,7 @@ const DUOCLY2_EXAM_BANK = [
       "Tăng gấp đôi liều digoxin do cảm ứng gan",
       "Giữ nguyên liều vì không có tương tác",
       "Chỉ cần uống cách xa nhau tối thiểu 2 giờ",
-      "Giảm liều digoxin và theo dõi độc tính"
+      "Giảm liều thuốc trợ tim và theo dõi độc tính"
     ],
     "correct": 3,
     "explanation": "Amiodaron làm giảm mạnh độ thanh thải qua thận và ngoài thận của digoxin (ức chế P-glycoprotein), đẩy nồng độ digoxin trong huyết tương tăng cao và làm tăng nguy cơ ngộ độc cũng như nhịp chậm/blốc nhĩ – thất. Vì tương tác xảy ra ở khâu thải trừ chứ không phải hấp thu, uống cách 2 giờ không giải quyết được mà phải chủ động GIẢM liều digoxin (thường giảm 50%) và theo dõi chặt ECG cùng độc tính.",
@@ -14964,7 +14964,7 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
     "question": "Trong điều trị tăng huyết áp, thuốc lợi niệu quai được dùng chủ yếu khi nào?",
     "options": [
-      "Cơn tăng huyết áp kịch phát",
+      "Cơn THA kịch phát",
       "THA nhẹ ở người cao tuổi",
       "THA kèm tăng acid uric máu",
       "THA kèm loãng xương nặng"
@@ -16262,7 +16262,7 @@ const DUOCLY2_EXAM_BANK = [
     "options": [
       "Phối hợp thêm clonidin để tăng tác dụng",
       "Tăng gấp ba liều ngay sau 48 giờ",
-      "Chưa tăng liều trước 2 tuần điều trị",
+      "Không tăng liều trước đủ 2 tuần điều trị",
       "Chuyển sang tiêm tĩnh mạch liều cao"
     ],
     "correct": 2,
@@ -19718,7 +19718,7 @@ const DUOCLY2_EXAM_BANK = [
     "options": [
       "Ngăn cản lưới nội bào tích lũy Ca2+ làm giảm co cơ tim",
       "Đều qua được hàng rào nhau thai và bài tiết qua sữa mẹ",
-      "Liều trị loạn nhịp thường cao hơn liều đau thắt ngực",
+      "Liều chống cơn thường cao hơn liều điều trị đau thắt ngực",
       "Một số thuốc liều thấp giúp cải thiện suy tim mạn tính"
     ],
     "correct": 2,
@@ -20172,8 +20172,8 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
     "question": "BN động kinh đang uống phenytoin, phối hợp furosemid sẽ gây tương tác nào?",
     "options": [
-      "Tăng độc tính trên dây thần kinh số VIII",
-      "Giảm tác dụng lợi tiểu của furosemid",
+      "Tăng độc tính của furosemid trên dây thần kinh số VIII",
+      "Giảm đáp ứng bài niệu của thuốc lợi tiểu quai",
       "Gây cơn hạ huyết áp thế đứng đột ngột",
       "Tăng mạnh nồng độ K+ trong huyết tương"
     ],
@@ -21183,7 +21183,7 @@ const DUOCLY2_EXAM_BANK = [
       "Tăng liều triamteren để tăng thải độc",
       "Bổ sung thêm kali clorid đường uống",
       "Đổi sang amilorid kèm spironolacton",
-      "Ngừng ngay triamteren, xử trí tăng K+"
+      "Ngừng thuốc giữ kali ngay, xử trí tăng K+"
     ],
     "correct": 3,
     "explanation": "Triamteren có các tác dụng không mong muốn điển hình gồm tăng K+ huyết (thường xảy ra và nguy hiểm), rối loạn thần kinh trung ương (ngủ lịm, chóng mặt, chuột rút) và có thể gây sỏi thận (đau quặn thận). Khi K+ máu đã lên 6,1 mmol/L kèm dấu hiệu ngộ độc, xử trí bắt buộc là ngừng ngay triamteren và điều trị hạ K+ máu kịp thời để ngăn loạn nhịp ngừng tim.",
@@ -23725,7 +23725,7 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Lớp gel polymer hóa của sucralfat bám chọn lọc vào đáy ổ loét nhờ lực hút tĩnh điện giữa:",
     "options": [
       "Gel tích điện dương và chất nhầy âm",
-      "Gel tích điện âm và protein dương ổ loét",
+      "Gel tích điện âm và protein dương mô tổn thương",
       "Ion Al3+ dương và pepsin tích điện âm",
       "Anion sulfat và acid HCl trong dịch vị"
     ],
@@ -23796,9 +23796,9 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
     "question": "BN đang uống bismuth subcitrat ngày thứ 5 lo lắng vì lưỡi và phân có màu đen nhánh, không đau choáng hay tụt huyết áp; giải thích đúng là:",
     "options": [
-      "Vô hại do tạo muối bismuth sulfid",
+      "Lành tính do phản ứng tạo muối sulfid kết tủa đen",
       "Xuất huyết tiêu hóa do loét tiến triển",
-      "Ngộ độc kim loại nặng cần ngừng ngay",
+      "Ngộ độc kim loại nặng bismuth cần ngừng thuốc ngay",
       "Hoại tử niêm mạc dạ dày do bismuth"
     ],
     "correct": 0,
@@ -24013,9 +24013,9 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Tương tác thuốc KHÔNG đúng khi phối hợp với metronidazol:",
     "options": [
       "Tăng tác dụng của thuốc chống đông warfarin",
-      "Rifampicin làm tăng tác dụng metronidazol",
+      "Rifampicin làm tăng nồng độ và hiệu lực thuốc này",
       "Tăng tác dụng của thuốc điều trị hưng cảm lithium",
-      "Tăng tác dụng của thuốc giãn cơ chống khử cực"
+      "Tăng tác dụng thuốc giãn cơ khi phối hợp metronidazol"
     ],
     "correct": 1,
     "explanation": "Metronidazol chuyển hóa khoảng 50% ở gan bằng phản ứng oxy hóa; các thuốc gây cảm ứng enzym gan như rifampicin hay phenobarbital làm tăng tốc độ chuyển hóa nên làm GIẢM (chứ không tăng) tác dụng của metronidazol. Ngược lại, metronidazol ức chế chuyển hóa hoặc hiệp đồng độc tính làm tăng tác dụng của warfarin, lithium và các thuốc giãn cơ nhóm chống khử cực.",
@@ -24781,8 +24781,8 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Cơ chế diệt amip trong lòng ruột của diloxanid theo giáo trình là:",
     "options": [
       "Khử nhóm nitro phá vỡ xoắn ADN",
-      "Ức chế tổng hợp protein của amip",
-      "Ức chế trùng hợp vi ống tế bào",
+      "Ức chế tổng hợp protein của ký sinh trùng đơn bào",
+      "Ức chế trùng hợp vi ống ngăn phân chia thể hoạt động amip",
       "Tăng tính thấm màng với ion Ca2+"
     ],
     "correct": 1,
@@ -28045,7 +28045,7 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Thuốc kháng H1 thế hệ 1 được phối hợp điều trị bệnh Parkinson chủ yếu dựa vào tác dụng:",
     "options": [
       "Kháng serotonin trung ương",
-      "Kháng cholinergic trung ương",
+      "Phong bế cholinergic trung ương",
       "Phong bế kênh Na+ tế bào",
       "Ức chế alpha-adrenergic"
     ],
@@ -28070,7 +28070,7 @@ const DUOCLY2_EXAM_BANK = [
     "options": [
       "Không phân bố được vào cơ trơn đường hô hấp",
       "Gây co thắt phế quản nặng hơn qua thụ thể H2",
-      "Đối kháng chậm, không chặn chất trung gian khác",
+      "Tác dụng chậm, không chặn chất trung gian khác",
       "Tăng tiết dịch nhầy gây bít tắc tiểu phế quản"
     ],
     "correct": 2,
@@ -29844,7 +29844,7 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
     "question": "BN dùng statin phối hợp gemfibrozil bị tiêu cơ vân cấp (nguy cơ gấp 15 lần fenofibrat), cơ chế chính do gemfibrozil:",
     "options": [
-      "Ức chế OATP1B1 và glucuronid hóa statin",
+      "Ức chế OATP1B1 và quá trình glucuronid hóa",
       "Cảm ứng mạnh CYP3A4 tạo chất chuyển hóa độc",
       "Đẩy statin khỏi thụ thể LDL ở màng tế bào",
       "Ngăn đào thải myoglobin ở ống lượn gần thận"
@@ -32677,8 +32677,8 @@ const DUOCLY2_EXAM_BANK = [
     "question": "BN sốt rét nặng nôn liên tục, không tiêu chảy, chưa có thuốc tiêm, dạng dùng artesunat thay thế:",
     "options": [
       "Nghiền viên uống qua sonde dạ dày",
-      "Hòa bột thuốc vào dầu để tiêm bắp",
-      "Dùng viên đặt hậu môn artesunat",
+      "Hòa bột artesunat vào dầu để tiêm bắp",
+      "Dùng dạng viên đạn đặt trực tràng",
       "Chuyển sang uống ngay viên mefloquin"
     ],
     "correct": 2,
@@ -32772,9 +32772,9 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
     "question": "Đột biến gen Pfcrt khiến P. falciparum kháng chloroquin theo cơ chế phân tử nào:",
     "options": [
-      "Thay đổi cấu trúc enzym dihydrofolat reductase",
+      "Thay đổi enzym dihydrofolat reductase làm giảm ái lực chloroquin",
       "Tăng tổng hợp glutathion khử bảo vệ màng",
-      "Bơm chloroquin ra khỏi không bào tiêu hóa",
+      "Tăng bơm đẩy hoạt chất ra khỏi không bào tiêu hóa",
       "Giảm giải phóng sắt tự do từ hemoglobin"
     ],
     "correct": 2,
@@ -33874,7 +33874,7 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Các test phát hiện dị ứng thuốc thông dụng được nêu trong bài Đại cương kháng sinh gồm, TRỪ:",
+    "question": "Các test phát hiện dị ứng thuốc thông dụng được nêu trong bài học gồm, TRỪ:",
     "options": [
       "Test kháng sinh đồ",
       "Test hoa thị",
@@ -34911,7 +34911,7 @@ const DUOCLY2_EXAM_BANK = [
       "Thuyên tắc huyết khối",
       "Quá sản nội mạc tử cung",
       "Vàng da ứ mật cấp tính",
-      "Mang thai ngoài ý muốn"
+      "Có bầu ngoài ý muốn"
     ],
     "correct": 3,
     "explanation": "Rifampicin (cùng phenytoin, phenobarbital) là chất gây cảm ứng mạnh enzym microsom gan (CYP450) chuyển hóa cả estrogen và progesteron. Khi dùng đồng thời, nồng độ hormon tránh thai trong máu giảm nhanh khiến cơ chế ức chế phóng noãn bị mất hiệu lực, dẫn đến thất bại tránh thai (mang thai ngoài ý muốn). Cần tư vấn bệnh nhân sử dụng thêm biện pháp tránh thai không hormon trong suốt thời gian điều trị lao.",
@@ -35270,7 +35270,7 @@ const DUOCLY2_EXAM_BANK = [
     "options": [
       "Tăng độc tính trên tim",
       "Khởi phát cơn bão giáp",
-      "Giảm hấp thu thuốc giáp",
+      "Giảm hấp thu thuốc uống",
       "Hoại tử tế bào gan cấp"
     ],
     "correct": 2,
@@ -35410,7 +35410,7 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Biểu hiện của nhược năng tuyến cận giáp (hạ calci máu) bao gồm các triệu chứng sau, TRỪ:",
+    "question": "Biểu hiện của nhược năng tuyến cận giáp (thiếu hormon PTH) bao gồm các triệu chứng sau, TRỪ:",
     "options": [
       "Tăng calci niệu, tiêu xương",
       "Chân tay co quắp",
@@ -35434,7 +35434,7 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Thông hiểu",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Chế phẩm testosteron dung dịch dầu 20% tác dụng kéo dài, tiêm bắp 3–4 tuần một lần:",
+    "question": "Chế phẩm androgen dung dịch dầu 20% tác dụng kéo dài, tiêm bắp 3–4 tuần một lần:",
     "options": [
       "Testosteron propionat",
       "Testosteron enanthat",
@@ -36178,7 +36178,7 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Vận dụng cao",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Phụ nữ vô sinh do không phóng noãn (PCOS) dùng clomiphen kích thích rụng trứng cần cảnh giác:",
+    "question": "Phụ nữ vô sinh do không phóng noãn (PCOS) dùng clomiphen kích thích phóng noãn cần cảnh giác:",
     "options": [
       "Đa thai, quá kích buồng trứng",
       "Ung thư nội mạc tử cung",
@@ -36706,7 +36706,7 @@ const DUOCLY2_EXAM_BANK = [
     "level": "Nhận biết",
     "source": "BYT",
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
-    "question": "Theo giáo trình, biện pháp điều trị thường dùng hiện nay cho bệnh nhân giảm calci máu do nhược năng cận giáp:",
+    "question": "Theo giáo trình, biện pháp điều trị thường dùng hiện nay cho bệnh nhân nhược năng tuyến cận giáp mạn tính:",
     "options": [
       "Tiêm tĩnh mạch hormon PTH hằng ngày",
       "Xịt mũi dung dịch calcitonin cá hồi",
@@ -37332,7 +37332,7 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
     "question": "BN đang dùng dicoumarol, nay thêm tolbutamid trị ĐTĐ typ 2; biến cố dễ xảy ra nhất là:",
     "options": [
-      "Chảy máu do đẩy dicoumarol khỏi protein huyết tương",
+      "Chảy máu do đẩy thuốc chống đông khỏi protein huyết tương",
       "Mất tác dụng hạ đường do giảm hấp thu tại ruột non",
       "Huyết khối do cảm ứng enzym chuyển hóa dicoumarol",
       "Nhiễm toan acid lactic do ức chế chuyển hóa ở gan"
@@ -37549,7 +37549,7 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Chuỗi alpha của receptor insulin có trọng lượng phân tử khoảng 130.000 dalton, đảm nhiệm vai trò:",
     "options": [
       "Xúc tác phản ứng tự phosphoryl hóa tyrosin",
-      "Nhận diện và gắn insulin ở mặt ngoài màng",
+      "Nhận diện và gắn phân tử hormon ở mặt ngoài",
       "Vận chuyển trực tiếp glucose vào bào tương",
       "Dự trữ các nang GLUT 4 trong bào tương"
     ],
@@ -38342,7 +38342,7 @@ const DUOCLY2_EXAM_BANK = [
     "options": [
       "Hoạt hóa men AMPK nội bào",
       "Tăng giải phóng hormon GLP-1",
-      "Khử cực màng, mở kênh Ca2+",
+      "Khử cực màng tế bào, mở cổng Ca2+",
       "Gắn thụ thể nhân PPAR-gamma"
     ],
     "correct": 2,
@@ -38772,9 +38772,9 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
     "question": "BN động kinh đang ổn định với phenytoin, nay thêm glipizid trị ĐTĐ typ 2; tương tác nào cần theo dõi sát theo giáo trình?",
     "options": [
-      "Tăng nồng độ phenytoin tự do gây độc tính",
+      "Tăng nồng độ thuốc chống động kinh tự do gây độc tính",
       "Giảm hấp thu glipizid do tạo phức tại ruột",
-      "Cảm ứng CYP450 làm mất tác dụng glipizid",
+      "Cảm ứng CYP450 làm tăng thải trừ phenytoin",
       "Ức chế bài tiết ống thận gây toan lactic"
     ],
     "correct": 0,
@@ -39014,7 +39014,7 @@ const DUOCLY2_EXAM_BANK = [
     "options": [
       "Tiêm tĩnh mạch chậm",
       "Tiêm bắp sâu",
-      "Đường uống",
+      "Uống tại chỗ",
       "Tiêm dưới da"
     ],
     "correct": 2,
@@ -40383,7 +40383,7 @@ const DUOCLY2_EXAM_BANK = [
       "Fibrinogen huyết tương",
       "Antithrombin III",
       "Lipoprotein lipase",
-      "Yếu tố 4 tiểu cầu"
+      "Yếu tố PF4 (Platelet Factor 4)"
     ],
     "correct": 3,
     "explanation": "Cơ chế miễn dịch của HIT type II là sự hình thành kháng thể IgG kháng lại phức hợp cấu trúc mới tạo thành giữa heparin và yếu tố 4 tiểu cầu (PF4). Phức hợp miễn dịch này gắn lên thụ thể tiểu cầu gây hoạt hóa tiểu cầu ồ ạt, làm tiểu cầu kết tập tạo huyết khối và giảm mạnh số lượng tiểu cầu lưu hành.",
@@ -41028,9 +41028,9 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
     "question": "BN uống vitamin C liều 2 g/ngày kéo dài rồi ngừng đột ngột dễ xuất hiện dấu hiệu thiếu hụt do:",
     "options": [
-      "Giảm hấp thu qua niêm mạc ruột",
+      "Giảm hấp thu vitamin C qua niêm mạc ruột",
       "Tăng thải trừ qua mật và phân",
-      "Tăng tốc độ phá hủy vitamin C",
+      "Tăng tốc độ phá hủy và dị hóa acid ascorbic",
       "Cạn kiệt dự trữ sẵn có ở gan"
     ],
     "correct": 2,
@@ -41439,7 +41439,7 @@ const DUOCLY2_EXAM_BANK = [
       "Phối hợp uống kèm muối mật",
       "Uống liều cao gấp đôi lúc đói",
       "Chỉ điều chỉnh bằng thực phẩm",
-      "Dùng vitamin bằng đường tiêm"
+      "Bổ sung bằng chế phẩm đường tiêm"
     ],
     "correct": 3,
     "explanation": "Khi thiếu vitamin xuất phát từ rối loạn hấp thu tại ruột (viêm loét, tiêu chảy mạn, cắt dạ dày, bệnh gan tụy) hoặc thiếu yếu tố cần cho hấp thu qua ruột (như yếu tố nội), thuốc dùng đường uống sẽ không vào được tuần hoàn. Trường hợp này bắt buộc phải bổ sung vitamin bằng đường tiêm để đảm bảo sinh khả dụng và hiệu quả điều trị.",
@@ -43668,8 +43668,8 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
     "question": "BN suy thận mạn đang tiêm epoetin alfa có Hb 12,6 g/dL. Xử trí an toàn nhất:",
     "options": [
-      "Giảm liều hoặc tạm ngừng epoetin",
-      "Tăng liều kèm truyền sắt tĩnh mạch",
+      "Giảm liều hoặc tạm ngừng yếu tố kích thích tạo hồng cầu",
+      "Tăng liều epoetin kèm truyền sắt tĩnh mạch",
       "Duy trì liều để đạt Hb 14 g/dL",
       "Chuyển sang tiêm pegfilgrastim"
     ],
@@ -44244,7 +44244,7 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
     "question": "Trước khi khởi trị viêm gan C mạn bằng sofosbuvir + velpatasvir, xét nghiệm nào BẮT BUỘC phải tầm soát:",
     "options": [
-      "HBsAg (viêm gan B)",
+      "Kháng nguyên HBsAg của HBV",
       "Alen HLA-B*5701",
       "Kiểu hướng thụ thể CCR5",
       "Đột biến gen UL97"
@@ -45133,8 +45133,8 @@ const DUOCLY2_EXAM_BANK = [
     "question": "BN COVID-19 nhẹ ngày thứ 2 đang uống amiodaron điều trị rung nhĩ; vì sao cần TRÁNH phối hợp Paxlovid (nirmatrelvir/ritonavir):",
     "options": [
       "Nirmatrelvir gây co thắt phế quản nặng như zanamivir",
-      "Ritonavir ức chế mạnh CYP3A4 làm tăng độc tính amiodaron",
-      "Nirmatrelvir tạo tinh thể gây tắc ống thận cấp",
+      "Ritonavir ức chế mạnh CYP3A4 làm tăng nồng độ thuốc chống loạn nhịp",
+      "Nirmatrelvir tạo tinh thể gây ứ đọng amiodaron ở ống thận",
       "Ritonavir kích hoạt trực tiếp thụ thể CCR5 trên lympho T"
     ],
     "correct": 1,
@@ -45492,7 +45492,7 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
     "question": "BN HIV đang điều trị duy trì bằng methadon, khi dùng phác đồ chứa zidovudin có nguy cơ tăng độc tính zidovudin do methadon:",
     "options": [
-      "Làm giảm chuyển hóa zidovudin ở gan",
+      "Làm giảm chuyển hóa thuốc kháng retrovirus ở gan",
       "Ức chế bài tiết zidovudin ở ống thận",
       "Cạnh tranh gắn protein huyết tương trên 90%",
       "Cảm ứng enzym phosphoryl hóa ở tủy xương"
@@ -45759,7 +45759,7 @@ const DUOCLY2_EXAM_BANK = [
       "Giảm nửa liều abacavir trong 14 ngày rồi tăng lại",
       "Tiếp tục uống kèm kháng histamin theo dõi ngoại trú",
       "Phối hợp thêm ritonavir liều thấp ổn định nồng độ",
-      "Ngừng vĩnh viễn abacavir, tuyệt đối không tái dùng"
+      "Ngừng vĩnh viễn hoạt chất gây dị ứng, tuyệt đối không tái dùng"
     ],
     "correct": 3,
     "explanation": "Bệnh nhân mang alen HLA-B*5701 khi uống abacavir xảy ra phản ứng quá mẫn toàn thân qua trung gian miễn dịch (sốt, phát ban, khó thở, triệu chứng tiêu hóa, tụt huyết áp). Nếu tiếp tục dùng hoặc tái sử dụng abacavir lần 2 sau khi đã có triệu chứng quá mẫn, nguy cơ sốc phản vệ và tử vong gần như 100%, nên bắt buộc ngừng thuốc vĩnh viễn và tuyệt đối không tái thử thách.",
@@ -46694,7 +46694,7 @@ const DUOCLY2_EXAM_BANK = [
     "options": [
       "Xuất huyết bàng quang nặng",
       "Suy hô hấp cấp do co thắt",
-      "Khởi phát cơn động kinh",
+      "Khởi phát cơn co giật",
       "Xơ phổi mô kẽ tiến triển"
     ],
     "correct": 2,
@@ -47055,7 +47055,7 @@ const DUOCLY2_EXAM_BANK = [
       "Ifosfamid chỉ dùng đường tiêm",
       "Cyclophosphamid chỉ dùng đường tiêm",
       "Ifosfamid có t1/2 dài hơn (~15 giờ)",
-      "Đều có thể gây xuất huyết bàng quang"
+      "Cả cyclophosphamid và ifosfamid đều gây độc bàng quang"
     ],
     "correct": 1,
     "explanation": "Cyclophosphamid có sinh khả dụng đường uống cao (trên 70%) nên dùng được cả đường uống và đường tiêm (t1/2 khoảng 6–8 giờ), không phải chỉ dùng đường tiêm. Ngược lại, ifosfamid chỉ dùng đường tiêm tĩnh mạch, thời gian bán thải dài hơn (~15 giờ), và cả hai thuốc đều chuyển hóa ở gan tạo acrolein gây xuất huyết bàng quang.",
@@ -48301,7 +48301,7 @@ const DUOCLY2_EXAM_BANK = [
     "question": "Lý do EDTA phải được sử dụng dưới dạng muối calci dinatri khi tạo chelat giải độc kim loại nặng:",
     "options": [
       "Tăng khả năng thấm qua màng tế bào",
-      "Tránh gắp calci gây hạ calci máu",
+      "Tránh gắp mất ion Ca2+ nội sinh gây hạ Ca2+ máu",
       "Ngăn nguy cơ độc tính trên ống thận",
       "Giúp hấp thu tốt qua đường uống"
     ],
@@ -48948,7 +48948,7 @@ const DUOCLY2_EXAM_BANK = [
     "sourceName": "Giáo trình Dược lý 2 Bộ Y tế – Sát đề",
     "question": "BN ngộ độc methadon tỉnh lại sau tiêm 0,8 mg naloxon tĩnh mạch nhưng 60 phút sau lơ mơ, thở chậm trở lại. Xử trí đúng lúc này:",
     "options": [
-      "Tiêm nhắc lại naloxon và theo dõi sát",
+      "Tiêm nhắc lại thuốc giải độc, theo dõi sát",
       "Tiêm atropin để kích thích hô hấp",
       "Ngừng naloxon vì đã quá liều tối đa",
       "Chuyển sang tiêm flumazenil tĩnh mạch"
