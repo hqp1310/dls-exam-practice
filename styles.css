@@ -634,13 +634,21 @@ main.app-main {
 
 main.app-main.full-width-view {
   display: block;
-  max-width: 1100px;
+  max-width: 1440px;
   margin: 0 auto;
   padding: 1.25rem 1.5rem;
 }
 
+main.app-main.no-sidebar {
+  display: block;
+  max-width: 100%;
+  width: 100%;
+}
+
 main.app-main.full-width-view .desktop-scratchpad-panel,
-main.app-main.full-width-view .palette-container {
+main.app-main.full-width-view .palette-container,
+main.app-main.no-sidebar .desktop-scratchpad-panel,
+main.app-main.no-sidebar .palette-container {
   display: none !important;
 }
 

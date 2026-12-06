@@ -1916,26 +1916,40 @@ function switchTab(tab) {
     if (paletteContainer) paletteContainer.style.display = window.innerWidth > 1024 ? 'flex' : 'none';
     if (desktopScratchpad) desktopScratchpad.style.display = 'none';
     if (returnToPaletteBtn) returnToPaletteBtn.style.display = 'none';
+    syncAppMainLayout();
     renderExamQuestion(currentQuestionIndex);
     updatePalette();
   } else {
-    // In Lịch Sử: Palette is hidden and Scratchpad is hidden to give 100% full width and smooth scrolling!
-    // In Chuyên Đề, Câu Hỏi Tủ, Công Thức: Desktop Scratchpad is visible on PC.
+    // In Lịch Sử: Palette is hidden and Scratchpad is hidden to give full width and smooth scrolling!
+    // In Chuyên Đề, Câu Hỏi Tủ, Ôn Kiến Thức 20 Bài: Desktop Scratchpad respects hide toggle and expands full width when hidden.
+    const isStudyHidden = localStorage.getItem('dls_study_scratchpad_hidden') === '1';
     if (paletteContainer) paletteContainer.style.display = 'none';
     if (returnToPaletteBtn) returnToPaletteBtn.style.display = 'none';
     if (desktopScratchpad) {
-      if (window.innerWidth > 1024 && tab !== 'history') {
+      if (window.innerWidth > 1024 && tab !== 'history' && !isStudyHidden) {
         desktopScratchpad.style.display = 'flex';
         setTimeout(resizeDesktopScratchCanvas, 50);
       } else {
         desktopScratchpad.style.display = 'none';
       }
     }
+    syncAppMainLayout();
     if (tab === 'history') renderHistoryView();
     else if (tab === 'topic') renderTopicStudyView();
     else if (tab === 'flashcards') renderFlashcardView();
     else if (tab === 'cheatsheet') renderCheatsheetView();
   }
+}
+
+function syncAppMainLayout() {
+  const appMain = document.querySelector('main.app-main');
+  if (!appMain) return;
+  const palette = document.getElementById('sidebar-palette');
+  const scratchpad = document.getElementById('desktop-scratchpad-panel');
+  const isDesktop = window.innerWidth > 1024;
+  const paletteVisible = isDesktop && palette && palette.style.display === 'flex';
+  const scratchVisible = isDesktop && scratchpad && scratchpad.style.display === 'flex';
+  appMain.classList.toggle('no-sidebar', !(paletteVisible || scratchVisible));
 }
 
 // Mobile Palette Drawer Functions
@@ -8026,11 +8040,13 @@ function toggleExamScratchpad() {
     scratchpad.style.display = 'none';
     palette.style.display = 'flex';
     if (returnBtn) returnBtn.style.display = 'none';
+    syncAppMainLayout();
     updatePalette();
   } else {
     palette.style.display = 'none';
     scratchpad.style.display = 'flex';
     if (returnBtn) returnBtn.style.display = 'inline-flex';
+    syncAppMainLayout();
     setTimeout(resizeDesktopScratchCanvas, 50);
     showToast('✏️ Đã mở Bảng nháp tính toán bên phải!');
   }
@@ -8046,9 +8062,13 @@ function toggleScratchpad() {
   const isShowing = scratchpad.style.display === 'flex' || (scratchpad.style.display !== 'none' && getComputedStyle(scratchpad).display === 'flex');
   if (isShowing) {
     scratchpad.style.display = 'none';
-    showToast('Đã thu gọn Bảng nháp.');
+    try { localStorage.setItem('dls_study_scratchpad_hidden', '1'); } catch (e) { }
+    syncAppMainLayout();
+    showToast('Đã ẩn Bảng nháp — mở rộng toàn chiều ngang.');
   } else {
     scratchpad.style.display = 'flex';
+    try { localStorage.setItem('dls_study_scratchpad_hidden', '0'); } catch (e) { }
+    syncAppMainLayout();
     setTimeout(resizeDesktopScratchCanvas, 50);
     showToast('✏️ Đã mở Bảng nháp bên phải màn hình!');
   }
@@ -8923,11 +8943,12 @@ window.addEventListener('DOMContentLoaded', () => {
   // Synchronize sidebar layout with current tab
   switchTab(currentTab || 'exam');
 
-  // Close mobile navigation drawer when resizing to desktop
+  // Close mobile navigation drawer and sync sidebar layout when resizing
   window.addEventListener('resize', () => {
     if (window.innerWidth > 768) {
       closeMobileNavMenu();
     }
+    syncAppMainLayout();
   });
 
   // Cross-device sync URL parameter detection (?sync_id=...)
